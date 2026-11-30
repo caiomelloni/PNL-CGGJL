@@ -1,0 +1,15 @@
+case_id,node_id,type,label,attributes
+PMC4630775_01,P1,Patient,case PMC4630775_01,
+PMC4630775_01,H1,History,g14p8238,"polarity=present; mentions=a1; mention_texts=[""G14P8238""]; spans=[[54,62]]; char_start=54; char_end=62; evidence_text=G14P8238; confianca=0.8539"
+PMC4630775_01,T1,Treatment,cesarean delivery,"polarity=present; mentions=a2; mention_texts=[""cesarean delivery""]; spans=[[72,89]]; char_start=72; char_end=89; evidence_text=cesarean delivery; confianca=0.9978"
+PMC4630775_01,D1,Diagnosis,prolonged rupture of,"polarity=present; mentions=a3; mention_texts=[""prolonged rupture of""]; spans=[[94,114]]; char_start=94; char_end=114; evidence_text=prolonged rupture of; confianca=0.6962"
+PMC4630775_01,F1,Finding,membranes,"polarity=present; mentions=a4; mention_texts=[""membranes""]; spans=[[115,124]]; char_start=115; char_end=124; evidence_text=membranes; confianca=0.5548"
+PMC4630775_01,F2,Finding,desquamation,"polarity=present; mentions=a5; mention_texts=[""desquamation""]; spans=[[153,165]]; char_start=153; char_end=165; evidence_text=desquamation; confianca=0.9967"
+PMC4630775_01,A1,AnatomicalSite,palm,"polarity=present; mentions=a6; mention_texts=[""palm""]; spans=[[173,177]]; char_start=173; char_end=177; evidence_text=palm; confianca=0.9979"
+PMC4630775_01,F3,Finding,leathery appearance,"polarity=present; mentions=a7; mention_texts=[""leathery appearance""]; spans=[[184,203]]; char_start=184; char_end=203; evidence_text=leathery appearance; confianca=0.9967"
+PMC4630775_01,A2,AnatomicalSite,skin,"polarity=present; mentions=a8; mention_texts=[""skin""]; spans=[[211,215]]; char_start=211; char_end=215; evidence_text=skin; confianca=0.9969"
+PMC4630775_01,A3,AnatomicalSite,right dorsal hand,"polarity=present; mentions=a9; mention_texts=[""right dorsal hand""]; spans=[[223,240]]; char_start=223; char_end=240; evidence_text=right dorsal hand; confianca=0.9977"
+PMC4630775_01,A4,AnatomicalSite,circumferential forearm,"polarity=present; mentions=a10; mention_texts=[""circumferential forearm""]; spans=[[245,268]]; char_start=245; char_end=268; evidence_text=circumferential forearm; confianca=0.9919"
+PMC4630775_01,F4,Finding,frank ischemia,"polarity=present; mentions=a11; mention_texts=[""frank ischemia""]; spans=[[274,288]]; char_start=274; char_end=288; evidence_text=frank ischemia; confianca=0.9981"
+PMC4630775_01,A5,AnatomicalSite,thumb,"polarity=present; mentions=a12; mention_texts=[""thumb""]; spans=[[296,301]]; char_start=296; char_end=301; evidence_text=thumb; confianca=0.9979"
+PMC4630775_01,D2,Diagnosis,neonatal compartment syndrome,"polarity=present; mentions=a13|a14|a15|a16; mention_texts=[""neonatal compartment syndrome"",""neonatal compartment syndrome"",""neonatal compartment syndrome"",""neonatal compartment syndrome""]; spans=[[326,355],[408,437],[474,503],[553,582]]; char_start=326; char_end=355; evidence_text=neonatal compartment syndrome; confianca=0.9979"

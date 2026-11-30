@@ -57,6 +57,7 @@ project3/data/interim/professor/*
 !project3/data/interim/professor/mencoes_tipadas.csv
 !project3/data/interim/professor/alucinacoes.csv
 !project3/data/interim/professor/execucao.csv
-project3/data/processed/
+project3/data/processed/*
+!project3/data/processed/grafo/
 project3/models/
 

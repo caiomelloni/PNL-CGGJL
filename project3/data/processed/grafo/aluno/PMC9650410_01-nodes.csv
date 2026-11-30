@@ -1,0 +1,16 @@
+case_id,node_id,type,label,attributes
+PMC9650410_01,P1,Patient,case PMC9650410_01,
+PMC9650410_01,O1,Outcome,death,"polarity=present; mentions=m1; mention_texts=[""death""]; spans=[[766,771]]; char_start=766; char_end=771; evidence_text=death"
+PMC9650410_01,E1,Exam,diagnostic tests,"polarity=present; mentions=m2; mention_texts=[""diagnostic tests""]; spans=[[1425,1441]]; char_start=1425; char_end=1441; evidence_text=diagnostic tests"
+PMC9650410_01,E2,Exam,lab testing,"polarity=present; mentions=m3; mention_texts=[""lab testing""]; spans=[[2077,2088]]; char_start=2077; char_end=2088; evidence_text=lab testing"
+PMC9650410_01,T1,Treatment,therapy,"polarity=present; mentions=m4; mention_texts=[""therapy""]; spans=[[2112,2119]]; char_start=2112; char_end=2119; evidence_text=therapy"
+PMC9650410_01,E3,Exam,test,"polarity=present; mentions=m5|m8; mention_texts=[""test"",""test""]; spans=[[2283,2287],[5006,5010]]; char_start=2283; char_end=2287; evidence_text=test"
+PMC9650410_01,E4,Exam,blood tests,"polarity=present; mentions=m6; mention_texts=[""blood tests""]; spans=[[4570,4581]]; char_start=4570; char_end=4581; evidence_text=blood tests"
+PMC9650410_01,E5,Exam,tests,"polarity=present; mentions=m7; mention_texts=[""tests""]; spans=[[4576,4581]]; char_start=4576; char_end=4581; evidence_text=tests"
+PMC9650410_01,E6,Exam,blood testing,"polarity=present; mentions=m9; mention_texts=[""blood testing""]; spans=[[5689,5702]]; char_start=5689; char_end=5702; evidence_text=blood testing"
+PMC9650410_01,D1,Diagnosis,cancer,"polarity=present; mentions=m10|m12; mention_texts=[""cancer"",""cancer""]; spans=[[8179,8185],[8838,8844]]; char_start=8179; char_end=8185; evidence_text=cancer"
+PMC9650410_01,D2,Diagnosis,depression,"polarity=present; mentions=m11; mention_texts=[""depression""]; spans=[[8219,8229]]; char_start=8219; char_end=8229; evidence_text=depression"
+PMC9650410_01,D3,Diagnosis,acute mi,"polarity=present; mentions=m13; mention_texts=[""acute MI""]; spans=[[9025,9033]]; char_start=9025; char_end=9033; evidence_text=acute MI"
+PMC9650410_01,D4,Diagnosis,ch-mi,"polarity=present; mentions=m14; mention_texts=[""CH-MI""]; spans=[[9214,9219]]; char_start=9214; char_end=9219; evidence_text=CH-MI"
+PMC9650410_01,D5,Diagnosis,a-mi,"polarity=present; mentions=m15; mention_texts=[""A-MI""]; spans=[[9224,9228]]; char_start=9224; char_end=9228; evidence_text=A-MI"
+PMC9650410_01,O2,Outcome,took his own life,"polarity=present; mentions=m16; mention_texts=[""took his own life""]; spans=[[9297,9314]]; char_start=9297; char_end=9314; evidence_text=took his own life"

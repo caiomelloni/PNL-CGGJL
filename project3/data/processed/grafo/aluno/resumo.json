@@ -1,0 +1,15 @@
+{
+  "mencoes_entrada": "project3/data/interim/professor/mencoes_tipadas.csv",
+  "corpus": "project1/data/case_texts.csv",
+  "saida": "/Users/joaovitorgoncalvesoliveira/Documents/Desenvolvimento/UNICAMP/MC896/PNL-CGGJL/.claude/worktrees/p3-app-diagnostico/project3/data/processed/grafo/aluno",
+  "tamanho_lote": 500,
+  "casos_no_csv": 116,
+  "casos_processados": 39,
+  "casos_pulados_retomada": 17,
+  "casos_nao_encontrados_no_corpus": 60,
+  "lotes_executados": 1,
+  "nos_gerados": 3355,
+  "arestas_geradas": 4221,
+  "mencoes_sem_tipo_omitidas": 0,
+  "segundos": 0.558
+}
