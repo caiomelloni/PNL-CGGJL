@@ -1,79 +1,122 @@
 case_id,node_id,type,label,attributes
 PMC6134951_01,P1,Patient,case PMC6134951_01,
-PMC6134951_01,H1,History,never-smoking,"polarity=present; mentions=m1; mention_texts=[""never-smoking""]; spans=[[23,36]]; char_start=23; char_end=36; evidence_text=never-smoking"
-PMC6134951_01,H2,History,asthma,"polarity=present; mentions=m2; mention_texts=[""asthma""]; spans=[[63,69]]; char_start=63; char_end=69; evidence_text=asthma"
-PMC6134951_01,H3,History,resected atrial myxoma,"polarity=present; mentions=m3; mention_texts=[""resected atrial myxoma""]; spans=[[74,96]]; char_start=74; char_end=96; evidence_text=resected atrial myxoma"
+PMC6134951_01,H1,History,never-smoking,"polarity=present; mentions=m1; mention_texts=[""never-smoking""]; spans=[[23,36]]; char_start=23; char_end=36; evidence_text=never-smoking; mesh=D008120"
+PMC6134951_01,H2,History,asthma,"polarity=present; mentions=m2; mention_texts=[""asthma""]; spans=[[63,69]]; char_start=63; char_end=69; evidence_text=asthma; mesh=D001249"
+PMC6134951_01,H3,History,resected atrial myxoma,"polarity=present; mentions=m3; mention_texts=[""resected atrial myxoma""]; spans=[[74,96]]; char_start=74; char_end=96; evidence_text=resected atrial myxoma; mesh=D009232"
 PMC6134951_01,A1,AnatomicalSite,left upper lobe,"polarity=present; mentions=m4; mention_texts=[""left upper lobe""]; spans=[[118,133]]; char_start=118; char_end=133; evidence_text=left upper lobe"
-PMC6134951_01,F1,Finding,perihilar lung nodule,"polarity=present; mentions=m5; mention_texts=[""perihilar lung nodule""]; spans=[[134,155]]; char_start=134; char_end=155; evidence_text=perihilar lung nodule"
-PMC6134951_01,F2,Finding,mediastinal lymphadenopathy,"polarity=present; mentions=m6; mention_texts=[""mediastinal lymphadenopathy""]; spans=[[157,184]]; char_start=157; char_end=184; evidence_text=mediastinal lymphadenopathy"
-PMC6134951_01,F3,Finding,left pleural effusion,"polarity=present; mentions=m7; mention_texts=[""left pleural effusion""]; spans=[[198,219]]; char_start=198; char_end=219; evidence_text=left pleural effusion"
-PMC6134951_01,F4,Finding,pleural effusion,"polarity=present; mentions=m8|m85; mention_texts=[""pleural effusion"",""pleural effusion""]; spans=[[203,219],[2823,2839]]; char_start=203; char_end=219; evidence_text=pleural effusion"
-PMC6134951_01,E1,Exam,cytology,"polarity=present; mentions=m9; mention_texts=[""Cytology""]; spans=[[221,229]]; char_start=221; char_end=229; evidence_text=Cytology"
-PMC6134951_01,D1,Diagnosis,ttf1-positive pulmonary adenocarcinoma,"polarity=present; mentions=m10; mention_texts=[""TTF1-positive pulmonary adenocarcinoma""]; spans=[[274,312]]; char_start=274; char_end=312; evidence_text=TTF1-positive pulmonary adenocarcinoma"
-PMC6134951_01,E2,Exam,egfr,"polarity=present; mentions=m11; mention_texts=[""EGFR""]; spans=[[339,343]]; char_start=339; char_end=343; evidence_text=EGFR"
+PMC6134951_01,F1,Finding,perihilar lung nodule,"polarity=present; mentions=m5; mention_texts=[""perihilar lung nodule""]; spans=[[134,155]]; char_start=134; char_end=155; evidence_text=perihilar lung nodule; mesh=ANAT007"
+PMC6134951_01,F2,Finding,mediastinal lymphadenopathy,"polarity=present; mentions=m6; mention_texts=[""mediastinal lymphadenopathy""]; spans=[[157,184]]; char_start=157; char_end=184; evidence_text=mediastinal lymphadenopathy; mesh=D000072281"
+PMC6134951_01,F3,Finding,left pleural effusion,"polarity=present; mentions=m7|m8|m85; mention_texts=[""left pleural effusion"",""pleural effusion"",""pleural effusion""]; spans=[[198,219],[203,219],[2823,2839]]; char_start=198; char_end=219; evidence_text=left pleural effusion; mesh=D010996"
+PMC6134951_01,E1,Exam,cytology,"polarity=present; mentions=m9; mention_texts=[""Cytology""]; spans=[[221,229]]; char_start=221; char_end=229; evidence_text=Cytology; mesh=D003584"
+PMC6134951_01,D1,Diagnosis,ttf1-positive pulmonary adenocarcinoma,"polarity=present; mentions=m10; mention_texts=[""TTF1-positive pulmonary adenocarcinoma""]; spans=[[274,312]]; char_start=274; char_end=312; evidence_text=TTF1-positive pulmonary adenocarcinoma; mesh=D000230"
+PMC6134951_01,E2,Exam,egfr,"polarity=present; mentions=m11; mention_texts=[""EGFR""]; spans=[[339,343]]; char_start=339; char_end=343; evidence_text=EGFR; mesh=D066246"
 PMC6134951_01,R1,ExamResult,wild type,"polarity=present; mentions=m12; mention_texts=[""wild type""]; spans=[[344,353]]; char_start=344; char_end=353; evidence_text=wild type"
-PMC6134951_01,F5,Finding,alk rearrangement,"polarity=absent; mentions=m13|m25; mention_texts=[""ALK rearrangement"",""ALK rearrangement""]; spans=[[358,375],[751,768]]; char_start=358; char_end=375; evidence_text=ALK rearrangement"
-PMC6134951_01,E3,Exam,fluorescence in situ hybridization,"polarity=present; mentions=m14; mention_texts=[""fluorescence in situ hybridization""]; spans=[[380,414]]; char_start=380; char_end=414; evidence_text=fluorescence in situ hybridization"
-PMC6134951_01,F6,Finding,ros1 fusion,"polarity=absent; mentions=m15; mention_texts=[""ROS1 fusion""]; spans=[[424,435]]; char_start=424; char_end=435; evidence_text=ROS1 fusion"
+PMC6134951_01,F4,Finding,alk rearrangement,"polarity=absent; mentions=m13|m25; mention_texts=[""ALK rearrangement"",""ALK rearrangement""]; spans=[[358,375],[751,768]]; char_start=358; char_end=375; evidence_text=ALK rearrangement"
+PMC6134951_01,E3,Exam,fluorescence in situ hybridization,"polarity=present; mentions=m14; mention_texts=[""fluorescence in situ hybridization""]; spans=[[380,414]]; char_start=380; char_end=414; evidence_text=fluorescence in situ hybridization; mesh=D017403"
+PMC6134951_01,F5,Finding,ros1 fusion,"polarity=absent; mentions=m15; mention_texts=[""ROS1 fusion""]; spans=[[424,435]]; char_start=424; char_end=435; evidence_text=ROS1 fusion"
 PMC6134951_01,E4,Exam,pd-l1 tps score,"polarity=present; mentions=m16; mention_texts=[""PD-L1 TPS score""]; spans=[[441,456]]; char_start=441; char_end=456; evidence_text=PD-L1 TPS score"
 PMC6134951_01,R2,ExamResult,40%,"polarity=present; mentions=m17; mention_texts=[""40%""]; spans=[[461,464]]; char_start=461; char_end=464; evidence_text=40%"
-PMC6134951_01,M1,Medication,carboplatin,"polarity=present; mentions=m18; mention_texts=[""carboplatin""]; spans=[[512,523]]; char_start=512; char_end=523; evidence_text=carboplatin"
-PMC6134951_01,M2,Medication,pemetrexed,"polarity=present; mentions=m19; mention_texts=[""pemetrexed""]; spans=[[528,538]]; char_start=528; char_end=538; evidence_text=pemetrexed"
+PMC6134951_01,M1,Medication,carboplatin,"polarity=present; mentions=m18; mention_texts=[""carboplatin""]; spans=[[512,523]]; char_start=512; char_end=523; evidence_text=carboplatin; mesh=D016190"
+PMC6134951_01,M2,Medication,pemetrexed,"polarity=present; mentions=m19; mention_texts=[""pemetrexed""]; spans=[[528,538]]; char_start=528; char_end=538; evidence_text=pemetrexed; mesh=D000068437"
 PMC6134951_01,M3,Medication,pembrolizumab,"polarity=present; mentions=m20; mention_texts=[""pembrolizumab""]; spans=[[572,585]]; char_start=572; char_end=585; evidence_text=pembrolizumab"
-PMC6134951_01,O1,Outcome,progression of disease,"polarity=present; mentions=m21; mention_texts=[""progression of disease""]; spans=[[595,617]]; char_start=595; char_end=617; evidence_text=progression of disease"
-PMC6134951_01,F7,Finding,eml4-alk fusion,"polarity=present; mentions=m22; mention_texts=[""EML4-ALK fusion""]; spans=[[637,652]]; char_start=637; char_end=652; evidence_text=EML4-ALK fusion"
-PMC6134951_01,E5,Exam,ngs-based circulating tumor dna analysis,"polarity=present; mentions=m23; mention_texts=[""NGS-based circulating tumor DNA analysis""]; spans=[[671,711]]; char_start=671; char_end=711; evidence_text=NGS-based circulating tumor DNA analysis"
+PMC6134951_01,O1,Outcome,progression of disease,"polarity=present; mentions=m21; mention_texts=[""progression of disease""]; spans=[[595,617]]; char_start=595; char_end=617; evidence_text=progression of disease; mesh=D004194"
+PMC6134951_01,F6,Finding,eml4-alk fusion,"polarity=present; mentions=m22; mention_texts=[""EML4-ALK fusion""]; spans=[[637,652]]; char_start=637; char_end=652; evidence_text=EML4-ALK fusion"
+PMC6134951_01,E5,Exam,ngs-based circulating tumor dna analysis,"polarity=present; mentions=m23; mention_texts=[""NGS-based circulating tumor DNA analysis""]; spans=[[671,711]]; char_start=671; char_end=711; evidence_text=NGS-based circulating tumor DNA analysis; mesh=D000074141"
 PMC6134951_01,E6,Exam,foundationact,"polarity=present; mentions=m24; mention_texts=[""FoundationACT""]; spans=[[713,726]]; char_start=713; char_end=726; evidence_text=FoundationACT"
-PMC6134951_01,E7,Exam,fish test,"polarity=present; mentions=m26|m27|m29; mention_texts=[""FISH test"",""FISH test"",""FISH test""]; spans=[[793,802],[893,902],[1033,1042]]; char_start=793; char_end=802; evidence_text=FISH test"
-PMC6134951_01,R3,ExamResult,false-negative results,"polarity=present; mentions=m28; mention_texts=[""false-negative results""]; spans=[[928,950]]; char_start=928; char_end=950; evidence_text=false-negative results"
+PMC6134951_01,E7,Exam,fish test,"polarity=present; mentions=m26|m27|m29; mention_texts=[""FISH test"",""FISH test"",""FISH test""]; spans=[[793,802],[893,902],[1033,1042]]; char_start=793; char_end=802; evidence_text=FISH test; mesh=D017404"
+PMC6134951_01,R3,ExamResult,false-negative results,"polarity=present; mentions=m28; mention_texts=[""false-negative results""]; spans=[[928,950]]; char_start=928; char_end=950; evidence_text=false-negative results; mesh=D005188"
 PMC6134951_01,M4,Medication,alectinib,"polarity=present; mentions=m30|m65; mention_texts=[""alectinib"",""Alectinib""]; spans=[[1067,1076],[1897,1906]]; char_start=1067; char_end=1076; evidence_text=alectinib"
 PMC6134951_01,O2,Outcome,rapid improvement,"polarity=present; mentions=m31; mention_texts=[""rapid improvement""]; spans=[[1106,1123]]; char_start=1106; char_end=1123; evidence_text=rapid improvement"
-PMC6134951_01,S1,Symptom,left-sided chest pain,"polarity=present; mentions=m32; mention_texts=[""left-sided chest pain""]; spans=[[1131,1152]]; char_start=1131; char_end=1152; evidence_text=left-sided chest pain"
-PMC6134951_01,S2,Symptom,non-pruritic morbilliform rash,"polarity=present; mentions=m33; mention_texts=[""non-pruritic morbilliform rash""]; spans=[[1194,1224]]; char_start=1194; char_end=1224; evidence_text=non-pruritic morbilliform rash"
+PMC6134951_01,S1,Symptom,left-sided chest pain,"polarity=present; mentions=m32; mention_texts=[""left-sided chest pain""]; spans=[[1131,1152]]; char_start=1131; char_end=1152; evidence_text=left-sided chest pain; mesh=D002637"
+PMC6134951_01,S2,Symptom,non-pruritic morbilliform rash,"polarity=present; mentions=m33|m71; mention_texts=[""non-pruritic morbilliform rash"",""rash""]; spans=[[1194,1224],[2309,2313]]; char_start=1194; char_end=1224; evidence_text=non-pruritic morbilliform rash; mesh=D005076"
 PMC6134951_01,A2,AnatomicalSite,trunk,"polarity=present; mentions=m34; mention_texts=[""trunk""]; spans=[[1240,1245]]; char_start=1240; char_end=1245; evidence_text=trunk"
 PMC6134951_01,A3,AnatomicalSite,entire body,"polarity=present; mentions=m35; mention_texts=[""entire body""]; spans=[[1253,1264]]; char_start=1253; char_end=1264; evidence_text=entire body"
-PMC6134951_01,A4,AnatomicalSite,palms,"polarity=present; mentions=m36; mention_texts=[""palms""]; spans=[[1276,1281]]; char_start=1276; char_end=1281; evidence_text=palms"
-PMC6134951_01,A5,AnatomicalSite,soles,"polarity=present; mentions=m37; mention_texts=[""soles""]; spans=[[1283,1288]]; char_start=1283; char_end=1288; evidence_text=soles"
-PMC6134951_01,A6,AnatomicalSite,face,"polarity=present; mentions=m38; mention_texts=[""face""]; spans=[[1294,1298]]; char_start=1294; char_end=1298; evidence_text=face"
+PMC6134951_01,A4,AnatomicalSite,palms,"polarity=present; mentions=m36; mention_texts=[""palms""]; spans=[[1276,1281]]; char_start=1276; char_end=1281; evidence_text=palms; mesh=ANAT040"
+PMC6134951_01,A5,AnatomicalSite,soles,"polarity=present; mentions=m37; mention_texts=[""soles""]; spans=[[1283,1288]]; char_start=1283; char_end=1288; evidence_text=soles; mesh=ANAT047"
+PMC6134951_01,A6,AnatomicalSite,face,"polarity=present; mentions=m38; mention_texts=[""face""]; spans=[[1294,1298]]; char_start=1294; char_end=1298; evidence_text=face; mesh=ANAT025"
 PMC6134951_01,A7,AnatomicalSite,lip,"polarity=present; mentions=m39; mention_texts=[""lip""]; spans=[[1309,1312]]; char_start=1309; char_end=1312; evidence_text=lip"
-PMC6134951_01,A8,AnatomicalSite,eye,"polarity=present; mentions=m40; mention_texts=[""eye""]; spans=[[1317,1320]]; char_start=1317; char_end=1320; evidence_text=eye"
+PMC6134951_01,A8,AnatomicalSite,eye,"polarity=present; mentions=m40; mention_texts=[""eye""]; spans=[[1317,1320]]; char_start=1317; char_end=1320; evidence_text=eye; mesh=ANAT026"
 PMC6134951_01,S3,Symptom,swelling,"polarity=present; mentions=m41; mention_texts=[""swelling""]; spans=[[1321,1329]]; char_start=1321; char_end=1329; evidence_text=swelling"
-PMC6134951_01,S4,Symptom,recurrent fevers,"polarity=present; mentions=m42; mention_texts=[""recurrent fevers""]; spans=[[1351,1367]]; char_start=1351; char_end=1367; evidence_text=recurrent fevers"
-PMC6134951_01,E8,Exam,temperature,"polarity=present; mentions=m43; mention_texts=[""temperature""]; spans=[[1383,1394]]; char_start=1383; char_end=1394; evidence_text=temperature"
+PMC6134951_01,S4,Symptom,recurrent fevers,"polarity=present; mentions=m42|m78; mention_texts=[""recurrent fevers"",""high fevers""]; spans=[[1351,1367],[2616,2627]]; char_start=1351; char_end=1367; evidence_text=recurrent fevers; mesh=D005334"
+PMC6134951_01,E8,Exam,temperature,"polarity=present; mentions=m43; mention_texts=[""temperature""]; spans=[[1383,1394]]; char_start=1383; char_end=1394; evidence_text=temperature; mesh=D001831"
 PMC6134951_01,R4,ExamResult,105 degrees f,"polarity=present; mentions=m44; mention_texts=[""105 degrees F""]; spans=[[1398,1411]]; char_start=1398; char_end=1411; evidence_text=105 degrees F"
-PMC6134951_01,O3,Outcome,hospitalized,"polarity=present; mentions=m45; mention_texts=[""hospitalized""]; spans=[[1420,1432]]; char_start=1420; char_end=1432; evidence_text=hospitalized"
+PMC6134951_01,O3,Outcome,hospitalized,"polarity=present; mentions=m45; mention_texts=[""hospitalized""]; spans=[[1420,1432]]; char_start=1420; char_end=1432; evidence_text=hospitalized; mesh=D006760"
 PMC6134951_01,A9,AnatomicalSite,right arm,"polarity=present; mentions=m46; mention_texts=[""right arm""]; spans=[[1436,1445]]; char_start=1436; char_end=1445; evidence_text=right arm"
-PMC6134951_01,F8,Finding,lesion,"polarity=present; mentions=m47; mention_texts=[""lesion""]; spans=[[1446,1452]]; char_start=1446; char_end=1452; evidence_text=lesion"
+PMC6134951_01,F7,Finding,lesion,"polarity=present; mentions=m47; mention_texts=[""lesion""]; spans=[[1446,1452]]; char_start=1446; char_end=1452; evidence_text=lesion"
 PMC6134951_01,E9,Exam,punch biopsied,"polarity=present; mentions=m48; mention_texts=[""punch biopsied""]; spans=[[1457,1471]]; char_start=1457; char_end=1471; evidence_text=punch biopsied"
-PMC6134951_01,F9,Finding,spongiotic and interface dermatitis,"polarity=present; mentions=m49; mention_texts=[""spongiotic and interface dermatitis""]; spans=[[1481,1516]]; char_start=1481; char_end=1516; evidence_text=spongiotic and interface dermatitis"
-PMC6134951_01,F10,Finding,eosinophils,"polarity=present; mentions=m50|m76; mention_texts=[""eosinophils"",""eosinophils""]; spans=[[1522,1533],[2580,2591]]; char_start=1522; char_end=1533; evidence_text=eosinophils"
-PMC6134951_01,D2,Diagnosis,drug eruption,"polarity=present; mentions=m51; mention_texts=[""drug eruption""]; spans=[[1551,1564]]; char_start=1551; char_end=1564; evidence_text=drug eruption"
-PMC6134951_01,D3,Diagnosis,delayed type iv hypersensitivity,"polarity=present; mentions=m52; mention_texts=[""delayed type IV hypersensitivity""]; spans=[[1566,1598]]; char_start=1566; char_end=1598; evidence_text=delayed type IV hypersensitivity"
-PMC6134951_01,F11,Finding,eosinophilia,"polarity=absent; mentions=m53; mention_texts=[""eosinophilia""]; spans=[[1636,1648]]; char_start=1636; char_end=1648; evidence_text=eosinophilia"
-PMC6134951_01,F12,Finding,pulmonary abnormality,"polarity=absent; mentions=m54; mention_texts=[""pulmonary abnormality""]; spans=[[1670,1691]]; char_start=1670; char_end=1691; evidence_text=pulmonary abnormality"
-PMC6134951_01,D4,Diagnosis,drug reaction with eosinophilia and systemic symptoms,"polarity=absent; mentions=m55; mention_texts=[""drug reaction with eosinophilia and systemic symptoms""]; spans=[[1703,1756]]; char_start=1703; char_end=1756; evidence_text=drug reaction with eosinophilia and systemic symptoms"
-PMC6134951_01,E10,Exam,infectious disease workup,"polarity=present; mentions=m56; mention_texts=[""Infectious disease workup""]; spans=[[1758,1783]]; char_start=1758; char_end=1783; evidence_text=Infectious disease workup"
-PMC6134951_01,R5,ExamResult,negative,"polarity=present; mentions=m57; mention_texts=[""negative""]; spans=[[1788,1796]]; char_start=1788; char_end=1796; evidence_text=negative"
-PMC6134951_01,D5,Diagnosis,streptococcal pharyngitis,"polarity=absent; mentions=m58; mention_texts=[""streptococcal pharyngitis""]; spans=[[1801,1826]]; char_start=1801; char_end=1826; evidence_text=streptococcal pharyngitis"
-PMC6134951_01,D6,Diagnosis,hiv,"polarity=absent; mentions=m59; mention_texts=[""HIV""]; spans=[[1828,1831]]; char_start=1828; char_end=1831; evidence_text=HIV"
-PMC6134951_01,D7,Diagnosis,parvovirus,"polarity=absent; mentions=m60; mention_texts=[""parvovirus""]; spans=[[1833,1843]]; char_start=1833; char_end=1843; evidence_text=parvovirus"
-PMC6134951_01,D8,Diagnosis,herpes,"polarity=absent; mentions=m61; mention_texts=[""herpes""]; spans=[[1845,1851]]; char_start=1845; char_end=1851; evidence_text=herpes"
-PMC6134951_01,D9,Diagnosis,syphilis,"polarity=absent; mentions=m62; mention_texts=[""syphilis""]; spans=[[1853,1861]]; char_start=1853; char_end=1861; evidence_text=syphilis"
-PMC6134951_01,D10,Diagnosis,strongyloidiasis,"polarity=absent; mentions=m63; mention_texts=[""strongyloidiasis""]; spans=[[1863,1879]]; char_start=1863; char_end=1879; evidence_text=strongyloidiasis"
-PMC6134951_01,D11,Diagnosis,bacteremia,"polarity=absent; mentions=m64; mention_texts=[""bacteremia""]; spans=[[1885,1895]]; char_start=1885; char_end=1895; evidence_text=bacteremia"
-PMC6134951_01,M5,Medication,prednisone,"polarity=present; mentions=m66|m68|m73|m80; mention_texts=[""prednisone"",""prednisone"",""prednisone"",""prednisone""]; spans=[[1979,1989],[2227,2237],[2395,2405],[2688,2698]]; char_start=1979; char_end=1989; evidence_text=prednisone"
-PMC6134951_01,M6,Medication,diphenhydramine,"polarity=present; mentions=m67; mention_texts=[""diphenhydramine""]; spans=[[2177,2192]]; char_start=2177; char_end=2192; evidence_text=diphenhydramine"
-PMC6134951_01,M7,Medication,topical triamcinolone cream,"polarity=present; mentions=m69; mention_texts=[""topical triamcinolone cream""]; spans=[[2242,2269]]; char_start=2242; char_end=2269; evidence_text=topical triamcinolone cream"
-PMC6134951_01,M8,Medication,antibiotics,"polarity=absent; mentions=m70; mention_texts=[""antibiotics""]; spans=[[2274,2285]]; char_start=2274; char_end=2285; evidence_text=antibiotics"
-PMC6134951_01,S5,Symptom,rash,"polarity=present; mentions=m71; mention_texts=[""rash""]; spans=[[2309,2313]]; char_start=2309; char_end=2313; evidence_text=rash"
-PMC6134951_01,S6,Symptom,febrile episodes,"polarity=present; mentions=m72; mention_texts=[""febrile episodes""]; spans=[[2350,2366]]; char_start=2350; char_end=2366; evidence_text=febrile episodes"
-PMC6134951_01,T1,Treatment,desensitization,"polarity=absent; mentions=m74; mention_texts=[""Desensitization""]; spans=[[2422,2437]]; char_start=2422; char_end=2437; evidence_text=Desensitization"
-PMC6134951_01,D12,Diagnosis,delayed hypersensitivity reaction,"polarity=present; mentions=m75; mention_texts=[""delayed hypersensitivity reaction""]; spans=[[2517,2550]]; char_start=2517; char_end=2550; evidence_text=delayed hypersensitivity reaction"
-PMC6134951_01,E11,Exam,skin biopsy,"polarity=present; mentions=m77; mention_texts=[""skin biopsy""]; spans=[[2599,2610]]; char_start=2599; char_end=2610; evidence_text=skin biopsy"
-PMC6134951_01,S7,Symptom,high fevers,"polarity=present; mentions=m78; mention_texts=[""high fevers""]; spans=[[2616,2627]]; char_start=2616; char_end=2627; evidence_text=high fevers"
-PMC6134951_01,M9,Medication,brigatinib,"polarity=present; mentions=m79; mention_texts=[""brigatinib""]; spans=[[2650,2660]]; char_start=2650; char_end=2660; evidence_text=brigatinib"
+PMC6134951_01,F8,Finding,spongiotic and interface dermatitis,"polarity=present; mentions=m49; mention_texts=[""spongiotic and interface dermatitis""]; spans=[[1481,1516]]; char_start=1481; char_end=1516; evidence_text=spongiotic and interface dermatitis; mesh=D003872"
+PMC6134951_01,F9,Finding,eosinophils,"polarity=present; mentions=m50|m76; mention_texts=[""eosinophils"",""eosinophils""]; spans=[[1522,1533],[2580,2591]]; char_start=1522; char_end=1533; evidence_text=eosinophils; mesh=D004802"
+PMC6134951_01,D2,Diagnosis,drug eruption,"polarity=present; mentions=m51; mention_texts=[""drug eruption""]; spans=[[1551,1564]]; char_start=1551; char_end=1564; evidence_text=drug eruption; mesh=D003875"
+PMC6134951_01,D3,Diagnosis,delayed type iv hypersensitivity,"polarity=present; mentions=m52|m75; mention_texts=[""delayed type IV hypersensitivity"",""delayed hypersensitivity reaction""]; spans=[[1566,1598],[2517,2550]]; char_start=1566; char_end=1598; evidence_text=delayed type IV hypersensitivity; mesh=D006968"
+PMC6134951_01,F10,Finding,eosinophilia,"polarity=absent; mentions=m53; mention_texts=[""eosinophilia""]; spans=[[1636,1648]]; char_start=1636; char_end=1648; evidence_text=eosinophilia; mesh=D004802"
+PMC6134951_01,F11,Finding,pulmonary abnormality,"polarity=absent; mentions=m54; mention_texts=[""pulmonary abnormality""]; spans=[[1670,1691]]; char_start=1670; char_end=1691; evidence_text=pulmonary abnormality; mesh=ANAT007"
+PMC6134951_01,D4,Diagnosis,drug reaction with eosinophilia and systemic symptoms,"polarity=absent; mentions=m55; mention_texts=[""drug reaction with eosinophilia and systemic symptoms""]; spans=[[1703,1756]]; char_start=1703; char_end=1756; evidence_text=drug reaction with eosinophilia and systemic symptoms; mesh=D004802"
+PMC6134951_01,E10,Exam,infectious disease workup,"polarity=present; mentions=m56; mention_texts=[""Infectious disease workup""]; spans=[[1758,1783]]; char_start=1758; char_end=1783; evidence_text=Infectious disease workup; mesh=D003141"
+PMC6134951_01,R5,ExamResult,negative,"polarity=present; mentions=m57; mention_texts=[""negative""]; spans=[[1788,1796]]; char_start=1788; char_end=1796; evidence_text=negative; mesh=D016624"
+PMC6134951_01,D5,Diagnosis,streptococcal pharyngitis,"polarity=absent; mentions=m58; mention_texts=[""streptococcal pharyngitis""]; spans=[[1801,1826]]; char_start=1801; char_end=1826; evidence_text=streptococcal pharyngitis; mesh=D010612"
+PMC6134951_01,D6,Diagnosis,hiv,"polarity=absent; mentions=m59; mention_texts=[""HIV""]; spans=[[1828,1831]]; char_start=1828; char_end=1831; evidence_text=HIV; mesh=D015658"
+PMC6134951_01,D7,Diagnosis,parvovirus,"polarity=absent; mentions=m60; mention_texts=[""parvovirus""]; spans=[[1833,1843]]; char_start=1833; char_end=1843; evidence_text=parvovirus; mesh=D010322"
+PMC6134951_01,D8,Diagnosis,herpes,"polarity=absent; mentions=m61; mention_texts=[""herpes""]; spans=[[1845,1851]]; char_start=1845; char_end=1851; evidence_text=herpes; mesh=D006566"
+PMC6134951_01,D9,Diagnosis,syphilis,"polarity=absent; mentions=m62; mention_texts=[""syphilis""]; spans=[[1853,1861]]; char_start=1853; char_end=1861; evidence_text=syphilis; mesh=D013587"
+PMC6134951_01,D10,Diagnosis,strongyloidiasis,"polarity=absent; mentions=m63; mention_texts=[""strongyloidiasis""]; spans=[[1863,1879]]; char_start=1863; char_end=1879; evidence_text=strongyloidiasis; mesh=D013322"
+PMC6134951_01,D11,Diagnosis,bacteremia,"polarity=absent; mentions=m64; mention_texts=[""bacteremia""]; spans=[[1885,1895]]; char_start=1885; char_end=1895; evidence_text=bacteremia; mesh=D016470"
+PMC6134951_01,M5,Medication,prednisone,"polarity=present; mentions=m66|m68|m73|m80; mention_texts=[""prednisone"",""prednisone"",""prednisone"",""prednisone""]; spans=[[1979,1989],[2227,2237],[2395,2405],[2688,2698]]; char_start=1979; char_end=1989; evidence_text=prednisone; mesh=D011241"
+PMC6134951_01,M6,Medication,diphenhydramine,"polarity=present; mentions=m67; mention_texts=[""diphenhydramine""]; spans=[[2177,2192]]; char_start=2177; char_end=2192; evidence_text=diphenhydramine; mesh=D004155"
+PMC6134951_01,M7,Medication,topical triamcinolone cream,"polarity=present; mentions=m69; mention_texts=[""topical triamcinolone cream""]; spans=[[2242,2269]]; char_start=2242; char_end=2269; evidence_text=topical triamcinolone cream; mesh=D014221"
+PMC6134951_01,M8,Medication,antibiotics,"polarity=absent; mentions=m70; mention_texts=[""antibiotics""]; spans=[[2274,2285]]; char_start=2274; char_end=2285; evidence_text=antibiotics; mesh=D000900"
+PMC6134951_01,S5,Symptom,febrile episodes,"polarity=present; mentions=m72; mention_texts=[""febrile episodes""]; spans=[[2350,2366]]; char_start=2350; char_end=2366; evidence_text=febrile episodes; mesh=D003294"
+PMC6134951_01,T1,Treatment,desensitization,"polarity=absent; mentions=m74; mention_texts=[""Desensitization""]; spans=[[2422,2437]]; char_start=2422; char_end=2437; evidence_text=Desensitization; mesh=D003888"
+PMC6134951_01,E11,Exam,skin biopsy,"polarity=present; mentions=m77; mention_texts=[""skin biopsy""]; spans=[[2599,2610]]; char_start=2599; char_end=2610; evidence_text=skin biopsy; mesh=D001706"
+PMC6134951_01,M9,Medication,brigatinib,"polarity=present; mentions=m79; mention_texts=[""brigatinib""]; spans=[[2650,2660]]; char_start=2650; char_end=2660; evidence_text=brigatinib; mesh=D000077716"
 PMC6134951_01,M10,Medication,oral inhibitor,"polarity=present; mentions=m81; mention_texts=[""oral inhibitor""]; spans=[[2724,2738]]; char_start=2724; char_end=2738; evidence_text=oral inhibitor"
-PMC6134951_01,S8,Symptom,rash,"polarity=absent; mentions=m82; mention_texts=[""rash""]; spans=[[2752,2756]]; char_start=2752; char_end=2756; evidence_text=rash"
-PMC6134951_01,S9,Symptom,fever,"polarity=absent; mentions=m83; mention_texts=[""fever""]; spans=[[2761,2766]]; char_start=2761; char_end=2766; evidence_text=fever"
+PMC6134951_01,S6,Symptom,rash,"polarity=absent; mentions=m82; mention_texts=[""rash""]; spans=[[2752,2756]]; char_start=2752; char_end=2756; evidence_text=rash; mesh=D005076"
+PMC6134951_01,S7,Symptom,fever,"polarity=absent; mentions=m83; mention_texts=[""fever""]; spans=[[2761,2766]]; char_start=2761; char_end=2766; evidence_text=fever; mesh=D005334"
 PMC6134951_01,E12,Exam,rescanning,"polarity=present; mentions=m84; mention_texts=[""rescanning""]; spans=[[2787,2797]]; char_start=2787; char_end=2797; evidence_text=rescanning"
-PMC6134951_01,O4,Outcome,tumor response,"polarity=present; mentions=m86; mention_texts=[""tumor response""]; spans=[[2844,2858]]; char_start=2844; char_end=2858; evidence_text=tumor response"
+PMC6134951_01,O4,Outcome,tumor response,"polarity=present; mentions=m86; mention_texts=[""tumor response""]; spans=[[2844,2858]]; char_start=2844; char_end=2858; evidence_text=tumor response; mesh=D009369"
+PMC6134951_01,C1,Concept,D008120,code=D008120; vocabulary=MeSH
+PMC6134951_01,C2,Concept,D001249,code=D001249; vocabulary=MeSH
+PMC6134951_01,C3,Concept,D009232,code=D009232; vocabulary=MeSH
+PMC6134951_01,C4,Concept,ANAT007,code=ANAT007; vocabulary=AnatomicalSite
+PMC6134951_01,C5,Concept,D000072281,code=D000072281; vocabulary=MeSH
+PMC6134951_01,C6,Concept,D010996,code=D010996; vocabulary=MeSH
+PMC6134951_01,C7,Concept,D003584,code=D003584; vocabulary=MeSH
+PMC6134951_01,C8,Concept,D000230,code=D000230; vocabulary=MeSH
+PMC6134951_01,C9,Concept,D066246,code=D066246; vocabulary=MeSH
+PMC6134951_01,C10,Concept,D017403,code=D017403; vocabulary=MeSH
+PMC6134951_01,C11,Concept,D016190,code=D016190; vocabulary=MeSH
+PMC6134951_01,C12,Concept,D000068437,code=D000068437; vocabulary=MeSH
+PMC6134951_01,C13,Concept,D004194,code=D004194; vocabulary=MeSH
+PMC6134951_01,C14,Concept,D000074141,code=D000074141; vocabulary=MeSH
+PMC6134951_01,C15,Concept,D017404,code=D017404; vocabulary=MeSH
+PMC6134951_01,C16,Concept,D005188,code=D005188; vocabulary=MeSH
+PMC6134951_01,C17,Concept,D002637,code=D002637; vocabulary=MeSH
+PMC6134951_01,C18,Concept,D005076,code=D005076; vocabulary=MeSH
+PMC6134951_01,C19,Concept,ANAT040,code=ANAT040; vocabulary=AnatomicalSite
+PMC6134951_01,C20,Concept,ANAT047,code=ANAT047; vocabulary=AnatomicalSite
+PMC6134951_01,C21,Concept,ANAT025,code=ANAT025; vocabulary=AnatomicalSite
+PMC6134951_01,C22,Concept,ANAT026,code=ANAT026; vocabulary=AnatomicalSite
+PMC6134951_01,C23,Concept,D005334,code=D005334; vocabulary=MeSH
+PMC6134951_01,C24,Concept,D001831,code=D001831; vocabulary=MeSH
+PMC6134951_01,C25,Concept,D006760,code=D006760; vocabulary=MeSH
+PMC6134951_01,C26,Concept,D003872,code=D003872; vocabulary=MeSH
+PMC6134951_01,C27,Concept,D004802,code=D004802; vocabulary=MeSH
+PMC6134951_01,C28,Concept,D003875,code=D003875; vocabulary=MeSH
+PMC6134951_01,C29,Concept,D006968,code=D006968; vocabulary=MeSH
+PMC6134951_01,C30,Concept,D003141,code=D003141; vocabulary=MeSH
+PMC6134951_01,C31,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC6134951_01,C32,Concept,D010612,code=D010612; vocabulary=MeSH
+PMC6134951_01,C33,Concept,D015658,code=D015658; vocabulary=MeSH
+PMC6134951_01,C34,Concept,D010322,code=D010322; vocabulary=MeSH
+PMC6134951_01,C35,Concept,D006566,code=D006566; vocabulary=MeSH
+PMC6134951_01,C36,Concept,D013587,code=D013587; vocabulary=MeSH
+PMC6134951_01,C37,Concept,D013322,code=D013322; vocabulary=MeSH
+PMC6134951_01,C38,Concept,D016470,code=D016470; vocabulary=MeSH
+PMC6134951_01,C39,Concept,D011241,code=D011241; vocabulary=MeSH
+PMC6134951_01,C40,Concept,D004155,code=D004155; vocabulary=MeSH
+PMC6134951_01,C41,Concept,D014221,code=D014221; vocabulary=MeSH
+PMC6134951_01,C42,Concept,D000900,code=D000900; vocabulary=MeSH
+PMC6134951_01,C43,Concept,D003294,code=D003294; vocabulary=MeSH
+PMC6134951_01,C44,Concept,D003888,code=D003888; vocabulary=MeSH
+PMC6134951_01,C45,Concept,D001706,code=D001706; vocabulary=MeSH
+PMC6134951_01,C46,Concept,D000077716,code=D000077716; vocabulary=MeSH
+PMC6134951_01,C47,Concept,D009369,code=D009369; vocabulary=MeSH

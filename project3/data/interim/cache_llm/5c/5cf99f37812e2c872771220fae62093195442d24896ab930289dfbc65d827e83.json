@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"ruptured aneurysm\", \"score\": 0.15, \"casos_fonte\": [\"fonte_5\"]}]}", "tokens_entrada": 5205, "tokens_saida": 1069, "segundos": 9.516529500018805, "custo_usd": 0.031506000000000006}

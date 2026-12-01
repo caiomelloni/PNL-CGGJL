@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"vp shunt infection with intra-abdominal infection/abscess\", \"score\": 0.35, \"casos_fonte\": [\"fonte_3\", \"fonte_5\"]}]}", "tokens_entrada": 9421, "tokens_saida": 959, "segundos": 8.565536958980374, "custo_usd": 0.04727}

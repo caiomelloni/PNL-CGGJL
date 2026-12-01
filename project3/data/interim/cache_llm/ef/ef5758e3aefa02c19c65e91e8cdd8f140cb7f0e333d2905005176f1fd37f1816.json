@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"sepsis\", \"score\": 0.45, \"casos_fonte\": [\"fonte_3\"]}]}", "tokens_entrada": 11160, "tokens_saida": 817, "segundos": 7.995390542084351, "custo_usd": 0.052806}

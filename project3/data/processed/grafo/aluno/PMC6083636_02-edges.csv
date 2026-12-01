@@ -22,11 +22,11 @@ PMC6083636_02,e20,E4,F3,REVEALS,"mention_pairs=[[""a7"",""a9""]]; evidence_spans
 PMC6083636_02,e21,F3,A2,LOCATED_IN,"mention_pairs=[[""a9"",""a10""]]; evidence_spans=[[329,377]]; char_start=329; char_end=377; evidence_text=lateral displacement of the inner retinal layers; confianca=0.9603"
 PMC6083636_02,e22,F3,A3,LOCATED_IN,"mention_pairs=[[""a9"",""a11""]]; evidence_spans=[[329,449]]; char_start=329; char_end=449; evidence_text=lateral displacement of the inner retinal layers, particularly of the inner nuclear (INL) and ganglion cell (GCL) layers; confianca=0.9584"
 PMC6083636_02,e23,F4,A4,LOCATED_IN,"mention_pairs=[[""a12"",""a13""]]; evidence_spans=[[471,516]]; char_start=471; char_end=516; evidence_text=continuous band crossing the anatomical fovea; confianca=0.95"
-PMC6083636_02,e24,F4,A5,LOCATED_IN,"mention_pairs=[[""a12"",""a14""]]; evidence_spans=[[471,576]]; char_start=471; char_end=576; evidence_text=continuous band crossing the anatomical fovea. Of interest, there was a variation of thickness of the GCL; confianca=0.9543"
-PMC6083636_02,e25,F4,A6,LOCATED_IN,"mention_pairs=[[""a12"",""a15""]]; evidence_spans=[[471,588]]; char_start=471; char_end=588; evidence_text=continuous band crossing the anatomical fovea. Of interest, there was a variation of thickness of the GCL and the ONL; confianca=0.9426"
-PMC6083636_02,e26,F5,A7,LOCATED_IN,"mention_pairs=[[""a17"",""a16""]]; evidence_spans=[[631,771]]; char_start=631; char_end=771; evidence_text=nasal-to-temporal macula and greatest thickness near the location of the anatomical fovea. Our patient showed a significantly thicker macula; confianca=0.9921"
-PMC6083636_02,e27,F5,A8,LOCATED_IN,"mention_pairs=[[""a17"",""a18""]]; evidence_spans=[[743,856]]; char_start=743; char_end=856; evidence_text=significantly thicker macula when compared with an age and gender matched control (Figure 2). In the central ring; confianca=0.9517"
-PMC6083636_02,e28,F5,A9,LOCATED_IN,"mention_pairs=[[""a17"",""a22""]]; evidence_spans=[[743,941]]; char_start=743; char_end=941; evidence_text=significantly thicker macula when compared with an age and gender matched control (Figure 2). In the central ring the retinal thickness of our case was 270 mum and 272 mum for the right and left eye; confianca=0.9169"
+PMC6083636_02,e24,F4,A3,LOCATED_IN,"mention_pairs=[[""a12"",""a14""]]; evidence_spans=[[471,576]]; char_start=471; char_end=576; evidence_text=continuous band crossing the anatomical fovea. Of interest, there was a variation of thickness of the GCL; confianca=0.9543"
+PMC6083636_02,e25,F4,A5,LOCATED_IN,"mention_pairs=[[""a12"",""a15""]]; evidence_spans=[[471,588]]; char_start=471; char_end=588; evidence_text=continuous band crossing the anatomical fovea. Of interest, there was a variation of thickness of the GCL and the ONL; confianca=0.9426"
+PMC6083636_02,e26,F5,A6,LOCATED_IN,"mention_pairs=[[""a17"",""a16""]]; evidence_spans=[[631,771]]; char_start=631; char_end=771; evidence_text=nasal-to-temporal macula and greatest thickness near the location of the anatomical fovea. Our patient showed a significantly thicker macula; confianca=0.9921"
+PMC6083636_02,e27,F5,A7,LOCATED_IN,"mention_pairs=[[""a17"",""a18""]]; evidence_spans=[[743,856]]; char_start=743; char_end=856; evidence_text=significantly thicker macula when compared with an age and gender matched control (Figure 2). In the central ring; confianca=0.9517"
+PMC6083636_02,e28,F5,A8,LOCATED_IN,"mention_pairs=[[""a17"",""a22""]]; evidence_spans=[[743,941]]; char_start=743; char_end=941; evidence_text=significantly thicker macula when compared with an age and gender matched control (Figure 2). In the central ring the retinal thickness of our case was 270 mum and 272 mum for the right and left eye; confianca=0.9169"
 PMC6083636_02,e29,E5,F5,REVEALS,"mention_pairs=[[""a19"",""a17""]]; evidence_spans=[[743,878]]; char_start=743; char_end=878; evidence_text=significantly thicker macula when compared with an age and gender matched control (Figure 2). In the central ring the retinal thickness; confianca=0.9848"
 PMC6083636_02,e30,E5,R2,HAS_RESULT,"mention_pairs=[[""a19"",""a20""]]; evidence_spans=[[861,902]]; char_start=861; char_end=902; evidence_text=retinal thickness of our case was 270 mum; confianca=0.8896"
 PMC6083636_02,e31,E5,R3,HAS_RESULT,"mention_pairs=[[""a19"",""a21""]]; evidence_spans=[[861,914]]; char_start=861; char_end=914; evidence_text=retinal thickness of our case was 270 mum and 272 mum; confianca=0.8664"
@@ -37,9 +37,19 @@ PMC6083636_02,e35,E10,R7,HAS_RESULT,"mention_pairs=[[""a35"",""a33""]]; evidence
 Fundus photographs; confianca=0.9743"
 PMC6083636_02,e36,E12,F6,REVEALS,"mention_pairs=[[""a37"",""a38""]]; evidence_spans=[[1335,1452]]; char_start=1335; char_end=1452; evidence_text=DX fundus camera, are shown in Figure 3. The patient's images (Figure 3, top panel) show a poorly defined foveal zone; confianca=0.9407"
 PMC6083636_02,e37,E12,F7,REVEALS,"mention_pairs=[[""a37"",""a40""]]; evidence_spans=[[1335,1497]]; char_start=1335; char_end=1497; evidence_text=DX fundus camera, are shown in Figure 3. The patient's images (Figure 3, top panel) show a poorly defined foveal zone in the left eye as well as vascular branches; confianca=0.9173"
-PMC6083636_02,e38,F6,A13,LOCATED_IN,"mention_pairs=[[""a38"",""a34""]]; evidence_spans=[[1278,1452]]; char_start=1278; char_end=1452; evidence_text=both eyes.
+PMC6083636_02,e38,F6,A10,LOCATED_IN,"mention_pairs=[[""a38"",""a34""]]; evidence_spans=[[1278,1452]]; char_start=1278; char_end=1452; evidence_text=both eyes.
 Fundus photographs, taken with a Topcon TRC 50DX fundus camera, are shown in Figure 3. The patient's images (Figure 3, top panel) show a poorly defined foveal zone; confianca=0.9924"
-PMC6083636_02,e39,F7,A14,LOCATED_IN,"mention_pairs=[[""a40"",""a39""]]; evidence_spans=[[1460,1497]]; char_start=1460; char_end=1497; evidence_text=left eye as well as vascular branches; confianca=0.9943"
-PMC6083636_02,e40,F9,A15,LOCATED_IN,"mention_pairs=[[""a45"",""a44""]]; evidence_spans=[[1844,1894]]; char_start=1844; char_end=1894; evidence_text=foveal centre clearly show evidence of fovea plana; confianca=0.9945"
+PMC6083636_02,e39,F7,A8,LOCATED_IN,"mention_pairs=[[""a40"",""a39""]]; evidence_spans=[[1460,1497]]; char_start=1460; char_end=1497; evidence_text=left eye as well as vascular branches; confianca=0.9943"
+PMC6083636_02,e40,F9,A11,LOCATED_IN,"mention_pairs=[[""a45"",""a44""]]; evidence_spans=[[1844,1894]]; char_start=1844; char_end=1894; evidence_text=foveal centre clearly show evidence of fovea plana; confianca=0.9945"
 PMC6083636_02,e41,E13,F8,REVEALS,"mention_pairs=[[""a42"",""a41""]]; evidence_spans=[[1707,1777]]; char_start=1707; char_end=1777; evidence_text=similar morphological properties in images obtained from fundus camera; confianca=0.9861"
 PMC6083636_02,e42,E14,F9,REVEALS,"mention_pairs=[[""a43"",""a45""]]; evidence_spans=[[1793,1894]]; char_start=1793; char_end=1894; evidence_text=raster cuts through the anatomical position of the foveal centre clearly show evidence of fovea plana; confianca=0.9422"
+PMC6083636_02,e43,E1,C1,SAME_AS,
+PMC6083636_02,e44,F1,C2,SAME_AS,
+PMC6083636_02,e45,E3,C3,SAME_AS,
+PMC6083636_02,e46,A2,C4,SAME_AS,
+PMC6083636_02,e47,A3,C5,SAME_AS,
+PMC6083636_02,e48,E5,C4,SAME_AS,
+PMC6083636_02,e49,A8,C6,SAME_AS,
+PMC6083636_02,e50,A9,C7,SAME_AS,
+PMC6083636_02,e51,E9,C8,SAME_AS,
+PMC6083636_02,e52,E10,C9,SAME_AS,

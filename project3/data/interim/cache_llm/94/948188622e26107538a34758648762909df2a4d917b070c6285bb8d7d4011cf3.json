@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"Paroxysmal cold hemoglobinuria (Donath-Landsteiner hemolytic anemia)\", \"score\": 0.97, \"casos_fonte\": []}]}", "tokens_entrada": 1624, "tokens_saida": 195, "segundos": 3.3345925419125706, "custo_usd": 0.008442}

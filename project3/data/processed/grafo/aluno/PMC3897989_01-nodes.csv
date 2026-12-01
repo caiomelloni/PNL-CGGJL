@@ -1,34 +1,29 @@
 case_id,node_id,type,label,attributes
 PMC3897989_01,P1,Patient,case PMC3897989_01,
-PMC3897989_01,S1,Symptom,jaundice,"polarity=present; mentions=m1; mention_texts=[""jaundice""]; spans=[[63,71]]; char_start=63; char_end=71; evidence_text=jaundice"
-PMC3897989_01,S2,Symptom,pruritus,"polarity=present; mentions=m2; mention_texts=[""pruritus""]; spans=[[73,81]]; char_start=73; char_end=81; evidence_text=pruritus"
-PMC3897989_01,S3,Symptom,right upper abdominal pain,"polarity=present; mentions=m3; mention_texts=[""right upper abdominal pain""]; spans=[[88,114]]; char_start=88; char_end=114; evidence_text=right upper abdominal pain"
+PMC3897989_01,S1,Symptom,jaundice,"polarity=present; mentions=m1; mention_texts=[""jaundice""]; spans=[[63,71]]; char_start=63; char_end=71; evidence_text=jaundice; mesh=D007565"
+PMC3897989_01,S2,Symptom,pruritus,"polarity=present; mentions=m2; mention_texts=[""pruritus""]; spans=[[73,81]]; char_start=73; char_end=81; evidence_text=pruritus; mesh=D011537"
+PMC3897989_01,S3,Symptom,right upper abdominal pain,"polarity=present; mentions=m3; mention_texts=[""right upper abdominal pain""]; spans=[[88,114]]; char_start=88; char_end=114; evidence_text=right upper abdominal pain; mesh=D015746"
 PMC3897989_01,S4,Symptom,darkening urine,"polarity=present; mentions=m4; mention_texts=[""darkening urine""]; spans=[[119,134]]; char_start=119; char_end=134; evidence_text=darkening urine"
-PMC3897989_01,H1,History,atrial fibrillation,"polarity=present; mentions=m5; mention_texts=[""atrial fibrillation""]; spans=[[166,185]]; char_start=166; char_end=185; evidence_text=atrial fibrillation"
-PMC3897989_01,M1,Medication,aspirin,"polarity=present; mentions=m6; mention_texts=[""aspirin""]; spans=[[222,229]]; char_start=222; char_end=229; evidence_text=aspirin"
-PMC3897989_01,H2,History,family history,"polarity=absent; mentions=m7; mention_texts=[""family history""]; spans=[[247,261]]; char_start=247; char_end=261; evidence_text=family history"
-PMC3897989_01,R1,ExamResult,negative,"polarity=present; mentions=m8|m78; mention_texts=[""negative"",""negative""]; spans=[[266,274],[1857,1865]]; char_start=266; char_end=274; evidence_text=negative"
-PMC3897989_01,E1,Exam,physical examination,"polarity=present; mentions=m9; mention_texts=[""Physical examination""]; spans=[[276,296]]; char_start=276; char_end=296; evidence_text=Physical examination"
-PMC3897989_01,F1,Finding,icteric,"polarity=present; mentions=m10; mention_texts=[""icteric""]; spans=[[306,313]]; char_start=306; char_end=313; evidence_text=icteric"
-PMC3897989_01,A1,AnatomicalSite,sclera,"polarity=present; mentions=m11; mention_texts=[""sclera""]; spans=[[314,320]]; char_start=314; char_end=320; evidence_text=sclera"
-PMC3897989_01,A2,AnatomicalSite,skin,"polarity=present; mentions=m12; mention_texts=[""skin""]; spans=[[325,329]]; char_start=325; char_end=329; evidence_text=skin"
-PMC3897989_01,F2,Finding,upper abdominal tenderness,"polarity=present; mentions=m13; mention_texts=[""upper abdominal tenderness""]; spans=[[336,362]]; char_start=336; char_end=362; evidence_text=upper abdominal tenderness"
-PMC3897989_01,F3,Finding,arythmia,"polarity=present; mentions=m14; mention_texts=[""arythmia""]; spans=[[364,372]]; char_start=364; char_end=372; evidence_text=arythmia"
-PMC3897989_01,F4,Finding,irregular heart sound,"polarity=present; mentions=m15; mention_texts=[""irregular heart sound""]; spans=[[374,395]]; char_start=374; char_end=395; evidence_text=irregular heart sound"
+PMC3897989_01,H1,History,atrial fibrillation,"polarity=present; mentions=m5; mention_texts=[""atrial fibrillation""]; spans=[[166,185]]; char_start=166; char_end=185; evidence_text=atrial fibrillation; mesh=D001281"
+PMC3897989_01,M1,Medication,aspirin,"polarity=present; mentions=m6; mention_texts=[""aspirin""]; spans=[[222,229]]; char_start=222; char_end=229; evidence_text=aspirin; mesh=D001241"
+PMC3897989_01,H2,History,family history,"polarity=absent; mentions=m7; mention_texts=[""family history""]; spans=[[247,261]]; char_start=247; char_end=261; evidence_text=family history; mesh=D008487"
+PMC3897989_01,R1,ExamResult,negative,"polarity=present; mentions=m8|m78; mention_texts=[""negative"",""negative""]; spans=[[266,274],[1857,1865]]; char_start=266; char_end=274; evidence_text=negative; mesh=D016624"
+PMC3897989_01,E1,Exam,physical examination,"polarity=present; mentions=m9; mention_texts=[""Physical examination""]; spans=[[276,296]]; char_start=276; char_end=296; evidence_text=Physical examination; mesh=D010808"
+PMC3897989_01,F1,Finding,icteric,"polarity=present; mentions=m10; mention_texts=[""icteric""]; spans=[[306,313]]; char_start=306; char_end=313; evidence_text=icteric; mesh=D007565"
+PMC3897989_01,A1,AnatomicalSite,sclera,"polarity=present; mentions=m11; mention_texts=[""sclera""]; spans=[[314,320]]; char_start=314; char_end=320; evidence_text=sclera; mesh=D012976"
+PMC3897989_01,A2,AnatomicalSite,skin,"polarity=present; mentions=m12; mention_texts=[""skin""]; spans=[[325,329]]; char_start=325; char_end=329; evidence_text=skin; mesh=ANAT018"
+PMC3897989_01,F2,Finding,upper abdominal tenderness,"polarity=present; mentions=m13; mention_texts=[""upper abdominal tenderness""]; spans=[[336,362]]; char_start=336; char_end=362; evidence_text=upper abdominal tenderness; mesh=ANAT033"
+PMC3897989_01,F3,Finding,arythmia,"polarity=present; mentions=m14; mention_texts=[""arythmia""]; spans=[[364,372]]; char_start=364; char_end=372; evidence_text=arythmia; mesh=D001145"
+PMC3897989_01,F4,Finding,irregular heart sound,"polarity=present; mentions=m15; mention_texts=[""irregular heart sound""]; spans=[[374,395]]; char_start=374; char_end=395; evidence_text=irregular heart sound; mesh=ANAT006"
 PMC3897989_01,F5,Finding,pulse deficit,"polarity=present; mentions=m16; mention_texts=[""pulse deficit""]; spans=[[400,413]]; char_start=400; char_end=413; evidence_text=pulse deficit"
-PMC3897989_01,E2,Exam,laboratory test,"polarity=present; mentions=m17; mention_texts=[""laboratory test""]; spans=[[419,434]]; char_start=419; char_end=434; evidence_text=laboratory test"
-PMC3897989_01,E3,Exam,alanine transaminase,"polarity=present; mentions=m18; mention_texts=[""alanine transaminase""]; spans=[[485,505]]; char_start=485; char_end=505; evidence_text=alanine transaminase"
-PMC3897989_01,E4,Exam,alt,"polarity=present; mentions=m19; mention_texts=[""ALT""]; spans=[[507,510]]; char_start=507; char_end=510; evidence_text=ALT"
-PMC3897989_01,E5,Exam,aspartate transaminase,"polarity=present; mentions=m20; mention_texts=[""aspartate transaminase""]; spans=[[513,535]]; char_start=513; char_end=535; evidence_text=aspartate transaminase"
-PMC3897989_01,E6,Exam,ast,"polarity=present; mentions=m21; mention_texts=[""AST""]; spans=[[537,540]]; char_start=537; char_end=540; evidence_text=AST"
-PMC3897989_01,E7,Exam,alkaline phosphatase,"polarity=present; mentions=m22; mention_texts=[""alkaline phosphatase""]; spans=[[543,563]]; char_start=543; char_end=563; evidence_text=alkaline phosphatase"
-PMC3897989_01,E8,Exam,alp,"polarity=present; mentions=m23|m86|m140; mention_texts=[""ALP"",""ALP"",""ALP""]; spans=[[565,568],[2117,2120],[3620,3623]]; char_start=565; char_end=568; evidence_text=ALP"
-PMC3897989_01,E9,Exam,gamma-glutamyltransferase,"polarity=present; mentions=m24; mention_texts=[""gamma-glutamyltransferase""]; spans=[[571,596]]; char_start=571; char_end=596; evidence_text=gamma-glutamyltransferase"
-PMC3897989_01,E10,Exam,gamma-gt,"polarity=present; mentions=m25|m87; mention_texts=[""gamma-GT"",""gamma-GT""]; spans=[[598,606],[2122,2130]]; char_start=598; char_end=606; evidence_text=gamma-GT"
-PMC3897989_01,E11,Exam,total bilirubin,"polarity=present; mentions=m26; mention_texts=[""total bilirubin""]; spans=[[609,624]]; char_start=609; char_end=624; evidence_text=total bilirubin"
-PMC3897989_01,E12,Exam,tbil,"polarity=present; mentions=m27|m88|m114|m142; mention_texts=[""TBil"",""TBil"",""TBil"",""TBil""]; spans=[[626,630],[2135,2139],[3017,3021],[3635,3639]]; char_start=626; char_end=630; evidence_text=TBil"
-PMC3897989_01,E13,Exam,direct bilirubin,"polarity=present; mentions=m28; mention_texts=[""direct bilirubin""]; spans=[[636,652]]; char_start=636; char_end=652; evidence_text=direct bilirubin"
-PMC3897989_01,E14,Exam,dbil,"polarity=present; mentions=m29|m115|m143; mention_texts=[""DBil"",""DBil"",""DBil""]; spans=[[654,658],[3026,3030],[3644,3648]]; char_start=654; char_end=658; evidence_text=DBil"
+PMC3897989_01,E2,Exam,laboratory test,"polarity=present; mentions=m17|m131; mention_texts=[""laboratory test"",""laboratory values""]; spans=[[419,434],[3436,3453]]; char_start=419; char_end=434; evidence_text=laboratory test; mesh=D019411"
+PMC3897989_01,E3,Exam,alanine transaminase,"polarity=present; mentions=m18|m19; mention_texts=[""alanine transaminase"",""ALT""]; spans=[[485,505],[507,510]]; char_start=485; char_end=505; evidence_text=alanine transaminase; mesh=D000410"
+PMC3897989_01,E4,Exam,aspartate transaminase,"polarity=present; mentions=m20|m21; mention_texts=[""aspartate transaminase"",""AST""]; spans=[[513,535],[537,540]]; char_start=513; char_end=535; evidence_text=aspartate transaminase; mesh=D001219"
+PMC3897989_01,E5,Exam,alkaline phosphatase,"polarity=present; mentions=m22|m23|m86|m140; mention_texts=[""alkaline phosphatase"",""ALP"",""ALP"",""ALP""]; spans=[[543,563],[565,568],[2117,2120],[3620,3623]]; char_start=543; char_end=563; evidence_text=alkaline phosphatase; mesh=D000469"
+PMC3897989_01,E6,Exam,gamma-glutamyltransferase,"polarity=present; mentions=m24|m25|m87; mention_texts=[""gamma-glutamyltransferase"",""gamma-GT"",""gamma-GT""]; spans=[[571,596],[598,606],[2122,2130]]; char_start=571; char_end=596; evidence_text=gamma-glutamyltransferase; mesh=D005723"
+PMC3897989_01,E7,Exam,total bilirubin,"polarity=present; mentions=m26|m28|m129; mention_texts=[""total bilirubin"",""direct bilirubin"",""bilirubin""]; spans=[[609,624],[636,652],[3324,3333]]; char_start=609; char_end=624; evidence_text=total bilirubin; mesh=D001663"
+PMC3897989_01,E8,Exam,tbil,"polarity=present; mentions=m27|m88|m114|m142; mention_texts=[""TBil"",""TBil"",""TBil"",""TBil""]; spans=[[626,630],[2135,2139],[3017,3021],[3635,3639]]; char_start=626; char_end=630; evidence_text=TBil"
+PMC3897989_01,E9,Exam,dbil,"polarity=present; mentions=m29|m115|m143; mention_texts=[""DBil"",""DBil"",""DBil""]; spans=[[654,658],[3026,3030],[3644,3648]]; char_start=654; char_end=658; evidence_text=DBil"
 PMC3897989_01,R2,ExamResult,elevated,"polarity=present; mentions=m30; mention_texts=[""elevated""]; spans=[[665,673]]; char_start=665; char_end=673; evidence_text=elevated"
 PMC3897989_01,R3,ExamResult,79 u/l,"polarity=present; mentions=m31; mention_texts=[""79 U/L""]; spans=[[677,683]]; char_start=677; char_end=683; evidence_text=79 U/L"
 PMC3897989_01,R4,ExamResult,51 u/l,"polarity=present; mentions=m32; mention_texts=[""51 U/L""]; spans=[[696,702]]; char_start=696; char_end=702; evidence_text=51 U/L"
@@ -36,75 +31,66 @@ PMC3897989_01,R5,ExamResult,540 u/l,"polarity=present; mentions=m33; mention_tex
 PMC3897989_01,R6,ExamResult,197 u/l,"polarity=present; mentions=m34; mention_texts=[""197 U/L""]; spans=[[737,744]]; char_start=737; char_end=744; evidence_text=197 U/L"
 PMC3897989_01,R7,ExamResult,408 mumol/l,"polarity=present; mentions=m35; mention_texts=[""408 mumol/L""]; spans=[[757,768]]; char_start=757; char_end=768; evidence_text=408 mumol/L"
 PMC3897989_01,R8,ExamResult,283.7 mumol/l,"polarity=present; mentions=m36; mention_texts=[""283.7 mumol/L""]; spans=[[789,802]]; char_start=789; char_end=802; evidence_text=283.7 mumol/L"
-PMC3897989_01,E15,Exam,serum igg,"polarity=present; mentions=m37; mention_texts=[""Serum IgG""]; spans=[[834,843]]; char_start=834; char_end=843; evidence_text=Serum IgG"
-PMC3897989_01,E16,Exam,igm,"polarity=present; mentions=m38|m137; mention_texts=[""IgM"",""IgM""]; spans=[[848,851],[3559,3562]]; char_start=848; char_end=851; evidence_text=IgM"
+PMC3897989_01,E10,Exam,serum igg,"polarity=present; mentions=m37|m97|m103|m136; mention_texts=[""Serum IgG"",""IgG4"",""IgG4+ plasma cell"",""IgG""]; spans=[[834,843],[2474,2478],[2671,2688],[3551,3554]]; char_start=834; char_end=843; evidence_text=Serum IgG; mesh=D007074"
+PMC3897989_01,E11,Exam,igm,"polarity=present; mentions=m38|m137; mention_texts=[""IgM"",""IgM""]; spans=[[848,851],[3559,3562]]; char_start=848; char_end=851; evidence_text=IgM; mesh=D007075"
 PMC3897989_01,R9,ExamResult,"3,180 mg/dl","polarity=present; mentions=m39; mention_texts=[""3,180 mg/dL""]; spans=[[857,868]]; char_start=857; char_end=868; evidence_text=3,180 mg/dL"
 PMC3897989_01,R10,ExamResult,344 mg/dl,"polarity=present; mentions=m40; mention_texts=[""344 mg/dL""]; spans=[[890,899]]; char_start=890; char_end=899; evidence_text=344 mg/dL"
-PMC3897989_01,E17,Exam,antinuclear antibody,"polarity=present; mentions=m41; mention_texts=[""antinuclear antibody""]; spans=[[943,963]]; char_start=943; char_end=963; evidence_text=antinuclear antibody"
-PMC3897989_01,E18,Exam,ana,"polarity=present; mentions=m42; mention_texts=[""ANA""]; spans=[[965,968]]; char_start=965; char_end=968; evidence_text=ANA"
+PMC3897989_01,E12,Exam,antinuclear antibody,"polarity=present; mentions=m41|m42; mention_texts=[""antinuclear antibody"",""ANA""]; spans=[[943,963],[965,968]]; char_start=943; char_end=963; evidence_text=antinuclear antibody; mesh=D000974"
 PMC3897989_01,R11,ExamResult,1:320,"polarity=present; mentions=m43; mention_texts=[""1:320""]; spans=[[974,979]]; char_start=974; char_end=979; evidence_text=1:320"
-PMC3897989_01,E19,Exam,screening for antoimmune diseases,"polarity=present; mentions=m44; mention_texts=[""Screening for antoimmune diseases""]; spans=[[981,1014]]; char_start=981; char_end=1014; evidence_text=Screening for antoimmune diseases"
+PMC3897989_01,E13,Exam,screening for antoimmune diseases,"polarity=present; mentions=m44; mention_texts=[""Screening for antoimmune diseases""]; spans=[[981,1014]]; char_start=981; char_end=1014; evidence_text=Screening for antoimmune diseases; mesh=D008403"
 PMC3897989_01,R12,ExamResult,positive,"polarity=present; mentions=m45|m80; mention_texts=[""positive"",""positive""]; spans=[[1045,1053],[1919,1927]]; char_start=1045; char_end=1053; evidence_text=positive"
-PMC3897989_01,E20,Exam,antimitochondrial antibody,"polarity=present; mentions=m46; mention_texts=[""antimitochondrial antibody""]; spans=[[1058,1084]]; char_start=1058; char_end=1084; evidence_text=antimitochondrial antibody"
-PMC3897989_01,E21,Exam,ama,"polarity=present; mentions=m47|m90; mention_texts=[""AMA"",""AMA""]; spans=[[1086,1089],[2161,2164]]; char_start=1086; char_end=1089; evidence_text=AMA"
-PMC3897989_01,E22,Exam,anti-ama-m2,"polarity=present; mentions=m48; mention_texts=[""anti-AMA-M2""]; spans=[[1092,1103]]; char_start=1092; char_end=1103; evidence_text=anti-AMA-M2"
-PMC3897989_01,E23,Exam,anti-ro antibody,"polarity=present; mentions=m49; mention_texts=[""anti-Ro antibody""]; spans=[[1108,1124]]; char_start=1108; char_end=1124; evidence_text=anti-Ro antibody"
-PMC3897989_01,E24,Exam,tumor markers,"polarity=present; mentions=m50; mention_texts=[""tumor markers""]; spans=[[1133,1146]]; char_start=1133; char_end=1146; evidence_text=tumor markers"
-PMC3897989_01,E25,Exam,viral markers,"polarity=present; mentions=m51; mention_texts=[""viral markers""]; spans=[[1151,1164]]; char_start=1151; char_end=1164; evidence_text=viral markers"
-PMC3897989_01,E26,Exam,computed tomography,"polarity=present; mentions=m52; mention_texts=[""computed tomography""]; spans=[[1189,1208]]; char_start=1189; char_end=1208; evidence_text=computed tomography"
-PMC3897989_01,E27,Exam,ct,"polarity=present; mentions=m53|m69; mention_texts=[""CT"",""CT""]; spans=[[1210,1212],[1645,1647]]; char_start=1210; char_end=1212; evidence_text=CT"
-PMC3897989_01,E28,Exam,magnetic resonance image,"polarity=present; mentions=m54; mention_texts=[""magnetic resonance image""]; spans=[[1218,1242]]; char_start=1218; char_end=1242; evidence_text=magnetic resonance image"
-PMC3897989_01,E29,Exam,mri,"polarity=present; mentions=m55|m70|m133; mention_texts=[""MRI"",""MRI"",""MRI""]; spans=[[1244,1247],[1652,1655],[3473,3476]]; char_start=1244; char_end=1247; evidence_text=MRI"
+PMC3897989_01,E14,Exam,antimitochondrial antibody,"polarity=present; mentions=m46; mention_texts=[""antimitochondrial antibody""]; spans=[[1058,1084]]; char_start=1058; char_end=1084; evidence_text=antimitochondrial antibody"
+PMC3897989_01,E15,Exam,ama,"polarity=present; mentions=m47|m90; mention_texts=[""AMA"",""AMA""]; spans=[[1086,1089],[2161,2164]]; char_start=1086; char_end=1089; evidence_text=AMA; mesh=D004194"
+PMC3897989_01,E16,Exam,anti-ama-m2,"polarity=present; mentions=m48; mention_texts=[""anti-AMA-M2""]; spans=[[1092,1103]]; char_start=1092; char_end=1103; evidence_text=anti-AMA-M2"
+PMC3897989_01,E17,Exam,anti-ro antibody,"polarity=present; mentions=m49; mention_texts=[""anti-Ro antibody""]; spans=[[1108,1124]]; char_start=1108; char_end=1124; evidence_text=anti-Ro antibody"
+PMC3897989_01,E18,Exam,tumor markers,"polarity=present; mentions=m50|m72; mention_texts=[""tumor markers"",""Test of tumor markers""]; spans=[[1133,1146],[1693,1714]]; char_start=1133; char_end=1146; evidence_text=tumor markers; mesh=D014408"
+PMC3897989_01,E19,Exam,viral markers,"polarity=present; mentions=m51; mention_texts=[""viral markers""]; spans=[[1151,1164]]; char_start=1151; char_end=1164; evidence_text=viral markers; mesh=D015415"
+PMC3897989_01,E20,Exam,computed tomography,"polarity=present; mentions=m52|m53|m69; mention_texts=[""computed tomography"",""CT"",""CT""]; spans=[[1189,1208],[1210,1212],[1645,1647]]; char_start=1189; char_end=1208; evidence_text=computed tomography; mesh=D014054"
+PMC3897989_01,E21,Exam,magnetic resonance image,"polarity=present; mentions=m54|m55|m70|m133; mention_texts=[""magnetic resonance image"",""MRI"",""MRI"",""MRI""]; spans=[[1218,1242],[1244,1247],[1652,1655],[3473,3476]]; char_start=1218; char_end=1242; evidence_text=magnetic resonance image; mesh=D008279"
 PMC3897989_01,F6,Finding,diffusive enlargement,"polarity=present; mentions=m56; mention_texts=[""diffusive enlargement""]; spans=[[1258,1279]]; char_start=1258; char_end=1279; evidence_text=diffusive enlargement"
-PMC3897989_01,A3,AnatomicalSite,pancreas,"polarity=present; mentions=m57|m135; mention_texts=[""pancreas"",""pancreas""]; spans=[[1287,1295],[3512,3520]]; char_start=1287; char_end=1295; evidence_text=pancreas"
+PMC3897989_01,A3,AnatomicalSite,pancreas,"polarity=present; mentions=m57|m135; mention_texts=[""pancreas"",""pancreas""]; spans=[[1287,1295],[3512,3520]]; char_start=1287; char_end=1295; evidence_text=pancreas; mesh=ANAT002"
 PMC3897989_01,F7,Finding,armorlike low-density rim,"polarity=present; mentions=m58; mention_texts=[""armorlike low-density rim""]; spans=[[1312,1337]]; char_start=1312; char_end=1337; evidence_text=armorlike low-density rim"
 PMC3897989_01,F8,Finding,enhanced homogenously,"polarity=present; mentions=m59; mention_texts=[""enhanced homogenously""]; spans=[[1342,1363]]; char_start=1342; char_end=1363; evidence_text=enhanced homogenously"
-PMC3897989_01,F9,Finding,significant dilation,"polarity=present; mentions=m60; mention_texts=[""significant dilation""]; spans=[[1405,1425]]; char_start=1405; char_end=1425; evidence_text=significant dilation"
+PMC3897989_01,F9,Finding,significant dilation,"polarity=present; mentions=m60; mention_texts=[""significant dilation""]; spans=[[1405,1425]]; char_start=1405; char_end=1425; evidence_text=significant dilation; mesh=D004108"
 PMC3897989_01,A4,AnatomicalSite,intra- and extra-hepatic bile duct,"polarity=present; mentions=m61; mention_texts=[""intra- and extra-hepatic bile duct""]; spans=[[1429,1463]]; char_start=1429; char_end=1463; evidence_text=intra- and extra-hepatic bile duct"
-PMC3897989_01,A5,AnatomicalSite,bile,"polarity=present; mentions=m62; mention_texts=[""bile""]; spans=[[1454,1458]]; char_start=1454; char_end=1458; evidence_text=bile"
+PMC3897989_01,A5,AnatomicalSite,bile,"polarity=present; mentions=m62; mention_texts=[""bile""]; spans=[[1454,1458]]; char_start=1454; char_end=1458; evidence_text=bile; mesh=D001647"
 PMC3897989_01,F10,Finding,diffusive thickening,"polarity=present; mentions=m63; mention_texts=[""diffusive thickening""]; spans=[[1465,1485]]; char_start=1465; char_end=1485; evidence_text=diffusive thickening"
-PMC3897989_01,A6,AnatomicalSite,gallbladder wall,"polarity=present; mentions=m64; mention_texts=[""gallbladder wall""]; spans=[[1493,1509]]; char_start=1493; char_end=1509; evidence_text=gallbladder wall"
-PMC3897989_01,F11,Finding,atrophy,"polarity=present; mentions=m65; mention_texts=[""atrophy""]; spans=[[1514,1521]]; char_start=1514; char_end=1521; evidence_text=atrophy"
-PMC3897989_01,A7,AnatomicalSite,right kidney,"polarity=present; mentions=m66; mention_texts=[""right kidney""]; spans=[[1529,1541]]; char_start=1529; char_end=1541; evidence_text=right kidney"
-PMC3897989_01,E30,Exam,endoscopic retrograde cholangio-pancreatography,"polarity=present; mentions=m67; mention_texts=[""Endoscopic retrograde cholangio-pancreatography""]; spans=[[1543,1590]]; char_start=1543; char_end=1590; evidence_text=Endoscopic retrograde cholangio-pancreatography"
-PMC3897989_01,E31,Exam,ercp,"polarity=present; mentions=m68; mention_texts=[""ERCP""]; spans=[[1592,1596]]; char_start=1592; char_end=1596; evidence_text=ERCP"
-PMC3897989_01,D1,Diagnosis,malignancy,"polarity=absent; mentions=m71; mention_texts=[""malignancy""]; spans=[[1668,1678]]; char_start=1668; char_end=1678; evidence_text=malignancy"
-PMC3897989_01,E32,Exam,test of tumor markers,"polarity=present; mentions=m72; mention_texts=[""Test of tumor markers""]; spans=[[1693,1714]]; char_start=1693; char_end=1714; evidence_text=Test of tumor markers"
-PMC3897989_01,E33,Exam,cea,"polarity=present; mentions=m73; mention_texts=[""CEA""]; spans=[[1736,1739]]; char_start=1736; char_end=1739; evidence_text=CEA"
+PMC3897989_01,A6,AnatomicalSite,gallbladder wall,"polarity=present; mentions=m64; mention_texts=[""gallbladder wall""]; spans=[[1493,1509]]; char_start=1493; char_end=1509; evidence_text=gallbladder wall; mesh=ANAT011"
+PMC3897989_01,F11,Finding,atrophy,"polarity=present; mentions=m65; mention_texts=[""atrophy""]; spans=[[1514,1521]]; char_start=1514; char_end=1521; evidence_text=atrophy; mesh=D001284"
+PMC3897989_01,A7,AnatomicalSite,right kidney,"polarity=present; mentions=m66; mention_texts=[""right kidney""]; spans=[[1529,1541]]; char_start=1529; char_end=1541; evidence_text=right kidney; mesh=ANAT004"
+PMC3897989_01,E22,Exam,endoscopic retrograde cholangio-pancreatography,"polarity=present; mentions=m67|m68; mention_texts=[""Endoscopic retrograde cholangio-pancreatography"",""ERCP""]; spans=[[1543,1590],[1592,1596]]; char_start=1543; char_end=1590; evidence_text=Endoscopic retrograde cholangio-pancreatography; mesh=D002760"
+PMC3897989_01,D1,Diagnosis,malignancy,"polarity=absent; mentions=m71; mention_texts=[""malignancy""]; spans=[[1668,1678]]; char_start=1668; char_end=1678; evidence_text=malignancy; mesh=D009369"
+PMC3897989_01,E23,Exam,cea,"polarity=present; mentions=m73; mention_texts=[""CEA""]; spans=[[1736,1739]]; char_start=1736; char_end=1739; evidence_text=CEA; mesh=D000096723"
 PMC3897989_01,R13,ExamResult,66.89 ng/ml,"polarity=present; mentions=m74; mention_texts=[""66.89 ng/mL""]; spans=[[1743,1754]]; char_start=1743; char_end=1754; evidence_text=66.89 ng/mL"
-PMC3897989_01,E34,Exam,ca199,"polarity=present; mentions=m75; mention_texts=[""CA199""]; spans=[[1771,1776]]; char_start=1771; char_end=1776; evidence_text=CA199"
+PMC3897989_01,E24,Exam,ca199,"polarity=present; mentions=m75; mention_texts=[""CA199""]; spans=[[1771,1776]]; char_start=1771; char_end=1776; evidence_text=CA199"
 PMC3897989_01,R14,ExamResult,larger than 4000 u/ml,"polarity=present; mentions=m76; mention_texts=[""larger than 4000 U/mL""]; spans=[[1777,1798]]; char_start=1777; char_end=1798; evidence_text=larger than 4000 U/mL"
-PMC3897989_01,E35,Exam,examinations of exfoliated cells,"polarity=present; mentions=m77; mention_texts=[""examinations of exfoliated cells""]; spans=[[1817,1849]]; char_start=1817; char_end=1849; evidence_text=examinations of exfoliated cells"
-PMC3897989_01,E36,Exam,biliary culture,"polarity=present; mentions=m79; mention_texts=[""biliary culture""]; spans=[[1899,1914]]; char_start=1899; char_end=1914; evidence_text=biliary culture"
+PMC3897989_01,E25,Exam,examinations of exfoliated cells,"polarity=present; mentions=m77; mention_texts=[""examinations of exfoliated cells""]; spans=[[1817,1849]]; char_start=1817; char_end=1849; evidence_text=examinations of exfoliated cells"
+PMC3897989_01,E26,Exam,biliary culture,"polarity=present; mentions=m79; mention_texts=[""biliary culture""]; spans=[[1899,1914]]; char_start=1899; char_end=1914; evidence_text=biliary culture"
 PMC3897989_01,F12,Finding,esbl-producing klebsiella pneumoniae,"polarity=present; mentions=m81; mention_texts=[""ESBL-producing Klebsiella pneumoniae""]; spans=[[1932,1968]]; char_start=1932; char_end=1968; evidence_text=ESBL-producing Klebsiella pneumoniae"
-PMC3897989_01,D2,Diagnosis,infection,"polarity=present; mentions=m82; mention_texts=[""Infection""]; spans=[[1970,1979]]; char_start=1970; char_end=1979; evidence_text=Infection"
-PMC3897989_01,M2,Medication,meropenem,"polarity=present; mentions=m83; mention_texts=[""meropenem""]; spans=[[1998,2007]]; char_start=1998; char_end=2007; evidence_text=meropenem"
-PMC3897989_01,F13,Finding,cholestasis,"polarity=present; mentions=m84; mention_texts=[""cholestasis""]; spans=[[2083,2094]]; char_start=2083; char_end=2094; evidence_text=cholestasis"
+PMC3897989_01,D2,Diagnosis,infection,"polarity=present; mentions=m82; mention_texts=[""Infection""]; spans=[[1970,1979]]; char_start=1970; char_end=1979; evidence_text=Infection; mesh=D007239"
+PMC3897989_01,M2,Medication,meropenem,"polarity=present; mentions=m83; mention_texts=[""meropenem""]; spans=[[1998,2007]]; char_start=1998; char_end=2007; evidence_text=meropenem; mesh=D000077731"
+PMC3897989_01,F13,Finding,cholestasis,"polarity=present; mentions=m84; mention_texts=[""cholestasis""]; spans=[[2083,2094]]; char_start=2083; char_end=2094; evidence_text=cholestasis; mesh=D002779"
 PMC3897989_01,R15,ExamResult,elevation,"polarity=present; mentions=m85; mention_texts=[""elevation""]; spans=[[2104,2113]]; char_start=2104; char_end=2113; evidence_text=elevation"
 PMC3897989_01,R16,ExamResult,presence,"polarity=present; mentions=m89; mention_texts=[""presence""]; spans=[[2149,2157]]; char_start=2149; char_end=2157; evidence_text=presence"
 PMC3897989_01,D3,Diagnosis,pbc,"polarity=present; mentions=m91; mention_texts=[""PBC""]; spans=[[2208,2211]]; char_start=2208; char_end=2211; evidence_text=PBC"
 PMC3897989_01,M3,Medication,udca,"polarity=present; mentions=m92; mention_texts=[""UDCA""]; spans=[[2216,2220]]; char_start=2216; char_end=2220; evidence_text=UDCA"
-PMC3897989_01,T1,Treatment,nasobiliary drainage,"polarity=present; mentions=m93; mention_texts=[""nasobiliary drainage""]; spans=[[2283,2303]]; char_start=2283; char_end=2303; evidence_text=nasobiliary drainage"
+PMC3897989_01,T1,Treatment,nasobiliary drainage,"polarity=present; mentions=m93; mention_texts=[""nasobiliary drainage""]; spans=[[2283,2303]]; char_start=2283; char_end=2303; evidence_text=nasobiliary drainage; mesh=D004322"
 PMC3897989_01,O1,Outcome,partially improved,"polarity=present; mentions=m94; mention_texts=[""partially improved""]; spans=[[2311,2329]]; char_start=2311; char_end=2329; evidence_text=partially improved"
-PMC3897989_01,E37,Exam,liver function,"polarity=present; mentions=m95|m172; mention_texts=[""liver function"",""liver function""]; spans=[[2344,2358],[4584,4598]]; char_start=2344; char_end=2358; evidence_text=liver function"
-PMC3897989_01,D4,Diagnosis,aip,"polarity=present; mentions=m96; mention_texts=[""AIP""]; spans=[[2426,2429]]; char_start=2426; char_end=2429; evidence_text=AIP"
-PMC3897989_01,E38,Exam,igg4,"polarity=present; mentions=m97; mention_texts=[""IgG4""]; spans=[[2474,2478]]; char_start=2474; char_end=2478; evidence_text=IgG4"
+PMC3897989_01,E27,Exam,liver function,"polarity=present; mentions=m95|m172; mention_texts=[""liver function"",""liver function""]; spans=[[2344,2358],[4584,4598]]; char_start=2344; char_end=2358; evidence_text=liver function; mesh=ANAT003"
+PMC3897989_01,D4,Diagnosis,aip,"polarity=present; mentions=m96|m108; mention_texts=[""AIP"",""type I AIP""]; spans=[[2426,2429],[2826,2836]]; char_start=2426; char_end=2429; evidence_text=AIP; mesh=D000081012"
 PMC3897989_01,R17,ExamResult,44.36 g/l,"polarity=present; mentions=m98; mention_texts=[""44.36 g/L""]; spans=[[2513,2522]]; char_start=2513; char_end=2522; evidence_text=44.36 g/L"
-PMC3897989_01,E39,Exam,ct-guided pancreatic biopsy,"polarity=present; mentions=m99; mention_texts=[""CT-guided pancreatic biopsy""]; spans=[[2537,2564]]; char_start=2537; char_end=2564; evidence_text=CT-guided pancreatic biopsy"
-PMC3897989_01,E40,Exam,histopathological evaluation,"polarity=present; mentions=m100; mention_texts=[""histopathological evaluation""]; spans=[[2584,2612]]; char_start=2584; char_end=2612; evidence_text=histopathological evaluation"
+PMC3897989_01,E28,Exam,ct-guided pancreatic biopsy,"polarity=present; mentions=m99; mention_texts=[""CT-guided pancreatic biopsy""]; spans=[[2537,2564]]; char_start=2537; char_end=2564; evidence_text=CT-guided pancreatic biopsy; mesh=ANAT002"
+PMC3897989_01,E29,Exam,histopathological evaluation,"polarity=present; mentions=m100; mention_texts=[""histopathological evaluation""]; spans=[[2584,2612]]; char_start=2584; char_end=2612; evidence_text=histopathological evaluation; mesh=D006652"
 PMC3897989_01,F14,Finding,dense lymphoplasmacytic infiltration,"polarity=present; mentions=m101; mention_texts=[""dense lymphoplasmacytic infiltration""]; spans=[[2620,2656]]; char_start=2620; char_end=2656; evidence_text=dense lymphoplasmacytic infiltration"
-PMC3897989_01,F15,Finding,fibrosis,"polarity=present; mentions=m102; mention_texts=[""fibrosis""]; spans=[[2661,2669]]; char_start=2661; char_end=2669; evidence_text=fibrosis"
-PMC3897989_01,E41,Exam,igg4+ plasma cell,"polarity=present; mentions=m103; mention_texts=[""IgG4+ plasma cell""]; spans=[[2671,2688]]; char_start=2671; char_end=2688; evidence_text=IgG4+ plasma cell"
+PMC3897989_01,F15,Finding,fibrosis,"polarity=present; mentions=m102; mention_texts=[""fibrosis""]; spans=[[2661,2669]]; char_start=2661; char_end=2669; evidence_text=fibrosis; mesh=D005355"
 PMC3897989_01,R18,ExamResult,95 per high-power field,"polarity=present; mentions=m104; mention_texts=[""95 per high-power field""]; spans=[[2730,2753]]; char_start=2730; char_end=2753; evidence_text=95 per high-power field"
-PMC3897989_01,E42,Exam,ect,"polarity=present; mentions=m105; mention_texts=[""ECT""]; spans=[[2772,2775]]; char_start=2772; char_end=2775; evidence_text=ECT"
+PMC3897989_01,E30,Exam,ect,"polarity=present; mentions=m105; mention_texts=[""ECT""]; spans=[[2772,2775]]; char_start=2772; char_end=2775; evidence_text=ECT"
 PMC3897989_01,A8,AnatomicalSite,salivary gland,"polarity=present; mentions=m106; mention_texts=[""salivary gland""]; spans=[[2779,2793]]; char_start=2779; char_end=2793; evidence_text=salivary gland"
 PMC3897989_01,R19,ExamResult,normal,"polarity=present; mentions=m107|m138; mention_texts=[""normal"",""normal""]; spans=[[2798,2804],[3586,3592]]; char_start=2798; char_end=2804; evidence_text=normal"
-PMC3897989_01,D5,Diagnosis,type i aip,"polarity=present; mentions=m108; mention_texts=[""type I AIP""]; spans=[[2826,2836]]; char_start=2826; char_end=2836; evidence_text=type I AIP"
-PMC3897989_01,M4,Medication,steroid therapy,"polarity=present; mentions=m109|m116|m126; mention_texts=[""Steroid therapy"",""steroid therapy"",""steroid therapy""]; spans=[[2895,2910],[3043,3058],[3249,3264]]; char_start=2895; char_end=2910; evidence_text=Steroid therapy"
-PMC3897989_01,M5,Medication,methylprednisolone,"polarity=present; mentions=m110; mention_texts=[""methylprednisolone""]; spans=[[2928,2946]]; char_start=2928; char_end=2946; evidence_text=methylprednisolone"
-PMC3897989_01,M6,Medication,mep,"polarity=present; mentions=m111|m127|m149; mention_texts=[""MEP"",""MEP"",""MEP""]; spans=[[2948,2951],[3275,3278],[3779,3782]]; char_start=2948; char_end=2951; evidence_text=MEP"
-PMC3897989_01,E43,Exam,serum alp,"polarity=present; mentions=m112; mention_texts=[""Serum ALP""]; spans=[[2996,3005]]; char_start=2996; char_end=3005; evidence_text=Serum ALP"
-PMC3897989_01,E44,Exam,gamma-gp,"polarity=present; mentions=m113|m141; mention_texts=[""gamma-GP"",""gamma-GP""]; spans=[[3007,3015],[3625,3633]]; char_start=3007; char_end=3015; evidence_text=gamma-GP"
+PMC3897989_01,M4,Medication,steroid therapy,"polarity=present; mentions=m109|m116|m126; mention_texts=[""Steroid therapy"",""steroid therapy"",""steroid therapy""]; spans=[[2895,2910],[3043,3058],[3249,3264]]; char_start=2895; char_end=2910; evidence_text=Steroid therapy; mesh=D013812"
+PMC3897989_01,M5,Medication,methylprednisolone,"polarity=present; mentions=m110|m111|m127|m149; mention_texts=[""methylprednisolone"",""MEP"",""MEP"",""MEP""]; spans=[[2928,2946],[2948,2951],[3275,3278],[3779,3782]]; char_start=2928; char_end=2946; evidence_text=methylprednisolone; mesh=D008775"
+PMC3897989_01,E31,Exam,serum alp,"polarity=present; mentions=m112; mention_texts=[""Serum ALP""]; spans=[[2996,3005]]; char_start=2996; char_end=3005; evidence_text=Serum ALP"
+PMC3897989_01,E32,Exam,gamma-gp,"polarity=present; mentions=m113|m141; mention_texts=[""gamma-GP"",""gamma-GP""]; spans=[[3007,3015],[3625,3633]]; char_start=3007; char_end=3015; evidence_text=gamma-GP"
 PMC3897989_01,R20,ExamResult,376 u/l,"polarity=present; mentions=m117; mention_texts=[""376 U/L""]; spans=[[3064,3071]]; char_start=3064; char_end=3071; evidence_text=376 U/L"
 PMC3897989_01,R21,ExamResult,38 u/l,"polarity=present; mentions=m118; mention_texts=[""38 U/L""]; spans=[[3073,3079]]; char_start=3073; char_end=3079; evidence_text=38 U/L"
 PMC3897989_01,R22,ExamResult,404.9 mumol/l,"polarity=present; mentions=m119; mention_texts=[""404.9 mumol/L""]; spans=[[3081,3094]]; char_start=3081; char_end=3094; evidence_text=404.9 mumol/L"
@@ -113,39 +99,100 @@ PMC3897989_01,R24,ExamResult,243 u/l,"polarity=present; mentions=m121; mention_t
 PMC3897989_01,R25,ExamResult,47 u/l,"polarity=present; mentions=m122|m123; mention_texts=[""47 U/L"",""47 U/L""]; spans=[[3161,3167],[3169,3175]]; char_start=3161; char_end=3167; evidence_text=47 U/L"
 PMC3897989_01,R26,ExamResult,206.1 mumol/l,"polarity=present; mentions=m124; mention_texts=[""206.1 mumol/L""]; spans=[[3177,3190]]; char_start=3177; char_end=3190; evidence_text=206.1 mumol/L"
 PMC3897989_01,R27,ExamResult,167.1 mumol/l,"polarity=present; mentions=m125; mention_texts=[""167.1 mumol/L""]; spans=[[3195,3208]]; char_start=3195; char_end=3208; evidence_text=167.1 mumol/L"
-PMC3897989_01,E45,Exam,serum liver enzymes,"polarity=present; mentions=m128; mention_texts=[""serum liver enzymes""]; spans=[[3300,3319]]; char_start=3300; char_end=3319; evidence_text=serum liver enzymes"
-PMC3897989_01,E46,Exam,bilirubin,"polarity=present; mentions=m129; mention_texts=[""bilirubin""]; spans=[[3324,3333]]; char_start=3324; char_end=3333; evidence_text=bilirubin"
-PMC3897989_01,R28,ExamResult,bounced up,"polarity=present; mentions=m130; mention_texts=[""bounced up""]; spans=[[3334,3344]]; char_start=3334; char_end=3344; evidence_text=bounced up"
-PMC3897989_01,E47,Exam,laboratory values,"polarity=present; mentions=m131; mention_texts=[""laboratory values""]; spans=[[3436,3453]]; char_start=3436; char_end=3453; evidence_text=laboratory values"
+PMC3897989_01,E33,Exam,serum liver enzymes,"polarity=present; mentions=m128; mention_texts=[""serum liver enzymes""]; spans=[[3300,3319]]; char_start=3300; char_end=3319; evidence_text=serum liver enzymes; mesh=D004798"
+PMC3897989_01,R28,ExamResult,bounced up,"polarity=present; mentions=m130; mention_texts=[""bounced up""]; spans=[[3334,3344]]; char_start=3334; char_end=3344; evidence_text=bounced up; mesh=D005667"
 PMC3897989_01,R29,ExamResult,improved,"polarity=present; mentions=m132; mention_texts=[""improved""]; spans=[[3454,3462]]; char_start=3454; char_end=3462; evidence_text=improved"
 PMC3897989_01,F16,Finding,reduction,"polarity=present; mentions=m134; mention_texts=[""reduction""]; spans=[[3495,3504]]; char_start=3495; char_end=3504; evidence_text=reduction"
-PMC3897989_01,E48,Exam,igg,"polarity=present; mentions=m136; mention_texts=[""IgG""]; spans=[[3551,3554]]; char_start=3551; char_end=3554; evidence_text=IgG"
 PMC3897989_01,R30,ExamResult,normal range,"polarity=present; mentions=m139; mention_texts=[""normal range""]; spans=[[3586,3598]]; char_start=3586; char_end=3598; evidence_text=normal range"
 PMC3897989_01,R31,ExamResult,135 u/l,"polarity=present; mentions=m144; mention_texts=[""135 U/L""]; spans=[[3654,3661]]; char_start=3654; char_end=3661; evidence_text=135 U/L"
 PMC3897989_01,R32,ExamResult,134 u/l,"polarity=present; mentions=m145; mention_texts=[""134 U/L""]; spans=[[3663,3670]]; char_start=3663; char_end=3670; evidence_text=134 U/L"
 PMC3897989_01,R33,ExamResult,82.8 mumol/l,"polarity=present; mentions=m146; mention_texts=[""82.8 mumol/L""]; spans=[[3672,3684]]; char_start=3672; char_end=3684; evidence_text=82.8 mumol/L"
 PMC3897989_01,R34,ExamResult,54.9 mumol/l,"polarity=present; mentions=m147; mention_texts=[""54.9 mumol/L""]; spans=[[3689,3701]]; char_start=3689; char_end=3701; evidence_text=54.9 mumol/L"
-PMC3897989_01,O2,Outcome,discharged,"polarity=present; mentions=m148; mention_texts=[""discharged""]; spans=[[3733,3743]]; char_start=3733; char_end=3743; evidence_text=discharged"
-PMC3897989_01,O3,Outcome,discharge,"polarity=present; mentions=m150; mention_texts=[""discharge""]; spans=[[3876,3885]]; char_start=3876; char_end=3885; evidence_text=discharge"
-PMC3897989_01,F17,Finding,red maculopapules,"polarity=present; mentions=m151; mention_texts=[""red maculopapules""]; spans=[[3909,3926]]; char_start=3909; char_end=3926; evidence_text=red maculopapules"
-PMC3897989_01,A9,AnatomicalSite,right chest,"polarity=present; mentions=m152; mention_texts=[""right chest""]; spans=[[3934,3945]]; char_start=3934; char_end=3945; evidence_text=right chest"
-PMC3897989_01,S5,Symptom,prickling-like pain,"polarity=present; mentions=m153; mention_texts=[""prickling-like pain""]; spans=[[3951,3970]]; char_start=3951; char_end=3970; evidence_text=prickling-like pain"
-PMC3897989_01,F18,Finding,erosion,"polarity=present; mentions=m154; mention_texts=[""erosion""]; spans=[[3986,3993]]; char_start=3986; char_end=3993; evidence_text=erosion"
-PMC3897989_01,F19,Finding,blisters,"polarity=present; mentions=m155; mention_texts=[""blisters""]; spans=[[3998,4006]]; char_start=3998; char_end=4006; evidence_text=blisters"
-PMC3897989_01,D6,Diagnosis,herpes zoster,"polarity=present; mentions=m156; mention_texts=[""herpes zoster""]; spans=[[4039,4052]]; char_start=4039; char_end=4052; evidence_text=herpes zoster"
-PMC3897989_01,M7,Medication,acyclovir,"polarity=present; mentions=m157; mention_texts=[""acyclovir""]; spans=[[4070,4079]]; char_start=4070; char_end=4079; evidence_text=acyclovir"
-PMC3897989_01,E49,Exam,chest x-ray,"polarity=present; mentions=m158; mention_texts=[""chest X-ray""]; spans=[[4146,4157]]; char_start=4146; char_end=4157; evidence_text=chest X-ray"
-PMC3897989_01,F20,Finding,multiple nodules,"polarity=present; mentions=m159; mention_texts=[""multiple nodules""]; spans=[[4171,4187]]; char_start=4171; char_end=4187; evidence_text=multiple nodules"
-PMC3897989_01,A10,AnatomicalSite,right lung,"polarity=present; mentions=m160; mention_texts=[""right lung""]; spans=[[4195,4205]]; char_start=4195; char_end=4205; evidence_text=right lung"
-PMC3897989_01,E50,Exam,chest ct,"polarity=present; mentions=m161; mention_texts=[""Chest CT""]; spans=[[4207,4215]]; char_start=4207; char_end=4215; evidence_text=Chest CT"
+PMC3897989_01,O2,Outcome,discharged,"polarity=present; mentions=m148|m150; mention_texts=[""discharged"",""discharge""]; spans=[[3733,3743],[3876,3885]]; char_start=3733; char_end=3743; evidence_text=discharged; mesh=D010351"
+PMC3897989_01,F17,Finding,red maculopapules,"polarity=present; mentions=m151; mention_texts=[""red maculopapules""]; spans=[[3909,3926]]; char_start=3909; char_end=3926; evidence_text=red maculopapules; mesh=D010267"
+PMC3897989_01,A9,AnatomicalSite,right chest,"polarity=present; mentions=m152; mention_texts=[""right chest""]; spans=[[3934,3945]]; char_start=3934; char_end=3945; evidence_text=right chest; mesh=ANAT032"
+PMC3897989_01,S5,Symptom,prickling-like pain,"polarity=present; mentions=m153; mention_texts=[""prickling-like pain""]; spans=[[3951,3970]]; char_start=3951; char_end=3970; evidence_text=prickling-like pain; mesh=D010146"
+PMC3897989_01,F18,Finding,erosion,"polarity=present; mentions=m154; mention_texts=[""erosion""]; spans=[[3986,3993]]; char_start=3986; char_end=3993; evidence_text=erosion; mesh=D014077"
+PMC3897989_01,F19,Finding,blisters,"polarity=present; mentions=m155; mention_texts=[""blisters""]; spans=[[3998,4006]]; char_start=3998; char_end=4006; evidence_text=blisters; mesh=D001768"
+PMC3897989_01,D5,Diagnosis,herpes zoster,"polarity=present; mentions=m156; mention_texts=[""herpes zoster""]; spans=[[4039,4052]]; char_start=4039; char_end=4052; evidence_text=herpes zoster; mesh=D006562"
+PMC3897989_01,M6,Medication,acyclovir,"polarity=present; mentions=m157; mention_texts=[""acyclovir""]; spans=[[4070,4079]]; char_start=4070; char_end=4079; evidence_text=acyclovir; mesh=D000212"
+PMC3897989_01,E34,Exam,chest x-ray,"polarity=present; mentions=m158|m161; mention_texts=[""chest X-ray"",""Chest CT""]; spans=[[4146,4157],[4207,4215]]; char_start=4146; char_end=4157; evidence_text=chest X-ray; mesh=ANAT032"
+PMC3897989_01,F20,Finding,multiple nodules,"polarity=present; mentions=m159; mention_texts=[""multiple nodules""]; spans=[[4171,4187]]; char_start=4171; char_end=4187; evidence_text=multiple nodules; mesh=D055613"
+PMC3897989_01,A10,AnatomicalSite,right lung,"polarity=present; mentions=m160; mention_texts=[""right lung""]; spans=[[4195,4205]]; char_start=4195; char_end=4205; evidence_text=right lung; mesh=ANAT007"
 PMC3897989_01,F21,Finding,multiple patchy shadows,"polarity=present; mentions=m162; mention_texts=[""multiple patchy shadows""]; spans=[[4226,4249]]; char_start=4226; char_end=4249; evidence_text=multiple patchy shadows"
-PMC3897989_01,F22,Finding,cavity,"polarity=present; mentions=m163; mention_texts=[""cavity""]; spans=[[4255,4261]]; char_start=4255; char_end=4261; evidence_text=cavity"
-PMC3897989_01,E51,Exam,ct-guided lung biopsy,"polarity=present; mentions=m164; mention_texts=[""CT-guided lung biopsy""]; spans=[[4263,4284]]; char_start=4263; char_end=4284; evidence_text=CT-guided lung biopsy"
+PMC3897989_01,F22,Finding,cavity,"polarity=present; mentions=m163; mention_texts=[""cavity""]; spans=[[4255,4261]]; char_start=4255; char_end=4261; evidence_text=cavity; mesh=D003731"
+PMC3897989_01,E35,Exam,ct-guided lung biopsy,"polarity=present; mentions=m164; mention_texts=[""CT-guided lung biopsy""]; spans=[[4263,4284]]; char_start=4263; char_end=4284; evidence_text=CT-guided lung biopsy; mesh=D001706"
 PMC3897989_01,F23,Finding,neutrophil aggregation,"polarity=present; mentions=m165; mention_texts=[""neutrophil aggregation""]; spans=[[4292,4314]]; char_start=4292; char_end=4314; evidence_text=neutrophil aggregation"
 PMC3897989_01,F24,Finding,fibrous effusion,"polarity=present; mentions=m166; mention_texts=[""fibrous effusion""]; spans=[[4319,4335]]; char_start=4319; char_end=4335; evidence_text=fibrous effusion"
 PMC3897989_01,A11,AnatomicalSite,alveoli,"polarity=present; mentions=m167; mention_texts=[""alveoli""]; spans=[[4347,4354]]; char_start=4347; char_end=4354; evidence_text=alveoli"
-PMC3897989_01,D7,Diagnosis,pulmonary abscess,"polarity=present; mentions=m168; mention_texts=[""pulmonary abscess""]; spans=[[4387,4404]]; char_start=4387; char_end=4404; evidence_text=pulmonary abscess"
-PMC3897989_01,M8,Medication,moxifloxacin,"polarity=present; mentions=m169; mention_texts=[""moxifloxacin""]; spans=[[4438,4450]]; char_start=4438; char_end=4450; evidence_text=moxifloxacin"
-PMC3897989_01,F25,Finding,immunosuppressed status,"polarity=present; mentions=m170; mention_texts=[""immunosuppressed status""]; spans=[[4473,4496]]; char_start=4473; char_end=4496; evidence_text=immunosuppressed status"
-PMC3897989_01,M9,Medication,thymosin,"polarity=present; mentions=m171; mention_texts=[""thymosin""]; spans=[[4513,4521]]; char_start=4513; char_end=4521; evidence_text=thymosin"
-PMC3897989_01,E52,Exam,immunological indices,"polarity=present; mentions=m173; mention_texts=[""immunological indices""]; spans=[[4603,4624]]; char_start=4603; char_end=4624; evidence_text=immunological indices"
+PMC3897989_01,D6,Diagnosis,pulmonary abscess,"polarity=present; mentions=m168; mention_texts=[""pulmonary abscess""]; spans=[[4387,4404]]; char_start=4387; char_end=4404; evidence_text=pulmonary abscess; mesh=D008169"
+PMC3897989_01,M7,Medication,moxifloxacin,"polarity=present; mentions=m169; mention_texts=[""moxifloxacin""]; spans=[[4438,4450]]; char_start=4438; char_end=4450; evidence_text=moxifloxacin; mesh=D000077266"
+PMC3897989_01,F25,Finding,immunosuppressed status,"polarity=present; mentions=m170; mention_texts=[""immunosuppressed status""]; spans=[[4473,4496]]; char_start=4473; char_end=4496; evidence_text=immunosuppressed status; mesh=D007165"
+PMC3897989_01,M8,Medication,thymosin,"polarity=present; mentions=m171; mention_texts=[""thymosin""]; spans=[[4513,4521]]; char_start=4513; char_end=4521; evidence_text=thymosin; mesh=D013947"
+PMC3897989_01,E36,Exam,immunological indices,"polarity=present; mentions=m173; mention_texts=[""immunological indices""]; spans=[[4603,4624]]; char_start=4603; char_end=4624; evidence_text=immunological indices; mesh=D007159"
+PMC3897989_01,C1,Concept,D007565,code=D007565; vocabulary=MeSH
+PMC3897989_01,C2,Concept,D011537,code=D011537; vocabulary=MeSH
+PMC3897989_01,C3,Concept,D015746,code=D015746; vocabulary=MeSH
+PMC3897989_01,C4,Concept,D001281,code=D001281; vocabulary=MeSH
+PMC3897989_01,C5,Concept,D001241,code=D001241; vocabulary=MeSH
+PMC3897989_01,C6,Concept,D008487,code=D008487; vocabulary=MeSH
+PMC3897989_01,C7,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC3897989_01,C8,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC3897989_01,C9,Concept,D012976,code=D012976; vocabulary=MeSH
+PMC3897989_01,C10,Concept,ANAT018,code=ANAT018; vocabulary=AnatomicalSite
+PMC3897989_01,C11,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC3897989_01,C12,Concept,D001145,code=D001145; vocabulary=MeSH
+PMC3897989_01,C13,Concept,ANAT006,code=ANAT006; vocabulary=AnatomicalSite
+PMC3897989_01,C14,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC3897989_01,C15,Concept,D000410,code=D000410; vocabulary=MeSH
+PMC3897989_01,C16,Concept,D001219,code=D001219; vocabulary=MeSH
+PMC3897989_01,C17,Concept,D000469,code=D000469; vocabulary=MeSH
+PMC3897989_01,C18,Concept,D005723,code=D005723; vocabulary=MeSH
+PMC3897989_01,C19,Concept,D001663,code=D001663; vocabulary=MeSH
+PMC3897989_01,C20,Concept,D007074,code=D007074; vocabulary=MeSH
+PMC3897989_01,C21,Concept,D007075,code=D007075; vocabulary=MeSH
+PMC3897989_01,C22,Concept,D000974,code=D000974; vocabulary=MeSH
+PMC3897989_01,C23,Concept,D008403,code=D008403; vocabulary=MeSH
+PMC3897989_01,C24,Concept,D004194,code=D004194; vocabulary=MeSH
+PMC3897989_01,C25,Concept,D014408,code=D014408; vocabulary=MeSH
+PMC3897989_01,C26,Concept,D015415,code=D015415; vocabulary=MeSH
+PMC3897989_01,C27,Concept,D014054,code=D014054; vocabulary=MeSH
+PMC3897989_01,C28,Concept,D008279,code=D008279; vocabulary=MeSH
+PMC3897989_01,C29,Concept,ANAT002,code=ANAT002; vocabulary=AnatomicalSite
+PMC3897989_01,C30,Concept,D004108,code=D004108; vocabulary=MeSH
+PMC3897989_01,C31,Concept,D001647,code=D001647; vocabulary=MeSH
+PMC3897989_01,C32,Concept,ANAT011,code=ANAT011; vocabulary=AnatomicalSite
+PMC3897989_01,C33,Concept,D001284,code=D001284; vocabulary=MeSH
+PMC3897989_01,C34,Concept,ANAT004,code=ANAT004; vocabulary=AnatomicalSite
+PMC3897989_01,C35,Concept,D002760,code=D002760; vocabulary=MeSH
+PMC3897989_01,C36,Concept,D009369,code=D009369; vocabulary=MeSH
+PMC3897989_01,C37,Concept,D000096723,code=D000096723; vocabulary=MeSH
+PMC3897989_01,C38,Concept,D007239,code=D007239; vocabulary=MeSH
+PMC3897989_01,C39,Concept,D000077731,code=D000077731; vocabulary=MeSH
+PMC3897989_01,C40,Concept,D002779,code=D002779; vocabulary=MeSH
+PMC3897989_01,C41,Concept,D004322,code=D004322; vocabulary=MeSH
+PMC3897989_01,C42,Concept,ANAT003,code=ANAT003; vocabulary=AnatomicalSite
+PMC3897989_01,C43,Concept,D000081012,code=D000081012; vocabulary=MeSH
+PMC3897989_01,C44,Concept,D006652,code=D006652; vocabulary=MeSH
+PMC3897989_01,C45,Concept,D005355,code=D005355; vocabulary=MeSH
+PMC3897989_01,C46,Concept,D013812,code=D013812; vocabulary=MeSH
+PMC3897989_01,C47,Concept,D008775,code=D008775; vocabulary=MeSH
+PMC3897989_01,C48,Concept,D004798,code=D004798; vocabulary=MeSH
+PMC3897989_01,C49,Concept,D005667,code=D005667; vocabulary=MeSH
+PMC3897989_01,C50,Concept,D010351,code=D010351; vocabulary=MeSH
+PMC3897989_01,C51,Concept,D010267,code=D010267; vocabulary=MeSH
+PMC3897989_01,C52,Concept,ANAT032,code=ANAT032; vocabulary=AnatomicalSite
+PMC3897989_01,C53,Concept,D010146,code=D010146; vocabulary=MeSH
+PMC3897989_01,C54,Concept,D014077,code=D014077; vocabulary=MeSH
+PMC3897989_01,C55,Concept,D001768,code=D001768; vocabulary=MeSH
+PMC3897989_01,C56,Concept,D006562,code=D006562; vocabulary=MeSH
+PMC3897989_01,C57,Concept,D000212,code=D000212; vocabulary=MeSH
+PMC3897989_01,C58,Concept,D055613,code=D055613; vocabulary=MeSH
+PMC3897989_01,C59,Concept,ANAT007,code=ANAT007; vocabulary=AnatomicalSite
+PMC3897989_01,C60,Concept,D003731,code=D003731; vocabulary=MeSH
+PMC3897989_01,C61,Concept,D001706,code=D001706; vocabulary=MeSH
+PMC3897989_01,C62,Concept,D008169,code=D008169; vocabulary=MeSH
+PMC3897989_01,C63,Concept,D000077266,code=D000077266; vocabulary=MeSH
+PMC3897989_01,C64,Concept,D007165,code=D007165; vocabulary=MeSH
+PMC3897989_01,C65,Concept,D013947,code=D013947; vocabulary=MeSH
+PMC3897989_01,C66,Concept,D007159,code=D007159; vocabulary=MeSH

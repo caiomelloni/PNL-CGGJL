@@ -1,55 +1,89 @@
 case_id,node_id,type,label,attributes
 PMC10488652_01,P1,Patient,case PMC10488652_01,
-PMC10488652_01,H1,History,relevant medical history,"polarity=absent; mentions=m1; mention_texts=[""relevant medical history""]; spans=[[37,61]]; char_start=37; char_end=61; evidence_text=relevant medical history"
-PMC10488652_01,S1,Symptom,intermittent fever,"polarity=present; mentions=m2; mention_texts=[""intermittent fever""]; spans=[[190,208]]; char_start=190; char_end=208; evidence_text=intermittent fever"
+PMC10488652_01,H1,History,relevant medical history,"polarity=absent; mentions=m1; mention_texts=[""relevant medical history""]; spans=[[37,61]]; char_start=37; char_end=61; evidence_text=relevant medical history; mesh=D008487"
+PMC10488652_01,S1,Symptom,intermittent fever,"polarity=present; mentions=m2; mention_texts=[""intermittent fever""]; spans=[[190,208]]; char_start=190; char_end=208; evidence_text=intermittent fever; mesh=D005334"
 PMC10488652_01,S2,Symptom,general malaise,"polarity=present; mentions=m3; mention_texts=[""general malaise""]; spans=[[221,236]]; char_start=221; char_end=236; evidence_text=general malaise"
-PMC10488652_01,S3,Symptom,headache,"polarity=present; mentions=m4; mention_texts=[""headache""]; spans=[[238,246]]; char_start=238; char_end=246; evidence_text=headache"
-PMC10488652_01,S4,Symptom,myalgia,"polarity=present; mentions=m5; mention_texts=[""myalgia""]; spans=[[248,255]]; char_start=248; char_end=255; evidence_text=myalgia"
-PMC10488652_01,S5,Symptom,mild self-limiting rash,"polarity=present; mentions=m6; mention_texts=[""mild self-limiting rash""]; spans=[[259,282]]; char_start=259; char_end=282; evidence_text=mild self-limiting rash"
-PMC10488652_01,S6,Symptom,diarrhea,"polarity=present; mentions=m7; mention_texts=[""diarrhea""]; spans=[[292,300]]; char_start=292; char_end=300; evidence_text=diarrhea"
-PMC10488652_01,S7,Symptom,occasional emesis,"polarity=present; mentions=m8; mention_texts=[""occasional emesis""]; spans=[[306,323]]; char_start=306; char_end=323; evidence_text=occasional emesis"
-PMC10488652_01,E1,Exam,physical examination,"polarity=present; mentions=m9; mention_texts=[""physical examination""]; spans=[[328,348]]; char_start=328; char_end=348; evidence_text=physical examination"
-PMC10488652_01,F1,Finding,mild pallor,"polarity=present; mentions=m10; mention_texts=[""mild pallor""]; spans=[[366,377]]; char_start=366; char_end=377; evidence_text=mild pallor"
+PMC10488652_01,S3,Symptom,headache,"polarity=present; mentions=m4; mention_texts=[""headache""]; spans=[[238,246]]; char_start=238; char_end=246; evidence_text=headache; mesh=D006261"
+PMC10488652_01,S4,Symptom,myalgia,"polarity=present; mentions=m5; mention_texts=[""myalgia""]; spans=[[248,255]]; char_start=248; char_end=255; evidence_text=myalgia; mesh=D063806"
+PMC10488652_01,S5,Symptom,mild self-limiting rash,"polarity=present; mentions=m6; mention_texts=[""mild self-limiting rash""]; spans=[[259,282]]; char_start=259; char_end=282; evidence_text=mild self-limiting rash; mesh=D005076"
+PMC10488652_01,S6,Symptom,diarrhea,"polarity=present; mentions=m7; mention_texts=[""diarrhea""]; spans=[[292,300]]; char_start=292; char_end=300; evidence_text=diarrhea; mesh=D003967"
+PMC10488652_01,S7,Symptom,occasional emesis,"polarity=present; mentions=m8; mention_texts=[""occasional emesis""]; spans=[[306,323]]; char_start=306; char_end=323; evidence_text=occasional emesis; mesh=D014839"
+PMC10488652_01,E1,Exam,physical examination,"polarity=present; mentions=m9; mention_texts=[""physical examination""]; spans=[[328,348]]; char_start=328; char_end=348; evidence_text=physical examination; mesh=D010808"
+PMC10488652_01,F1,Finding,mild pallor,"polarity=present; mentions=m10; mention_texts=[""mild pallor""]; spans=[[366,377]]; char_start=366; char_end=377; evidence_text=mild pallor; mesh=D010167"
 PMC10488652_01,F2,Finding,icteric sclerae,"polarity=present; mentions=m11; mention_texts=[""icteric sclerae""]; spans=[[379,394]]; char_start=379; char_end=394; evidence_text=icteric sclerae"
-PMC10488652_01,F3,Finding,supraclavicular and cervical adenopathies,"polarity=present; mentions=m12; mention_texts=[""supraclavicular and cervical adenopathies""]; spans=[[396,437]]; char_start=396; char_end=437; evidence_text=supraclavicular and cervical adenopathies"
-PMC10488652_01,F4,Finding,synovitis,"polarity=present; mentions=m13; mention_texts=[""synovitis""]; spans=[[439,448]]; char_start=439; char_end=448; evidence_text=synovitis"
+PMC10488652_01,F3,Finding,supraclavicular and cervical adenopathies,"polarity=present; mentions=m12; mention_texts=[""supraclavicular and cervical adenopathies""]; spans=[[396,437]]; char_start=396; char_end=437; evidence_text=supraclavicular and cervical adenopathies; mesh=D000072281"
+PMC10488652_01,F4,Finding,synovitis,"polarity=present; mentions=m13; mention_texts=[""synovitis""]; spans=[[439,448]]; char_start=439; char_end=448; evidence_text=synovitis; mesh=D013585"
 PMC10488652_01,A1,AnatomicalSite,bilateral metacarpophalangeal joints,"polarity=present; mentions=m14; mention_texts=[""bilateral metacarpophalangeal joints""]; spans=[[452,488]]; char_start=452; char_end=488; evidence_text=bilateral metacarpophalangeal joints"
-PMC10488652_01,F5,Finding,grade ii edema,"polarity=present; mentions=m15; mention_texts=[""grade II edema""]; spans=[[494,508]]; char_start=494; char_end=508; evidence_text=grade II edema"
-PMC10488652_01,A2,AnatomicalSite,lower limbs,"polarity=present; mentions=m16; mention_texts=[""lower limbs""]; spans=[[516,527]]; char_start=516; char_end=527; evidence_text=lower limbs"
+PMC10488652_01,F5,Finding,grade ii edema,"polarity=present; mentions=m15; mention_texts=[""grade II edema""]; spans=[[494,508]]; char_start=494; char_end=508; evidence_text=grade II edema; mesh=D004487"
+PMC10488652_01,A2,AnatomicalSite,lower limbs,"polarity=present; mentions=m16; mention_texts=[""lower limbs""]; spans=[[516,527]]; char_start=516; char_end=527; evidence_text=lower limbs; mesh=ANAT044"
 PMC10488652_01,E2,Exam,paraclinical testing,"polarity=present; mentions=m17; mention_texts=[""Paraclinical testing""]; spans=[[529,549]]; char_start=529; char_end=549; evidence_text=Paraclinical testing"
 PMC10488652_01,D1,Diagnosis,infectious etiology,"polarity=absent; mentions=m18; mention_texts=[""infectious etiology""]; spans=[[579,598]]; char_start=579; char_end=598; evidence_text=infectious etiology"
-PMC10488652_01,D2,Diagnosis,hematological neoplasia,"polarity=absent; mentions=m19; mention_texts=[""hematological neoplasia""]; spans=[[603,626]]; char_start=603; char_end=626; evidence_text=hematological neoplasia"
-PMC10488652_01,D3,Diagnosis,sle,"polarity=present; mentions=m20; mention_texts=[""SLE""]; spans=[[675,678]]; char_start=675; char_end=678; evidence_text=SLE"
-PMC10488652_01,E3,Exam,anti-dna,"polarity=present; mentions=m21; mention_texts=[""anti-DNA""]; spans=[[705,713]]; char_start=705; char_end=713; evidence_text=anti-DNA"
-PMC10488652_01,R1,ExamResult,negative,"polarity=present; mentions=m22|m37; mention_texts=[""negative"",""negative""]; spans=[[714,722],[1100,1108]]; char_start=714; char_end=722; evidence_text=negative"
-PMC10488652_01,E4,Exam,kidney biopsy,"polarity=present; mentions=m23; mention_texts=[""kidney biopsy""]; spans=[[726,739]]; char_start=726; char_end=739; evidence_text=kidney biopsy"
-PMC10488652_01,F6,Finding,proteinuria,"polarity=present; mentions=m24; mention_texts=[""proteinuria""]; spans=[[783,794]]; char_start=783; char_end=794; evidence_text=proteinuria"
-PMC10488652_01,D4,Diagnosis,class ii mesangial lupus nephritis,"polarity=present; mentions=m25; mention_texts=[""class II mesangial lupus nephritis""]; spans=[[822,856]]; char_start=822; char_end=856; evidence_text=class II mesangial lupus nephritis"
-PMC10488652_01,D5,Diagnosis,autoimmune hemolytic anemia,"polarity=present; mentions=m26; mention_texts=[""Autoimmune hemolytic anemia""]; spans=[[860,887]]; char_start=860; char_end=887; evidence_text=Autoimmune hemolytic anemia"
-PMC10488652_01,E5,Exam,laboratory data,"polarity=present; mentions=m27; mention_texts=[""laboratory data""]; spans=[[913,928]]; char_start=913; char_end=928; evidence_text=laboratory data"
-PMC10488652_01,E6,Exam,cold agglutinin titer,"polarity=present; mentions=m28; mention_texts=[""cold agglutinin titer""]; spans=[[941,962]]; char_start=941; char_end=962; evidence_text=cold agglutinin titer"
+PMC10488652_01,D2,Diagnosis,hematological neoplasia,"polarity=absent; mentions=m19; mention_texts=[""hematological neoplasia""]; spans=[[603,626]]; char_start=603; char_end=626; evidence_text=hematological neoplasia; mesh=D009369"
+PMC10488652_01,D3,Diagnosis,sle,"polarity=present; mentions=m20; mention_texts=[""SLE""]; spans=[[675,678]]; char_start=675; char_end=678; evidence_text=SLE; mesh=D008180"
+PMC10488652_01,E3,Exam,anti-dna,"polarity=present; mentions=m21; mention_texts=[""anti-DNA""]; spans=[[705,713]]; char_start=705; char_end=713; evidence_text=anti-DNA; mesh=D000974"
+PMC10488652_01,R1,ExamResult,negative,"polarity=present; mentions=m22|m37; mention_texts=[""negative"",""negative""]; spans=[[714,722],[1100,1108]]; char_start=714; char_end=722; evidence_text=negative; mesh=D016624"
+PMC10488652_01,E4,Exam,kidney biopsy,"polarity=present; mentions=m23|m47; mention_texts=[""kidney biopsy"",""Renal function""]; spans=[[726,739],[1576,1590]]; char_start=726; char_end=739; evidence_text=kidney biopsy; mesh=ANAT004"
+PMC10488652_01,F6,Finding,proteinuria,"polarity=present; mentions=m24; mention_texts=[""proteinuria""]; spans=[[783,794]]; char_start=783; char_end=794; evidence_text=proteinuria; mesh=D011507"
+PMC10488652_01,D4,Diagnosis,class ii mesangial lupus nephritis,"polarity=present; mentions=m25; mention_texts=[""class II mesangial lupus nephritis""]; spans=[[822,856]]; char_start=822; char_end=856; evidence_text=class II mesangial lupus nephritis; mesh=D008181"
+PMC10488652_01,D5,Diagnosis,autoimmune hemolytic anemia,"polarity=present; mentions=m26; mention_texts=[""Autoimmune hemolytic anemia""]; spans=[[860,887]]; char_start=860; char_end=887; evidence_text=Autoimmune hemolytic anemia; mesh=D000744"
+PMC10488652_01,E5,Exam,laboratory data,"polarity=present; mentions=m27; mention_texts=[""laboratory data""]; spans=[[913,928]]; char_start=913; char_end=928; evidence_text=laboratory data; mesh=D019411"
+PMC10488652_01,E6,Exam,cold agglutinin titer,"polarity=present; mentions=m28; mention_texts=[""cold agglutinin titer""]; spans=[[941,962]]; char_start=941; char_end=962; evidence_text=cold agglutinin titer; mesh=D000373"
 PMC10488652_01,R2,ExamResult,positive dilution 1/128 at 4 c,"polarity=present; mentions=m29; mention_texts=[""Positive dilution 1/128 at 4 C""]; spans=[[963,993]]; char_start=963; char_end=993; evidence_text=Positive dilution 1/128 at 4 C"
-PMC10488652_01,E7,Exam,hemoglobin,"polarity=present; mentions=m30; mention_texts=[""hemoglobin""]; spans=[[995,1005]]; char_start=995; char_end=1005; evidence_text=hemoglobin"
+PMC10488652_01,E7,Exam,hemoglobin,"polarity=present; mentions=m30; mention_texts=[""hemoglobin""]; spans=[[995,1005]]; char_start=995; char_end=1005; evidence_text=hemoglobin; mesh=D006454"
 PMC10488652_01,R3,ExamResult,6.2 g/dl,"polarity=present; mentions=m31; mention_texts=[""6.2 g/dl""]; spans=[[1006,1014]]; char_start=1006; char_end=1014; evidence_text=6.2 g/dl"
-PMC10488652_01,E8,Exam,hematocrit,"polarity=present; mentions=m32; mention_texts=[""hematocrit""]; spans=[[1016,1026]]; char_start=1016; char_end=1026; evidence_text=hematocrit"
+PMC10488652_01,E8,Exam,hematocrit,"polarity=present; mentions=m32; mention_texts=[""hematocrit""]; spans=[[1016,1026]]; char_start=1016; char_end=1026; evidence_text=hematocrit; mesh=D006400"
 PMC10488652_01,R4,ExamResult,18.1%,"polarity=present; mentions=m33; mention_texts=[""18.1%""]; spans=[[1027,1032]]; char_start=1027; char_end=1032; evidence_text=18.1%"
 PMC10488652_01,E9,Exam,monospecific direct antiglobulin,"polarity=present; mentions=m34; mention_texts=[""monospecific direct antiglobulin""]; spans=[[1037,1069]]; char_start=1037; char_end=1069; evidence_text=monospecific direct antiglobulin"
 PMC10488652_01,R5,ExamResult,strongly positive,"polarity=present; mentions=m35; mention_texts=[""strongly positive""]; spans=[[1070,1087]]; char_start=1070; char_end=1087; evidence_text=strongly positive"
-PMC10488652_01,E10,Exam,c3d,"polarity=present; mentions=m36; mention_texts=[""C3d""]; spans=[[1092,1095]]; char_start=1092; char_end=1095; evidence_text=C3d"
-PMC10488652_01,E11,Exam,igg,"polarity=present; mentions=m38; mention_texts=[""IgG""]; spans=[[1113,1116]]; char_start=1113; char_end=1116; evidence_text=IgG"
-PMC10488652_01,D6,Diagnosis,cold agglutinin syndrome,"polarity=present; mentions=m39; mention_texts=[""cold agglutinin syndrome""]; spans=[[1146,1170]]; char_start=1146; char_end=1170; evidence_text=cold agglutinin syndrome"
+PMC10488652_01,E10,Exam,c3d,"polarity=present; mentions=m36; mention_texts=[""C3d""]; spans=[[1092,1095]]; char_start=1092; char_end=1095; evidence_text=C3d; mesh=D015933"
+PMC10488652_01,E11,Exam,igg,"polarity=present; mentions=m38; mention_texts=[""IgG""]; spans=[[1113,1116]]; char_start=1113; char_end=1116; evidence_text=IgG; mesh=D007074"
+PMC10488652_01,D6,Diagnosis,cold agglutinin syndrome,"polarity=present; mentions=m39; mention_texts=[""cold agglutinin syndrome""]; spans=[[1146,1170]]; char_start=1146; char_end=1170; evidence_text=cold agglutinin syndrome; mesh=D000373"
 PMC10488652_01,F7,Finding,severe hematological involvement,"polarity=present; mentions=m40; mention_texts=[""severe hematological involvement""]; spans=[[1238,1270]]; char_start=1238; char_end=1270; evidence_text=severe hematological involvement"
-PMC10488652_01,F8,Finding,pancytopenia,"polarity=present; mentions=m41; mention_texts=[""pancytopenia""]; spans=[[1291,1303]]; char_start=1291; char_end=1303; evidence_text=pancytopenia"
-PMC10488652_01,M1,Medication,dexamethasone,"polarity=present; mentions=m42; mention_texts=[""dexamethasone""]; spans=[[1334,1347]]; char_start=1334; char_end=1347; evidence_text=dexamethasone"
-PMC10488652_01,M2,Medication,hydroxychloroquine,"polarity=present; mentions=m43|m52; mention_texts=[""hydroxychloroquine"",""hydroxychloroquine""]; spans=[[1402,1420],[1784,1802]]; char_start=1402; char_end=1420; evidence_text=hydroxychloroquine"
+PMC10488652_01,F8,Finding,pancytopenia,"polarity=present; mentions=m41; mention_texts=[""pancytopenia""]; spans=[[1291,1303]]; char_start=1291; char_end=1303; evidence_text=pancytopenia; mesh=D010198"
+PMC10488652_01,M1,Medication,dexamethasone,"polarity=present; mentions=m42; mention_texts=[""dexamethasone""]; spans=[[1334,1347]]; char_start=1334; char_end=1347; evidence_text=dexamethasone; mesh=D003907"
+PMC10488652_01,M2,Medication,hydroxychloroquine,"polarity=present; mentions=m43|m52; mention_texts=[""hydroxychloroquine"",""hydroxychloroquine""]; spans=[[1402,1420],[1784,1802]]; char_start=1402; char_end=1420; evidence_text=hydroxychloroquine; mesh=D006886"
 PMC10488652_01,O1,Outcome,clinical improvement,"polarity=present; mentions=m44; mention_texts=[""clinical improvement""]; spans=[[1487,1507]]; char_start=1487; char_end=1507; evidence_text=clinical improvement"
 PMC10488652_01,O2,Outcome,hematological recovery,"polarity=present; mentions=m45; mention_texts=[""hematological recovery""]; spans=[[1512,1534]]; char_start=1512; char_end=1534; evidence_text=hematological recovery"
-PMC10488652_01,T1,Treatment,blood transfusions,"polarity=absent; mentions=m46; mention_texts=[""blood transfusions""]; spans=[[1556,1574]]; char_start=1556; char_end=1574; evidence_text=blood transfusions"
-PMC10488652_01,E12,Exam,renal function,"polarity=present; mentions=m47; mention_texts=[""Renal function""]; spans=[[1576,1590]]; char_start=1576; char_end=1590; evidence_text=Renal function"
+PMC10488652_01,T1,Treatment,blood transfusions,"polarity=absent; mentions=m46; mention_texts=[""blood transfusions""]; spans=[[1556,1574]]; char_start=1556; char_end=1574; evidence_text=blood transfusions; mesh=D001803"
 PMC10488652_01,R6,ExamResult,stable,"polarity=present; mentions=m48; mention_texts=[""stable""]; spans=[[1600,1606]]; char_start=1600; char_end=1606; evidence_text=stable"
 PMC10488652_01,O3,Outcome,complications,"polarity=absent; mentions=m49; mention_texts=[""complications""]; spans=[[1639,1652]]; char_start=1639; char_end=1652; evidence_text=complications"
-PMC10488652_01,O4,Outcome,discharged,"polarity=present; mentions=m50; mention_texts=[""discharged""]; spans=[[1670,1680]]; char_start=1670; char_end=1680; evidence_text=discharged"
-PMC10488652_01,M3,Medication,prednisone,"polarity=present; mentions=m51; mention_texts=[""prednisone""]; spans=[[1741,1751]]; char_start=1741; char_end=1751; evidence_text=prednisone"
-PMC10488652_01,M4,Medication,mycophenolate mofetil,"polarity=present; mentions=m53; mention_texts=[""mycophenolate mofetil""]; spans=[[1840,1861]]; char_start=1840; char_end=1861; evidence_text=mycophenolate mofetil"
+PMC10488652_01,O4,Outcome,discharged,"polarity=present; mentions=m50; mention_texts=[""discharged""]; spans=[[1670,1680]]; char_start=1670; char_end=1680; evidence_text=discharged; mesh=D010351"
+PMC10488652_01,M3,Medication,prednisone,"polarity=present; mentions=m51; mention_texts=[""prednisone""]; spans=[[1741,1751]]; char_start=1741; char_end=1751; evidence_text=prednisone; mesh=D011241"
+PMC10488652_01,M4,Medication,mycophenolate mofetil,"polarity=present; mentions=m53; mention_texts=[""mycophenolate mofetil""]; spans=[[1840,1861]]; char_start=1840; char_end=1861; evidence_text=mycophenolate mofetil; mesh=D009173"
 PMC10488652_01,O5,Outcome,steady progress,"polarity=present; mentions=m54; mention_texts=[""steady progress""]; spans=[[1969,1984]]; char_start=1969; char_end=1984; evidence_text=steady progress"
-PMC10488652_01,O6,Outcome,relapses,"polarity=absent; mentions=m55; mention_texts=[""relapses""]; spans=[[2056,2064]]; char_start=2056; char_end=2064; evidence_text=relapses"
+PMC10488652_01,O6,Outcome,relapses,"polarity=absent; mentions=m55; mention_texts=[""relapses""]; spans=[[2056,2064]]; char_start=2056; char_end=2064; evidence_text=relapses; mesh=D012008"
+PMC10488652_01,C1,Concept,D008487,code=D008487; vocabulary=MeSH
+PMC10488652_01,C2,Concept,D005334,code=D005334; vocabulary=MeSH
+PMC10488652_01,C3,Concept,D006261,code=D006261; vocabulary=MeSH
+PMC10488652_01,C4,Concept,D063806,code=D063806; vocabulary=MeSH
+PMC10488652_01,C5,Concept,D005076,code=D005076; vocabulary=MeSH
+PMC10488652_01,C6,Concept,D003967,code=D003967; vocabulary=MeSH
+PMC10488652_01,C7,Concept,D014839,code=D014839; vocabulary=MeSH
+PMC10488652_01,C8,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC10488652_01,C9,Concept,D010167,code=D010167; vocabulary=MeSH
+PMC10488652_01,C10,Concept,D000072281,code=D000072281; vocabulary=MeSH
+PMC10488652_01,C11,Concept,D013585,code=D013585; vocabulary=MeSH
+PMC10488652_01,C12,Concept,D004487,code=D004487; vocabulary=MeSH
+PMC10488652_01,C13,Concept,ANAT044,code=ANAT044; vocabulary=AnatomicalSite
+PMC10488652_01,C14,Concept,D009369,code=D009369; vocabulary=MeSH
+PMC10488652_01,C15,Concept,D008180,code=D008180; vocabulary=MeSH
+PMC10488652_01,C16,Concept,D000974,code=D000974; vocabulary=MeSH
+PMC10488652_01,C17,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC10488652_01,C18,Concept,ANAT004,code=ANAT004; vocabulary=AnatomicalSite
+PMC10488652_01,C19,Concept,D011507,code=D011507; vocabulary=MeSH
+PMC10488652_01,C20,Concept,D008181,code=D008181; vocabulary=MeSH
+PMC10488652_01,C21,Concept,D000744,code=D000744; vocabulary=MeSH
+PMC10488652_01,C22,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC10488652_01,C23,Concept,D000373,code=D000373; vocabulary=MeSH
+PMC10488652_01,C24,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC10488652_01,C25,Concept,D006400,code=D006400; vocabulary=MeSH
+PMC10488652_01,C26,Concept,D015933,code=D015933; vocabulary=MeSH
+PMC10488652_01,C27,Concept,D007074,code=D007074; vocabulary=MeSH
+PMC10488652_01,C28,Concept,D010198,code=D010198; vocabulary=MeSH
+PMC10488652_01,C29,Concept,D003907,code=D003907; vocabulary=MeSH
+PMC10488652_01,C30,Concept,D006886,code=D006886; vocabulary=MeSH
+PMC10488652_01,C31,Concept,D001803,code=D001803; vocabulary=MeSH
+PMC10488652_01,C32,Concept,D010351,code=D010351; vocabulary=MeSH
+PMC10488652_01,C33,Concept,D011241,code=D011241; vocabulary=MeSH
+PMC10488652_01,C34,Concept,D009173,code=D009173; vocabulary=MeSH
+PMC10488652_01,C35,Concept,D012008,code=D012008; vocabulary=MeSH

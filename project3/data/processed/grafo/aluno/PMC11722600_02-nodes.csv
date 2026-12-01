@@ -1,93 +1,121 @@
 case_id,node_id,type,label,attributes
 PMC11722600_02,P1,Patient,case PMC11722600_02,
-PMC11722600_02,H1,History,endometriosis,"polarity=present; mentions=m1; mention_texts=[""endometriosis""]; spans=[[39,52]]; char_start=39; char_end=52; evidence_text=endometriosis"
-PMC11722600_02,T1,Treatment,hormonal treatment,"polarity=present; mentions=m2; mention_texts=[""hormonal treatment""]; spans=[[56,74]]; char_start=56; char_end=74; evidence_text=hormonal treatment"
-PMC11722600_02,T2,Treatment,surgeries,"polarity=present; mentions=m3; mention_texts=[""surgeries""]; spans=[[85,94]]; char_start=85; char_end=94; evidence_text=surgeries"
-PMC11722600_02,T3,Treatment,cesarean sections,"polarity=present; mentions=m4; mention_texts=[""cesarean sections""]; spans=[[109,126]]; char_start=109; char_end=126; evidence_text=cesarean sections"
-PMC11722600_02,T4,Treatment,laparoscopic exploration,"polarity=present; mentions=m5; mention_texts=[""laparoscopic exploration""]; spans=[[133,157]]; char_start=133; char_end=157; evidence_text=laparoscopic exploration"
+PMC11722600_02,H1,History,endometriosis,"polarity=present; mentions=m1; mention_texts=[""endometriosis""]; spans=[[39,52]]; char_start=39; char_end=52; evidence_text=endometriosis; mesh=D004715"
+PMC11722600_02,T1,Treatment,hormonal treatment,"polarity=present; mentions=m2|m44; mention_texts=[""hormonal treatment"",""non-operative treatment""]; spans=[[56,74],[1074,1097]]; char_start=56; char_end=74; evidence_text=hormonal treatment; mesh=D013812"
+PMC11722600_02,T2,Treatment,surgeries,"polarity=present; mentions=m3; mention_texts=[""surgeries""]; spans=[[85,94]]; char_start=85; char_end=94; evidence_text=surgeries; mesh=D013514"
+PMC11722600_02,T3,Treatment,cesarean sections,"polarity=present; mentions=m4; mention_texts=[""cesarean sections""]; spans=[[109,126]]; char_start=109; char_end=126; evidence_text=cesarean sections; mesh=D002585"
+PMC11722600_02,T4,Treatment,laparoscopic exploration,"polarity=present; mentions=m5; mention_texts=[""laparoscopic exploration""]; spans=[[133,157]]; char_start=133; char_end=157; evidence_text=laparoscopic exploration; mesh=D010535"
 PMC11722600_02,T5,Treatment,resection,"polarity=present; mentions=m6; mention_texts=[""resection""]; spans=[[163,172]]; char_start=163; char_end=172; evidence_text=resection"
-PMC11722600_02,F1,Finding,pelvic endometriotic foci,"polarity=present; mentions=m7; mention_texts=[""pelvic endometriotic foci""]; spans=[[176,201]]; char_start=176; char_end=201; evidence_text=pelvic endometriotic foci"
-PMC11722600_02,S1,Symptom,abdominal pain,"polarity=present; mentions=m8|m16|m47; mention_texts=[""abdominal pain"",""abdominal pain"",""abdominal pain""]; spans=[[234,248],[416,430],[1203,1217]]; char_start=234; char_end=248; evidence_text=abdominal pain"
+PMC11722600_02,F1,Finding,pelvic endometriotic foci,"polarity=present; mentions=m7; mention_texts=[""pelvic endometriotic foci""]; spans=[[176,201]]; char_start=176; char_end=201; evidence_text=pelvic endometriotic foci; mesh=ANAT051"
+PMC11722600_02,S1,Symptom,abdominal pain,"polarity=present; mentions=m8|m16|m47; mention_texts=[""abdominal pain"",""abdominal pain"",""abdominal pain""]; spans=[[234,248],[416,430],[1203,1217]]; char_start=234; char_end=248; evidence_text=abdominal pain; mesh=D015746"
 PMC11722600_02,A1,AnatomicalSite,epigastrium,"polarity=present; mentions=m9; mention_texts=[""epigastrium""]; spans=[[276,287]]; char_start=276; char_end=287; evidence_text=epigastrium"
-PMC11722600_02,A2,AnatomicalSite,rif,"polarity=present; mentions=m10|m18|m24|m53; mention_texts=[""RIF"",""RIF"",""RIF"",""RIF""]; spans=[[311,314],[478,481],[578,581],[1340,1343]]; char_start=311; char_end=314; evidence_text=RIF"
-PMC11722600_02,S2,Symptom,oral intolerance,"polarity=present; mentions=m11; mention_texts=[""oral intolerance""]; spans=[[332,348]]; char_start=332; char_end=348; evidence_text=oral intolerance"
-PMC11722600_02,S3,Symptom,fever,"polarity=absent; mentions=m12; mention_texts=[""fever""]; spans=[[353,358]]; char_start=353; char_end=358; evidence_text=fever"
-PMC11722600_02,S4,Symptom,urinary symptoms,"polarity=absent; mentions=m13; mention_texts=[""urinary symptoms""]; spans=[[362,378]]; char_start=362; char_end=378; evidence_text=urinary symptoms"
-PMC11722600_02,S5,Symptom,dysmenorrhea,"polarity=absent; mentions=m14; mention_texts=[""dysmenorrhea""]; spans=[[383,395]]; char_start=383; char_end=395; evidence_text=dysmenorrhea"
-PMC11722600_02,S6,Symptom,chronic cyclical abdominal pain,"polarity=absent; mentions=m15; mention_texts=[""chronic cyclical abdominal pain""]; spans=[[399,430]]; char_start=399; char_end=430; evidence_text=chronic cyclical abdominal pain"
-PMC11722600_02,E1,Exam,physical examination,"polarity=present; mentions=m17; mention_texts=[""Physical examination""]; spans=[[432,452]]; char_start=432; char_end=452; evidence_text=Physical examination"
+PMC11722600_02,A2,AnatomicalSite,rif,"polarity=present; mentions=m10|m18|m24|m53; mention_texts=[""RIF"",""RIF"",""RIF"",""RIF""]; spans=[[311,314],[478,481],[578,581],[1340,1343]]; char_start=311; char_end=314; evidence_text=RIF; mesh=D012293"
+PMC11722600_02,S2,Symptom,oral intolerance,"polarity=present; mentions=m11; mention_texts=[""oral intolerance""]; spans=[[332,348]]; char_start=332; char_end=348; evidence_text=oral intolerance; mesh=D000073923"
+PMC11722600_02,S3,Symptom,fever,"polarity=absent; mentions=m12; mention_texts=[""fever""]; spans=[[353,358]]; char_start=353; char_end=358; evidence_text=fever; mesh=D005334"
+PMC11722600_02,S4,Symptom,urinary symptoms,"polarity=absent; mentions=m13; mention_texts=[""urinary symptoms""]; spans=[[362,378]]; char_start=362; char_end=378; evidence_text=urinary symptoms; mesh=D059411"
+PMC11722600_02,S5,Symptom,dysmenorrhea,"polarity=absent; mentions=m14; mention_texts=[""dysmenorrhea""]; spans=[[383,395]]; char_start=383; char_end=395; evidence_text=dysmenorrhea; mesh=D004412"
+PMC11722600_02,S6,Symptom,chronic cyclical abdominal pain,"polarity=absent; mentions=m15; mention_texts=[""chronic cyclical abdominal pain""]; spans=[[399,430]]; char_start=399; char_end=430; evidence_text=chronic cyclical abdominal pain; mesh=D015746"
+PMC11722600_02,E1,Exam,physical examination,"polarity=present; mentions=m17; mention_texts=[""Physical examination""]; spans=[[432,452]]; char_start=432; char_end=452; evidence_text=Physical examination; mesh=D010808"
 PMC11722600_02,F2,Finding,localized tenderness,"polarity=present; mentions=m19; mention_texts=[""localized tenderness""]; spans=[[488,508]]; char_start=488; char_end=508; evidence_text=localized tenderness"
 PMC11722600_02,R1,ExamResult,positive,"polarity=present; mentions=m20|m23|m25; mention_texts=[""positive"",""positive"",""positive""]; spans=[[513,521],[562,570],[592,600]]; char_start=513; char_end=521; evidence_text=positive"
 PMC11722600_02,E2,Exam,mcburney's sign,"polarity=present; mentions=m21; mention_texts=[""McBurney's sign""]; spans=[[522,537]]; char_start=522; char_end=537; evidence_text=McBurney's sign"
 PMC11722600_02,F3,Finding,rebound tenderness,"polarity=present; mentions=m22; mention_texts=[""Rebound tenderness""]; spans=[[539,557]]; char_start=539; char_end=557; evidence_text=Rebound tenderness"
 PMC11722600_02,E3,Exam,blumberg sign,"polarity=present; mentions=m26; mention_texts=[""Blumberg sign""]; spans=[[601,614]]; char_start=601; char_end=614; evidence_text=Blumberg sign"
 PMC11722600_02,E4,Exam,obturator sign,"polarity=present; mentions=m27; mention_texts=[""obturator sign""]; spans=[[616,630]]; char_start=616; char_end=630; evidence_text=obturator sign"
-PMC11722600_02,R2,ExamResult,negative,"polarity=present; mentions=m28; mention_texts=[""negative""]; spans=[[635,643]]; char_start=635; char_end=643; evidence_text=negative"
-PMC11722600_02,E5,Exam,laboratory tests,"polarity=present; mentions=m29; mention_texts=[""Laboratory tests""]; spans=[[645,661]]; char_start=645; char_end=661; evidence_text=Laboratory tests"
-PMC11722600_02,F4,Finding,leukocytosis,"polarity=present; mentions=m30; mention_texts=[""leukocytosis""]; spans=[[672,684]]; char_start=672; char_end=684; evidence_text=leukocytosis"
+PMC11722600_02,R2,ExamResult,negative,"polarity=present; mentions=m28; mention_texts=[""negative""]; spans=[[635,643]]; char_start=635; char_end=643; evidence_text=negative; mesh=D016624"
+PMC11722600_02,E5,Exam,laboratory tests,"polarity=present; mentions=m29; mention_texts=[""Laboratory tests""]; spans=[[645,661]]; char_start=645; char_end=661; evidence_text=Laboratory tests; mesh=D019411"
+PMC11722600_02,F4,Finding,leukocytosis,"polarity=present; mentions=m30; mention_texts=[""leukocytosis""]; spans=[[672,684]]; char_start=672; char_end=684; evidence_text=leukocytosis; mesh=D007964"
 PMC11722600_02,R3,ExamResult,"17,200/mm3","polarity=present; mentions=m31; mention_texts=[""17,200/mm3""]; spans=[[690,700]]; char_start=690; char_end=700; evidence_text=17,200/mm3"
-PMC11722600_02,E6,Exam,white blood cells,"polarity=present; mentions=m32; mention_texts=[""white blood cells""]; spans=[[701,718]]; char_start=701; char_end=718; evidence_text=white blood cells"
-PMC11722600_02,E7,Exam,crp,"polarity=present; mentions=m33; mention_texts=[""CRP""]; spans=[[741,744]]; char_start=741; char_end=744; evidence_text=CRP"
+PMC11722600_02,E6,Exam,white blood cells,"polarity=present; mentions=m32; mention_texts=[""white blood cells""]; spans=[[701,718]]; char_start=701; char_end=718; evidence_text=white blood cells; mesh=D007958"
+PMC11722600_02,E7,Exam,crp,"polarity=present; mentions=m33; mention_texts=[""CRP""]; spans=[[741,744]]; char_start=741; char_end=744; evidence_text=CRP; mesh=D002097"
 PMC11722600_02,R4,ExamResult,85 mg/l,"polarity=present; mentions=m34; mention_texts=[""85 mg/L""]; spans=[[748,755]]; char_start=748; char_end=755; evidence_text=85 mg/L"
-PMC11722600_02,D1,Diagnosis,acute appendicitis,"polarity=present; mentions=m35; mention_texts=[""acute appendicitis""]; spans=[[798,816]]; char_start=798; char_end=816; evidence_text=acute appendicitis"
-PMC11722600_02,E8,Exam,abdominal and pelvic ct,"polarity=present; mentions=m36; mention_texts=[""abdominal and pelvic CT""]; spans=[[834,857]]; char_start=834; char_end=857; evidence_text=abdominal and pelvic CT"
-PMC11722600_02,F5,Finding,enlarged,"polarity=present; mentions=m37|m75; mention_texts=[""enlarged"",""enlarged""]; spans=[[870,878],[2019,2027]]; char_start=870; char_end=878; evidence_text=enlarged"
-PMC11722600_02,A3,AnatomicalSite,cecal appendix,"polarity=present; mentions=m38|m76|m86|m92; mention_texts=[""cecal appendix"",""cecal appendix"",""cecal appendix"",""cecal appendix""]; spans=[[879,893],[2028,2042],[2403,2417],[2696,2710]]; char_start=879; char_end=893; evidence_text=cecal appendix"
-PMC11722600_02,F6,Finding,marked inflammatory process,"polarity=present; mentions=m39; mention_texts=[""marked inflammatory process""]; spans=[[927,954]]; char_start=927; char_end=954; evidence_text=marked inflammatory process"
+PMC11722600_02,D1,Diagnosis,acute appendicitis,"polarity=present; mentions=m35|m43; mention_texts=[""acute appendicitis"",""advanced appendicitis""]; spans=[[798,816],[1051,1072]]; char_start=798; char_end=816; evidence_text=acute appendicitis; mesh=D001064"
+PMC11722600_02,E8,Exam,abdominal and pelvic ct,"polarity=present; mentions=m36; mention_texts=[""abdominal and pelvic CT""]; spans=[[834,857]]; char_start=834; char_end=857; evidence_text=abdominal and pelvic CT; mesh=ANAT033"
+PMC11722600_02,F5,Finding,enlarged,"polarity=present; mentions=m37|m75|m83; mention_texts=[""enlarged"",""enlarged"",""enlargement""]; spans=[[870,878],[2019,2027],[2232,2243]]; char_start=870; char_end=878; evidence_text=enlarged; mesh=D006984"
+PMC11722600_02,A3,AnatomicalSite,cecal appendix,"polarity=present; mentions=m38|m76|m77|m86|m88|m92; mention_texts=[""cecal appendix"",""cecal appendix"",""appendix"",""cecal appendix"",""base of the appendix"",""cecal appendix""]; spans=[[879,893],[2028,2042],[2034,2042],[2403,2417],[2465,2485],[2696,2710]]; char_start=879; char_end=893; evidence_text=cecal appendix; mesh=ANAT020"
+PMC11722600_02,F6,Finding,marked inflammatory process,"polarity=present; mentions=m39|m52|m62|m87; mention_texts=[""marked inflammatory process"",""inflammatory process"",""inflammatory process"",""inflammatory component""]; spans=[[927,954],[1316,1336],[1565,1585],[2437,2459]]; char_start=927; char_end=954; evidence_text=marked inflammatory process; mesh=D007249"
 PMC11722600_02,A4,AnatomicalSite,cecum,"polarity=present; mentions=m40|m55; mention_texts=[""cecum"",""cecum""]; spans=[[966,971],[1414,1419]]; char_start=966; char_end=971; evidence_text=cecum"
 PMC11722600_02,A5,AnatomicalSite,terminal ileum,"polarity=present; mentions=m41|m56; mention_texts=[""terminal ileum"",""terminal ileum""]; spans=[[976,990],[1421,1435]]; char_start=976; char_end=990; evidence_text=terminal ileum"
-PMC11722600_02,D2,Diagnosis,appendiceal phlegmon,"polarity=present; mentions=m42; mention_texts=[""appendiceal phlegmon""]; spans=[[1009,1029]]; char_start=1009; char_end=1029; evidence_text=appendiceal phlegmon"
-PMC11722600_02,D3,Diagnosis,advanced appendicitis,"polarity=present; mentions=m43; mention_texts=[""advanced appendicitis""]; spans=[[1051,1072]]; char_start=1051; char_end=1072; evidence_text=advanced appendicitis"
-PMC11722600_02,T6,Treatment,non-operative treatment,"polarity=present; mentions=m44; mention_texts=[""non-operative treatment""]; spans=[[1074,1097]]; char_start=1074; char_end=1097; evidence_text=non-operative treatment"
-PMC11722600_02,M1,Medication,intravenous antibiotics,"polarity=present; mentions=m45; mention_texts=[""intravenous antibiotics""]; spans=[[1103,1126]]; char_start=1103; char_end=1126; evidence_text=intravenous antibiotics"
-PMC11722600_02,S7,Symptom,fever,"polarity=present; mentions=m46; mention_texts=[""fever""]; spans=[[1186,1191]]; char_start=1186; char_end=1191; evidence_text=fever"
-PMC11722600_02,F7,Finding,tachycardia,"polarity=present; mentions=m48; mention_texts=[""tachycardia""]; spans=[[1219,1230]]; char_start=1219; char_end=1230; evidence_text=tachycardia"
+PMC11722600_02,D2,Diagnosis,appendiceal phlegmon,"polarity=present; mentions=m42; mention_texts=[""appendiceal phlegmon""]; spans=[[1009,1029]]; char_start=1009; char_end=1029; evidence_text=appendiceal phlegmon; mesh=ANAT020"
+PMC11722600_02,M1,Medication,intravenous antibiotics,"polarity=present; mentions=m45; mention_texts=[""intravenous antibiotics""]; spans=[[1103,1126]]; char_start=1103; char_end=1126; evidence_text=intravenous antibiotics; mesh=D000900"
+PMC11722600_02,S7,Symptom,fever,"polarity=present; mentions=m46; mention_texts=[""fever""]; spans=[[1186,1191]]; char_start=1186; char_end=1191; evidence_text=fever; mesh=D005334"
+PMC11722600_02,F7,Finding,tachycardia,"polarity=present; mentions=m48; mention_texts=[""tachycardia""]; spans=[[1219,1230]]; char_start=1219; char_end=1230; evidence_text=tachycardia; mesh=D013610"
 PMC11722600_02,R5,ExamResult,rising,"polarity=present; mentions=m49; mention_texts=[""rising""]; spans=[[1236,1242]]; char_start=1236; char_end=1242; evidence_text=rising"
-PMC11722600_02,E9,Exam,acute phase reactants,"polarity=present; mentions=m50; mention_texts=[""acute phase reactants""]; spans=[[1243,1264]]; char_start=1243; char_end=1264; evidence_text=acute phase reactants"
-PMC11722600_02,E10,Exam,exploratory laparoscopy,"polarity=present; mentions=m51; mention_texts=[""exploratory laparoscopy""]; spans=[[1277,1300]]; char_start=1277; char_end=1300; evidence_text=exploratory laparoscopy"
-PMC11722600_02,F8,Finding,inflammatory process,"polarity=present; mentions=m52|m62; mention_texts=[""inflammatory process"",""inflammatory process""]; spans=[[1316,1336],[1565,1585]]; char_start=1316; char_end=1336; evidence_text=inflammatory process"
+PMC11722600_02,E9,Exam,acute phase reactants,"polarity=present; mentions=m50; mention_texts=[""acute phase reactants""]; spans=[[1243,1264]]; char_start=1243; char_end=1264; evidence_text=acute phase reactants; mesh=D000209"
+PMC11722600_02,E10,Exam,exploratory laparoscopy,"polarity=present; mentions=m51; mention_texts=[""exploratory laparoscopy""]; spans=[[1277,1300]]; char_start=1277; char_end=1300; evidence_text=exploratory laparoscopy; mesh=D010535"
 PMC11722600_02,A6,AnatomicalSite,anterior and lateral parietal peritoneum,"polarity=present; mentions=m54; mention_texts=[""anterior and lateral parietal peritoneum""]; spans=[[1359,1399]]; char_start=1359; char_end=1399; evidence_text=anterior and lateral parietal peritoneum"
 PMC11722600_02,A7,AnatomicalSite,greater omentum,"polarity=present; mentions=m57; mention_texts=[""greater omentum""]; spans=[[1441,1456]]; char_start=1441; char_end=1456; evidence_text=greater omentum"
-PMC11722600_02,F9,Finding,abscess,"polarity=present; mentions=m58; mention_texts=[""abscess""]; spans=[[1466,1473]]; char_start=1466; char_end=1473; evidence_text=abscess"
-PMC11722600_02,F10,Finding,purulent fluid,"polarity=present; mentions=m59; mention_texts=[""purulent fluid""]; spans=[[1477,1491]]; char_start=1477; char_end=1491; evidence_text=purulent fluid"
-PMC11722600_02,T7,Treatment,drained,"polarity=present; mentions=m60; mention_texts=[""drained""]; spans=[[1496,1503]]; char_start=1496; char_end=1503; evidence_text=drained"
-PMC11722600_02,T8,Treatment,surgery,"polarity=absent; mentions=m61; mention_texts=[""surgery""]; spans=[[1516,1523]]; char_start=1516; char_end=1523; evidence_text=surgery"
-PMC11722600_02,T9,Treatment,jackson pratt (jp) drains,"polarity=present; mentions=m63; mention_texts=[""Jackson Pratt (JP) drains""]; spans=[[1591,1616]]; char_start=1591; char_end=1616; evidence_text=Jackson Pratt (JP) drains"
-PMC11722600_02,A8,AnatomicalSite,pelvis,"polarity=present; mentions=m64; mention_texts=[""pelvis""]; spans=[[1636,1642]]; char_start=1636; char_end=1642; evidence_text=pelvis"
+PMC11722600_02,F8,Finding,abscess,"polarity=present; mentions=m58; mention_texts=[""abscess""]; spans=[[1466,1473]]; char_start=1466; char_end=1473; evidence_text=abscess; mesh=D000038"
+PMC11722600_02,F9,Finding,purulent fluid,"polarity=present; mentions=m59; mention_texts=[""purulent fluid""]; spans=[[1477,1491]]; char_start=1477; char_end=1491; evidence_text=purulent fluid"
+PMC11722600_02,T6,Treatment,drained,"polarity=present; mentions=m60|m72; mention_texts=[""drained"",""drainage""]; spans=[[1496,1503],[1858,1866]]; char_start=1496; char_end=1503; evidence_text=drained; mesh=D004322"
+PMC11722600_02,T7,Treatment,surgery,"polarity=absent; mentions=m61; mention_texts=[""surgery""]; spans=[[1516,1523]]; char_start=1516; char_end=1523; evidence_text=surgery; mesh=D013514"
+PMC11722600_02,T8,Treatment,jackson pratt (jp) drains,"polarity=present; mentions=m63; mention_texts=[""Jackson Pratt (JP) drains""]; spans=[[1591,1616]]; char_start=1591; char_end=1616; evidence_text=Jackson Pratt (JP) drains"
+PMC11722600_02,A8,AnatomicalSite,pelvis,"polarity=present; mentions=m64; mention_texts=[""pelvis""]; spans=[[1636,1642]]; char_start=1636; char_end=1642; evidence_text=pelvis; mesh=ANAT051"
 PMC11722600_02,A9,AnatomicalSite,right paracolic space,"polarity=present; mentions=m65; mention_texts=[""right paracolic space""]; spans=[[1647,1668]]; char_start=1647; char_end=1668; evidence_text=right paracolic space"
-PMC11722600_02,E11,Exam,bacteriological study,"polarity=present; mentions=m66; mention_texts=[""Bacteriological study""]; spans=[[1670,1691]]; char_start=1670; char_end=1691; evidence_text=Bacteriological study"
-PMC11722600_02,F11,Finding,collection,"polarity=present; mentions=m67; mention_texts=[""collection""]; spans=[[1699,1709]]; char_start=1699; char_end=1709; evidence_text=collection"
+PMC11722600_02,E11,Exam,bacteriological study,"polarity=present; mentions=m66; mention_texts=[""Bacteriological study""]; spans=[[1670,1691]]; char_start=1670; char_end=1691; evidence_text=Bacteriological study; mesh=D001431"
+PMC11722600_02,F10,Finding,collection,"polarity=present; mentions=m67; mention_texts=[""collection""]; spans=[[1699,1709]]; char_start=1699; char_end=1709; evidence_text=collection; mesh=D013048"
 PMC11722600_02,R6,ExamResult,germ growth,"polarity=absent; mentions=m68; mention_texts=[""germ growth""]; spans=[[1720,1731]]; char_start=1720; char_end=1731; evidence_text=germ growth"
 PMC11722600_02,O1,Outcome,improved,"polarity=present; mentions=m69; mention_texts=[""improved""]; spans=[[1745,1753]]; char_start=1745; char_end=1753; evidence_text=improved"
-PMC11722600_02,O2,Outcome,discharged,"polarity=present; mentions=m70|m89; mention_texts=[""discharged"",""discharged""]; spans=[[1762,1772],[2592,2602]]; char_start=1762; char_end=1772; evidence_text=discharged"
+PMC11722600_02,O2,Outcome,discharged,"polarity=present; mentions=m70|m89; mention_texts=[""discharged"",""discharged""]; spans=[[1762,1772],[2592,2602]]; char_start=1762; char_end=1772; evidence_text=discharged; mesh=D010351"
 PMC11722600_02,E12,Exam,control ct,"polarity=present; mentions=m71; mention_texts=[""control CT""]; spans=[[1814,1824]]; char_start=1814; char_end=1824; evidence_text=control CT"
-PMC11722600_02,T10,Treatment,drainage,"polarity=present; mentions=m72; mention_texts=[""drainage""]; spans=[[1858,1866]]; char_start=1858; char_end=1866; evidence_text=drainage"
-PMC11722600_02,F12,Finding,periappendiceal collection,"polarity=present; mentions=m73; mention_texts=[""periappendiceal collection""]; spans=[[1874,1900]]; char_start=1874; char_end=1900; evidence_text=periappendiceal collection"
+PMC11722600_02,F11,Finding,periappendiceal collection,"polarity=present; mentions=m73; mention_texts=[""periappendiceal collection""]; spans=[[1874,1900]]; char_start=1874; char_end=1900; evidence_text=periappendiceal collection"
 PMC11722600_02,E13,Exam,follow-up ct,"polarity=present; mentions=m74; mention_texts=[""follow-up CT""]; spans=[[1975,1987]]; char_start=1975; char_end=1987; evidence_text=follow-up CT"
-PMC11722600_02,A10,AnatomicalSite,appendix,"polarity=present; mentions=m77; mention_texts=[""appendix""]; spans=[[2034,2042]]; char_start=2034; char_end=2042; evidence_text=appendix"
-PMC11722600_02,F13,Finding,coprolite,"polarity=present; mentions=m78|m84|m93; mention_texts=[""coprolite"",""coprolite"",""coprolite""]; spans=[[2050,2059],[2261,2270],[2718,2727]]; char_start=2050; char_end=2059; evidence_text=coprolite"
-PMC11722600_02,F14,Finding,acute inflammatory process,"polarity=absent; mentions=m79; mention_texts=[""acute inflammatory process""]; spans=[[2076,2102]]; char_start=2076; char_end=2102; evidence_text=acute inflammatory process"
-PMC11722600_02,F15,Finding,collections,"polarity=absent; mentions=m80; mention_texts=[""collections""]; spans=[[2106,2117]]; char_start=2106; char_end=2117; evidence_text=collections"
-PMC11722600_02,S8,Symptom,asymptomatic,"polarity=present; mentions=m81; mention_texts=[""asymptomatic""]; spans=[[2144,2156]]; char_start=2144; char_end=2156; evidence_text=asymptomatic"
-PMC11722600_02,T11,Treatment,laparoscopic appendectomy,"polarity=present; mentions=m82|m85; mention_texts=[""laparoscopic appendectomy"",""Laparoscopic appendectomy""]; spans=[[2170,2195],[2350,2375]]; char_start=2170; char_end=2195; evidence_text=laparoscopic appendectomy"
-PMC11722600_02,F16,Finding,enlargement,"polarity=present; mentions=m83; mention_texts=[""enlargement""]; spans=[[2232,2243]]; char_start=2232; char_end=2243; evidence_text=enlargement"
-PMC11722600_02,F17,Finding,inflammatory component,"polarity=present; mentions=m87; mention_texts=[""inflammatory component""]; spans=[[2437,2459]]; char_start=2437; char_end=2459; evidence_text=inflammatory component"
-PMC11722600_02,A11,AnatomicalSite,base of the appendix,"polarity=present; mentions=m88; mention_texts=[""base of the appendix""]; spans=[[2465,2485]]; char_start=2465; char_end=2485; evidence_text=base of the appendix"
+PMC11722600_02,F12,Finding,coprolite,"polarity=present; mentions=m78|m84|m93; mention_texts=[""coprolite"",""coprolite"",""coprolite""]; spans=[[2050,2059],[2261,2270],[2718,2727]]; char_start=2050; char_end=2059; evidence_text=coprolite"
+PMC11722600_02,F13,Finding,acute inflammatory process,"polarity=absent; mentions=m79; mention_texts=[""acute inflammatory process""]; spans=[[2076,2102]]; char_start=2076; char_end=2102; evidence_text=acute inflammatory process; mesh=D007249"
+PMC11722600_02,F14,Finding,collections,"polarity=absent; mentions=m80; mention_texts=[""collections""]; spans=[[2106,2117]]; char_start=2106; char_end=2117; evidence_text=collections; mesh=D013048"
+PMC11722600_02,S8,Symptom,asymptomatic,"polarity=present; mentions=m81; mention_texts=[""asymptomatic""]; spans=[[2144,2156]]; char_start=2144; char_end=2156; evidence_text=asymptomatic; mesh=D058070"
+PMC11722600_02,T9,Treatment,laparoscopic appendectomy,"polarity=present; mentions=m82|m85; mention_texts=[""laparoscopic appendectomy"",""Laparoscopic appendectomy""]; spans=[[2170,2195],[2350,2375]]; char_start=2170; char_end=2195; evidence_text=laparoscopic appendectomy; mesh=D001062"
 PMC11722600_02,O3,Outcome,complications,"polarity=absent; mentions=m90; mention_texts=[""complications""]; spans=[[2642,2655]]; char_start=2642; char_end=2655; evidence_text=complications"
-PMC11722600_02,E14,Exam,histopathological examination,"polarity=present; mentions=m91; mention_texts=[""Histopathological examination""]; spans=[[2657,2686]]; char_start=2657; char_end=2686; evidence_text=Histopathological examination"
-PMC11722600_02,A12,AnatomicalSite,lumen,"polarity=present; mentions=m94; mention_texts=[""lumen""]; spans=[[2739,2744]]; char_start=2739; char_end=2744; evidence_text=lumen"
-PMC11722600_02,F18,Finding,chronic inflammatory process,"polarity=present; mentions=m95; mention_texts=[""chronic inflammatory process""]; spans=[[2749,2777]]; char_start=2749; char_end=2777; evidence_text=chronic inflammatory process"
-PMC11722600_02,F19,Finding,endometrial glands,"polarity=present; mentions=m96; mention_texts=[""endometrial glands""]; spans=[[2784,2802]]; char_start=2784; char_end=2802; evidence_text=endometrial glands"
-PMC11722600_02,F20,Finding,cylindrical cells,"polarity=present; mentions=m97; mention_texts=[""cylindrical cells""]; spans=[[2812,2829]]; char_start=2812; char_end=2829; evidence_text=cylindrical cells"
-PMC11722600_02,F21,Finding,atypia,"polarity=absent; mentions=m98; mention_texts=[""atypia""]; spans=[[2838,2844]]; char_start=2838; char_end=2844; evidence_text=atypia"
-PMC11722600_02,A13,AnatomicalSite,muscular and serosal layers,"polarity=present; mentions=m99; mention_texts=[""muscular and serosal layers""]; spans=[[2852,2879]]; char_start=2852; char_end=2879; evidence_text=muscular and serosal layers"
-PMC11722600_02,F22,Finding,normal columnar epithelial cells,"polarity=present; mentions=m100; mention_texts=[""normal columnar epithelial cells""]; spans=[[2890,2922]]; char_start=2890; char_end=2922; evidence_text=normal columnar epithelial cells"
-PMC11722600_02,D4,Diagnosis,endometriosis,"polarity=present; mentions=m101; mention_texts=[""endometriosis""]; spans=[[2958,2971]]; char_start=2958; char_end=2971; evidence_text=endometriosis"
-PMC11722600_02,F23,Finding,fusocellular stromal cells,"polarity=present; mentions=m102; mention_texts=[""fusocellular stromal cells""]; spans=[[2998,3024]]; char_start=2998; char_end=3024; evidence_text=fusocellular stromal cells"
-PMC11722600_02,A14,AnatomicalSite,endometrial stroma,"polarity=present; mentions=m103; mention_texts=[""endometrial stroma""]; spans=[[3065,3083]]; char_start=3065; char_end=3083; evidence_text=endometrial stroma"
-PMC11722600_02,A15,AnatomicalSite,uterine lining,"polarity=present; mentions=m104; mention_texts=[""uterine lining""]; spans=[[3097,3111]]; char_start=3097; char_end=3111; evidence_text=uterine lining"
-PMC11722600_02,F24,Finding,foci of recent bleeding,"polarity=present; mentions=m105; mention_texts=[""foci of recent bleeding""]; spans=[[3117,3140]]; char_start=3117; char_end=3140; evidence_text=foci of recent bleeding"
-PMC11722600_02,F25,Finding,hemorrhage,"polarity=present; mentions=m106; mention_texts=[""hemorrhage""]; spans=[[3157,3167]]; char_start=3157; char_end=3167; evidence_text=hemorrhage"
-PMC11722600_02,F26,Finding,malignant lesions,"polarity=absent; mentions=m107; mention_texts=[""malignant lesions""]; spans=[[3229,3246]]; char_start=3229; char_end=3246; evidence_text=malignant lesions"
-PMC11722600_02,O4,Outcome,asymptomatic,"polarity=present; mentions=m108; mention_texts=[""asymptomatic""]; spans=[[3314,3326]]; char_start=3314; char_end=3326; evidence_text=asymptomatic"
+PMC11722600_02,E14,Exam,histopathological examination,"polarity=present; mentions=m91; mention_texts=[""Histopathological examination""]; spans=[[2657,2686]]; char_start=2657; char_end=2686; evidence_text=Histopathological examination; mesh=D006652"
+PMC11722600_02,A10,AnatomicalSite,lumen,"polarity=present; mentions=m94; mention_texts=[""lumen""]; spans=[[2739,2744]]; char_start=2739; char_end=2744; evidence_text=lumen"
+PMC11722600_02,F15,Finding,chronic inflammatory process,"polarity=present; mentions=m95; mention_texts=[""chronic inflammatory process""]; spans=[[2749,2777]]; char_start=2749; char_end=2777; evidence_text=chronic inflammatory process"
+PMC11722600_02,F16,Finding,endometrial glands,"polarity=present; mentions=m96; mention_texts=[""endometrial glands""]; spans=[[2784,2802]]; char_start=2784; char_end=2802; evidence_text=endometrial glands"
+PMC11722600_02,F17,Finding,cylindrical cells,"polarity=present; mentions=m97; mention_texts=[""cylindrical cells""]; spans=[[2812,2829]]; char_start=2812; char_end=2829; evidence_text=cylindrical cells"
+PMC11722600_02,F18,Finding,atypia,"polarity=absent; mentions=m98; mention_texts=[""atypia""]; spans=[[2838,2844]]; char_start=2838; char_end=2844; evidence_text=atypia"
+PMC11722600_02,A11,AnatomicalSite,muscular and serosal layers,"polarity=present; mentions=m99; mention_texts=[""muscular and serosal layers""]; spans=[[2852,2879]]; char_start=2852; char_end=2879; evidence_text=muscular and serosal layers"
+PMC11722600_02,F19,Finding,normal columnar epithelial cells,"polarity=present; mentions=m100; mention_texts=[""normal columnar epithelial cells""]; spans=[[2890,2922]]; char_start=2890; char_end=2922; evidence_text=normal columnar epithelial cells"
+PMC11722600_02,D3,Diagnosis,endometriosis,"polarity=present; mentions=m101; mention_texts=[""endometriosis""]; spans=[[2958,2971]]; char_start=2958; char_end=2971; evidence_text=endometriosis; mesh=D004715"
+PMC11722600_02,F20,Finding,fusocellular stromal cells,"polarity=present; mentions=m102; mention_texts=[""fusocellular stromal cells""]; spans=[[2998,3024]]; char_start=2998; char_end=3024; evidence_text=fusocellular stromal cells"
+PMC11722600_02,A12,AnatomicalSite,endometrial stroma,"polarity=present; mentions=m103; mention_texts=[""endometrial stroma""]; spans=[[3065,3083]]; char_start=3065; char_end=3083; evidence_text=endometrial stroma"
+PMC11722600_02,A13,AnatomicalSite,uterine lining,"polarity=present; mentions=m104; mention_texts=[""uterine lining""]; spans=[[3097,3111]]; char_start=3097; char_end=3111; evidence_text=uterine lining; mesh=ANAT015"
+PMC11722600_02,F21,Finding,foci of recent bleeding,"polarity=present; mentions=m105|m106; mention_texts=[""foci of recent bleeding"",""hemorrhage""]; spans=[[3117,3140],[3157,3167]]; char_start=3117; char_end=3140; evidence_text=foci of recent bleeding; mesh=D006470"
+PMC11722600_02,F22,Finding,malignant lesions,"polarity=absent; mentions=m107; mention_texts=[""malignant lesions""]; spans=[[3229,3246]]; char_start=3229; char_end=3246; evidence_text=malignant lesions; mesh=D009369"
+PMC11722600_02,O4,Outcome,asymptomatic,"polarity=present; mentions=m108; mention_texts=[""asymptomatic""]; spans=[[3314,3326]]; char_start=3314; char_end=3326; evidence_text=asymptomatic; mesh=D058070"
 PMC11722600_02,O5,Outcome,gynecological follow-up,"polarity=present; mentions=m109; mention_texts=[""gynecological follow-up""]; spans=[[3346,3369]]; char_start=3346; char_end=3369; evidence_text=gynecological follow-up"
+PMC11722600_02,C1,Concept,D004715,code=D004715; vocabulary=MeSH
+PMC11722600_02,C2,Concept,D013812,code=D013812; vocabulary=MeSH
+PMC11722600_02,C3,Concept,D013514,code=D013514; vocabulary=MeSH
+PMC11722600_02,C4,Concept,D002585,code=D002585; vocabulary=MeSH
+PMC11722600_02,C5,Concept,D010535,code=D010535; vocabulary=MeSH
+PMC11722600_02,C6,Concept,ANAT051,code=ANAT051; vocabulary=AnatomicalSite
+PMC11722600_02,C7,Concept,D015746,code=D015746; vocabulary=MeSH
+PMC11722600_02,C8,Concept,D012293,code=D012293; vocabulary=MeSH
+PMC11722600_02,C9,Concept,D000073923,code=D000073923; vocabulary=MeSH
+PMC11722600_02,C10,Concept,D005334,code=D005334; vocabulary=MeSH
+PMC11722600_02,C11,Concept,D059411,code=D059411; vocabulary=MeSH
+PMC11722600_02,C12,Concept,D004412,code=D004412; vocabulary=MeSH
+PMC11722600_02,C13,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC11722600_02,C14,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC11722600_02,C15,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC11722600_02,C16,Concept,D007964,code=D007964; vocabulary=MeSH
+PMC11722600_02,C17,Concept,D007958,code=D007958; vocabulary=MeSH
+PMC11722600_02,C18,Concept,D002097,code=D002097; vocabulary=MeSH
+PMC11722600_02,C19,Concept,D001064,code=D001064; vocabulary=MeSH
+PMC11722600_02,C20,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC11722600_02,C21,Concept,D006984,code=D006984; vocabulary=MeSH
+PMC11722600_02,C22,Concept,ANAT020,code=ANAT020; vocabulary=AnatomicalSite
+PMC11722600_02,C23,Concept,D007249,code=D007249; vocabulary=MeSH
+PMC11722600_02,C24,Concept,D000900,code=D000900; vocabulary=MeSH
+PMC11722600_02,C25,Concept,D013610,code=D013610; vocabulary=MeSH
+PMC11722600_02,C26,Concept,D000209,code=D000209; vocabulary=MeSH
+PMC11722600_02,C27,Concept,D000038,code=D000038; vocabulary=MeSH
+PMC11722600_02,C28,Concept,D004322,code=D004322; vocabulary=MeSH
+PMC11722600_02,C29,Concept,D001431,code=D001431; vocabulary=MeSH
+PMC11722600_02,C30,Concept,D013048,code=D013048; vocabulary=MeSH
+PMC11722600_02,C31,Concept,D010351,code=D010351; vocabulary=MeSH
+PMC11722600_02,C32,Concept,D058070,code=D058070; vocabulary=MeSH
+PMC11722600_02,C33,Concept,D001062,code=D001062; vocabulary=MeSH
+PMC11722600_02,C34,Concept,D006652,code=D006652; vocabulary=MeSH
+PMC11722600_02,C35,Concept,ANAT015,code=ANAT015; vocabulary=AnatomicalSite
+PMC11722600_02,C36,Concept,D006470,code=D006470; vocabulary=MeSH
+PMC11722600_02,C37,Concept,D009369,code=D009369; vocabulary=MeSH

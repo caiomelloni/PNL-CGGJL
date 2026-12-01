@@ -1,83 +1,128 @@
 case_id,node_id,type,label,attributes
 PMC8627357_01,P1,Patient,case PMC8627357_01,
-PMC8627357_01,D1,Diagnosis,hiv,"polarity=absent; mentions=m1; mention_texts=[""HIV""]; spans=[[14,17]]; char_start=14; char_end=17; evidence_text=HIV"
-PMC8627357_01,H1,History,methamphetamine and intravenous heroin use,"polarity=present; mentions=m2; mention_texts=[""methamphetamine and intravenous heroin use""]; spans=[[50,92]]; char_start=50; char_end=92; evidence_text=methamphetamine and intravenous heroin use"
+PMC8627357_01,D1,Diagnosis,hiv,"polarity=absent; mentions=m1; mention_texts=[""HIV""]; spans=[[14,17]]; char_start=14; char_end=17; evidence_text=HIV; mesh=D015658"
+PMC8627357_01,H1,History,methamphetamine and intravenous heroin use,"polarity=present; mentions=m2; mention_texts=[""methamphetamine and intravenous heroin use""]; spans=[[50,92]]; char_start=50; char_end=92; evidence_text=methamphetamine and intravenous heroin use; mesh=D008694"
 PMC8627357_01,A1,AnatomicalSite,left upper extremity,"polarity=present; mentions=m3|m8|m16|m28|m49; mention_texts=[""left upper extremity"",""left upper extremity"",""left upper extremity"",""left upper extremity"",""left upper extremity""]; spans=[[141,161],[273,293],[563,583],[820,840],[1452,1472]]; char_start=141; char_end=161; evidence_text=left upper extremity"
-PMC8627357_01,D2,Diagnosis,cellulitis,"polarity=present; mentions=m4; mention_texts=[""cellulitis""]; spans=[[162,172]]; char_start=162; char_end=172; evidence_text=cellulitis"
-PMC8627357_01,S1,Symptom,dyspnea,"polarity=present; mentions=m5; mention_texts=[""dyspnea""]; spans=[[177,184]]; char_start=177; char_end=184; evidence_text=dyspnea"
-PMC8627357_01,E1,Exam,computed tomography,"polarity=present; mentions=m6; mention_texts=[""computed tomography""]; spans=[[241,260]]; char_start=241; char_end=260; evidence_text=computed tomography"
-PMC8627357_01,E2,Exam,ct,"polarity=present; mentions=m7; mention_texts=[""CT""]; spans=[[262,264]]; char_start=262; char_end=264; evidence_text=CT"
+PMC8627357_01,D2,Diagnosis,cellulitis,"polarity=present; mentions=m4; mention_texts=[""cellulitis""]; spans=[[162,172]]; char_start=162; char_end=172; evidence_text=cellulitis; mesh=D002481"
+PMC8627357_01,S1,Symptom,dyspnea,"polarity=present; mentions=m5; mention_texts=[""dyspnea""]; spans=[[177,184]]; char_start=177; char_end=184; evidence_text=dyspnea; mesh=D004417"
+PMC8627357_01,E1,Exam,computed tomography,"polarity=present; mentions=m6|m7; mention_texts=[""computed tomography"",""CT""]; spans=[[241,260],[262,264]]; char_start=241; char_end=260; evidence_text=computed tomography; mesh=D014054"
 PMC8627357_01,F1,Finding,cellulitic changes,"polarity=present; mentions=m9; mention_texts=[""cellulitic changes""]; spans=[[303,321]]; char_start=303; char_end=321; evidence_text=cellulitic changes"
 PMC8627357_01,F2,Finding,gas formation,"polarity=present; mentions=m10; mention_texts=[""gas formation""]; spans=[[340,353]]; char_start=340; char_end=353; evidence_text=gas formation"
-PMC8627357_01,E3,Exam,physical exam,"polarity=present; mentions=m11; mention_texts=[""physical exam""]; spans=[[434,447]]; char_start=434; char_end=447; evidence_text=physical exam"
+PMC8627357_01,E2,Exam,physical exam,"polarity=present; mentions=m11; mention_texts=[""physical exam""]; spans=[[434,447]]; char_start=434; char_end=447; evidence_text=physical exam; mesh=D010808"
 PMC8627357_01,F3,Finding,mild distress,"polarity=present; mentions=m12; mention_texts=[""mild distress""]; spans=[[472,485]]; char_start=472; char_end=485; evidence_text=mild distress"
 PMC8627357_01,F4,Finding,bilateral rhonchial breath sounds,"polarity=present; mentions=m13; mention_texts=[""bilateral rhonchial breath sounds""]; spans=[[491,524]]; char_start=491; char_end=524; evidence_text=bilateral rhonchial breath sounds"
-PMC8627357_01,F5,Finding,extensive edema,"polarity=present; mentions=m14; mention_texts=[""extensive edema""]; spans=[[526,541]]; char_start=526; char_end=541; evidence_text=extensive edema"
-PMC8627357_01,F6,Finding,erythema,"polarity=present; mentions=m15; mention_texts=[""erythema""]; spans=[[547,555]]; char_start=547; char_end=555; evidence_text=erythema"
+PMC8627357_01,F5,Finding,extensive edema,"polarity=present; mentions=m14; mention_texts=[""extensive edema""]; spans=[[526,541]]; char_start=526; char_end=541; evidence_text=extensive edema; mesh=D004487"
+PMC8627357_01,F6,Finding,erythema,"polarity=present; mentions=m15; mention_texts=[""erythema""]; spans=[[547,555]]; char_start=547; char_end=555; evidence_text=erythema; mesh=D004890"
 PMC8627357_01,F7,Finding,crepitus,"polarity=absent; mentions=m17; mention_texts=[""crepitus""]; spans=[[592,600]]; char_start=592; char_end=600; evidence_text=crepitus"
-PMC8627357_01,E4,Exam,laboratory analysis,"polarity=present; mentions=m18; mention_texts=[""laboratory analysis""]; spans=[[610,629]]; char_start=610; char_end=629; evidence_text=laboratory analysis"
-PMC8627357_01,E5,Exam,wbc,"polarity=present; mentions=m19; mention_texts=[""WBC""]; spans=[[649,652]]; char_start=649; char_end=652; evidence_text=WBC"
+PMC8627357_01,E3,Exam,laboratory analysis,"polarity=present; mentions=m18; mention_texts=[""laboratory analysis""]; spans=[[610,629]]; char_start=610; char_end=629; evidence_text=laboratory analysis; mesh=D019411"
+PMC8627357_01,E4,Exam,wbc,"polarity=present; mentions=m19; mention_texts=[""WBC""]; spans=[[649,652]]; char_start=649; char_end=652; evidence_text=WBC; mesh=D007958"
 PMC8627357_01,R1,ExamResult,15.07 k/mm3,"polarity=present; mentions=m20; mention_texts=[""15.07 k/mm3""]; spans=[[653,664]]; char_start=653; char_end=664; evidence_text=15.07 k/mm3"
-PMC8627357_01,E6,Exam,urine drug screen,"polarity=present; mentions=m21; mention_texts=[""urine drug screen""]; spans=[[668,685]]; char_start=668; char_end=685; evidence_text=urine drug screen"
+PMC8627357_01,E5,Exam,urine drug screen,"polarity=present; mentions=m21; mention_texts=[""urine drug screen""]; spans=[[668,685]]; char_start=668; char_end=685; evidence_text=urine drug screen; mesh=D004364"
 PMC8627357_01,R2,ExamResult,positive,"polarity=present; mentions=m22; mention_texts=[""positive""]; spans=[[686,694]]; char_start=686; char_end=694; evidence_text=positive"
-PMC8627357_01,M1,Medication,amphetamines,"polarity=present; mentions=m23; mention_texts=[""amphetamines""]; spans=[[699,711]]; char_start=699; char_end=711; evidence_text=amphetamines"
-PMC8627357_01,M2,Medication,opiates,"polarity=present; mentions=m24; mention_texts=[""opiates""]; spans=[[716,723]]; char_start=716; char_end=723; evidence_text=opiates"
+PMC8627357_01,M1,Medication,amphetamines,"polarity=present; mentions=m23; mention_texts=[""amphetamines""]; spans=[[699,711]]; char_start=699; char_end=711; evidence_text=amphetamines; mesh=D000662"
+PMC8627357_01,M2,Medication,opiates,"polarity=present; mentions=m24; mention_texts=[""opiates""]; spans=[[716,723]]; char_start=716; char_end=723; evidence_text=opiates; mesh=D053610"
 PMC8627357_01,R3,ExamResult,methicillin-resistant staphylococcus aureus growth,"polarity=present; mentions=m25; mention_texts=[""methicillin-resistant Staphylococcus aureus growth""]; spans=[[729,779]]; char_start=729; char_end=779; evidence_text=methicillin-resistant Staphylococcus aureus growth"
-PMC8627357_01,E7,Exam,blood cultures,"polarity=present; mentions=m26; mention_texts=[""blood cultures""]; spans=[[787,801]]; char_start=787; char_end=801; evidence_text=blood cultures"
-PMC8627357_01,E8,Exam,repeat ct,"polarity=present; mentions=m27; mention_texts=[""Repeat CT""]; spans=[[803,812]]; char_start=803; char_end=812; evidence_text=Repeat CT"
+PMC8627357_01,E6,Exam,blood cultures,"polarity=present; mentions=m26; mention_texts=[""blood cultures""]; spans=[[787,801]]; char_start=787; char_end=801; evidence_text=blood cultures; mesh=D000071997"
+PMC8627357_01,E7,Exam,repeat ct,"polarity=present; mentions=m27; mention_texts=[""Repeat CT""]; spans=[[803,812]]; char_start=803; char_end=812; evidence_text=Repeat CT"
 PMC8627357_01,F8,Finding,soft tissue swelling,"polarity=present; mentions=m29; mention_texts=[""soft tissue swelling""]; spans=[[850,870]]; char_start=850; char_end=870; evidence_text=soft tissue swelling"
-PMC8627357_01,F9,Finding,gaseous formations,"polarity=absent; mentions=m30; mention_texts=[""gaseous formations""]; spans=[[879,897]]; char_start=879; char_end=897; evidence_text=gaseous formations"
-PMC8627357_01,E9,Exam,chest x-ray,"polarity=present; mentions=m31; mention_texts=[""Chest X-ray""]; spans=[[899,910]]; char_start=899; char_end=910; evidence_text=Chest X-ray"
+PMC8627357_01,F9,Finding,gaseous formations,"polarity=absent; mentions=m30; mention_texts=[""gaseous formations""]; spans=[[879,897]]; char_start=879; char_end=897; evidence_text=gaseous formations; mesh=D005740"
+PMC8627357_01,E8,Exam,chest x-ray,"polarity=present; mentions=m31|m42; mention_texts=[""Chest X-ray"",""CT chest without contrast""]; spans=[[899,910],[1187,1212]]; char_start=899; char_end=910; evidence_text=Chest X-ray; mesh=ANAT032"
 PMC8627357_01,F10,Finding,bilateral diffuse infiltrates,"polarity=present; mentions=m32; mention_texts=[""bilateral diffuse infiltrates""]; spans=[[920,949]]; char_start=920; char_end=949; evidence_text=bilateral diffuse infiltrates"
-PMC8627357_01,M3,Medication,vancomycin,"polarity=present; mentions=m33; mention_texts=[""vancomycin""]; spans=[[963,973]]; char_start=963; char_end=973; evidence_text=vancomycin"
-PMC8627357_01,M4,Medication,clindamycin,"polarity=present; mentions=m34; mention_texts=[""clindamycin""]; spans=[[975,986]]; char_start=975; char_end=986; evidence_text=clindamycin"
-PMC8627357_01,M5,Medication,piperacillin-tazobactam,"polarity=present; mentions=m35; mention_texts=[""piperacillin-tazobactam""]; spans=[[992,1015]]; char_start=992; char_end=1015; evidence_text=piperacillin-tazobactam"
-PMC8627357_01,S2,Symptom,respiratory distress,"polarity=present; mentions=m36; mention_texts=[""respiratory distress""]; spans=[[1059,1079]]; char_start=1059; char_end=1079; evidence_text=respiratory distress"
-PMC8627357_01,F11,Finding,acute hypoxia,"polarity=present; mentions=m37; mention_texts=[""acute hypoxia""]; spans=[[1084,1097]]; char_start=1084; char_end=1097; evidence_text=acute hypoxia"
+PMC8627357_01,M3,Medication,vancomycin,"polarity=present; mentions=m33; mention_texts=[""vancomycin""]; spans=[[963,973]]; char_start=963; char_end=973; evidence_text=vancomycin; mesh=D014640"
+PMC8627357_01,M4,Medication,clindamycin,"polarity=present; mentions=m34; mention_texts=[""clindamycin""]; spans=[[975,986]]; char_start=975; char_end=986; evidence_text=clindamycin; mesh=D002981"
+PMC8627357_01,M5,Medication,piperacillin-tazobactam,"polarity=present; mentions=m35; mention_texts=[""piperacillin-tazobactam""]; spans=[[992,1015]]; char_start=992; char_end=1015; evidence_text=piperacillin-tazobactam; mesh=D000077725"
+PMC8627357_01,S2,Symptom,respiratory distress,"polarity=present; mentions=m36; mention_texts=[""respiratory distress""]; spans=[[1059,1079]]; char_start=1059; char_end=1079; evidence_text=respiratory distress; mesh=D012128"
+PMC8627357_01,F11,Finding,acute hypoxia,"polarity=present; mentions=m37; mention_texts=[""acute hypoxia""]; spans=[[1084,1097]]; char_start=1084; char_end=1097; evidence_text=acute hypoxia; mesh=D000860"
 PMC8627357_01,R4,ExamResult,88%,"polarity=present; mentions=m38; mention_texts=[""88%""]; spans=[[1101,1104]]; char_start=1101; char_end=1104; evidence_text=88%"
-PMC8627357_01,E10,Exam,pulse oximetry,"polarity=present; mentions=m39; mention_texts=[""pulse oximetry""]; spans=[[1109,1123]]; char_start=1109; char_end=1123; evidence_text=pulse oximetry"
-PMC8627357_01,T1,Treatment,intubated,"polarity=present; mentions=m40; mention_texts=[""intubated""]; spans=[[1141,1150]]; char_start=1141; char_end=1150; evidence_text=intubated"
-PMC8627357_01,T2,Treatment,ventilator support,"polarity=present; mentions=m41; mention_texts=[""ventilator support""]; spans=[[1165,1183]]; char_start=1165; char_end=1183; evidence_text=ventilator support"
-PMC8627357_01,E11,Exam,ct chest without contrast,"polarity=present; mentions=m42; mention_texts=[""CT chest without contrast""]; spans=[[1187,1212]]; char_start=1187; char_end=1212; evidence_text=CT chest without contrast"
+PMC8627357_01,E9,Exam,pulse oximetry,"polarity=present; mentions=m39; mention_texts=[""pulse oximetry""]; spans=[[1109,1123]]; char_start=1109; char_end=1123; evidence_text=pulse oximetry; mesh=D010092"
+PMC8627357_01,T1,Treatment,intubated,"polarity=present; mentions=m40; mention_texts=[""intubated""]; spans=[[1141,1150]]; char_start=1141; char_end=1150; evidence_text=intubated; mesh=D007440"
+PMC8627357_01,T2,Treatment,ventilator support,"polarity=present; mentions=m41; mention_texts=[""ventilator support""]; spans=[[1165,1183]]; char_start=1165; char_end=1183; evidence_text=ventilator support; mesh=D059725"
 PMC8627357_01,F12,Finding,diffuse consolidative processes,"polarity=present; mentions=m43; mention_texts=[""diffuse consolidative processes""]; spans=[[1222,1253]]; char_start=1222; char_end=1253; evidence_text=diffuse consolidative processes"
 PMC8627357_01,F13,Finding,cavitation foci,"polarity=present; mentions=m44; mention_texts=[""cavitation foci""]; spans=[[1255,1270]]; char_start=1255; char_end=1270; evidence_text=cavitation foci"
-PMC8627357_01,F14,Finding,diffuse mediastinal and axillary lymphadenopathy,"polarity=present; mentions=m45; mention_texts=[""diffuse mediastinal and axillary lymphadenopathy""]; spans=[[1272,1320]]; char_start=1272; char_end=1320; evidence_text=diffuse mediastinal and axillary lymphadenopathy"
-PMC8627357_01,F15,Finding,pleural effusions,"polarity=present; mentions=m46; mention_texts=[""pleural effusions""]; spans=[[1322,1339]]; char_start=1322; char_end=1339; evidence_text=pleural effusions"
-PMC8627357_01,D3,Diagnosis,septic emboli,"polarity=present; mentions=m47; mention_texts=[""septic emboli""]; spans=[[1366,1379]]; char_start=1366; char_end=1379; evidence_text=septic emboli"
-PMC8627357_01,T3,Treatment,debridement,"polarity=present; mentions=m48|m50; mention_texts=[""debridement"",""debridement""]; spans=[[1433,1444],[1483,1494]]; char_start=1433; char_end=1444; evidence_text=debridement"
-PMC8627357_01,F16,Finding,instability,"polarity=present; mentions=m51; mention_texts=[""instability""]; spans=[[1522,1533]]; char_start=1522; char_end=1533; evidence_text=instability"
-PMC8627357_01,E12,Exam,transthoracic echocardiogram,"polarity=present; mentions=m52; mention_texts=[""Transthoracic echocardiogram""]; spans=[[1535,1563]]; char_start=1535; char_end=1563; evidence_text=Transthoracic echocardiogram"
+PMC8627357_01,F14,Finding,diffuse mediastinal and axillary lymphadenopathy,"polarity=present; mentions=m45; mention_texts=[""diffuse mediastinal and axillary lymphadenopathy""]; spans=[[1272,1320]]; char_start=1272; char_end=1320; evidence_text=diffuse mediastinal and axillary lymphadenopathy; mesh=D000072281"
+PMC8627357_01,F15,Finding,pleural effusions,"polarity=present; mentions=m46; mention_texts=[""pleural effusions""]; spans=[[1322,1339]]; char_start=1322; char_end=1339; evidence_text=pleural effusions; mesh=D010996"
+PMC8627357_01,D3,Diagnosis,septic emboli,"polarity=present; mentions=m47; mention_texts=[""septic emboli""]; spans=[[1366,1379]]; char_start=1366; char_end=1379; evidence_text=septic emboli; mesh=D004617"
+PMC8627357_01,T3,Treatment,debridement,"polarity=present; mentions=m48|m50; mention_texts=[""debridement"",""debridement""]; spans=[[1433,1444],[1483,1494]]; char_start=1433; char_end=1444; evidence_text=debridement; mesh=D003646"
+PMC8627357_01,F16,Finding,instability,"polarity=present; mentions=m51; mention_texts=[""instability""]; spans=[[1522,1533]]; char_start=1522; char_end=1533; evidence_text=instability; mesh=D007593"
+PMC8627357_01,E10,Exam,transthoracic echocardiogram,"polarity=present; mentions=m52; mention_texts=[""Transthoracic echocardiogram""]; spans=[[1535,1563]]; char_start=1535; char_end=1563; evidence_text=Transthoracic echocardiogram; mesh=D004452"
 PMC8627357_01,F17,Finding,valvular vegetations,"polarity=absent; mentions=m53|m63; mention_texts=[""valvular vegetations"",""valvular vegetations""]; spans=[[1576,1596],[1881,1901]]; char_start=1576; char_end=1596; evidence_text=valvular vegetations"
-PMC8627357_01,E13,Exam,transesophageal echocardiogram,"polarity=present; mentions=m54; mention_texts=[""transesophageal echocardiogram""]; spans=[[1600,1630]]; char_start=1600; char_end=1630; evidence_text=transesophageal echocardiogram"
-PMC8627357_01,F18,Finding,valvular abnormalities,"polarity=absent; mentions=m55; mention_texts=[""valvular abnormalities""]; spans=[[1662,1684]]; char_start=1662; char_end=1684; evidence_text=valvular abnormalities"
-PMC8627357_01,E14,Exam,culture and sensitivity,"polarity=present; mentions=m56; mention_texts=[""culture and sensitivity""]; spans=[[1714,1737]]; char_start=1714; char_end=1737; evidence_text=culture and sensitivity"
-PMC8627357_01,M6,Medication,antibiotics,"polarity=present; mentions=m57; mention_texts=[""antibiotics""]; spans=[[1751,1762]]; char_start=1751; char_end=1762; evidence_text=antibiotics"
-PMC8627357_01,M7,Medication,ceftaroline,"polarity=present; mentions=m58; mention_texts=[""ceftaroline""]; spans=[[1779,1790]]; char_start=1779; char_end=1790; evidence_text=ceftaroline"
-PMC8627357_01,M8,Medication,gentamicin,"polarity=present; mentions=m59; mention_texts=[""gentamicin""]; spans=[[1792,1802]]; char_start=1792; char_end=1802; evidence_text=gentamicin"
-PMC8627357_01,M9,Medication,linezolid,"polarity=present; mentions=m60; mention_texts=[""linezolid""]; spans=[[1808,1817]]; char_start=1808; char_end=1817; evidence_text=linezolid"
+PMC8627357_01,E11,Exam,transesophageal echocardiogram,"polarity=present; mentions=m54; mention_texts=[""transesophageal echocardiogram""]; spans=[[1600,1630]]; char_start=1600; char_end=1630; evidence_text=transesophageal echocardiogram; mesh=D017548"
+PMC8627357_01,F18,Finding,valvular abnormalities,"polarity=absent; mentions=m55; mention_texts=[""valvular abnormalities""]; spans=[[1662,1684]]; char_start=1662; char_end=1684; evidence_text=valvular abnormalities; mesh=D006349"
+PMC8627357_01,E12,Exam,culture and sensitivity,"polarity=present; mentions=m56; mention_texts=[""culture and sensitivity""]; spans=[[1714,1737]]; char_start=1714; char_end=1737; evidence_text=culture and sensitivity"
+PMC8627357_01,M6,Medication,antibiotics,"polarity=present; mentions=m57; mention_texts=[""antibiotics""]; spans=[[1751,1762]]; char_start=1751; char_end=1762; evidence_text=antibiotics; mesh=D000900"
+PMC8627357_01,M7,Medication,ceftaroline,"polarity=present; mentions=m58; mention_texts=[""ceftaroline""]; spans=[[1779,1790]]; char_start=1779; char_end=1790; evidence_text=ceftaroline; mesh=D000097583"
+PMC8627357_01,M8,Medication,gentamicin,"polarity=present; mentions=m59; mention_texts=[""gentamicin""]; spans=[[1792,1802]]; char_start=1792; char_end=1802; evidence_text=gentamicin; mesh=D005839"
+PMC8627357_01,M9,Medication,linezolid,"polarity=present; mentions=m60; mention_texts=[""linezolid""]; spans=[[1808,1817]]; char_start=1808; char_end=1817; evidence_text=linezolid; mesh=D000069349"
 PMC8627357_01,D4,Diagnosis,ie,"polarity=present; mentions=m61; mention_texts=[""IE""]; spans=[[1831,1833]]; char_start=1831; char_end=1833; evidence_text=IE"
-PMC8627357_01,E15,Exam,duke's criteria,"polarity=present; mentions=m62; mention_texts=[""Duke's criteria""]; spans=[[1847,1862]]; char_start=1847; char_end=1862; evidence_text=Duke's criteria"
+PMC8627357_01,E13,Exam,duke's criteria,"polarity=present; mentions=m62; mention_texts=[""Duke's criteria""]; spans=[[1847,1862]]; char_start=1847; char_end=1862; evidence_text=Duke's criteria"
 PMC8627357_01,D5,Diagnosis,secondary spontaneous ptx,"polarity=present; mentions=m64; mention_texts=[""secondary spontaneous PTX""]; spans=[[1944,1969]]; char_start=1944; char_end=1969; evidence_text=secondary spontaneous PTX"
 PMC8627357_01,D6,Diagnosis,ptx,"polarity=present; mentions=m65|m73; mention_texts=[""PTX"",""PTX""]; spans=[[1966,1969],[2194,2197]]; char_start=1966; char_end=1969; evidence_text=PTX"
-PMC8627357_01,T4,Treatment,surgical chest tube,"polarity=present; mentions=m66|m72; mention_texts=[""surgical chest tube"",""surgical chest tube""]; spans=[[1995,2014],[2160,2179]]; char_start=1995; char_end=2014; evidence_text=surgical chest tube"
-PMC8627357_01,T5,Treatment,surgical chest tube placement,"polarity=present; mentions=m67; mention_texts=[""surgical chest tube placement""]; spans=[[1995,2024]]; char_start=1995; char_end=2024; evidence_text=surgical chest tube placement"
-PMC8627357_01,M10,Medication,paralytic,"polarity=present; mentions=m68; mention_texts=[""paralytic""]; spans=[[2026,2035]]; char_start=2026; char_end=2035; evidence_text=paralytic"
-PMC8627357_01,T6,Treatment,renal replacement therapy,"polarity=present; mentions=m69; mention_texts=[""renal replacement therapy""]; spans=[[2057,2082]]; char_start=2057; char_end=2082; evidence_text=renal replacement therapy"
-PMC8627357_01,D7,Diagnosis,worsening acidosis,"polarity=present; mentions=m70; mention_texts=[""worsening acidosis""]; spans=[[2090,2108]]; char_start=2090; char_end=2108; evidence_text=worsening acidosis"
-PMC8627357_01,D8,Diagnosis,uremia,"polarity=present; mentions=m71; mention_texts=[""uremia""]; spans=[[2113,2119]]; char_start=2113; char_end=2119; evidence_text=uremia"
+PMC8627357_01,T4,Treatment,surgical chest tube,"polarity=present; mentions=m66|m67|m72|m75|m80|m88; mention_texts=[""surgical chest tube"",""surgical chest tube placement"",""surgical chest tube"",""chest tube"",""chest tube"",""chest tubes""]; spans=[[1995,2014],[1995,2024],[2160,2179],[2356,2366],[2546,2556],[2841,2852]]; char_start=1995; char_end=2014; evidence_text=surgical chest tube; mesh=ANAT032"
+PMC8627357_01,M10,Medication,paralytic,"polarity=present; mentions=m68; mention_texts=[""paralytic""]; spans=[[2026,2035]]; char_start=2026; char_end=2035; evidence_text=paralytic; mesh=D010243"
+PMC8627357_01,T5,Treatment,renal replacement therapy,"polarity=present; mentions=m69; mention_texts=[""renal replacement therapy""]; spans=[[2057,2082]]; char_start=2057; char_end=2082; evidence_text=renal replacement therapy; mesh=D017582"
+PMC8627357_01,D7,Diagnosis,worsening acidosis,"polarity=present; mentions=m70; mention_texts=[""worsening acidosis""]; spans=[[2090,2108]]; char_start=2090; char_end=2108; evidence_text=worsening acidosis; mesh=D000138"
+PMC8627357_01,D8,Diagnosis,uremia,"polarity=present; mentions=m71; mention_texts=[""uremia""]; spans=[[2113,2119]]; char_start=2113; char_end=2119; evidence_text=uremia; mesh=D014511"
 PMC8627357_01,O1,Outcome,resolution,"polarity=present; mentions=m74; mention_texts=[""resolution""]; spans=[[2289,2299]]; char_start=2289; char_end=2299; evidence_text=resolution"
-PMC8627357_01,T7,Treatment,chest tube,"polarity=present; mentions=m75|m80; mention_texts=[""chest tube"",""chest tube""]; spans=[[2356,2366],[2546,2556]]; char_start=2356; char_end=2366; evidence_text=chest tube"
-PMC8627357_01,F19,Finding,subcutaneous emphysema,"polarity=present; mentions=m76; mention_texts=[""subcutaneous emphysema""]; spans=[[2423,2445]]; char_start=2423; char_end=2445; evidence_text=subcutaneous emphysema"
-PMC8627357_01,A2,AnatomicalSite,anterior thorax,"polarity=present; mentions=m77; mention_texts=[""anterior thorax""]; spans=[[2463,2478]]; char_start=2463; char_end=2478; evidence_text=anterior thorax"
+PMC8627357_01,F19,Finding,subcutaneous emphysema,"polarity=present; mentions=m76; mention_texts=[""subcutaneous emphysema""]; spans=[[2423,2445]]; char_start=2423; char_end=2445; evidence_text=subcutaneous emphysema; mesh=D013352"
+PMC8627357_01,A2,AnatomicalSite,anterior thorax,"polarity=present; mentions=m77; mention_texts=[""anterior thorax""]; spans=[[2463,2478]]; char_start=2463; char_end=2478; evidence_text=anterior thorax; mesh=ANAT032"
 PMC8627357_01,O2,Outcome,improved,"polarity=present; mentions=m78; mention_texts=[""improved""]; spans=[[2488,2496]]; char_start=2488; char_end=2496; evidence_text=improved"
-PMC8627357_01,T8,Treatment,wall suction,"polarity=present; mentions=m79; mention_texts=[""wall suction""]; spans=[[2517,2529]]; char_start=2517; char_end=2529; evidence_text=wall suction"
-PMC8627357_01,T9,Treatment,hemodialysis,"polarity=present; mentions=m81; mention_texts=[""hemodialysis""]; spans=[[2591,2603]]; char_start=2591; char_end=2603; evidence_text=hemodialysis"
-PMC8627357_01,T10,Treatment,lung-protective ventilation,"polarity=present; mentions=m82; mention_texts=[""lung-protective ventilation""]; spans=[[2605,2632]]; char_start=2605; char_end=2632; evidence_text=lung-protective ventilation"
-PMC8627357_01,T11,Treatment,neuromuscular blockade,"polarity=present; mentions=m83; mention_texts=[""neuromuscular blockade""]; spans=[[2634,2656]]; char_start=2634; char_end=2656; evidence_text=neuromuscular blockade"
-PMC8627357_01,T12,Treatment,antibiotic management,"polarity=present; mentions=m84; mention_texts=[""antibiotic management""]; spans=[[2662,2683]]; char_start=2662; char_end=2683; evidence_text=antibiotic management"
-PMC8627357_01,T13,Treatment,tracheostomy,"polarity=present; mentions=m85; mention_texts=[""tracheostomy""]; spans=[[2687,2699]]; char_start=2687; char_end=2699; evidence_text=tracheostomy"
-PMC8627357_01,T14,Treatment,percutaneous endoscopic gastrostomy,"polarity=present; mentions=m86; mention_texts=[""percutaneous endoscopic gastrostomy""]; spans=[[2704,2739]]; char_start=2704; char_end=2739; evidence_text=percutaneous endoscopic gastrostomy"
-PMC8627357_01,O3,Outcome,downgraded from the intensive care unit to a step-down unit,"polarity=present; mentions=m87; mention_texts=[""downgraded from the intensive care unit to a step-down unit""]; spans=[[2776,2835]]; char_start=2776; char_end=2835; evidence_text=downgraded from the intensive care unit to a step-down unit"
-PMC8627357_01,T15,Treatment,chest tubes,"polarity=present; mentions=m88; mention_texts=[""chest tubes""]; spans=[[2841,2852]]; char_start=2841; char_end=2852; evidence_text=chest tubes"
-PMC8627357_01,T16,Treatment,water seal,"polarity=present; mentions=m89; mention_texts=[""water seal""]; spans=[[2856,2866]]; char_start=2856; char_end=2866; evidence_text=water seal"
-PMC8627357_01,O4,Outcome,discharged to a rehabilitation facility,"polarity=present; mentions=m90; mention_texts=[""discharged to a rehabilitation facility""]; spans=[[2897,2936]]; char_start=2897; char_end=2936; evidence_text=discharged to a rehabilitation facility"
+PMC8627357_01,T6,Treatment,wall suction,"polarity=present; mentions=m79; mention_texts=[""wall suction""]; spans=[[2517,2529]]; char_start=2517; char_end=2529; evidence_text=wall suction; mesh=D013396"
+PMC8627357_01,T7,Treatment,hemodialysis,"polarity=present; mentions=m81; mention_texts=[""hemodialysis""]; spans=[[2591,2603]]; char_start=2591; char_end=2603; evidence_text=hemodialysis; mesh=D006435"
+PMC8627357_01,T8,Treatment,lung-protective ventilation,"polarity=present; mentions=m82; mention_texts=[""lung-protective ventilation""]; spans=[[2605,2632]]; char_start=2605; char_end=2632; evidence_text=lung-protective ventilation; mesh=D061810"
+PMC8627357_01,T9,Treatment,neuromuscular blockade,"polarity=present; mentions=m83; mention_texts=[""neuromuscular blockade""]; spans=[[2634,2656]]; char_start=2634; char_end=2656; evidence_text=neuromuscular blockade; mesh=D009466"
+PMC8627357_01,T10,Treatment,antibiotic management,"polarity=present; mentions=m84; mention_texts=[""antibiotic management""]; spans=[[2662,2683]]; char_start=2662; char_end=2683; evidence_text=antibiotic management; mesh=D000900"
+PMC8627357_01,T11,Treatment,tracheostomy,"polarity=present; mentions=m85; mention_texts=[""tracheostomy""]; spans=[[2687,2699]]; char_start=2687; char_end=2699; evidence_text=tracheostomy; mesh=D014139"
+PMC8627357_01,T12,Treatment,percutaneous endoscopic gastrostomy,"polarity=present; mentions=m86; mention_texts=[""percutaneous endoscopic gastrostomy""]; spans=[[2704,2739]]; char_start=2704; char_end=2739; evidence_text=percutaneous endoscopic gastrostomy; mesh=D005774"
+PMC8627357_01,O3,Outcome,downgraded from the intensive care unit to a step-down unit,"polarity=present; mentions=m87; mention_texts=[""downgraded from the intensive care unit to a step-down unit""]; spans=[[2776,2835]]; char_start=2776; char_end=2835; evidence_text=downgraded from the intensive care unit to a step-down unit; mesh=D003422"
+PMC8627357_01,T13,Treatment,water seal,"polarity=present; mentions=m89; mention_texts=[""water seal""]; spans=[[2856,2866]]; char_start=2856; char_end=2866; evidence_text=water seal; mesh=D014867"
+PMC8627357_01,O4,Outcome,discharged to a rehabilitation facility,"polarity=present; mentions=m90; mention_texts=[""discharged to a rehabilitation facility""]; spans=[[2897,2936]]; char_start=2897; char_end=2936; evidence_text=discharged to a rehabilitation facility; mesh=D012046"
+PMC8627357_01,C1,Concept,D015658,code=D015658; vocabulary=MeSH
+PMC8627357_01,C2,Concept,D008694,code=D008694; vocabulary=MeSH
+PMC8627357_01,C3,Concept,D002481,code=D002481; vocabulary=MeSH
+PMC8627357_01,C4,Concept,D004417,code=D004417; vocabulary=MeSH
+PMC8627357_01,C5,Concept,D014054,code=D014054; vocabulary=MeSH
+PMC8627357_01,C6,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC8627357_01,C7,Concept,D004487,code=D004487; vocabulary=MeSH
+PMC8627357_01,C8,Concept,D004890,code=D004890; vocabulary=MeSH
+PMC8627357_01,C9,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC8627357_01,C10,Concept,D007958,code=D007958; vocabulary=MeSH
+PMC8627357_01,C11,Concept,D004364,code=D004364; vocabulary=MeSH
+PMC8627357_01,C12,Concept,D000662,code=D000662; vocabulary=MeSH
+PMC8627357_01,C13,Concept,D053610,code=D053610; vocabulary=MeSH
+PMC8627357_01,C14,Concept,D000071997,code=D000071997; vocabulary=MeSH
+PMC8627357_01,C15,Concept,D005740,code=D005740; vocabulary=MeSH
+PMC8627357_01,C16,Concept,ANAT032,code=ANAT032; vocabulary=AnatomicalSite
+PMC8627357_01,C17,Concept,D014640,code=D014640; vocabulary=MeSH
+PMC8627357_01,C18,Concept,D002981,code=D002981; vocabulary=MeSH
+PMC8627357_01,C19,Concept,D000077725,code=D000077725; vocabulary=MeSH
+PMC8627357_01,C20,Concept,D012128,code=D012128; vocabulary=MeSH
+PMC8627357_01,C21,Concept,D000860,code=D000860; vocabulary=MeSH
+PMC8627357_01,C22,Concept,D010092,code=D010092; vocabulary=MeSH
+PMC8627357_01,C23,Concept,D007440,code=D007440; vocabulary=MeSH
+PMC8627357_01,C24,Concept,D059725,code=D059725; vocabulary=MeSH
+PMC8627357_01,C25,Concept,D000072281,code=D000072281; vocabulary=MeSH
+PMC8627357_01,C26,Concept,D010996,code=D010996; vocabulary=MeSH
+PMC8627357_01,C27,Concept,D004617,code=D004617; vocabulary=MeSH
+PMC8627357_01,C28,Concept,D003646,code=D003646; vocabulary=MeSH
+PMC8627357_01,C29,Concept,D007593,code=D007593; vocabulary=MeSH
+PMC8627357_01,C30,Concept,D004452,code=D004452; vocabulary=MeSH
+PMC8627357_01,C31,Concept,D017548,code=D017548; vocabulary=MeSH
+PMC8627357_01,C32,Concept,D006349,code=D006349; vocabulary=MeSH
+PMC8627357_01,C33,Concept,D000900,code=D000900; vocabulary=MeSH
+PMC8627357_01,C34,Concept,D000097583,code=D000097583; vocabulary=MeSH
+PMC8627357_01,C35,Concept,D005839,code=D005839; vocabulary=MeSH
+PMC8627357_01,C36,Concept,D000069349,code=D000069349; vocabulary=MeSH
+PMC8627357_01,C37,Concept,D010243,code=D010243; vocabulary=MeSH
+PMC8627357_01,C38,Concept,D017582,code=D017582; vocabulary=MeSH
+PMC8627357_01,C39,Concept,D000138,code=D000138; vocabulary=MeSH
+PMC8627357_01,C40,Concept,D014511,code=D014511; vocabulary=MeSH
+PMC8627357_01,C41,Concept,D013352,code=D013352; vocabulary=MeSH
+PMC8627357_01,C42,Concept,D013396,code=D013396; vocabulary=MeSH
+PMC8627357_01,C43,Concept,D006435,code=D006435; vocabulary=MeSH
+PMC8627357_01,C44,Concept,D061810,code=D061810; vocabulary=MeSH
+PMC8627357_01,C45,Concept,D009466,code=D009466; vocabulary=MeSH
+PMC8627357_01,C46,Concept,D014139,code=D014139; vocabulary=MeSH
+PMC8627357_01,C47,Concept,D005774,code=D005774; vocabulary=MeSH
+PMC8627357_01,C48,Concept,D003422,code=D003422; vocabulary=MeSH
+PMC8627357_01,C49,Concept,D014867,code=D014867; vocabulary=MeSH
+PMC8627357_01,C50,Concept,D012046,code=D012046; vocabulary=MeSH

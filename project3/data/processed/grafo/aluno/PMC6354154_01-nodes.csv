@@ -1,68 +1,98 @@
 case_id,node_id,type,label,attributes
 PMC6354154_01,P1,Patient,case PMC6354154_01,
 PMC6354154_01,H1,History,nulligravida,"polarity=present; mentions=m1; mention_texts=[""nulligravida""]; spans=[[14,26]]; char_start=14; char_end=26; evidence_text=nulligravida"
-PMC6354154_01,S1,Symptom,inability to conceive,"polarity=present; mentions=m2; mention_texts=[""inability to conceive""]; spans=[[79,100]]; char_start=79; char_end=100; evidence_text=inability to conceive"
+PMC6354154_01,S1,Symptom,inability to conceive,"polarity=present; mentions=m2; mention_texts=[""inability to conceive""]; spans=[[79,100]]; char_start=79; char_end=100; evidence_text=inability to conceive; mesh=D007246"
 PMC6354154_01,H2,History,healthy,"polarity=present; mentions=m3|m33; mention_texts=[""healthy"",""healthy""]; spans=[[125,132],[831,838]]; char_start=125; char_end=132; evidence_text=healthy"
 PMC6354154_01,H3,History,previous surgeries,"polarity=absent; mentions=m4; mention_texts=[""previous surgeries""]; spans=[[153,171]]; char_start=153; char_end=171; evidence_text=previous surgeries"
 PMC6354154_01,H4,History,menarche,"polarity=present; mentions=m5; mention_texts=[""Menarche""]; spans=[[173,181]]; char_start=173; char_end=181; evidence_text=Menarche"
-PMC6354154_01,M1,Medication,oral contraceptives,"polarity=present; mentions=m6; mention_texts=[""oral contraceptives""]; spans=[[219,238]]; char_start=219; char_end=238; evidence_text=oral contraceptives"
-PMC6354154_01,H5,History,regular menses,"polarity=present; mentions=m7; mention_texts=[""regular menses""]; spans=[[310,324]]; char_start=310; char_end=324; evidence_text=regular menses"
-PMC6354154_01,H6,History,history of infertility,"polarity=absent; mentions=m8; mention_texts=[""history of infertility""]; spans=[[351,373]]; char_start=351; char_end=373; evidence_text=history of infertility"
-PMC6354154_01,H7,History,gynecologic cancer,"polarity=absent; mentions=m9; mention_texts=[""gynecologic cancer""]; spans=[[389,407]]; char_start=389; char_end=407; evidence_text=gynecologic cancer"
-PMC6354154_01,E1,Exam,general examination,"polarity=present; mentions=m10; mention_texts=[""General examination""]; spans=[[409,428]]; char_start=409; char_end=428; evidence_text=General examination"
-PMC6354154_01,E2,Exam,body mass index,"polarity=present; mentions=m11; mention_texts=[""body mass index""]; spans=[[433,448]]; char_start=433; char_end=448; evidence_text=body mass index"
+PMC6354154_01,M1,Medication,oral contraceptives,"polarity=present; mentions=m6; mention_texts=[""oral contraceptives""]; spans=[[219,238]]; char_start=219; char_end=238; evidence_text=oral contraceptives; mesh=D003276"
+PMC6354154_01,H5,History,regular menses,"polarity=present; mentions=m7; mention_texts=[""regular menses""]; spans=[[310,324]]; char_start=310; char_end=324; evidence_text=regular menses; mesh=D008599"
+PMC6354154_01,H6,History,history of infertility,"polarity=absent; mentions=m8; mention_texts=[""history of infertility""]; spans=[[351,373]]; char_start=351; char_end=373; evidence_text=history of infertility; mesh=D007246"
+PMC6354154_01,H7,History,gynecologic cancer,"polarity=absent; mentions=m9; mention_texts=[""gynecologic cancer""]; spans=[[389,407]]; char_start=389; char_end=407; evidence_text=gynecologic cancer; mesh=D009369"
+PMC6354154_01,E1,Exam,general examination,"polarity=present; mentions=m10; mention_texts=[""General examination""]; spans=[[409,428]]; char_start=409; char_end=428; evidence_text=General examination; mesh=D010808"
+PMC6354154_01,E2,Exam,body mass index,"polarity=present; mentions=m11; mention_texts=[""body mass index""]; spans=[[433,448]]; char_start=433; char_end=448; evidence_text=body mass index; mesh=D015992"
 PMC6354154_01,R1,ExamResult,normal,"polarity=present; mentions=m12|m13|m32|m36; mention_texts=[""normal"",""normal"",""normal"",""normal""]; spans=[[454,460],[483,489],[807,813],[907,913]]; char_start=454; char_end=460; evidence_text=normal"
-PMC6354154_01,E3,Exam,blood count,"polarity=present; mentions=m14; mention_texts=[""blood count""]; spans=[[490,501]]; char_start=490; char_end=501; evidence_text=blood count"
-PMC6354154_01,E4,Exam,hormonal assay,"polarity=present; mentions=m15; mention_texts=[""hormonal assay""]; spans=[[506,520]]; char_start=506; char_end=520; evidence_text=hormonal assay"
-PMC6354154_01,E5,Exam,fsh,"polarity=present; mentions=m16; mention_texts=[""FSH""]; spans=[[522,525]]; char_start=522; char_end=525; evidence_text=FSH"
-PMC6354154_01,E6,Exam,lh,"polarity=present; mentions=m17; mention_texts=[""LH""]; spans=[[527,529]]; char_start=527; char_end=529; evidence_text=LH"
-PMC6354154_01,E7,Exam,tsh,"polarity=present; mentions=m18; mention_texts=[""TSH""]; spans=[[531,534]]; char_start=531; char_end=534; evidence_text=TSH"
+PMC6354154_01,E3,Exam,blood count,"polarity=present; mentions=m14; mention_texts=[""blood count""]; spans=[[490,501]]; char_start=490; char_end=501; evidence_text=blood count; mesh=D001772"
+PMC6354154_01,E4,Exam,hormonal assay,"polarity=present; mentions=m15; mention_texts=[""hormonal assay""]; spans=[[506,520]]; char_start=506; char_end=520; evidence_text=hormonal assay; mesh=D006728"
+PMC6354154_01,E5,Exam,fsh,"polarity=present; mentions=m16; mention_texts=[""FSH""]; spans=[[522,525]]; char_start=522; char_end=525; evidence_text=FSH; mesh=D043373"
+PMC6354154_01,E6,Exam,lh,"polarity=present; mentions=m17; mention_texts=[""LH""]; spans=[[527,529]]; char_start=527; char_end=529; evidence_text=LH; mesh=D007986"
+PMC6354154_01,E7,Exam,tsh,"polarity=present; mentions=m18; mention_texts=[""TSH""]; spans=[[531,534]]; char_start=531; char_end=534; evidence_text=TSH; mesh=D013972"
 PMC6354154_01,E8,Exam,free t4,"polarity=present; mentions=m19; mention_texts=[""free T4""]; spans=[[536,543]]; char_start=536; char_end=543; evidence_text=free T4"
-PMC6354154_01,E9,Exam,testosterone,"polarity=present; mentions=m20; mention_texts=[""testosterone""]; spans=[[545,557]]; char_start=545; char_end=557; evidence_text=testosterone"
-PMC6354154_01,E10,Exam,dehydroepiandrosterone,"polarity=present; mentions=m21; mention_texts=[""dehydroepiandrosterone""]; spans=[[563,585]]; char_start=563; char_end=585; evidence_text=dehydroepiandrosterone"
-PMC6354154_01,E11,Exam,dhea,"polarity=present; mentions=m22; mention_texts=[""DHEA""]; spans=[[587,591]]; char_start=587; char_end=591; evidence_text=DHEA"
-PMC6354154_01,E12,Exam,transvaginal ultrasonography,"polarity=present; mentions=m23; mention_texts=[""transvaginal ultrasonography""]; spans=[[597,625]]; char_start=597; char_end=625; evidence_text=transvaginal ultrasonography"
+PMC6354154_01,E9,Exam,testosterone,"polarity=present; mentions=m20|m67; mention_texts=[""testosterone"",""serum testosterone levels""]; spans=[[545,557],[2012,2037]]; char_start=545; char_end=557; evidence_text=testosterone; mesh=D013739"
+PMC6354154_01,E10,Exam,dehydroepiandrosterone,"polarity=present; mentions=m21|m22; mention_texts=[""dehydroepiandrosterone"",""DHEA""]; spans=[[563,585],[587,591]]; char_start=563; char_end=585; evidence_text=dehydroepiandrosterone; mesh=D003687"
+PMC6354154_01,E11,Exam,transvaginal ultrasonography,"polarity=present; mentions=m23; mention_texts=[""transvaginal ultrasonography""]; spans=[[597,625]]; char_start=597; char_end=625; evidence_text=transvaginal ultrasonography; mesh=D014463"
 PMC6354154_01,F1,Finding,normed,"polarity=present; mentions=m24; mention_texts=[""normed""]; spans=[[652,658]]; char_start=652; char_end=658; evidence_text=normed"
-PMC6354154_01,A1,AnatomicalSite,uterus,"polarity=present; mentions=m25; mention_texts=[""uterus""]; spans=[[659,665]]; char_start=659; char_end=665; evidence_text=uterus"
-PMC6354154_01,A2,AnatomicalSite,ovaries,"polarity=present; mentions=m26|m40; mention_texts=[""ovaries"",""ovaries""]; spans=[[670,677],[1004,1011]]; char_start=670; char_end=677; evidence_text=ovaries"
+PMC6354154_01,A1,AnatomicalSite,uterus,"polarity=present; mentions=m25; mention_texts=[""uterus""]; spans=[[659,665]]; char_start=659; char_end=665; evidence_text=uterus; mesh=ANAT015"
+PMC6354154_01,A2,AnatomicalSite,ovaries,"polarity=present; mentions=m26|m30|m40|m45|m54; mention_texts=[""ovaries"",""right ovary"",""ovaries"",""right ovary"",""ovarian parenchyma""]; spans=[[670,677],[746,757],[1004,1011],[1158,1169],[1509,1527]]; char_start=670; char_end=677; evidence_text=ovaries; mesh=ANAT014"
 PMC6354154_01,F2,Finding,slightly enlarged,"polarity=present; mentions=m27; mention_texts=[""slightly enlarged""]; spans=[[678,695]]; char_start=678; char_end=695; evidence_text=slightly enlarged"
-PMC6354154_01,F3,Finding,polycystic,"polarity=present; mentions=m28|m41; mention_texts=[""polycystic"",""polycystic""]; spans=[[700,710],[1017,1027]]; char_start=700; char_end=710; evidence_text=polycystic"
+PMC6354154_01,F3,Finding,polycystic,"polarity=present; mentions=m28|m41; mention_texts=[""polycystic"",""polycystic""]; spans=[[700,710],[1017,1027]]; char_start=700; char_end=710; evidence_text=polycystic; mesh=D007690"
 PMC6354154_01,F4,Finding,small echogenic mass,"polarity=present; mentions=m29; mention_texts=[""small echogenic mass""]; spans=[[718,738]]; char_start=718; char_end=738; evidence_text=small echogenic mass"
-PMC6354154_01,A3,AnatomicalSite,right ovary,"polarity=present; mentions=m30|m45; mention_texts=[""right ovary"",""right ovary""]; spans=[[746,757],[1158,1169]]; char_start=746; char_end=757; evidence_text=right ovary"
-PMC6354154_01,E13,Exam,hysterosalpingography,"polarity=present; mentions=m31; mention_texts=[""hysterosalpingography""]; spans=[[781,802]]; char_start=781; char_end=802; evidence_text=hysterosalpingography"
-PMC6354154_01,H8,History,relevant past medical history,"polarity=absent; mentions=m34; mention_texts=[""relevant past medical history""]; spans=[[850,879]]; char_start=850; char_end=879; evidence_text=relevant past medical history"
-PMC6354154_01,E14,Exam,semen analysis,"polarity=present; mentions=m35; mention_texts=[""semen analysis""]; spans=[[888,902]]; char_start=888; char_end=902; evidence_text=semen analysis"
-PMC6354154_01,E15,Exam,diagnostic laparoscopy,"polarity=present; mentions=m37; mention_texts=[""diagnostic laparoscopy""]; spans=[[938,960]]; char_start=938; char_end=960; evidence_text=diagnostic laparoscopy"
-PMC6354154_01,T1,Treatment,ovarian drilling,"polarity=present; mentions=m38; mention_texts=[""ovarian drilling""]; spans=[[965,981]]; char_start=965; char_end=981; evidence_text=ovarian drilling"
-PMC6354154_01,T2,Treatment,surgery,"polarity=present; mentions=m39; mention_texts=[""surgery""]; spans=[[990,997]]; char_start=990; char_end=997; evidence_text=surgery"
+PMC6354154_01,E12,Exam,hysterosalpingography,"polarity=present; mentions=m31; mention_texts=[""hysterosalpingography""]; spans=[[781,802]]; char_start=781; char_end=802; evidence_text=hysterosalpingography; mesh=D007047"
+PMC6354154_01,H8,History,relevant past medical history,"polarity=absent; mentions=m34; mention_texts=[""relevant past medical history""]; spans=[[850,879]]; char_start=850; char_end=879; evidence_text=relevant past medical history; mesh=D008487"
+PMC6354154_01,E13,Exam,semen analysis,"polarity=present; mentions=m35; mention_texts=[""semen analysis""]; spans=[[888,902]]; char_start=888; char_end=902; evidence_text=semen analysis; mesh=D055101"
+PMC6354154_01,E14,Exam,diagnostic laparoscopy,"polarity=present; mentions=m37; mention_texts=[""diagnostic laparoscopy""]; spans=[[938,960]]; char_start=938; char_end=960; evidence_text=diagnostic laparoscopy; mesh=D010535"
+PMC6354154_01,T1,Treatment,ovarian drilling,"polarity=present; mentions=m38; mention_texts=[""ovarian drilling""]; spans=[[965,981]]; char_start=965; char_end=981; evidence_text=ovarian drilling; mesh=ANAT014"
+PMC6354154_01,T2,Treatment,surgery,"polarity=present; mentions=m39; mention_texts=[""surgery""]; spans=[[990,997]]; char_start=990; char_end=997; evidence_text=surgery; mesh=D013514"
 PMC6354154_01,F5,Finding,yellowish nodular solid and hardened formation,"polarity=present; mentions=m42; mention_texts=[""yellowish nodular solid and hardened formation""]; spans=[[1034,1080]]; char_start=1034; char_end=1080; evidence_text=yellowish nodular solid and hardened formation"
 PMC6354154_01,F6,Finding,vascular,"polarity=present; mentions=m43; mention_texts=[""vascular""]; spans=[[1107,1115]]; char_start=1107; char_end=1115; evidence_text=vascular"
 PMC6354154_01,F7,Finding,friable to touch,"polarity=present; mentions=m44; mention_texts=[""friable to touch""]; spans=[[1120,1136]]; char_start=1120; char_end=1136; evidence_text=friable to touch"
 PMC6354154_01,F8,Finding,mass,"polarity=present; mentions=m46|m50; mention_texts=[""mass"",""mass""]; spans=[[1176,1180],[1310,1314]]; char_start=1176; char_end=1180; evidence_text=mass"
-PMC6354154_01,F9,Finding,rupture,"polarity=absent; mentions=m47; mention_texts=[""rupture""]; spans=[[1202,1209]]; char_start=1202; char_end=1209; evidence_text=rupture"
-PMC6354154_01,E16,Exam,tubal patency test,"polarity=present; mentions=m48; mention_texts=[""Tubal patency test""]; spans=[[1245,1263]]; char_start=1245; char_end=1263; evidence_text=Tubal patency test"
+PMC6354154_01,F9,Finding,rupture,"polarity=absent; mentions=m47; mention_texts=[""rupture""]; spans=[[1202,1209]]; char_start=1202; char_end=1209; evidence_text=rupture; mesh=D012421"
+PMC6354154_01,E15,Exam,tubal patency test,"polarity=present; mentions=m48; mention_texts=[""Tubal patency test""]; spans=[[1245,1263]]; char_start=1245; char_end=1263; evidence_text=Tubal patency test; mesh=D005186"
 PMC6354154_01,R2,ExamResult,bilateral permeability,"polarity=present; mentions=m49; mention_texts=[""bilateral permeability""]; spans=[[1274,1296]]; char_start=1274; char_end=1296; evidence_text=bilateral permeability"
-PMC6354154_01,E17,Exam,histological examination,"polarity=present; mentions=m51; mention_texts=[""histological examination""]; spans=[[1327,1351]]; char_start=1327; char_end=1351; evidence_text=histological examination"
-PMC6354154_01,F10,Finding,yellow-colored tumor,"polarity=present; mentions=m52; mention_texts=[""yellow-colored tumor""]; spans=[[1379,1399]]; char_start=1379; char_end=1399; evidence_text=yellow-colored tumor"
+PMC6354154_01,E16,Exam,histological examination,"polarity=present; mentions=m51; mention_texts=[""histological examination""]; spans=[[1327,1351]]; char_start=1327; char_end=1351; evidence_text=histological examination; mesh=D006652"
+PMC6354154_01,F10,Finding,yellow-colored tumor,"polarity=present; mentions=m52|m55; mention_texts=[""yellow-colored tumor"",""tumor lesion""]; spans=[[1379,1399],[1562,1574]]; char_start=1379; char_end=1399; evidence_text=yellow-colored tumor; mesh=D009369"
 PMC6354154_01,F11,Finding,smooth and well-limited surface,"polarity=present; mentions=m53; mention_texts=[""smooth and well-limited surface""]; spans=[[1455,1486]]; char_start=1455; char_end=1486; evidence_text=smooth and well-limited surface"
-PMC6354154_01,A4,AnatomicalSite,ovarian parenchyma,"polarity=present; mentions=m54; mention_texts=[""ovarian parenchyma""]; spans=[[1509,1527]]; char_start=1509; char_end=1527; evidence_text=ovarian parenchyma"
-PMC6354154_01,F12,Finding,tumor lesion,"polarity=present; mentions=m55; mention_texts=[""tumor lesion""]; spans=[[1562,1574]]; char_start=1562; char_end=1574; evidence_text=tumor lesion"
-PMC6354154_01,F13,Finding,large polyhedral cells with small nuclei and vacuolated eosinophilic cytoplasm,"polarity=present; mentions=m56; mention_texts=[""large polyhedral cells with small nuclei and vacuolated eosinophilic cytoplasm""]; spans=[[1591,1669]]; char_start=1591; char_end=1669; evidence_text=large polyhedral cells with small nuclei and vacuolated eosinophilic cytoplasm"
-PMC6354154_01,F14,Finding,mitosis,"polarity=absent; mentions=m57; mention_texts=[""mitosis""]; spans=[[1679,1686]]; char_start=1679; char_end=1686; evidence_text=mitosis"
-PMC6354154_01,F15,Finding,nuclear atypia,"polarity=absent; mentions=m58; mention_texts=[""nuclear atypia""]; spans=[[1691,1705]]; char_start=1691; char_end=1705; evidence_text=nuclear atypia"
-PMC6354154_01,F16,Finding,hemorrhage,"polarity=absent; mentions=m59; mention_texts=[""Hemorrhage""]; spans=[[1707,1717]]; char_start=1707; char_end=1717; evidence_text=Hemorrhage"
-PMC6354154_01,F17,Finding,necrotic areas,"polarity=absent; mentions=m60; mention_texts=[""necrotic areas""]; spans=[[1722,1736]]; char_start=1722; char_end=1736; evidence_text=necrotic areas"
-PMC6354154_01,E18,Exam,immunohistochemical study,"polarity=present; mentions=m61; mention_texts=[""Immunohistochemical study""]; spans=[[1761,1786]]; char_start=1761; char_end=1786; evidence_text=Immunohistochemical study"
+PMC6354154_01,F12,Finding,large polyhedral cells with small nuclei and vacuolated eosinophilic cytoplasm,"polarity=present; mentions=m56; mention_texts=[""large polyhedral cells with small nuclei and vacuolated eosinophilic cytoplasm""]; spans=[[1591,1669]]; char_start=1591; char_end=1669; evidence_text=large polyhedral cells with small nuclei and vacuolated eosinophilic cytoplasm"
+PMC6354154_01,F13,Finding,mitosis,"polarity=absent; mentions=m57; mention_texts=[""mitosis""]; spans=[[1679,1686]]; char_start=1679; char_end=1686; evidence_text=mitosis"
+PMC6354154_01,F14,Finding,nuclear atypia,"polarity=absent; mentions=m58; mention_texts=[""nuclear atypia""]; spans=[[1691,1705]]; char_start=1691; char_end=1705; evidence_text=nuclear atypia"
+PMC6354154_01,F15,Finding,hemorrhage,"polarity=absent; mentions=m59; mention_texts=[""Hemorrhage""]; spans=[[1707,1717]]; char_start=1707; char_end=1717; evidence_text=Hemorrhage; mesh=D006470"
+PMC6354154_01,F16,Finding,necrotic areas,"polarity=absent; mentions=m60; mention_texts=[""necrotic areas""]; spans=[[1722,1736]]; char_start=1722; char_end=1736; evidence_text=necrotic areas; mesh=D009336"
+PMC6354154_01,E17,Exam,immunohistochemical study,"polarity=present; mentions=m61; mention_texts=[""Immunohistochemical study""]; spans=[[1761,1786]]; char_start=1761; char_end=1786; evidence_text=Immunohistochemical study; mesh=D007150"
 PMC6354154_01,R3,ExamResult,diffuse marking,"polarity=present; mentions=m62; mention_texts=[""diffuse marking""]; spans=[[1796,1811]]; char_start=1796; char_end=1811; evidence_text=diffuse marking"
-PMC6354154_01,E19,Exam,calretinin,"polarity=present; mentions=m63; mention_texts=[""calretinin""]; spans=[[1816,1826]]; char_start=1816; char_end=1826; evidence_text=calretinin"
-PMC6354154_01,E20,Exam,vimentin,"polarity=present; mentions=m64; mention_texts=[""vimentin""]; spans=[[1828,1836]]; char_start=1828; char_end=1836; evidence_text=vimentin"
-PMC6354154_01,E21,Exam,melan-a,"polarity=present; mentions=m65; mention_texts=[""melan-A""]; spans=[[1842,1849]]; char_start=1842; char_end=1849; evidence_text=melan-A"
-PMC6354154_01,D1,Diagnosis,ovarian steroid cell tumor nos,"polarity=present; mentions=m66; mention_texts=[""ovarian steroid cell tumor NOS""]; spans=[[1898,1928]]; char_start=1898; char_end=1928; evidence_text=ovarian steroid cell tumor NOS"
-PMC6354154_01,E22,Exam,serum testosterone levels,"polarity=present; mentions=m67; mention_texts=[""serum testosterone levels""]; spans=[[2012,2037]]; char_start=2012; char_end=2037; evidence_text=serum testosterone levels"
-PMC6354154_01,E23,Exam,transvaginal ultrasound,"polarity=present; mentions=m68; mention_texts=[""transvaginal ultrasound""]; spans=[[2042,2065]]; char_start=2042; char_end=2065; evidence_text=transvaginal ultrasound"
-PMC6354154_01,O1,Outcome,recurrence,"polarity=absent; mentions=m69|m75; mention_texts=[""recurrence"",""recurrence""]; spans=[[2104,2114],[2404,2414]]; char_start=2104; char_end=2114; evidence_text=recurrence"
-PMC6354154_01,T3,Treatment,in vitro fertilization treatment,"polarity=present; mentions=m70; mention_texts=[""in vitro fertilization treatment""]; spans=[[2194,2226]]; char_start=2194; char_end=2226; evidence_text=in vitro fertilization treatment"
-PMC6354154_01,M2,Medication,gonadotropin,"polarity=present; mentions=m71; mention_texts=[""gonadotropin""]; spans=[[2240,2252]]; char_start=2240; char_end=2252; evidence_text=gonadotropin"
-PMC6354154_01,T4,Treatment,ovarian stimulation,"polarity=present; mentions=m72; mention_texts=[""ovarian stimulation""]; spans=[[2287,2306]]; char_start=2287; char_end=2306; evidence_text=ovarian stimulation"
+PMC6354154_01,E18,Exam,calretinin,"polarity=present; mentions=m63; mention_texts=[""calretinin""]; spans=[[1816,1826]]; char_start=1816; char_end=1826; evidence_text=calretinin; mesh=D064032"
+PMC6354154_01,E19,Exam,vimentin,"polarity=present; mentions=m64; mention_texts=[""vimentin""]; spans=[[1828,1836]]; char_start=1828; char_end=1836; evidence_text=vimentin; mesh=D014746"
+PMC6354154_01,E20,Exam,melan-a,"polarity=present; mentions=m65; mention_texts=[""melan-A""]; spans=[[1842,1849]]; char_start=1842; char_end=1849; evidence_text=melan-A; mesh=D058965"
+PMC6354154_01,D1,Diagnosis,ovarian steroid cell tumor nos,"polarity=present; mentions=m66; mention_texts=[""ovarian steroid cell tumor NOS""]; spans=[[1898,1928]]; char_start=1898; char_end=1928; evidence_text=ovarian steroid cell tumor NOS; mesh=ANAT014"
+PMC6354154_01,E21,Exam,transvaginal ultrasound,"polarity=present; mentions=m68; mention_texts=[""transvaginal ultrasound""]; spans=[[2042,2065]]; char_start=2042; char_end=2065; evidence_text=transvaginal ultrasound"
+PMC6354154_01,O1,Outcome,recurrence,"polarity=absent; mentions=m69|m75; mention_texts=[""recurrence"",""recurrence""]; spans=[[2104,2114],[2404,2414]]; char_start=2104; char_end=2114; evidence_text=recurrence; mesh=D012008"
+PMC6354154_01,T3,Treatment,in vitro fertilization treatment,"polarity=present; mentions=m70; mention_texts=[""in vitro fertilization treatment""]; spans=[[2194,2226]]; char_start=2194; char_end=2226; evidence_text=in vitro fertilization treatment; mesh=D005307"
+PMC6354154_01,M2,Medication,gonadotropin,"polarity=present; mentions=m71; mention_texts=[""gonadotropin""]; spans=[[2240,2252]]; char_start=2240; char_end=2252; evidence_text=gonadotropin; mesh=D006062"
+PMC6354154_01,T4,Treatment,ovarian stimulation,"polarity=present; mentions=m72; mention_texts=[""ovarian stimulation""]; spans=[[2287,2306]]; char_start=2287; char_end=2306; evidence_text=ovarian stimulation; mesh=D010062"
 PMC6354154_01,O2,Outcome,response,"polarity=absent; mentions=m73; mention_texts=[""response""]; spans=[[2319,2327]]; char_start=2319; char_end=2327; evidence_text=response"
 PMC6354154_01,O3,Outcome,pregnant,"polarity=absent; mentions=m74; mention_texts=[""pregnant""]; spans=[[2376,2384]]; char_start=2376; char_end=2384; evidence_text=pregnant"
+PMC6354154_01,C1,Concept,D007246,code=D007246; vocabulary=MeSH
+PMC6354154_01,C2,Concept,D003276,code=D003276; vocabulary=MeSH
+PMC6354154_01,C3,Concept,D008599,code=D008599; vocabulary=MeSH
+PMC6354154_01,C4,Concept,D009369,code=D009369; vocabulary=MeSH
+PMC6354154_01,C5,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC6354154_01,C6,Concept,D015992,code=D015992; vocabulary=MeSH
+PMC6354154_01,C7,Concept,D001772,code=D001772; vocabulary=MeSH
+PMC6354154_01,C8,Concept,D006728,code=D006728; vocabulary=MeSH
+PMC6354154_01,C9,Concept,D043373,code=D043373; vocabulary=MeSH
+PMC6354154_01,C10,Concept,D007986,code=D007986; vocabulary=MeSH
+PMC6354154_01,C11,Concept,D013972,code=D013972; vocabulary=MeSH
+PMC6354154_01,C12,Concept,D013739,code=D013739; vocabulary=MeSH
+PMC6354154_01,C13,Concept,D003687,code=D003687; vocabulary=MeSH
+PMC6354154_01,C14,Concept,D014463,code=D014463; vocabulary=MeSH
+PMC6354154_01,C15,Concept,ANAT015,code=ANAT015; vocabulary=AnatomicalSite
+PMC6354154_01,C16,Concept,ANAT014,code=ANAT014; vocabulary=AnatomicalSite
+PMC6354154_01,C17,Concept,D007690,code=D007690; vocabulary=MeSH
+PMC6354154_01,C18,Concept,D007047,code=D007047; vocabulary=MeSH
+PMC6354154_01,C19,Concept,D008487,code=D008487; vocabulary=MeSH
+PMC6354154_01,C20,Concept,D055101,code=D055101; vocabulary=MeSH
+PMC6354154_01,C21,Concept,D010535,code=D010535; vocabulary=MeSH
+PMC6354154_01,C22,Concept,D013514,code=D013514; vocabulary=MeSH
+PMC6354154_01,C23,Concept,D012421,code=D012421; vocabulary=MeSH
+PMC6354154_01,C24,Concept,D005186,code=D005186; vocabulary=MeSH
+PMC6354154_01,C25,Concept,D006652,code=D006652; vocabulary=MeSH
+PMC6354154_01,C26,Concept,D006470,code=D006470; vocabulary=MeSH
+PMC6354154_01,C27,Concept,D009336,code=D009336; vocabulary=MeSH
+PMC6354154_01,C28,Concept,D007150,code=D007150; vocabulary=MeSH
+PMC6354154_01,C29,Concept,D064032,code=D064032; vocabulary=MeSH
+PMC6354154_01,C30,Concept,D014746,code=D014746; vocabulary=MeSH
+PMC6354154_01,C31,Concept,D058965,code=D058965; vocabulary=MeSH
+PMC6354154_01,C32,Concept,D012008,code=D012008; vocabulary=MeSH
+PMC6354154_01,C33,Concept,D005307,code=D005307; vocabulary=MeSH
+PMC6354154_01,C34,Concept,D006062,code=D006062; vocabulary=MeSH
+PMC6354154_01,C35,Concept,D010062,code=D010062; vocabulary=MeSH

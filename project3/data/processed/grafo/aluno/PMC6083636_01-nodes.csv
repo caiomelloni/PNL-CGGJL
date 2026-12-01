@@ -1,20 +1,27 @@
 case_id,node_id,type,label,attributes
 PMC6083636_01,P1,Patient,case PMC6083636_01,
-PMC6083636_01,H1,History,amblyopia,"polarity=absent; mentions=a1; mention_texts=[""amblyopia""]; spans=[[261,270]]; char_start=261; char_end=270; evidence_text=amblyopia; confianca=0.8239"
-PMC6083636_01,H2,History,strabismus,"polarity=absent; mentions=a2; mention_texts=[""strabismus""]; spans=[[272,282]]; char_start=272; char_end=282; evidence_text=strabismus; confianca=0.9463"
+PMC6083636_01,H1,History,amblyopia,"polarity=absent; mentions=a1; mention_texts=[""amblyopia""]; spans=[[261,270]]; char_start=261; char_end=270; evidence_text=amblyopia; mesh=D000550; confianca=0.8239"
+PMC6083636_01,H2,History,strabismus,"polarity=absent; mentions=a2; mention_texts=[""strabismus""]; spans=[[272,282]]; char_start=272; char_end=282; evidence_text=strabismus; mesh=D013285; confianca=0.9463"
 PMC6083636_01,H3,History,other,"polarity=absent; mentions=a3; mention_texts=[""other""]; spans=[[286,291]]; char_start=286; char_end=291; evidence_text=other; confianca=0.9119"
-PMC6083636_01,H4,History,eye disorders,"polarity=absent; mentions=a4; mention_texts=[""eye disorders""]; spans=[[292,305]]; char_start=292; char_end=305; evidence_text=eye disorders; confianca=0.9005"
+PMC6083636_01,H4,History,eye disorders,"polarity=absent; mentions=a4; mention_texts=[""eye disorders""]; spans=[[292,305]]; char_start=292; char_end=305; evidence_text=eye disorders; mesh=D005128; confianca=0.9005"
 PMC6083636_01,H5,History,parental consanguinity,"polarity=absent; mentions=a5; mention_texts=[""parental consanguinity""]; spans=[[337,359]]; char_start=337; char_end=359; evidence_text=parental consanguinity; confianca=0.9808"
-PMC6083636_01,E1,Exam,external physical examination,"polarity=present; mentions=a6; mention_texts=[""external physical examination""]; spans=[[383,412]]; char_start=383; char_end=412; evidence_text=external physical examination; confianca=0.9975"
-PMC6083636_01,F1,Finding,cutaneous or ocular,"polarity=absent; mentions=a7; mention_texts=[""cutaneous or ocular""]; spans=[[445,464]]; char_start=445; char_end=464; evidence_text=cutaneous or ocular; confianca=0.5843"
-PMC6083636_01,D1,Diagnosis,albinism,"polarity=absent; mentions=a8; mention_texts=[""albinism""]; spans=[[465,473]]; char_start=465; char_end=473; evidence_text=albinism; confianca=0.5064"
+PMC6083636_01,E1,Exam,external physical examination,"polarity=present; mentions=a6; mention_texts=[""external physical examination""]; spans=[[383,412]]; char_start=383; char_end=412; evidence_text=external physical examination; mesh=D010808; confianca=0.9975"
+PMC6083636_01,F1,Finding,cutaneous or ocular,"polarity=absent; mentions=a7; mention_texts=[""cutaneous or ocular""]; spans=[[445,464]]; char_start=445; char_end=464; evidence_text=cutaneous or ocular; mesh=ANAT018; confianca=0.5843"
+PMC6083636_01,D1,Diagnosis,albinism,"polarity=absent; mentions=a8; mention_texts=[""albinism""]; spans=[[465,473]]; char_start=465; char_end=473; evidence_text=albinism; mesh=D000417; confianca=0.5064"
 PMC6083636_01,T1,Treatment,glasses,"polarity=present; mentions=a9; mention_texts=[""glasses""]; spans=[[497,504]]; char_start=497; char_end=504; evidence_text=glasses; confianca=0.4179"
-PMC6083636_01,S1,Symptom,poor vision,"polarity=present; mentions=a10; mention_texts=[""poor vision""]; spans=[[544,555]]; char_start=544; char_end=555; evidence_text=poor vision; confianca=0.9903"
-PMC6083636_01,E2,Exam,cycloplegic refraction,"polarity=present; mentions=a11; mention_texts=[""Cycloplegic refraction""]; spans=[[558,580]]; char_start=558; char_end=580; evidence_text=Cycloplegic refraction; confianca=0.6967"
+PMC6083636_01,S1,Symptom,poor vision,"polarity=present; mentions=a10; mention_texts=[""poor vision""]; spans=[[544,555]]; char_start=544; char_end=555; evidence_text=poor vision; mesh=D015354; confianca=0.9903"
+PMC6083636_01,E2,Exam,cycloplegic refraction,"polarity=present; mentions=a11; mention_texts=[""Cycloplegic refraction""]; spans=[[558,580]]; char_start=558; char_end=580; evidence_text=Cycloplegic refraction; mesh=D009184; confianca=0.6967"
 PMC6083636_01,M1,Medication,cicloplegicedol,"polarity=present; mentions=a12; mention_texts=[""Cicloplegicedol""]; spans=[[582,597]]; char_start=582; char_end=597; evidence_text=Cicloplegicedol; confianca=0.9987"
-PMC6083636_01,A1,AnatomicalSite,right eye,"polarity=present; mentions=a13; mention_texts=[""right eye""]; spans=[[615,624]]; char_start=615; char_end=624; evidence_text=right eye; confianca=0.996"
-PMC6083636_01,A2,AnatomicalSite,re,"polarity=present; mentions=a14; mention_texts=[""RE""]; spans=[[626,628]]; char_start=626; char_end=628; evidence_text=RE; confianca=0.997"
-PMC6083636_01,R1,ExamResult,plano,"polarity=present; mentions=a15|a19; mention_texts=[""plano"",""plano""]; spans=[[634,639],[677,682]]; char_start=634; char_end=639; evidence_text=plano; confianca=0.9691"
+PMC6083636_01,A1,AnatomicalSite,right eye,"polarity=present; mentions=a13|a14|a17|a18; mention_texts=[""right eye"",""RE"",""left eye"",""LE""]; spans=[[615,624],[626,628],[663,671],[673,675]]; char_start=615; char_end=624; evidence_text=right eye; mesh=ANAT026; confianca=0.9976"
+PMC6083636_01,R1,ExamResult,plano,"polarity=present; mentions=a15|a19; mention_texts=[""plano"",""plano""]; spans=[[634,639],[677,682]]; char_start=634; char_end=639; evidence_text=plano; mesh=D013693; confianca=0.9691"
 PMC6083636_01,R2,ExamResult,10,"polarity=present; mentions=a16; mention_texts=[""10""]; spans=[[648,650]]; char_start=648; char_end=650; evidence_text=10; confianca=0.6201"
-PMC6083636_01,A3,AnatomicalSite,left eye,"polarity=present; mentions=a17; mention_texts=[""left eye""]; spans=[[663,671]]; char_start=663; char_end=671; evidence_text=left eye; confianca=0.9955"
-PMC6083636_01,A4,AnatomicalSite,le,"polarity=present; mentions=a18; mention_texts=[""LE""]; spans=[[673,675]]; char_start=673; char_end=675; evidence_text=LE; confianca=0.9976"
+PMC6083636_01,C1,Concept,D000550,code=D000550; vocabulary=MeSH
+PMC6083636_01,C2,Concept,D013285,code=D013285; vocabulary=MeSH
+PMC6083636_01,C3,Concept,D005128,code=D005128; vocabulary=MeSH
+PMC6083636_01,C4,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC6083636_01,C5,Concept,ANAT018,code=ANAT018; vocabulary=AnatomicalSite
+PMC6083636_01,C6,Concept,D000417,code=D000417; vocabulary=MeSH
+PMC6083636_01,C7,Concept,D015354,code=D015354; vocabulary=MeSH
+PMC6083636_01,C8,Concept,D009184,code=D009184; vocabulary=MeSH
+PMC6083636_01,C9,Concept,ANAT026,code=ANAT026; vocabulary=AnatomicalSite
+PMC6083636_01,C10,Concept,D013693,code=D013693; vocabulary=MeSH

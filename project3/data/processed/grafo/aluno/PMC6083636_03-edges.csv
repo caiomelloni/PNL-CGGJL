@@ -27,3 +27,10 @@ PMC6083636_03,e25,F1,A2,LOCATED_IN,"mention_pairs=[[""a19"",""a14""]]; evidence_
 PMC6083636_03,e26,F1,A3,LOCATED_IN,"mention_pairs=[[""a19"",""a17""]]; evidence_spans=[[448,587]]; char_start=448; char_end=587; evidence_text=both eyes, although these error scores are expected in less than 20% of the population. Cover-test at near showed an intermittent exotropia; confianca=0.9934"
 PMC6083636_03,e27,F4,A4,LOCATED_IN,"mention_pairs=[[""a23"",""a24""]]; evidence_spans=[[756,792]]; char_start=756; char_end=792; evidence_text=nystagmus was not present in primary; confianca=0.9726"
 PMC6083636_03,e28,E9,F4,REVEALS,"mention_pairs=[[""a25"",""a23""]]; evidence_spans=[[756,835]]; char_start=756; char_end=835; evidence_text=nystagmus was not present in primary position of gaze is the quality of the OCT; confianca=0.9882"
+PMC6083636_03,e29,E1,C1,SAME_AS,
+PMC6083636_03,e30,A2,C2,SAME_AS,
+PMC6083636_03,e31,E2,C3,SAME_AS,
+PMC6083636_03,e32,F1,C4,SAME_AS,
+PMC6083636_03,e33,F2,C5,SAME_AS,
+PMC6083636_03,e34,F4,C5,SAME_AS,
+PMC6083636_03,e35,E9,C6,SAME_AS,

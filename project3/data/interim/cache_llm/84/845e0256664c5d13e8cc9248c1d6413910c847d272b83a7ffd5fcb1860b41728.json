@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"digital vasculitis\", \"score\": 0.15, \"casos_fonte\": [\"fonte_2\"]}, {\"rotulo\": \"bp\", \"score\": 0.08, \"casos_fonte\": [\"fonte_3\"]}]}", "tokens_entrada": 9331, "tokens_saida": 735, "segundos": 7.130175500060432, "custo_usd": 0.04467}

@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"cellulitis\", \"score\": 0.2, \"casos_fonte\": [\"fonte_2\"]}, {\"rotulo\": \"bp\", \"score\": 0.15, \"casos_fonte\": [\"fonte_5\"]}]}", "tokens_entrada": 6200, "tokens_saida": 484, "segundos": 5.683957332978025, "custo_usd": 0.029636000000000003}

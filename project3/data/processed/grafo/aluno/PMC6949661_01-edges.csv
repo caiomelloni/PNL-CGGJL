@@ -17,137 +17,198 @@ PMC6949661_01,e15,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a20""]]; eviden
 PMC6949661_01,e16,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a21""]]; evidence_spans=[[511,526]]; char_start=511; char_end=526; evidence_text=syncopal attack; confianca=1.0"
 PMC6949661_01,e17,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a22""]]; evidence_spans=[[532,552]]; char_start=532; char_end=552; evidence_text=complete blood count; confianca=1.0"
 PMC6949661_01,e18,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a23""]]; evidence_spans=[[557,573]]; char_start=557; char_end=573; evidence_text=biochemical test; confianca=1.0"
-PMC6949661_01,e19,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a25""]]; evidence_spans=[[604,623]]; char_start=604; char_end=623; evidence_text=Computed tomography; confianca=1.0"
-PMC6949661_01,e20,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a26""]]; evidence_spans=[[625,627]]; char_start=625; char_end=627; evidence_text=CT; confianca=1.0"
-PMC6949661_01,e21,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a29""]]; evidence_spans=[[667,670]]; char_start=667; char_end=670; evidence_text=ECG; confianca=1.0"
-PMC6949661_01,e22,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a32""]]; evidence_spans=[[733,749]]; char_start=733; char_end=749; evidence_text=Echocardiography; confianca=1.0"
-PMC6949661_01,e23,P1,S10,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a35""]]; evidence_spans=[[897,903]]; char_start=897; char_end=903; evidence_text=melena; confianca=1.0"
-PMC6949661_01,e24,P1,S11,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a36""]]; evidence_spans=[[915,930]]; char_start=915; char_end=930; evidence_text=syncopal attack; confianca=1.0"
-PMC6949661_01,e25,P1,S12,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a37""]]; evidence_spans=[[948,954]]; char_start=948; char_end=954; evidence_text=nausea; confianca=1.0"
-PMC6949661_01,e26,P1,S13,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a38""]]; evidence_spans=[[975,983]]; char_start=975; char_end=983; evidence_text=vomiting; confianca=1.0"
-PMC6949661_01,e27,P1,H1,HAS_HISTORY,"mention_pairs=[[""P1"",""a39""]]; evidence_spans=[[1007,1026]]; char_start=1007; char_end=1026; evidence_text=alcohol consumption; confianca=1.0"
-PMC6949661_01,e28,P1,H2,HAS_HISTORY,"mention_pairs=[[""P1"",""a40""]]; evidence_spans=[[1028,1044]]; char_start=1028; char_end=1044; evidence_text=analgesic intake; confianca=1.0"
-PMC6949661_01,e29,P1,H3,HAS_HISTORY,"mention_pairs=[[""P1"",""a41""]]; evidence_spans=[[1061,1074]]; char_start=1061; char_end=1074; evidence_text=liver disease; confianca=1.0"
-PMC6949661_01,e30,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a54""]]; evidence_spans=[[1294,1320]]; char_start=1294; char_end=1320; evidence_text=Digital Rectal Examination; confianca=1.0"
-PMC6949661_01,e31,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a55""]]; evidence_spans=[[1322,1325]]; char_start=1322; char_end=1325; evidence_text=DRE; confianca=1.0"
-PMC6949661_01,e32,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a57""]]; evidence_spans=[[1351,1369]]; char_start=1351; char_end=1369; evidence_text=Laboratory results; confianca=1.0"
-PMC6949661_01,e33,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a59""],[""P1"",""a83""]]; evidence_spans=[[1387,1397],[1928,1938]]; char_start=1387; char_end=1397; evidence_text=hemoglobin; confianca=1.0"
-PMC6949661_01,e34,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a63""]]; evidence_spans=[[1426,1430]]; char_start=1426; char_end=1430; evidence_text=urea; confianca=1.0"
-PMC6949661_01,e35,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""a65""]]; evidence_spans=[[1454,1472]]; char_start=1454; char_end=1472; evidence_text=intravenous fluids; confianca=1.0"
-PMC6949661_01,e36,P1,M2,TREATED_WITH,"mention_pairs=[[""P1"",""a66""]]; evidence_spans=[[1477,1499]]; char_start=1477; char_end=1499; evidence_text=proton pump inhibitors; confianca=1.0"
-PMC6949661_01,e37,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""a67""]]; evidence_spans=[[1526,1548]]; char_start=1526; char_end=1548; evidence_text=packed red blood cells; confianca=1.0"
-PMC6949661_01,e38,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a68""]]; evidence_spans=[[1558,1574]]; char_start=1558; char_end=1574; evidence_text=hemoglobin level; confianca=1.0"
-PMC6949661_01,e39,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a69""]]; evidence_spans=[[1590,1616]]; char_start=1590; char_end=1616; evidence_text=Esophagogastroduodenoscopy; confianca=1.0"
-PMC6949661_01,e40,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a70""]]; evidence_spans=[[1618,1621]]; char_start=1618; char_end=1621; evidence_text=EGD; confianca=1.0"
-PMC6949661_01,e41,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a75""]]; evidence_spans=[[1728,1739]]; char_start=1728; char_end=1739; evidence_text=Colonoscopy; confianca=1.0"
-PMC6949661_01,e42,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a77""]]; evidence_spans=[[1760,1771]]; char_start=1760; char_end=1771; evidence_text=enteroscopy; confianca=1.0"
-PMC6949661_01,e43,P1,S14,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a84""]]; evidence_spans=[[1961,1967]]; char_start=1961; char_end=1967; evidence_text=melena; confianca=1.0"
-PMC6949661_01,e44,P1,E22,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a85""]]; evidence_spans=[[1969,1983]]; char_start=1969; char_end=1983; evidence_text=CT angiography; confianca=1.0"
-PMC6949661_01,e45,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""a86""]]; evidence_spans=[[2059,2076]]; char_start=2059; char_end=2076; evidence_text=coil embolization; confianca=1.0"
-PMC6949661_01,e46,P1,E23,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a90""]]; evidence_spans=[[2205,2227]]; char_start=2205; char_end=2227; evidence_text=diagnostic laparoscopy; confianca=1.0"
-PMC6949661_01,e47,P1,E24,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a93""]]; evidence_spans=[[2295,2304]]; char_start=2295; char_end=2304; evidence_text=Endoscopy; confianca=1.0"
-PMC6949661_01,e48,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a94""]]; evidence_spans=[[2337,2344]]; char_start=2337; char_end=2344; evidence_text=jejunal; confianca=1.0"
-PMC6949661_01,e49,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a97""]]; evidence_spans=[[2433,2451]]; char_start=2433; char_end=2451; evidence_text=Midline laparotomy; confianca=1.0"
-PMC6949661_01,e50,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a98""],[""P1"",""a107""]]; evidence_spans=[[2479,2490],[2734,2745]]; char_start=2479; char_end=2490; evidence_text=enteroscope; confianca=1.0"
-PMC6949661_01,e51,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""a110""]]; evidence_spans=[[2827,2842]]; char_start=2827; char_end=2842; evidence_text=Wedge resection; confianca=1.0"
-PMC6949661_01,e52,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""a112""]]; evidence_spans=[[2910,2925]]; char_start=2910; char_end=2925; evidence_text=smooth recovery; confianca=1.0"
-PMC6949661_01,e53,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""a113""],[""P1"",""a115""]]; evidence_spans=[[2935,2942],[3041,3048]]; char_start=2935; char_end=2942; evidence_text=surgery; confianca=1.0"
-PMC6949661_01,e54,P1,S15,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a114""]]; evidence_spans=[[2983,2991]]; char_start=2983; char_end=2991; evidence_text=bleeding; confianca=1.0"
-PMC6949661_01,e55,P1,S16,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a116""]]; evidence_spans=[[3061,3069]]; char_start=3061; char_end=3069; evidence_text=symptoms; confianca=1.0"
-PMC6949661_01,e56,P1,E25,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a117""]]; evidence_spans=[[3071,3080]]; char_start=3071; char_end=3080; evidence_text=Histology; confianca=1.0"
-PMC6949661_01,e57,P1,F33,HAS_FINDING,"mention_pairs=[[""P1"",""a125""]]; evidence_spans=[[3331,3358]]; char_start=3331; char_end=3358; evidence_text=gastric-type mucosal tissue; confianca=1.0"
-PMC6949661_01,e58,P1,F34,HAS_FINDING,"mention_pairs=[[""P1"",""a126""]]; evidence_spans=[[3360,3379]]; char_start=3360; char_end=3379; evidence_text=Focal crypt rupture; confianca=1.0"
-PMC6949661_01,e59,P1,F35,HAS_FINDING,"mention_pairs=[[""P1"",""a127""]]; evidence_spans=[[3395,3408]]; char_start=3395; char_end=3408; evidence_text=mild reaction; confianca=1.0"
-PMC6949661_01,e60,P1,F36,HAS_FINDING,"mention_pairs=[[""P1"",""a131""]]; evidence_spans=[[3473,3482]]; char_start=3473; char_end=3482; evidence_text=dysplasia; confianca=1.0"
-PMC6949661_01,e61,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a132""]]; evidence_spans=[[3487,3497]]; char_start=3487; char_end=3497; evidence_text=malignancy; confianca=1.0"
-PMC6949661_01,e62,S1,D1,SUPPORTS,"mention_pairs=[[""a1"",""a10""]]; evidence_spans=[[114,308]]; char_start=114; char_end=308; evidence_text=dizzy and confused, with urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.912"
-PMC6949661_01,e63,S2,D1,SUPPORTS,"mention_pairs=[[""a2"",""a10""]]; evidence_spans=[[124,308]]; char_start=124; char_end=308; evidence_text=confused, with urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9194"
-PMC6949661_01,e64,S3,D1,SUPPORTS,"mention_pairs=[[""a3"",""a10""]]; evidence_spans=[[139,308]]; char_start=139; char_end=308; evidence_text=urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9225"
-PMC6949661_01,e65,S4,D1,SUPPORTS,"mention_pairs=[[""a4"",""a10""]]; evidence_spans=[[186,308]]; char_start=186; char_end=308; evidence_text=convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9391"
-PMC6949661_01,e66,S5,D1,SUPPORTS,"mention_pairs=[[""a5"",""a10""]]; evidence_spans=[[222,308]]; char_start=222; char_end=308; evidence_text=fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9525"
-PMC6949661_01,e67,S6,D1,SUPPORTS,"mention_pairs=[[""a6"",""a10""]]; evidence_spans=[[229,308]]; char_start=229; char_end=308; evidence_text=headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9537"
-PMC6949661_01,e68,S7,D1,SUPPORTS,"mention_pairs=[[""a7"",""a10""]]; evidence_spans=[[239,308]]; char_start=239; char_end=308; evidence_text=chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9557"
-PMC6949661_01,e69,S8,D1,SUPPORTS,"mention_pairs=[[""a8"",""a10""]]; evidence_spans=[[251,308]]; char_start=251; char_end=308; evidence_text=shortness of breath and palpitations, or cardiac diseases; confianca=0.9469"
-PMC6949661_01,e70,S9,D1,SUPPORTS,"mention_pairs=[[""a9"",""a10""]]; evidence_spans=[[275,308]]; char_start=275; char_end=308; evidence_text=palpitations, or cardiac diseases; confianca=0.9399"
-PMC6949661_01,e71,F1,D1,SUPPORTS,"mention_pairs=[[""a16"",""a10""]]; evidence_spans=[[292,402]]; char_start=292; char_end=402; evidence_text=cardiac diseases.
+PMC6949661_01,e19,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a25""],[""P1"",""a26""]]; evidence_spans=[[604,623],[625,627]]; char_start=604; char_end=623; evidence_text=Computed tomography; confianca=1.0"
+PMC6949661_01,e20,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a29""]]; evidence_spans=[[667,670]]; char_start=667; char_end=670; evidence_text=ECG; confianca=1.0"
+PMC6949661_01,e21,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a32""]]; evidence_spans=[[733,749]]; char_start=733; char_end=749; evidence_text=Echocardiography; confianca=1.0"
+PMC6949661_01,e22,P1,S10,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a35""]]; evidence_spans=[[897,903]]; char_start=897; char_end=903; evidence_text=melena; confianca=1.0"
+PMC6949661_01,e23,P1,S11,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a36""]]; evidence_spans=[[915,930]]; char_start=915; char_end=930; evidence_text=syncopal attack; confianca=1.0"
+PMC6949661_01,e24,P1,S12,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a37""]]; evidence_spans=[[948,954]]; char_start=948; char_end=954; evidence_text=nausea; confianca=1.0"
+PMC6949661_01,e25,P1,S13,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a38""]]; evidence_spans=[[975,983]]; char_start=975; char_end=983; evidence_text=vomiting; confianca=1.0"
+PMC6949661_01,e26,P1,H1,HAS_HISTORY,"mention_pairs=[[""P1"",""a39""]]; evidence_spans=[[1007,1026]]; char_start=1007; char_end=1026; evidence_text=alcohol consumption; confianca=1.0"
+PMC6949661_01,e27,P1,H2,HAS_HISTORY,"mention_pairs=[[""P1"",""a40""]]; evidence_spans=[[1028,1044]]; char_start=1028; char_end=1044; evidence_text=analgesic intake; confianca=1.0"
+PMC6949661_01,e28,P1,H3,HAS_HISTORY,"mention_pairs=[[""P1"",""a41""]]; evidence_spans=[[1061,1074]]; char_start=1061; char_end=1074; evidence_text=liver disease; confianca=1.0"
+PMC6949661_01,e29,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a54""],[""P1"",""a55""]]; evidence_spans=[[1294,1320],[1322,1325]]; char_start=1294; char_end=1320; evidence_text=Digital Rectal Examination; confianca=1.0"
+PMC6949661_01,e30,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a57""]]; evidence_spans=[[1351,1369]]; char_start=1351; char_end=1369; evidence_text=Laboratory results; confianca=1.0"
+PMC6949661_01,e31,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a59""],[""P1"",""a68""],[""P1"",""a83""]]; evidence_spans=[[1387,1397],[1558,1574],[1928,1938]]; char_start=1387; char_end=1397; evidence_text=hemoglobin; confianca=1.0"
+PMC6949661_01,e32,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a63""]]; evidence_spans=[[1426,1430]]; char_start=1426; char_end=1430; evidence_text=urea; confianca=1.0"
+PMC6949661_01,e33,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""a65""]]; evidence_spans=[[1454,1472]]; char_start=1454; char_end=1472; evidence_text=intravenous fluids; confianca=1.0"
+PMC6949661_01,e34,P1,M2,TREATED_WITH,"mention_pairs=[[""P1"",""a66""]]; evidence_spans=[[1477,1499]]; char_start=1477; char_end=1499; evidence_text=proton pump inhibitors; confianca=1.0"
+PMC6949661_01,e35,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""a67""]]; evidence_spans=[[1526,1548]]; char_start=1526; char_end=1548; evidence_text=packed red blood cells; confianca=1.0"
+PMC6949661_01,e36,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a69""],[""P1"",""a70""]]; evidence_spans=[[1590,1616],[1618,1621]]; char_start=1590; char_end=1616; evidence_text=Esophagogastroduodenoscopy; confianca=1.0"
+PMC6949661_01,e37,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a75""]]; evidence_spans=[[1728,1739]]; char_start=1728; char_end=1739; evidence_text=Colonoscopy; confianca=1.0"
+PMC6949661_01,e38,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a77""]]; evidence_spans=[[1760,1771]]; char_start=1760; char_end=1771; evidence_text=enteroscopy; confianca=1.0"
+PMC6949661_01,e39,P1,S14,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a84""]]; evidence_spans=[[1961,1967]]; char_start=1961; char_end=1967; evidence_text=melena; confianca=1.0"
+PMC6949661_01,e40,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a85""]]; evidence_spans=[[1969,1983]]; char_start=1969; char_end=1983; evidence_text=CT angiography; confianca=1.0"
+PMC6949661_01,e41,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""a86""]]; evidence_spans=[[2059,2076]]; char_start=2059; char_end=2076; evidence_text=coil embolization; confianca=1.0"
+PMC6949661_01,e42,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a90""]]; evidence_spans=[[2205,2227]]; char_start=2205; char_end=2227; evidence_text=diagnostic laparoscopy; confianca=1.0"
+PMC6949661_01,e43,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a93""]]; evidence_spans=[[2295,2304]]; char_start=2295; char_end=2304; evidence_text=Endoscopy; confianca=1.0"
+PMC6949661_01,e44,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a94""]]; evidence_spans=[[2337,2344]]; char_start=2337; char_end=2344; evidence_text=jejunal; confianca=1.0"
+PMC6949661_01,e45,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a97""]]; evidence_spans=[[2433,2451]]; char_start=2433; char_end=2451; evidence_text=Midline laparotomy; confianca=1.0"
+PMC6949661_01,e46,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a98""],[""P1"",""a107""]]; evidence_spans=[[2479,2490],[2734,2745]]; char_start=2479; char_end=2490; evidence_text=enteroscope; confianca=1.0"
+PMC6949661_01,e47,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""a110""]]; evidence_spans=[[2827,2842]]; char_start=2827; char_end=2842; evidence_text=Wedge resection; confianca=1.0"
+PMC6949661_01,e48,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""a112""]]; evidence_spans=[[2910,2925]]; char_start=2910; char_end=2925; evidence_text=smooth recovery; confianca=1.0"
+PMC6949661_01,e49,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""a113""],[""P1"",""a115""]]; evidence_spans=[[2935,2942],[3041,3048]]; char_start=2935; char_end=2942; evidence_text=surgery; confianca=1.0"
+PMC6949661_01,e50,P1,S15,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a114""]]; evidence_spans=[[2983,2991]]; char_start=2983; char_end=2991; evidence_text=bleeding; confianca=1.0"
+PMC6949661_01,e51,P1,S16,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a116""]]; evidence_spans=[[3061,3069]]; char_start=3061; char_end=3069; evidence_text=symptoms; confianca=1.0"
+PMC6949661_01,e52,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a117""]]; evidence_spans=[[3071,3080]]; char_start=3071; char_end=3080; evidence_text=Histology; confianca=1.0"
+PMC6949661_01,e53,P1,F30,HAS_FINDING,"mention_pairs=[[""P1"",""a125""]]; evidence_spans=[[3331,3358]]; char_start=3331; char_end=3358; evidence_text=gastric-type mucosal tissue; confianca=1.0"
+PMC6949661_01,e54,P1,F31,HAS_FINDING,"mention_pairs=[[""P1"",""a126""]]; evidence_spans=[[3360,3379]]; char_start=3360; char_end=3379; evidence_text=Focal crypt rupture; confianca=1.0"
+PMC6949661_01,e55,P1,F32,HAS_FINDING,"mention_pairs=[[""P1"",""a127""]]; evidence_spans=[[3395,3408]]; char_start=3395; char_end=3408; evidence_text=mild reaction; confianca=1.0"
+PMC6949661_01,e56,P1,F33,HAS_FINDING,"mention_pairs=[[""P1"",""a131""]]; evidence_spans=[[3473,3482]]; char_start=3473; char_end=3482; evidence_text=dysplasia; confianca=1.0"
+PMC6949661_01,e57,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a132""]]; evidence_spans=[[3487,3497]]; char_start=3487; char_end=3497; evidence_text=malignancy; confianca=1.0"
+PMC6949661_01,e58,S1,D1,SUPPORTS,"mention_pairs=[[""a1"",""a10""]]; evidence_spans=[[114,308]]; char_start=114; char_end=308; evidence_text=dizzy and confused, with urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.912"
+PMC6949661_01,e59,S2,D1,SUPPORTS,"mention_pairs=[[""a2"",""a10""]]; evidence_spans=[[124,308]]; char_start=124; char_end=308; evidence_text=confused, with urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9194"
+PMC6949661_01,e60,S3,D1,SUPPORTS,"mention_pairs=[[""a3"",""a10""]]; evidence_spans=[[139,308]]; char_start=139; char_end=308; evidence_text=urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9225"
+PMC6949661_01,e61,S4,D1,SUPPORTS,"mention_pairs=[[""a4"",""a10""]]; evidence_spans=[[186,308]]; char_start=186; char_end=308; evidence_text=convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9391"
+PMC6949661_01,e62,S5,D1,SUPPORTS,"mention_pairs=[[""a5"",""a10""]]; evidence_spans=[[222,308]]; char_start=222; char_end=308; evidence_text=fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9525"
+PMC6949661_01,e63,S6,D1,SUPPORTS,"mention_pairs=[[""a6"",""a10""]]; evidence_spans=[[229,308]]; char_start=229; char_end=308; evidence_text=headache, chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9537"
+PMC6949661_01,e64,S7,D1,SUPPORTS,"mention_pairs=[[""a7"",""a10""]]; evidence_spans=[[239,308]]; char_start=239; char_end=308; evidence_text=chest pain, shortness of breath and palpitations, or cardiac diseases; confianca=0.9557"
+PMC6949661_01,e65,S8,D1,SUPPORTS,"mention_pairs=[[""a8"",""a10""]]; evidence_spans=[[251,308]]; char_start=251; char_end=308; evidence_text=shortness of breath and palpitations, or cardiac diseases; confianca=0.9469"
+PMC6949661_01,e66,S9,D1,SUPPORTS,"mention_pairs=[[""a9"",""a10""]]; evidence_spans=[[275,308]]; char_start=275; char_end=308; evidence_text=palpitations, or cardiac diseases; confianca=0.9399"
+PMC6949661_01,e67,F1,D1,SUPPORTS,"mention_pairs=[[""a16"",""a10""]]; evidence_spans=[[292,402]]; char_start=292; char_end=402; evidence_text=cardiac diseases.
 On examination, his pulse was 75 beats per minute, blood pressure 125/78, JVP was not raised; confianca=0.9348"
-PMC6949661_01,e72,F1,D2,SUPPORTS,"mention_pairs=[[""a16"",""a21""]]; evidence_spans=[[396,526]]; char_start=396; char_end=526; evidence_text=raised, S1 and S2 were normal, and no added sounds on the chest examination. The patient was thought to have had a syncopal attack; confianca=0.8539"
-PMC6949661_01,e73,F2,D1,SUPPORTS,"mention_pairs=[[""a19"",""a10""]]; evidence_spans=[[292,446]]; char_start=292; char_end=446; evidence_text=cardiac diseases.
+PMC6949661_01,e68,F1,D2,SUPPORTS,"mention_pairs=[[""a16"",""a21""]]; evidence_spans=[[396,526]]; char_start=396; char_end=526; evidence_text=raised, S1 and S2 were normal, and no added sounds on the chest examination. The patient was thought to have had a syncopal attack; confianca=0.8539"
+PMC6949661_01,e69,F2,D1,SUPPORTS,"mention_pairs=[[""a19"",""a10""]]; evidence_spans=[[292,446]]; char_start=292; char_end=446; evidence_text=cardiac diseases.
 On examination, his pulse was 75 beats per minute, blood pressure 125/78, JVP was not raised, S1 and S2 were normal, and no added sounds; confianca=0.9218"
-PMC6949661_01,e74,F2,D2,SUPPORTS,"mention_pairs=[[""a19"",""a21""]]; evidence_spans=[[434,526]]; char_start=434; char_end=526; evidence_text=added sounds on the chest examination. The patient was thought to have had a syncopal attack; confianca=0.9008"
-PMC6949661_01,e75,F3,D2,SUPPORTS,"mention_pairs=[[""a30"",""a21""]]; evidence_spans=[[511,706]]; char_start=511; char_end=706; evidence_text=syncopal attack. His complete blood count and biochemical test were within the normal range. Computed tomography (CT) scan of the head was unremarkable and ECG showed left ventricular hypertrophy; confianca=0.9141"
-PMC6949661_01,e76,F4,D2,SUPPORTS,"mention_pairs=[[""a31"",""a21""]]; evidence_spans=[[511,731]]; char_start=511; char_end=731; evidence_text=syncopal attack. His complete blood count and biochemical test were within the normal range. Computed tomography (CT) scan of the head was unremarkable and ECG showed left ventricular hypertrophy and early repolarization; confianca=0.909"
-PMC6949661_01,e77,F21,D3,SUPPORTS,"mention_pairs=[[""a89"",""a94""]]; evidence_spans=[[2165,2344]]; char_start=2165; char_end=2344; evidence_text=horseshoe kidney.
+PMC6949661_01,e70,F2,D2,SUPPORTS,"mention_pairs=[[""a19"",""a21""]]; evidence_spans=[[434,526]]; char_start=434; char_end=526; evidence_text=added sounds on the chest examination. The patient was thought to have had a syncopal attack; confianca=0.9008"
+PMC6949661_01,e71,F3,D2,SUPPORTS,"mention_pairs=[[""a30"",""a21""]]; evidence_spans=[[511,706]]; char_start=511; char_end=706; evidence_text=syncopal attack. His complete blood count and biochemical test were within the normal range. Computed tomography (CT) scan of the head was unremarkable and ECG showed left ventricular hypertrophy; confianca=0.9141"
+PMC6949661_01,e72,F4,D2,SUPPORTS,"mention_pairs=[[""a31"",""a21""]]; evidence_spans=[[511,731]]; char_start=511; char_end=731; evidence_text=syncopal attack. His complete blood count and biochemical test were within the normal range. Computed tomography (CT) scan of the head was unremarkable and ECG showed left ventricular hypertrophy and early repolarization; confianca=0.909"
+PMC6949661_01,e73,F21,D3,SUPPORTS,"mention_pairs=[[""a89"",""a94""]]; evidence_spans=[[2165,2344]]; char_start=2165; char_end=2344; evidence_text=horseshoe kidney.
 The patient underwent diagnostic laparoscopy that did not show any abnormality in the jejunal loops externally. Endoscopy was carried out to localize the jejunal; confianca=0.8866"
-PMC6949661_01,e78,F22,D3,SUPPORTS,"mention_pairs=[[""a91"",""a94""]]; evidence_spans=[[2250,2344]]; char_start=2250; char_end=2344; evidence_text=abnormality in the jejunal loops externally. Endoscopy was carried out to localize the jejunal; confianca=0.9073"
-PMC6949661_01,e79,F23,D3,SUPPORTS,"mention_pairs=[[""a95"",""a94""],[""a100"",""a94""]]; evidence_spans=[[2337,2351],[2337,2527]]; char_start=2337; char_end=2351; evidence_text=jejunal lesion; confianca=0.942"
-PMC6949661_01,e80,F33,D4,SUPPORTS,"mention_pairs=[[""a125"",""a132""]]; evidence_spans=[[3331,3497]]; char_start=3331; char_end=3497; evidence_text=gastric-type mucosal tissue. Focal crypt rupture was noted with mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy; confianca=0.8798"
-PMC6949661_01,e81,F34,D4,SUPPORTS,"mention_pairs=[[""a126"",""a132""]]; evidence_spans=[[3360,3497]]; char_start=3360; char_end=3497; evidence_text=Focal crypt rupture was noted with mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy; confianca=0.8924"
-PMC6949661_01,e82,F35,D4,SUPPORTS,"mention_pairs=[[""a127"",""a132""]]; evidence_spans=[[3395,3497]]; char_start=3395; char_end=3497; evidence_text=mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy; confianca=0.8912"
-PMC6949661_01,e83,F36,D4,SUPPORTS,"mention_pairs=[[""a131"",""a132""]]; evidence_spans=[[3473,3497]]; char_start=3473; char_end=3497; evidence_text=dysplasia and malignancy; confianca=0.9169"
-PMC6949661_01,e84,E1,R1,HAS_RESULT,"mention_pairs=[[""a11"",""a12""]]; evidence_spans=[[330,359]]; char_start=330; char_end=359; evidence_text=pulse was 75 beats per minute; confianca=0.9503"
-PMC6949661_01,e85,E3,R2,HAS_RESULT,"mention_pairs=[[""a15"",""a14""]]; evidence_spans=[[376,387]]; char_start=376; char_end=387; evidence_text=125/78, JVP; confianca=0.979"
-PMC6949661_01,e86,E4,F1,REVEALS,"mention_pairs=[[""a17"",""a16""]]; evidence_spans=[[396,413]]; char_start=396; char_end=413; evidence_text=raised, S1 and S2; confianca=0.9853"
-PMC6949661_01,e87,E4,R3,HAS_RESULT,"mention_pairs=[[""a17"",""a18""]]; evidence_spans=[[404,425]]; char_start=404; char_end=425; evidence_text=S1 and S2 were normal; confianca=0.7468"
-PMC6949661_01,e88,E5,F2,REVEALS,"mention_pairs=[[""a20"",""a19""]]; evidence_spans=[[434,471]]; char_start=434; char_end=471; evidence_text=added sounds on the chest examination; confianca=0.9898"
-PMC6949661_01,e89,E7,R4,HAS_RESULT,"mention_pairs=[[""a23"",""a24""]]; evidence_spans=[[557,602]]; char_start=557; char_end=602; evidence_text=biochemical test were within the normal range; confianca=0.7325"
-PMC6949661_01,e90,E10,R5,HAS_RESULT,"mention_pairs=[[""a29"",""a28""]]; evidence_spans=[[650,670]]; char_start=650; char_end=670; evidence_text=unremarkable and ECG; confianca=0.9653"
-PMC6949661_01,e91,E10,F3,REVEALS,"mention_pairs=[[""a29"",""a30""]]; evidence_spans=[[667,706]]; char_start=667; char_end=706; evidence_text=ECG showed left ventricular hypertrophy; confianca=0.9761"
-PMC6949661_01,e92,E11,F4,REVEALS,"mention_pairs=[[""a32"",""a31""]]; evidence_spans=[[711,749]]; char_start=711; char_end=749; evidence_text=early repolarization. Echocardiography; confianca=0.9853"
-PMC6949661_01,e93,E11,F5,REVEALS,"mention_pairs=[[""a32"",""a33""]]; evidence_spans=[[733,789]]; char_start=733; char_end=789; evidence_text=Echocardiography, apart from moderate septal hypertrophy; confianca=0.9425"
-PMC6949661_01,e94,E11,R5,HAS_RESULT,"mention_pairs=[[""a32"",""a34""]]; evidence_spans=[[733,817]]; char_start=733; char_end=817; evidence_text=Echocardiography, apart from moderate septal hypertrophy, was otherwise unremarkable; confianca=0.8274"
-PMC6949661_01,e95,F3,A1,LOCATED_IN,"mention_pairs=[[""a30"",""a27""]]; evidence_spans=[[641,706]]; char_start=641; char_end=706; evidence_text=head was unremarkable and ECG showed left ventricular hypertrophy; confianca=0.9951"
-PMC6949661_01,e96,F7,A2,LOCATED_IN,"mention_pairs=[[""a47"",""a46""]]; evidence_spans=[[1184,1200]]; char_start=1184; char_end=1200; evidence_text=abdomen was soft; confianca=0.9961"
-PMC6949661_01,e97,E2,F6,REVEALS,"mention_pairs=[[""a44"",""a42""]]; evidence_spans=[[1121,1162]]; char_start=1121; char_end=1162; evidence_text=tachycardia of 122 bpm but blood pressure; confianca=0.9861"
-PMC6949661_01,e98,E2,R6,HAS_RESULT,"mention_pairs=[[""a44"",""a43""]]; evidence_spans=[[1136,1162]]; char_start=1136; char_end=1162; evidence_text=122 bpm but blood pressure; confianca=0.9726"
-PMC6949661_01,e99,E2,R3,HAS_RESULT,"mention_pairs=[[""a44"",""a45""]]; evidence_spans=[[1148,1178]]; char_start=1148; char_end=1178; evidence_text=blood pressure remained normal; confianca=0.8581"
-PMC6949661_01,e100,E2,F7,REVEALS,"mention_pairs=[[""a44"",""a47""]]; evidence_spans=[[1148,1200]]; char_start=1148; char_end=1200; evidence_text=blood pressure remained normal. His abdomen was soft; confianca=0.9616"
-PMC6949661_01,e101,E2,F8,REVEALS,"mention_pairs=[[""a44"",""a48""]]; evidence_spans=[[1148,1205]]; char_start=1148; char_end=1205; evidence_text=blood pressure remained normal. His abdomen was soft, lax; confianca=0.9587"
-PMC6949661_01,e102,E2,F9,REVEALS,"mention_pairs=[[""a44"",""a49""]]; evidence_spans=[[1148,1216]]; char_start=1148; char_end=1216; evidence_text=blood pressure remained normal. His abdomen was soft, lax, nontender; confianca=0.9578"
-PMC6949661_01,e103,E12,F10,REVEALS,"mention_pairs=[[""a54"",""a50""]]; evidence_spans=[[1226,1320]]; char_start=1226; char_end=1320; evidence_text=distended. No masses were appreciated and bowel sounds were normal. Digital Rectal Examination; confianca=0.9829"
-PMC6949661_01,e104,E12,F11,REVEALS,"mention_pairs=[[""a54"",""a51""]]; evidence_spans=[[1240,1320]]; char_start=1240; char_end=1320; evidence_text=masses were appreciated and bowel sounds were normal. Digital Rectal Examination; confianca=0.9823"
-PMC6949661_01,e105,E12,F12,REVEALS,"mention_pairs=[[""a54"",""a52""]]; evidence_spans=[[1268,1320]]; char_start=1268; char_end=1320; evidence_text=bowel sounds were normal. Digital Rectal Examination; confianca=0.9825"
-PMC6949661_01,e106,E12,R3,HAS_RESULT,"mention_pairs=[[""a54"",""a53""]]; evidence_spans=[[1286,1320]]; char_start=1286; char_end=1320; evidence_text=normal. Digital Rectal Examination; confianca=0.979"
-PMC6949661_01,e107,E13,F13,REVEALS,"mention_pairs=[[""a55"",""a56""]]; evidence_spans=[[1322,1349]]; char_start=1322; char_end=1349; evidence_text=DRE) showed melanotic stool; confianca=0.976"
-PMC6949661_01,e108,E15,R7,HAS_RESULT,"mention_pairs=[[""a59"",""a58""]]; evidence_spans=[[1379,1397]]; char_start=1379; char_end=1397; evidence_text=drop in hemoglobin; confianca=0.975"
-PMC6949661_01,e109,E15,R8,HAS_RESULT,"mention_pairs=[[""a59"",""a60""]]; evidence_spans=[[1387,1407]]; char_start=1387; char_end=1407; evidence_text=hemoglobin from 13.2; confianca=0.8366"
-PMC6949661_01,e110,E16,R9,HAS_RESULT,"mention_pairs=[[""a63"",""a61""]]; evidence_spans=[[1411,1430]]; char_start=1411; char_end=1430; evidence_text=8.4 and a high urea; confianca=0.9737"
-PMC6949661_01,e111,E16,R10,HAS_RESULT,"mention_pairs=[[""a63"",""a62""]]; evidence_spans=[[1421,1430]]; char_start=1421; char_end=1430; evidence_text=high urea; confianca=0.9795"
-PMC6949661_01,e112,E16,R11,HAS_RESULT,"mention_pairs=[[""a63"",""a64""]]; evidence_spans=[[1426,1437]]; char_start=1426; char_end=1437; evidence_text=urea of 7.4; confianca=0.9187"
-PMC6949661_01,e113,F14,A3,LOCATED_IN,"mention_pairs=[[""a73"",""a72""]]; evidence_spans=[[1659,1709]]; char_start=1659; char_end=1709; evidence_text=third part of the duodenum with no active bleeding; confianca=0.9951"
-PMC6949661_01,e114,E19,R12,HAS_RESULT,"mention_pairs=[[""a70"",""a71""]]; evidence_spans=[[1618,1648]]; char_start=1618; char_end=1648; evidence_text=EGD) showed normal examination; confianca=0.8754"
-PMC6949661_01,e115,E20,F14,REVEALS,"mention_pairs=[[""a75"",""a73""]]; evidence_spans=[[1694,1739]]; char_start=1694; char_end=1739; evidence_text=active bleeding or altered blood. Colonoscopy; confianca=0.9778"
-PMC6949661_01,e116,E20,F15,REVEALS,"mention_pairs=[[""a75"",""a74""]]; evidence_spans=[[1713,1739]]; char_start=1713; char_end=1739; evidence_text=altered blood. Colonoscopy; confianca=0.9853"
-PMC6949661_01,e117,E21,F16,REVEALS,"mention_pairs=[[""a77"",""a78""]]; evidence_spans=[[1760,1801]]; char_start=1760; char_end=1801; evidence_text=enteroscopy showed a jejunal diverticulum; confianca=0.975"
-PMC6949661_01,e118,E21,R3,HAS_RESULT,"mention_pairs=[[""a77"",""a76""]]; evidence_spans=[[1744,1771]]; char_start=1744; char_end=1771; evidence_text=normal, whereas enteroscopy; confianca=0.9774"
-PMC6949661_01,e119,F17,A4,LOCATED_IN,"mention_pairs=[[""a80"",""a79""]]; evidence_spans=[[1824,1851]]; char_start=1824; char_end=1851; evidence_text=pylorus with fresh bleeding; confianca=0.9956"
-PMC6949661_01,e120,E21,F17,REVEALS,"mention_pairs=[[""a77"",""a80""]]; evidence_spans=[[1760,1851]]; char_start=1760; char_end=1851; evidence_text=enteroscopy showed a jejunal diverticulum about 50 cms from the pylorus with fresh bleeding; confianca=0.9456"
-PMC6949661_01,e121,E15,F18,REVEALS,"mention_pairs=[[""a83"",""a81""]]; evidence_spans=[[1881,1938]]; char_start=1881; char_end=1938; evidence_text=hemodynamically stable with no further drop in hemoglobin; confianca=0.9866"
-PMC6949661_01,e122,E15,F19,REVEALS,"mention_pairs=[[""a83"",""a82""]]; evidence_spans=[[1920,1938]]; char_start=1920; char_end=1938; evidence_text=drop in hemoglobin; confianca=0.9843"
-PMC6949661_01,e123,T2,F20,REVEALS,"mention_pairs=[[""a86"",""a87""]]; evidence_spans=[[2059,2114]]; char_start=2059; char_end=2114; evidence_text=coil embolization, but it did not reveal vascular blush; confianca=0.4995"
-PMC6949661_01,e124,F20,A5,LOCATED_IN,"mention_pairs=[[""a87"",""a88""]]; evidence_spans=[[2100,2135]]; char_start=2100; char_end=2135; evidence_text=vascular blush into the small bowel; confianca=0.9641"
-PMC6949661_01,e125,E23,F21,REVEALS,"mention_pairs=[[""a90"",""a89""]]; evidence_spans=[[2165,2227]]; char_start=2165; char_end=2227; evidence_text=horseshoe kidney.
+PMC6949661_01,e74,F22,D3,SUPPORTS,"mention_pairs=[[""a91"",""a94""]]; evidence_spans=[[2250,2344]]; char_start=2250; char_end=2344; evidence_text=abnormality in the jejunal loops externally. Endoscopy was carried out to localize the jejunal; confianca=0.9073"
+PMC6949661_01,e75,F23,D3,SUPPORTS,"mention_pairs=[[""a95"",""a94""],[""a100"",""a94""]]; evidence_spans=[[2337,2351],[2337,2527]]; char_start=2337; char_end=2351; evidence_text=jejunal lesion; confianca=0.942"
+PMC6949661_01,e76,F30,D4,SUPPORTS,"mention_pairs=[[""a125"",""a132""]]; evidence_spans=[[3331,3497]]; char_start=3331; char_end=3497; evidence_text=gastric-type mucosal tissue. Focal crypt rupture was noted with mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy; confianca=0.8798"
+PMC6949661_01,e77,F31,D4,SUPPORTS,"mention_pairs=[[""a126"",""a132""]]; evidence_spans=[[3360,3497]]; char_start=3360; char_end=3497; evidence_text=Focal crypt rupture was noted with mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy; confianca=0.8924"
+PMC6949661_01,e78,F32,D4,SUPPORTS,"mention_pairs=[[""a127"",""a132""]]; evidence_spans=[[3395,3497]]; char_start=3395; char_end=3497; evidence_text=mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy; confianca=0.8912"
+PMC6949661_01,e79,F33,D4,SUPPORTS,"mention_pairs=[[""a131"",""a132""]]; evidence_spans=[[3473,3497]]; char_start=3473; char_end=3497; evidence_text=dysplasia and malignancy; confianca=0.9169"
+PMC6949661_01,e80,E1,R1,HAS_RESULT,"mention_pairs=[[""a11"",""a12""]]; evidence_spans=[[330,359]]; char_start=330; char_end=359; evidence_text=pulse was 75 beats per minute; confianca=0.9503"
+PMC6949661_01,e81,E3,R2,HAS_RESULT,"mention_pairs=[[""a15"",""a14""]]; evidence_spans=[[376,387]]; char_start=376; char_end=387; evidence_text=125/78, JVP; confianca=0.979"
+PMC6949661_01,e82,E4,F1,REVEALS,"mention_pairs=[[""a17"",""a16""]]; evidence_spans=[[396,413]]; char_start=396; char_end=413; evidence_text=raised, S1 and S2; confianca=0.9853"
+PMC6949661_01,e83,E4,R3,HAS_RESULT,"mention_pairs=[[""a17"",""a18""]]; evidence_spans=[[404,425]]; char_start=404; char_end=425; evidence_text=S1 and S2 were normal; confianca=0.7468"
+PMC6949661_01,e84,E5,F2,REVEALS,"mention_pairs=[[""a20"",""a19""]]; evidence_spans=[[434,471]]; char_start=434; char_end=471; evidence_text=added sounds on the chest examination; confianca=0.9898"
+PMC6949661_01,e85,E7,R4,HAS_RESULT,"mention_pairs=[[""a23"",""a24""]]; evidence_spans=[[557,602]]; char_start=557; char_end=602; evidence_text=biochemical test were within the normal range; confianca=0.7325"
+PMC6949661_01,e86,E9,R5,HAS_RESULT,"mention_pairs=[[""a29"",""a28""]]; evidence_spans=[[650,670]]; char_start=650; char_end=670; evidence_text=unremarkable and ECG; confianca=0.9653"
+PMC6949661_01,e87,E9,F3,REVEALS,"mention_pairs=[[""a29"",""a30""]]; evidence_spans=[[667,706]]; char_start=667; char_end=706; evidence_text=ECG showed left ventricular hypertrophy; confianca=0.9761"
+PMC6949661_01,e88,E10,F4,REVEALS,"mention_pairs=[[""a32"",""a31""]]; evidence_spans=[[711,749]]; char_start=711; char_end=749; evidence_text=early repolarization. Echocardiography; confianca=0.9853"
+PMC6949661_01,e89,E10,F5,REVEALS,"mention_pairs=[[""a32"",""a33""]]; evidence_spans=[[733,789]]; char_start=733; char_end=789; evidence_text=Echocardiography, apart from moderate septal hypertrophy; confianca=0.9425"
+PMC6949661_01,e90,E10,R5,HAS_RESULT,"mention_pairs=[[""a32"",""a34""]]; evidence_spans=[[733,817]]; char_start=733; char_end=817; evidence_text=Echocardiography, apart from moderate septal hypertrophy, was otherwise unremarkable; confianca=0.8274"
+PMC6949661_01,e91,F3,A1,LOCATED_IN,"mention_pairs=[[""a30"",""a27""]]; evidence_spans=[[641,706]]; char_start=641; char_end=706; evidence_text=head was unremarkable and ECG showed left ventricular hypertrophy; confianca=0.9951"
+PMC6949661_01,e92,F7,A2,LOCATED_IN,"mention_pairs=[[""a47"",""a46""]]; evidence_spans=[[1184,1200]]; char_start=1184; char_end=1200; evidence_text=abdomen was soft; confianca=0.9961"
+PMC6949661_01,e93,E2,F6,REVEALS,"mention_pairs=[[""a44"",""a42""]]; evidence_spans=[[1121,1162]]; char_start=1121; char_end=1162; evidence_text=tachycardia of 122 bpm but blood pressure; confianca=0.9861"
+PMC6949661_01,e94,E2,R6,HAS_RESULT,"mention_pairs=[[""a44"",""a43""]]; evidence_spans=[[1136,1162]]; char_start=1136; char_end=1162; evidence_text=122 bpm but blood pressure; confianca=0.9726"
+PMC6949661_01,e95,E2,R3,HAS_RESULT,"mention_pairs=[[""a44"",""a45""]]; evidence_spans=[[1148,1178]]; char_start=1148; char_end=1178; evidence_text=blood pressure remained normal; confianca=0.8581"
+PMC6949661_01,e96,E2,F7,REVEALS,"mention_pairs=[[""a44"",""a47""]]; evidence_spans=[[1148,1200]]; char_start=1148; char_end=1200; evidence_text=blood pressure remained normal. His abdomen was soft; confianca=0.9616"
+PMC6949661_01,e97,E2,F8,REVEALS,"mention_pairs=[[""a44"",""a48""]]; evidence_spans=[[1148,1205]]; char_start=1148; char_end=1205; evidence_text=blood pressure remained normal. His abdomen was soft, lax; confianca=0.9587"
+PMC6949661_01,e98,E2,F9,REVEALS,"mention_pairs=[[""a44"",""a49""]]; evidence_spans=[[1148,1216]]; char_start=1148; char_end=1216; evidence_text=blood pressure remained normal. His abdomen was soft, lax, nontender; confianca=0.9578"
+PMC6949661_01,e99,E11,F10,REVEALS,"mention_pairs=[[""a54"",""a50""]]; evidence_spans=[[1226,1320]]; char_start=1226; char_end=1320; evidence_text=distended. No masses were appreciated and bowel sounds were normal. Digital Rectal Examination; confianca=0.9829"
+PMC6949661_01,e100,E11,F11,REVEALS,"mention_pairs=[[""a54"",""a51""]]; evidence_spans=[[1240,1320]]; char_start=1240; char_end=1320; evidence_text=masses were appreciated and bowel sounds were normal. Digital Rectal Examination; confianca=0.9823"
+PMC6949661_01,e101,E11,F12,REVEALS,"mention_pairs=[[""a54"",""a52""]]; evidence_spans=[[1268,1320]]; char_start=1268; char_end=1320; evidence_text=bowel sounds were normal. Digital Rectal Examination; confianca=0.9825"
+PMC6949661_01,e102,E11,R3,HAS_RESULT,"mention_pairs=[[""a54"",""a53""]]; evidence_spans=[[1286,1320]]; char_start=1286; char_end=1320; evidence_text=normal. Digital Rectal Examination; confianca=0.979"
+PMC6949661_01,e103,E11,F13,REVEALS,"mention_pairs=[[""a55"",""a56""]]; evidence_spans=[[1322,1349]]; char_start=1322; char_end=1349; evidence_text=DRE) showed melanotic stool; confianca=0.976"
+PMC6949661_01,e104,E13,R7,HAS_RESULT,"mention_pairs=[[""a59"",""a58""]]; evidence_spans=[[1379,1397]]; char_start=1379; char_end=1397; evidence_text=drop in hemoglobin; confianca=0.975"
+PMC6949661_01,e105,E13,R8,HAS_RESULT,"mention_pairs=[[""a59"",""a60""]]; evidence_spans=[[1387,1407]]; char_start=1387; char_end=1407; evidence_text=hemoglobin from 13.2; confianca=0.8366"
+PMC6949661_01,e106,E14,R9,HAS_RESULT,"mention_pairs=[[""a63"",""a61""]]; evidence_spans=[[1411,1430]]; char_start=1411; char_end=1430; evidence_text=8.4 and a high urea; confianca=0.9737"
+PMC6949661_01,e107,E14,R10,HAS_RESULT,"mention_pairs=[[""a63"",""a62""]]; evidence_spans=[[1421,1430]]; char_start=1421; char_end=1430; evidence_text=high urea; confianca=0.9795"
+PMC6949661_01,e108,E14,R11,HAS_RESULT,"mention_pairs=[[""a63"",""a64""]]; evidence_spans=[[1426,1437]]; char_start=1426; char_end=1437; evidence_text=urea of 7.4; confianca=0.9187"
+PMC6949661_01,e109,F14,A3,LOCATED_IN,"mention_pairs=[[""a73"",""a72""]]; evidence_spans=[[1659,1709]]; char_start=1659; char_end=1709; evidence_text=third part of the duodenum with no active bleeding; confianca=0.9951"
+PMC6949661_01,e110,E15,R12,HAS_RESULT,"mention_pairs=[[""a70"",""a71""]]; evidence_spans=[[1618,1648]]; char_start=1618; char_end=1648; evidence_text=EGD) showed normal examination; confianca=0.8754"
+PMC6949661_01,e111,E16,F14,REVEALS,"mention_pairs=[[""a75"",""a73""]]; evidence_spans=[[1694,1739]]; char_start=1694; char_end=1739; evidence_text=active bleeding or altered blood. Colonoscopy; confianca=0.9778"
+PMC6949661_01,e112,E16,F15,REVEALS,"mention_pairs=[[""a75"",""a74""]]; evidence_spans=[[1713,1739]]; char_start=1713; char_end=1739; evidence_text=altered blood. Colonoscopy; confianca=0.9853"
+PMC6949661_01,e113,E17,F16,REVEALS,"mention_pairs=[[""a77"",""a78""]]; evidence_spans=[[1760,1801]]; char_start=1760; char_end=1801; evidence_text=enteroscopy showed a jejunal diverticulum; confianca=0.975"
+PMC6949661_01,e114,E17,R3,HAS_RESULT,"mention_pairs=[[""a77"",""a76""]]; evidence_spans=[[1744,1771]]; char_start=1744; char_end=1771; evidence_text=normal, whereas enteroscopy; confianca=0.9774"
+PMC6949661_01,e115,F17,A4,LOCATED_IN,"mention_pairs=[[""a80"",""a79""]]; evidence_spans=[[1824,1851]]; char_start=1824; char_end=1851; evidence_text=pylorus with fresh bleeding; confianca=0.9956"
+PMC6949661_01,e116,E17,F17,REVEALS,"mention_pairs=[[""a77"",""a80""]]; evidence_spans=[[1760,1851]]; char_start=1760; char_end=1851; evidence_text=enteroscopy showed a jejunal diverticulum about 50 cms from the pylorus with fresh bleeding; confianca=0.9456"
+PMC6949661_01,e117,E13,F18,REVEALS,"mention_pairs=[[""a83"",""a81""]]; evidence_spans=[[1881,1938]]; char_start=1881; char_end=1938; evidence_text=hemodynamically stable with no further drop in hemoglobin; confianca=0.9866"
+PMC6949661_01,e118,E13,F19,REVEALS,"mention_pairs=[[""a83"",""a82""]]; evidence_spans=[[1920,1938]]; char_start=1920; char_end=1938; evidence_text=drop in hemoglobin; confianca=0.9843"
+PMC6949661_01,e119,T2,F20,REVEALS,"mention_pairs=[[""a86"",""a87""]]; evidence_spans=[[2059,2114]]; char_start=2059; char_end=2114; evidence_text=coil embolization, but it did not reveal vascular blush; confianca=0.4995"
+PMC6949661_01,e120,F20,A5,LOCATED_IN,"mention_pairs=[[""a87"",""a88""]]; evidence_spans=[[2100,2135]]; char_start=2100; char_end=2135; evidence_text=vascular blush into the small bowel; confianca=0.9641"
+PMC6949661_01,e121,E19,F21,REVEALS,"mention_pairs=[[""a90"",""a89""]]; evidence_spans=[[2165,2227]]; char_start=2165; char_end=2227; evidence_text=horseshoe kidney.
 The patient underwent diagnostic laparoscopy; confianca=0.9867"
-PMC6949661_01,e126,F22,A6,LOCATED_IN,"mention_pairs=[[""a91"",""a92""]]; evidence_spans=[[2250,2282]]; char_start=2250; char_end=2282; evidence_text=abnormality in the jejunal loops; confianca=0.9616"
-PMC6949661_01,e127,E24,F22,REVEALS,"mention_pairs=[[""a93"",""a91""]]; evidence_spans=[[2250,2304]]; char_start=2250; char_end=2304; evidence_text=abnormality in the jejunal loops externally. Endoscopy; confianca=0.9876"
-PMC6949661_01,e128,E24,F23,REVEALS,"mention_pairs=[[""a93"",""a95""]]; evidence_spans=[[2295,2351]]; char_start=2295; char_end=2351; evidence_text=Endoscopy was carried out to localize the jejunal lesion; confianca=0.9479"
-PMC6949661_01,e129,T3,A7,LOCATED_IN,"mention_pairs=[[""a97"",""a96""]]; evidence_spans=[[2403,2451]]; char_start=2403; char_end=2451; evidence_text=duodenojejunal (DJ) junction. Midline laparotomy; confianca=0.9678"
-PMC6949661_01,e130,T4,A8,LOCATED_IN,"mention_pairs=[[""a98"",""a99""]]; evidence_spans=[[2479,2511]]; char_start=2479; char_end=2511; evidence_text=enteroscope to the upper jejunum; confianca=0.6043"
-PMC6949661_01,e131,F23,A9,LOCATED_IN,"mention_pairs=[[""a100"",""a101""]]; evidence_spans=[[2521,2574]]; char_start=2521; char_end=2574; evidence_text=lesion was seen on the serosal surface of the jejunum; confianca=0.9682"
-PMC6949661_01,e132,F24,A10,LOCATED_IN,"mention_pairs=[[""a103"",""a102""]]; evidence_spans=[[2590,2660]]; char_start=2590; char_end=2660; evidence_text=DJ junction which endoscopically appeared as a suspicious diverticulum; confianca=0.9945"
-PMC6949661_01,e133,T4,F23,REVEALS,"mention_pairs=[[""a98"",""a100""]]; evidence_spans=[[2479,2527]]; char_start=2479; char_end=2527; evidence_text=enteroscope to the upper jejunum. A small lesion; confianca=0.4771"
-PMC6949661_01,e134,F27,A11,LOCATED_IN,"mention_pairs=[[""a109"",""a108""]]; evidence_spans=[[2790,2812]]; char_start=2790; char_end=2812; evidence_text=bowel but no pathology; confianca=0.995"
-PMC6949661_01,e135,T4,F24,REVEALS,"mention_pairs=[[""a107"",""a103""]]; evidence_spans=[[2637,2745]]; char_start=2637; char_end=2745; evidence_text=suspicious diverticulum with whitish mucosal plaques. There was no active bleeding or clots. The enteroscope; confianca=0.7448"
-PMC6949661_01,e136,T4,F25,REVEALS,"mention_pairs=[[""a107"",""a104""]]; evidence_spans=[[2666,2745]]; char_start=2666; char_end=2745; evidence_text=whitish mucosal plaques. There was no active bleeding or clots. The enteroscope; confianca=0.7719"
-PMC6949661_01,e137,T4,F14,REVEALS,"mention_pairs=[[""a107"",""a105""]]; evidence_spans=[[2704,2745]]; char_start=2704; char_end=2745; evidence_text=active bleeding or clots. The enteroscope; confianca=0.7119"
-PMC6949661_01,e138,T4,F26,REVEALS,"mention_pairs=[[""a107"",""a106""]]; evidence_spans=[[2723,2745]]; char_start=2723; char_end=2745; evidence_text=clots. The enteroscope; confianca=0.8512"
-PMC6949661_01,e139,T5,F27,REVEALS,"mention_pairs=[[""a110"",""a109""]]; evidence_spans=[[2803,2842]]; char_start=2803; char_end=2842; evidence_text=pathology was observed. Wedge resection; confianca=0.8174"
-PMC6949661_01,e140,T5,F28,REVEALS,"mention_pairs=[[""a110"",""a111""]]; evidence_spans=[[2827,2875]]; char_start=2827; char_end=2875; evidence_text=Wedge resection of the suspicious jejunal lesion; confianca=0.6039"
-PMC6949661_01,e141,E25,F29,REVEALS,"mention_pairs=[[""a117"",""a118""]]; evidence_spans=[[3071,3116]]; char_start=3071; char_end=3116; evidence_text=Histology showed a small jejunal diverticulum; confianca=0.9752"
-PMC6949661_01,e142,E25,F30,REVEALS,"mention_pairs=[[""a117"",""a119""]]; evidence_spans=[[3071,3148]]; char_start=3071; char_end=3148; evidence_text=Histology showed a small jejunal diverticulum with gastric heterotopic tissue; confianca=0.9619"
-PMC6949661_01,e143,F31,A5,LOCATED_IN,"mention_pairs=[[""a120"",""a121""]]; evidence_spans=[[3177,3214]]; char_start=3177; char_end=3214; evidence_text=false diverticulum of the small bowel; confianca=0.9607"
-PMC6949661_01,e144,F32,A12,LOCATED_IN,"mention_pairs=[[""a123"",""a122""]]; evidence_spans=[[3216,3266]]; char_start=3216; char_end=3266; evidence_text=jejunum) showing a focal, cystically dilated gland; confianca=0.9955"
-PMC6949661_01,e145,E25,F31,REVEALS,"mention_pairs=[[""a117"",""a120""]]; evidence_spans=[[3071,3195]]; char_start=3071; char_end=3195; evidence_text=Histology showed a small jejunal diverticulum with gastric heterotopic tissue. The specimen consists of a false diverticulum; confianca=0.9491"
-PMC6949661_01,e146,E25,F32,REVEALS,"mention_pairs=[[""a117"",""a123""]]; evidence_spans=[[3071,3266]]; char_start=3071; char_end=3266; evidence_text=Histology showed a small jejunal diverticulum with gastric heterotopic tissue. The specimen consists of a false diverticulum of the small bowel (jejunum) showing a focal, cystically dilated gland; confianca=0.928"
-PMC6949661_01,e147,F32,A13,LOCATED_IN,"mention_pairs=[[""a123"",""a124""]]; evidence_spans=[[3235,3296]]; char_start=3235; char_end=3296; evidence_text=focal, cystically dilated gland within the muscularis propria; confianca=0.9612"
-PMC6949661_01,e148,F35,A14,LOCATED_IN,"mention_pairs=[[""a127"",""a128""]]; evidence_spans=[[3395,3420]]; char_start=3395; char_end=3420; evidence_text=mild reaction. The mucosa; confianca=0.9524"
+PMC6949661_01,e122,F22,A6,LOCATED_IN,"mention_pairs=[[""a91"",""a92""]]; evidence_spans=[[2250,2282]]; char_start=2250; char_end=2282; evidence_text=abnormality in the jejunal loops; confianca=0.9616"
+PMC6949661_01,e123,E20,F22,REVEALS,"mention_pairs=[[""a93"",""a91""]]; evidence_spans=[[2250,2304]]; char_start=2250; char_end=2304; evidence_text=abnormality in the jejunal loops externally. Endoscopy; confianca=0.9876"
+PMC6949661_01,e124,E20,F23,REVEALS,"mention_pairs=[[""a93"",""a95""]]; evidence_spans=[[2295,2351]]; char_start=2295; char_end=2351; evidence_text=Endoscopy was carried out to localize the jejunal lesion; confianca=0.9479"
+PMC6949661_01,e125,T3,A7,LOCATED_IN,"mention_pairs=[[""a97"",""a96""]]; evidence_spans=[[2403,2451]]; char_start=2403; char_end=2451; evidence_text=duodenojejunal (DJ) junction. Midline laparotomy; confianca=0.9678"
+PMC6949661_01,e126,T4,A8,LOCATED_IN,"mention_pairs=[[""a98"",""a99""]]; evidence_spans=[[2479,2511]]; char_start=2479; char_end=2511; evidence_text=enteroscope to the upper jejunum; confianca=0.6043"
+PMC6949661_01,e127,F23,A9,LOCATED_IN,"mention_pairs=[[""a100"",""a101""]]; evidence_spans=[[2521,2574]]; char_start=2521; char_end=2574; evidence_text=lesion was seen on the serosal surface of the jejunum; confianca=0.9682"
+PMC6949661_01,e128,F16,A10,LOCATED_IN,"mention_pairs=[[""a103"",""a102""]]; evidence_spans=[[2590,2660]]; char_start=2590; char_end=2660; evidence_text=DJ junction which endoscopically appeared as a suspicious diverticulum; confianca=0.9945"
+PMC6949661_01,e129,T4,F23,REVEALS,"mention_pairs=[[""a98"",""a100""]]; evidence_spans=[[2479,2527]]; char_start=2479; char_end=2527; evidence_text=enteroscope to the upper jejunum. A small lesion; confianca=0.4771"
+PMC6949661_01,e130,F26,A11,LOCATED_IN,"mention_pairs=[[""a109"",""a108""]]; evidence_spans=[[2790,2812]]; char_start=2790; char_end=2812; evidence_text=bowel but no pathology; confianca=0.995"
+PMC6949661_01,e131,T4,F16,REVEALS,"mention_pairs=[[""a107"",""a103""]]; evidence_spans=[[2637,2745]]; char_start=2637; char_end=2745; evidence_text=suspicious diverticulum with whitish mucosal plaques. There was no active bleeding or clots. The enteroscope; confianca=0.7448"
+PMC6949661_01,e132,T4,F24,REVEALS,"mention_pairs=[[""a107"",""a104""]]; evidence_spans=[[2666,2745]]; char_start=2666; char_end=2745; evidence_text=whitish mucosal plaques. There was no active bleeding or clots. The enteroscope; confianca=0.7719"
+PMC6949661_01,e133,T4,F14,REVEALS,"mention_pairs=[[""a107"",""a105""]]; evidence_spans=[[2704,2745]]; char_start=2704; char_end=2745; evidence_text=active bleeding or clots. The enteroscope; confianca=0.7119"
+PMC6949661_01,e134,T4,F25,REVEALS,"mention_pairs=[[""a107"",""a106""]]; evidence_spans=[[2723,2745]]; char_start=2723; char_end=2745; evidence_text=clots. The enteroscope; confianca=0.8512"
+PMC6949661_01,e135,T5,F26,REVEALS,"mention_pairs=[[""a110"",""a109""]]; evidence_spans=[[2803,2842]]; char_start=2803; char_end=2842; evidence_text=pathology was observed. Wedge resection; confianca=0.8174"
+PMC6949661_01,e136,T5,F27,REVEALS,"mention_pairs=[[""a110"",""a111""]]; evidence_spans=[[2827,2875]]; char_start=2827; char_end=2875; evidence_text=Wedge resection of the suspicious jejunal lesion; confianca=0.6039"
+PMC6949661_01,e137,E21,F16,REVEALS,"mention_pairs=[[""a117"",""a118""],[""a117"",""a120""]]; evidence_spans=[[3071,3116],[3071,3195]]; char_start=3071; char_end=3116; evidence_text=Histology showed a small jejunal diverticulum; confianca=0.9752"
+PMC6949661_01,e138,E21,F28,REVEALS,"mention_pairs=[[""a117"",""a119""]]; evidence_spans=[[3071,3148]]; char_start=3071; char_end=3148; evidence_text=Histology showed a small jejunal diverticulum with gastric heterotopic tissue; confianca=0.9619"
+PMC6949661_01,e139,F16,A5,LOCATED_IN,"mention_pairs=[[""a120"",""a121""]]; evidence_spans=[[3177,3214]]; char_start=3177; char_end=3214; evidence_text=false diverticulum of the small bowel; confianca=0.9607"
+PMC6949661_01,e140,F29,A12,LOCATED_IN,"mention_pairs=[[""a123"",""a122""]]; evidence_spans=[[3216,3266]]; char_start=3216; char_end=3266; evidence_text=jejunum) showing a focal, cystically dilated gland; confianca=0.9955"
+PMC6949661_01,e141,E21,F29,REVEALS,"mention_pairs=[[""a117"",""a123""]]; evidence_spans=[[3071,3266]]; char_start=3071; char_end=3266; evidence_text=Histology showed a small jejunal diverticulum with gastric heterotopic tissue. The specimen consists of a false diverticulum of the small bowel (jejunum) showing a focal, cystically dilated gland; confianca=0.928"
+PMC6949661_01,e142,F29,A13,LOCATED_IN,"mention_pairs=[[""a123"",""a124""]]; evidence_spans=[[3235,3296]]; char_start=3235; char_end=3296; evidence_text=focal, cystically dilated gland within the muscularis propria; confianca=0.9612"
+PMC6949661_01,e143,F32,A14,LOCATED_IN,"mention_pairs=[[""a127"",""a128""]]; evidence_spans=[[3395,3420]]; char_start=3395; char_end=3420; evidence_text=mild reaction. The mucosa; confianca=0.9524"
+PMC6949661_01,e144,S1,C1,SAME_AS,
+PMC6949661_01,e145,S2,C2,SAME_AS,
+PMC6949661_01,e146,S3,C3,SAME_AS,
+PMC6949661_01,e147,S4,C4,SAME_AS,
+PMC6949661_01,e148,S5,C5,SAME_AS,
+PMC6949661_01,e149,S6,C6,SAME_AS,
+PMC6949661_01,e150,S7,C7,SAME_AS,
+PMC6949661_01,e151,S8,C8,SAME_AS,
+PMC6949661_01,e152,D1,C9,SAME_AS,
+PMC6949661_01,e153,E1,C10,SAME_AS,
+PMC6949661_01,e154,E2,C11,SAME_AS,
+PMC6949661_01,e155,E5,C12,SAME_AS,
+PMC6949661_01,e156,D2,C13,SAME_AS,
+PMC6949661_01,e157,E6,C14,SAME_AS,
+PMC6949661_01,e158,E7,C15,SAME_AS,
+PMC6949661_01,e159,E8,C16,SAME_AS,
+PMC6949661_01,e160,A1,C17,SAME_AS,
+PMC6949661_01,e161,E9,C18,SAME_AS,
+PMC6949661_01,e162,F3,C19,SAME_AS,
+PMC6949661_01,e163,E10,C20,SAME_AS,
+PMC6949661_01,e164,F5,C21,SAME_AS,
+PMC6949661_01,e165,S10,C22,SAME_AS,
+PMC6949661_01,e166,S11,C13,SAME_AS,
+PMC6949661_01,e167,S12,C23,SAME_AS,
+PMC6949661_01,e168,S13,C24,SAME_AS,
+PMC6949661_01,e169,H1,C25,SAME_AS,
+PMC6949661_01,e170,H2,C26,SAME_AS,
+PMC6949661_01,e171,H3,C27,SAME_AS,
+PMC6949661_01,e172,F6,C28,SAME_AS,
+PMC6949661_01,e173,A2,C29,SAME_AS,
+PMC6949661_01,e174,F8,C30,SAME_AS,
+PMC6949661_01,e175,F10,C31,SAME_AS,
+PMC6949661_01,e176,E11,C32,SAME_AS,
+PMC6949661_01,e177,R7,C33,SAME_AS,
+PMC6949661_01,e178,E13,C34,SAME_AS,
+PMC6949661_01,e179,E14,C35,SAME_AS,
+PMC6949661_01,e180,M1,C36,SAME_AS,
+PMC6949661_01,e181,M2,C37,SAME_AS,
+PMC6949661_01,e182,T1,C38,SAME_AS,
+PMC6949661_01,e183,E15,C39,SAME_AS,
+PMC6949661_01,e184,F14,C40,SAME_AS,
+PMC6949661_01,e185,E16,C41,SAME_AS,
+PMC6949661_01,e186,E17,C42,SAME_AS,
+PMC6949661_01,e187,F16,C43,SAME_AS,
+PMC6949661_01,e188,F17,C40,SAME_AS,
+PMC6949661_01,e189,F19,C33,SAME_AS,
+PMC6949661_01,e190,S14,C22,SAME_AS,
+PMC6949661_01,e191,E18,C44,SAME_AS,
+PMC6949661_01,e192,A5,C45,SAME_AS,
+PMC6949661_01,e193,F21,C46,SAME_AS,
+PMC6949661_01,e194,E19,C47,SAME_AS,
+PMC6949661_01,e195,F22,C48,SAME_AS,
+PMC6949661_01,e196,E20,C49,SAME_AS,
+PMC6949661_01,e197,T3,C50,SAME_AS,
+PMC6949661_01,e198,F25,C51,SAME_AS,
+PMC6949661_01,e199,F26,C52,SAME_AS,
+PMC6949661_01,e200,F27,C53,SAME_AS,
+PMC6949661_01,e201,T6,C54,SAME_AS,
+PMC6949661_01,e202,S15,C40,SAME_AS,
+PMC6949661_01,e203,S16,C55,SAME_AS,
+PMC6949661_01,e204,E21,C56,SAME_AS,
+PMC6949661_01,e205,F28,C57,SAME_AS,
+PMC6949661_01,e206,F31,C58,SAME_AS,
+PMC6949661_01,e207,R13,C59,SAME_AS,
+PMC6949661_01,e208,F33,C60,SAME_AS,
+PMC6949661_01,e209,D4,C61,SAME_AS,

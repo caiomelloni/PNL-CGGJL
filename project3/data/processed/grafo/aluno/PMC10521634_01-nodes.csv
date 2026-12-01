@@ -2,90 +2,126 @@ case_id,node_id,type,label,attributes
 PMC10521634_01,P1,Patient,case PMC10521634_01,
 PMC10521634_01,D1,Diagnosis,uc,"polarity=present; mentions=m1; mention_texts=[""UC""]; spans=[[45,47]]; char_start=45; char_end=47; evidence_text=UC"
 PMC10521634_01,S1,Symptom,increased bowel movements,"polarity=present; mentions=m2; mention_texts=[""increased bowel movements""]; spans=[[112,137]]; char_start=112; char_end=137; evidence_text=increased bowel movements"
-PMC10521634_01,S2,Symptom,dizziness,"polarity=present; mentions=m3; mention_texts=[""dizziness""]; spans=[[160,169]]; char_start=160; char_end=169; evidence_text=dizziness"
-PMC10521634_01,S3,Symptom,rectal bleeding,"polarity=present; mentions=m4; mention_texts=[""rectal bleeding""]; spans=[[175,190]]; char_start=175; char_end=190; evidence_text=rectal bleeding"
+PMC10521634_01,S2,Symptom,dizziness,"polarity=present; mentions=m3; mention_texts=[""dizziness""]; spans=[[160,169]]; char_start=160; char_end=169; evidence_text=dizziness; mesh=D004244"
+PMC10521634_01,S3,Symptom,rectal bleeding,"polarity=present; mentions=m4|m48|m78; mention_texts=[""rectal bleeding"",""massive lower GI bleeding"",""minor rectal bleeding""]; spans=[[175,190],[1379,1404],[2483,2504]]; char_start=175; char_end=190; evidence_text=rectal bleeding; mesh=D006470"
 PMC10521634_01,D2,Diagnosis,left-sided uc,"polarity=present; mentions=m5; mention_texts=[""left-sided UC""]; spans=[[228,241]]; char_start=228; char_end=241; evidence_text=left-sided UC"
-PMC10521634_01,M1,Medication,corticosteroids,"polarity=present; mentions=m6; mention_texts=[""corticosteroids""]; spans=[[274,289]]; char_start=274; char_end=289; evidence_text=corticosteroids"
-PMC10521634_01,M2,Medication,mesalamine,"polarity=present; mentions=m7; mention_texts=[""mesalamine""]; spans=[[307,317]]; char_start=307; char_end=317; evidence_text=mesalamine"
-PMC10521634_01,M3,Medication,5-asa,"polarity=present; mentions=m8|m72; mention_texts=[""5-ASA"",""5-ASA""]; spans=[[319,324],[2305,2310]]; char_start=319; char_end=324; evidence_text=5-ASA"
+PMC10521634_01,M1,Medication,corticosteroids,"polarity=present; mentions=m6; mention_texts=[""corticosteroids""]; spans=[[274,289]]; char_start=274; char_end=289; evidence_text=corticosteroids; mesh=D000305"
+PMC10521634_01,M2,Medication,mesalamine,"polarity=present; mentions=m7|m8|m72; mention_texts=[""mesalamine"",""5-ASA"",""5-ASA""]; spans=[[307,317],[319,324],[2305,2310]]; char_start=307; char_end=317; evidence_text=mesalamine; mesh=D019804"
 PMC10521634_01,O1,Outcome,favorable clinical response,"polarity=present; mentions=m9; mention_texts=[""favorable clinical response""]; spans=[[370,397]]; char_start=370; char_end=397; evidence_text=favorable clinical response"
-PMC10521634_01,S4,Symptom,bloody diarrhea,"polarity=present; mentions=m10; mention_texts=[""bloody diarrhea""]; spans=[[468,483]]; char_start=468; char_end=483; evidence_text=bloody diarrhea"
-PMC10521634_01,S5,Symptom,fever,"polarity=present; mentions=m11; mention_texts=[""fever""]; spans=[[506,511]]; char_start=506; char_end=511; evidence_text=fever"
-PMC10521634_01,S6,Symptom,abdominal pain,"polarity=present; mentions=m12; mention_texts=[""abdominal pain""]; spans=[[517,531]]; char_start=517; char_end=531; evidence_text=abdominal pain"
-PMC10521634_01,D3,Diagnosis,peritonitis,"polarity=absent; mentions=m13; mention_texts=[""peritonitis""]; spans=[[549,560]]; char_start=549; char_end=560; evidence_text=peritonitis"
-PMC10521634_01,E1,Exam,colonoscopy,"polarity=present; mentions=m14|m49; mention_texts=[""colonoscopy"",""colonoscopy""]; spans=[[566,577],[1408,1419]]; char_start=566; char_end=577; evidence_text=colonoscopy"
-PMC10521634_01,F1,Finding,extensive colitis,"polarity=present; mentions=m15; mention_texts=[""extensive colitis""]; spans=[[585,602]]; char_start=585; char_end=602; evidence_text=extensive colitis"
+PMC10521634_01,S4,Symptom,bloody diarrhea,"polarity=present; mentions=m10; mention_texts=[""bloody diarrhea""]; spans=[[468,483]]; char_start=468; char_end=483; evidence_text=bloody diarrhea; mesh=D003967"
+PMC10521634_01,S5,Symptom,fever,"polarity=present; mentions=m11; mention_texts=[""fever""]; spans=[[506,511]]; char_start=506; char_end=511; evidence_text=fever; mesh=D005334"
+PMC10521634_01,S6,Symptom,abdominal pain,"polarity=present; mentions=m12; mention_texts=[""abdominal pain""]; spans=[[517,531]]; char_start=517; char_end=531; evidence_text=abdominal pain; mesh=D015746"
+PMC10521634_01,D3,Diagnosis,peritonitis,"polarity=absent; mentions=m13; mention_texts=[""peritonitis""]; spans=[[549,560]]; char_start=549; char_end=560; evidence_text=peritonitis; mesh=D010538"
+PMC10521634_01,E1,Exam,colonoscopy,"polarity=present; mentions=m14|m49; mention_texts=[""colonoscopy"",""colonoscopy""]; spans=[[566,577],[1408,1419]]; char_start=566; char_end=577; evidence_text=colonoscopy; mesh=D003113"
+PMC10521634_01,F1,Finding,extensive colitis,"polarity=present; mentions=m15; mention_texts=[""extensive colitis""]; spans=[[585,602]]; char_start=585; char_end=602; evidence_text=extensive colitis; mesh=D003092"
 PMC10521634_01,R1,ExamResult,grade 3,"polarity=present; mentions=m16; mention_texts=[""grade 3""]; spans=[[627,634]]; char_start=627; char_end=634; evidence_text=grade 3"
 PMC10521634_01,E2,Exam,mayo endoscopic score,"polarity=present; mentions=m17; mention_texts=[""Mayo endoscopic score""]; spans=[[635,656]]; char_start=635; char_end=656; evidence_text=Mayo endoscopic score"
-PMC10521634_01,E3,Exam,hemoglobin,"polarity=present; mentions=m18; mention_texts=[""hemoglobin""]; spans=[[687,697]]; char_start=687; char_end=697; evidence_text=hemoglobin"
-PMC10521634_01,E4,Exam,hb,"polarity=present; mentions=m19|m41; mention_texts=[""Hb"",""Hb""]; spans=[[699,701],[1237,1239]]; char_start=699; char_end=701; evidence_text=Hb"
+PMC10521634_01,E3,Exam,hemoglobin,"polarity=present; mentions=m18|m19|m41; mention_texts=[""hemoglobin"",""Hb"",""Hb""]; spans=[[687,697],[699,701],[1237,1239]]; char_start=687; char_end=697; evidence_text=hemoglobin; mesh=D006454"
 PMC10521634_01,R2,ExamResult,11.5g/dl,"polarity=present; mentions=m20; mention_texts=[""11.5g/dl""]; spans=[[712,720]]; char_start=712; char_end=720; evidence_text=11.5g/dl"
-PMC10521634_01,E5,Exam,platelet count,"polarity=present; mentions=m21; mention_texts=[""platelet count""]; spans=[[724,738]]; char_start=724; char_end=738; evidence_text=platelet count"
+PMC10521634_01,E4,Exam,platelet count,"polarity=present; mentions=m21; mention_texts=[""platelet count""]; spans=[[724,738]]; char_start=724; char_end=738; evidence_text=platelet count; mesh=D010976"
 PMC10521634_01,R3,ExamResult,800.000/mmc,"polarity=present; mentions=m22; mention_texts=[""800.000/MMC""]; spans=[[742,753]]; char_start=742; char_end=753; evidence_text=800.000/MMC"
-PMC10521634_01,E6,Exam,crp,"polarity=present; mentions=m23|m43; mention_texts=[""CRP"",""CRP""]; spans=[[757,760],[1251,1254]]; char_start=757; char_end=760; evidence_text=CRP"
+PMC10521634_01,E5,Exam,crp,"polarity=present; mentions=m23|m43; mention_texts=[""CRP"",""CRP""]; spans=[[757,760],[1251,1254]]; char_start=757; char_end=760; evidence_text=CRP; mesh=D002097"
 PMC10521634_01,R4,ExamResult,5mg/dl,"polarity=present; mentions=m24; mention_texts=[""5mg/dl""]; spans=[[770,776]]; char_start=770; char_end=776; evidence_text=5mg/dl"
 PMC10521634_01,R5,ExamResult,normal,"polarity=present; mentions=m25|m40; mention_texts=[""normal"",""normal""]; spans=[[782,788],[1230,1236]]; char_start=782; char_end=788; evidence_text=normal"
-PMC10521634_01,E7,Exam,ferritin,"polarity=present; mentions=m26|m42; mention_texts=[""ferritin"",""ferritin""]; spans=[[789,797],[1241,1249]]; char_start=789; char_end=797; evidence_text=ferritin"
-PMC10521634_01,E8,Exam,albumin,"polarity=present; mentions=m27|m45; mention_texts=[""albumin"",""albumin""]; spans=[[802,809],[1264,1271]]; char_start=802; char_end=809; evidence_text=albumin"
-PMC10521634_01,E9,Exam,work-up,"polarity=present; mentions=m28; mention_texts=[""work-up""]; spans=[[831,838]]; char_start=831; char_end=838; evidence_text=work-up"
-PMC10521634_01,D4,Diagnosis,infections,"polarity=present; mentions=m29; mention_texts=[""infections""]; spans=[[869,879]]; char_start=869; char_end=879; evidence_text=infections"
-PMC10521634_01,M4,Medication,vdz,"polarity=present; mentions=m30|m38; mention_texts=[""VDZ"",""VDZ""]; spans=[[884,887],[1163,1166]]; char_start=884; char_end=887; evidence_text=VDZ"
-PMC10521634_01,T1,Treatment,venous thrombosis prophylaxis,"polarity=present; mentions=m31; mention_texts=[""Venous thrombosis prophylaxis""]; spans=[[913,942]]; char_start=913; char_end=942; evidence_text=Venous thrombosis prophylaxis"
-PMC10521634_01,M5,Medication,low molecular weight heparin,"polarity=present; mentions=m32; mention_texts=[""low molecular weight heparin""]; spans=[[965,993]]; char_start=965; char_end=993; evidence_text=low molecular weight heparin"
-PMC10521634_01,M6,Medication,lmwh,"polarity=present; mentions=m33|m73; mention_texts=[""LMWH"",""LMWH""]; spans=[[995,999],[2315,2319]]; char_start=995; char_end=999; evidence_text=LMWH"
-PMC10521634_01,E10,Exam,fc,"polarity=present; mentions=m34|m44; mention_texts=[""FC"",""FC""]; spans=[[1031,1033],[1256,1258]]; char_start=1031; char_end=1033; evidence_text=FC"
+PMC10521634_01,E6,Exam,ferritin,"polarity=present; mentions=m26|m42; mention_texts=[""ferritin"",""ferritin""]; spans=[[789,797],[1241,1249]]; char_start=789; char_end=797; evidence_text=ferritin; mesh=D005293"
+PMC10521634_01,E7,Exam,albumin,"polarity=present; mentions=m27|m45; mention_texts=[""albumin"",""albumin""]; spans=[[802,809],[1264,1271]]; char_start=802; char_end=809; evidence_text=albumin; mesh=D000418"
+PMC10521634_01,E8,Exam,work-up,"polarity=present; mentions=m28; mention_texts=[""work-up""]; spans=[[831,838]]; char_start=831; char_end=838; evidence_text=work-up"
+PMC10521634_01,D4,Diagnosis,infections,"polarity=present; mentions=m29; mention_texts=[""infections""]; spans=[[869,879]]; char_start=869; char_end=879; evidence_text=infections; mesh=D007239"
+PMC10521634_01,M3,Medication,vdz,"polarity=present; mentions=m30|m38; mention_texts=[""VDZ"",""VDZ""]; spans=[[884,887],[1163,1166]]; char_start=884; char_end=887; evidence_text=VDZ"
+PMC10521634_01,T1,Treatment,venous thrombosis prophylaxis,"polarity=present; mentions=m31; mention_texts=[""Venous thrombosis prophylaxis""]; spans=[[913,942]]; char_start=913; char_end=942; evidence_text=Venous thrombosis prophylaxis; mesh=D020246"
+PMC10521634_01,M4,Medication,low molecular weight heparin,"polarity=present; mentions=m32|m33|m73; mention_texts=[""low molecular weight heparin"",""LMWH"",""LMWH""]; spans=[[965,993],[995,999],[2315,2319]]; char_start=965; char_end=993; evidence_text=low molecular weight heparin; mesh=D006495"
+PMC10521634_01,E9,Exam,fc,"polarity=present; mentions=m34|m44; mention_texts=[""FC"",""FC""]; spans=[[1031,1033],[1256,1258]]; char_start=1031; char_end=1033; evidence_text=FC; mesh=D007141"
 PMC10521634_01,R6,ExamResult,within normal range,"polarity=present; mentions=m35; mention_texts=[""within normal range""]; spans=[[1046,1065]]; char_start=1046; char_end=1065; evidence_text=within normal range"
 PMC10521634_01,O2,Outcome,excellent clinical response,"polarity=present; mentions=m36; mention_texts=[""excellent clinical response""]; spans=[[1072,1099]]; char_start=1072; char_end=1099; evidence_text=excellent clinical response"
 PMC10521634_01,S7,Symptom,bloody discharge,"polarity=absent; mentions=m37; mention_texts=[""bloody discharge""]; spans=[[1126,1142]]; char_start=1126; char_end=1142; evidence_text=bloody discharge"
-PMC10521634_01,F2,Finding,thrombocytosis,"polarity=present; mentions=m39; mention_texts=[""thrombocytosis""]; spans=[[1210,1224]]; char_start=1210; char_end=1224; evidence_text=thrombocytosis"
-PMC10521634_01,O3,Outcome,clinical and histological remission,"polarity=present; mentions=m46; mention_texts=[""clinical and histological remission""]; spans=[[1290,1325]]; char_start=1290; char_end=1325; evidence_text=clinical and histological remission"
-PMC10521634_01,O4,Outcome,readmitted,"polarity=present; mentions=m47; mention_texts=[""readmitted""]; spans=[[1363,1373]]; char_start=1363; char_end=1373; evidence_text=readmitted"
-PMC10521634_01,S8,Symptom,massive lower gi bleeding,"polarity=present; mentions=m48; mention_texts=[""massive lower GI bleeding""]; spans=[[1379,1404]]; char_start=1379; char_end=1404; evidence_text=massive lower GI bleeding"
-PMC10521634_01,F3,Finding,erythema,"polarity=present; mentions=m50; mention_texts=[""erythema""]; spans=[[1441,1449]]; char_start=1441; char_end=1449; evidence_text=erythema"
+PMC10521634_01,F2,Finding,thrombocytosis,"polarity=present; mentions=m39; mention_texts=[""thrombocytosis""]; spans=[[1210,1224]]; char_start=1210; char_end=1224; evidence_text=thrombocytosis; mesh=D013922"
+PMC10521634_01,O3,Outcome,clinical and histological remission,"polarity=present; mentions=m46|m83; mention_texts=[""clinical and histological remission"",""remission""]; spans=[[1290,1325],[2668,2677]]; char_start=1290; char_end=1325; evidence_text=clinical and histological remission; mesh=D000095384"
+PMC10521634_01,O4,Outcome,readmitted,"polarity=present; mentions=m47; mention_texts=[""readmitted""]; spans=[[1363,1373]]; char_start=1363; char_end=1373; evidence_text=readmitted; mesh=D010359"
+PMC10521634_01,F3,Finding,erythema,"polarity=present; mentions=m50; mention_texts=[""erythema""]; spans=[[1441,1449]]; char_start=1441; char_end=1449; evidence_text=erythema; mesh=D004890"
 PMC10521634_01,F4,Finding,fresh blood,"polarity=present; mentions=m51; mention_texts=[""fresh blood""]; spans=[[1472,1483]]; char_start=1472; char_end=1483; evidence_text=fresh blood"
 PMC10521634_01,A1,AnatomicalSite,lumen,"polarity=present; mentions=m52; mention_texts=[""lumen""]; spans=[[1491,1496]]; char_start=1491; char_end=1496; evidence_text=lumen"
 PMC10521634_01,F5,Finding,hemodynamically unstable,"polarity=present; mentions=m53; mention_texts=[""hemodynamically unstable""]; spans=[[1602,1626]]; char_start=1602; char_end=1626; evidence_text=hemodynamically unstable"
-PMC10521634_01,E11,Exam,ct scan,"polarity=present; mentions=m54|m88; mention_texts=[""CT scan"",""CT scan""]; spans=[[1685,1692],[2805,2812]]; char_start=1685; char_end=1692; evidence_text=CT scan"
-PMC10521634_01,F6,Finding,active diffuse arterial bleeding,"polarity=present; mentions=m55; mention_texts=[""active diffuse arterial bleeding""]; spans=[[1714,1746]]; char_start=1714; char_end=1746; evidence_text=active diffuse arterial bleeding"
-PMC10521634_01,A2,AnatomicalSite,descendent and the sigmoid colon,"polarity=present; mentions=m56; mention_texts=[""descendent and the sigmoid colon""]; spans=[[1774,1806]]; char_start=1774; char_end=1806; evidence_text=descendent and the sigmoid colon"
-PMC10521634_01,A3,AnatomicalSite,colon,"polarity=present; mentions=m57|m62; mention_texts=[""colon"",""colon""]; spans=[[1801,1806],[1956,1961]]; char_start=1801; char_end=1806; evidence_text=colon"
-PMC10521634_01,T2,Treatment,urgent subtotal colectomy,"polarity=present; mentions=m58; mention_texts=[""Urgent subtotal colectomy""]; spans=[[1819,1844]]; char_start=1819; char_end=1844; evidence_text=Urgent subtotal colectomy"
-PMC10521634_01,T3,Treatment,splenectomy,"polarity=present; mentions=m59; mention_texts=[""splenectomy""]; spans=[[1849,1860]]; char_start=1849; char_end=1860; evidence_text=splenectomy"
-PMC10521634_01,A4,AnatomicalSite,rectum,"polarity=present; mentions=m60; mention_texts=[""rectum""]; spans=[[1886,1892]]; char_start=1886; char_end=1892; evidence_text=rectum"
-PMC10521634_01,T4,Treatment,terminal ileostomy,"polarity=present; mentions=m61; mention_texts=[""terminal ileostomy""]; spans=[[1897,1915]]; char_start=1897; char_end=1915; evidence_text=terminal ileostomy"
-PMC10521634_01,T5,Treatment,surgically removed,"polarity=present; mentions=m63; mention_texts=[""surgically removed""]; spans=[[1967,1985]]; char_start=1967; char_end=1985; evidence_text=surgically removed"
-PMC10521634_01,E12,Exam,histopathology report,"polarity=present; mentions=m64; mention_texts=[""histopathology report""]; spans=[[2002,2023]]; char_start=2002; char_end=2023; evidence_text=histopathology report"
-PMC10521634_01,D5,Diagnosis,malignancy,"polarity=absent; mentions=m65; mention_texts=[""malignancy""]; spans=[[2063,2073]]; char_start=2063; char_end=2073; evidence_text=malignancy"
-PMC10521634_01,F7,Finding,dysplasia,"polarity=absent; mentions=m66; mention_texts=[""dysplasia""]; spans=[[2077,2086]]; char_start=2077; char_end=2086; evidence_text=dysplasia"
-PMC10521634_01,F8,Finding,severe and continuous active disease,"polarity=present; mentions=m67; mention_texts=[""severe and continuous active disease""]; spans=[[2102,2138]]; char_start=2102; char_end=2138; evidence_text=severe and continuous active disease"
+PMC10521634_01,E10,Exam,ct scan,"polarity=present; mentions=m54|m88; mention_texts=[""CT scan"",""CT scan""]; spans=[[1685,1692],[2805,2812]]; char_start=1685; char_end=1692; evidence_text=CT scan; mesh=D014057"
+PMC10521634_01,F6,Finding,active diffuse arterial bleeding,"polarity=present; mentions=m55; mention_texts=[""active diffuse arterial bleeding""]; spans=[[1714,1746]]; char_start=1714; char_end=1746; evidence_text=active diffuse arterial bleeding; mesh=D006470"
+PMC10521634_01,A2,AnatomicalSite,descendent and the sigmoid colon,"polarity=present; mentions=m56|m57|m62; mention_texts=[""descendent and the sigmoid colon"",""colon"",""colon""]; spans=[[1774,1806],[1801,1806],[1956,1961]]; char_start=1774; char_end=1806; evidence_text=descendent and the sigmoid colon; mesh=ANAT009"
+PMC10521634_01,T2,Treatment,urgent subtotal colectomy,"polarity=present; mentions=m58; mention_texts=[""Urgent subtotal colectomy""]; spans=[[1819,1844]]; char_start=1819; char_end=1844; evidence_text=Urgent subtotal colectomy; mesh=D003082"
+PMC10521634_01,T3,Treatment,splenectomy,"polarity=present; mentions=m59; mention_texts=[""splenectomy""]; spans=[[1849,1860]]; char_start=1849; char_end=1860; evidence_text=splenectomy; mesh=D013156"
+PMC10521634_01,A3,AnatomicalSite,rectum,"polarity=present; mentions=m60; mention_texts=[""rectum""]; spans=[[1886,1892]]; char_start=1886; char_end=1892; evidence_text=rectum; mesh=D012004"
+PMC10521634_01,T4,Treatment,terminal ileostomy,"polarity=present; mentions=m61; mention_texts=[""terminal ileostomy""]; spans=[[1897,1915]]; char_start=1897; char_end=1915; evidence_text=terminal ileostomy; mesh=D007081"
+PMC10521634_01,T5,Treatment,surgically removed,"polarity=present; mentions=m63; mention_texts=[""surgically removed""]; spans=[[1967,1985]]; char_start=1967; char_end=1985; evidence_text=surgically removed; mesh=D000068436"
+PMC10521634_01,E11,Exam,histopathology report,"polarity=present; mentions=m64; mention_texts=[""histopathology report""]; spans=[[2002,2023]]; char_start=2002; char_end=2023; evidence_text=histopathology report"
+PMC10521634_01,D5,Diagnosis,malignancy,"polarity=absent; mentions=m65; mention_texts=[""malignancy""]; spans=[[2063,2073]]; char_start=2063; char_end=2073; evidence_text=malignancy; mesh=D009369"
+PMC10521634_01,F7,Finding,dysplasia,"polarity=absent; mentions=m66; mention_texts=[""dysplasia""]; spans=[[2077,2086]]; char_start=2077; char_end=2086; evidence_text=dysplasia; mesh=D001848"
+PMC10521634_01,F8,Finding,severe and continuous active disease,"polarity=present; mentions=m67|m95; mention_texts=[""severe and continuous active disease"",""active disease""]; spans=[[2102,2138],[2962,2976]]; char_start=2102; char_end=2138; evidence_text=severe and continuous active disease; mesh=D004194"
 PMC10521634_01,F9,Finding,diffuse erosions,"polarity=present; mentions=m68; mention_texts=[""diffuse erosions""]; spans=[[2144,2160]]; char_start=2144; char_end=2160; evidence_text=diffuse erosions"
-PMC10521634_01,F10,Finding,fissuring ulcers,"polarity=present; mentions=m69; mention_texts=[""fissuring ulcers""]; spans=[[2162,2178]]; char_start=2162; char_end=2178; evidence_text=fissuring ulcers"
-PMC10521634_01,F11,Finding,focal transmural inflammation,"polarity=present; mentions=m70; mention_texts=[""focal transmural inflammation""]; spans=[[2184,2213]]; char_start=2184; char_end=2213; evidence_text=focal transmural inflammation"
+PMC10521634_01,F10,Finding,fissuring ulcers,"polarity=present; mentions=m69; mention_texts=[""fissuring ulcers""]; spans=[[2162,2178]]; char_start=2162; char_end=2178; evidence_text=fissuring ulcers; mesh=D014456"
+PMC10521634_01,F11,Finding,focal transmural inflammation,"polarity=present; mentions=m70; mention_texts=[""focal transmural inflammation""]; spans=[[2184,2213]]; char_start=2184; char_end=2213; evidence_text=focal transmural inflammation; mesh=D007249"
 PMC10521634_01,F12,Finding,deeply ulcerated areas,"polarity=present; mentions=m71; mention_texts=[""deeply ulcerated areas""]; spans=[[2234,2256]]; char_start=2234; char_end=2256; evidence_text=deeply ulcerated areas"
-PMC10521634_01,D6,Diagnosis,post-splenectomy thrombocytosis,"polarity=present; mentions=m74; mention_texts=[""post-splenectomy thrombocytosis""]; spans=[[2333,2364]]; char_start=2333; char_end=2364; evidence_text=post-splenectomy thrombocytosis"
-PMC10521634_01,M7,Medication,infliximab biosimilar,"polarity=present; mentions=m75; mention_texts=[""infliximab biosimilar""]; spans=[[2397,2418]]; char_start=2397; char_end=2418; evidence_text=infliximab biosimilar"
-PMC10521634_01,M8,Medication,ifx-b,"polarity=present; mentions=m76|m82|m84|m98; mention_texts=[""IFX-B"",""IFX-B"",""IFX-B"",""IFX-B""]; spans=[[2420,2425],[2630,2635],[2697,2702],[3084,3089]]; char_start=2420; char_end=2425; evidence_text=IFX-B"
-PMC10521634_01,M9,Medication,ifx- b,"polarity=present; mentions=m77; mention_texts=[""IFX- B""]; spans=[[2459,2465]]; char_start=2459; char_end=2465; evidence_text=IFX- B"
-PMC10521634_01,S9,Symptom,minor rectal bleeding,"polarity=present; mentions=m78; mention_texts=[""minor rectal bleeding""]; spans=[[2483,2504]]; char_start=2483; char_end=2504; evidence_text=minor rectal bleeding"
+PMC10521634_01,D6,Diagnosis,post-splenectomy thrombocytosis,"polarity=present; mentions=m74; mention_texts=[""post-splenectomy thrombocytosis""]; spans=[[2333,2364]]; char_start=2333; char_end=2364; evidence_text=post-splenectomy thrombocytosis; mesh=D013922"
+PMC10521634_01,M5,Medication,infliximab biosimilar,"polarity=present; mentions=m75|m76|m82|m84|m98; mention_texts=[""infliximab biosimilar"",""IFX-B"",""IFX-B"",""IFX-B"",""IFX-B""]; spans=[[2397,2418],[2420,2425],[2630,2635],[2697,2702],[3084,3089]]; char_start=2397; char_end=2418; evidence_text=infliximab biosimilar; mesh=D059451"
+PMC10521634_01,M6,Medication,ifx- b,"polarity=present; mentions=m77; mention_texts=[""IFX- B""]; spans=[[2459,2465]]; char_start=2459; char_end=2465; evidence_text=IFX- B"
 PMC10521634_01,F13,Finding,hemodynamic repercussions,"polarity=absent; mentions=m79; mention_texts=[""hemodynamic repercussions""]; spans=[[2522,2547]]; char_start=2522; char_end=2547; evidence_text=hemodynamic repercussions"
 PMC10521634_01,O5,Outcome,favorable,"polarity=present; mentions=m80; mention_texts=[""favorable""]; spans=[[2574,2583]]; char_start=2574; char_end=2583; evidence_text=favorable"
-PMC10521634_01,O6,Outcome,discharged,"polarity=present; mentions=m81; mention_texts=[""discharged""]; spans=[[2605,2615]]; char_start=2605; char_end=2615; evidence_text=discharged"
-PMC10521634_01,O7,Outcome,remission,"polarity=present; mentions=m83; mention_texts=[""remission""]; spans=[[2668,2677]]; char_start=2668; char_end=2677; evidence_text=remission"
-PMC10521634_01,D7,Diagnosis,septic complication,"polarity=present; mentions=m85; mention_texts=[""septic complication""]; spans=[[2738,2757]]; char_start=2738; char_end=2757; evidence_text=septic complication"
-PMC10521634_01,D8,Diagnosis,abdominal abscess,"polarity=present; mentions=m86; mention_texts=[""abdominal abscess""]; spans=[[2762,2779]]; char_start=2762; char_end=2779; evidence_text=abdominal abscess"
-PMC10521634_01,D9,Diagnosis,abscess,"polarity=present; mentions=m87; mention_texts=[""abscess""]; spans=[[2772,2779]]; char_start=2772; char_end=2779; evidence_text=abscess"
-PMC10521634_01,T6,Treatment,surgery,"polarity=present; mentions=m89; mention_texts=[""surgery""]; spans=[[2830,2837]]; char_start=2830; char_end=2837; evidence_text=surgery"
-PMC10521634_01,T7,Treatment,drainage,"polarity=present; mentions=m90; mention_texts=[""drainage""]; spans=[[2842,2850]]; char_start=2842; char_end=2850; evidence_text=drainage"
-PMC10521634_01,O8,Outcome,good surgical outcome,"polarity=present; mentions=m91; mention_texts=[""good surgical outcome""]; spans=[[2884,2905]]; char_start=2884; char_end=2905; evidence_text=good surgical outcome"
-PMC10521634_01,E13,Exam,endoscopy,"polarity=present; mentions=m92; mention_texts=[""endoscopy""]; spans=[[2911,2920]]; char_start=2911; char_end=2920; evidence_text=endoscopy"
+PMC10521634_01,O6,Outcome,discharged,"polarity=present; mentions=m81; mention_texts=[""discharged""]; spans=[[2605,2615]]; char_start=2605; char_end=2615; evidence_text=discharged; mesh=D010351"
+PMC10521634_01,D7,Diagnosis,septic complication,"polarity=present; mentions=m85; mention_texts=[""septic complication""]; spans=[[2738,2757]]; char_start=2738; char_end=2757; evidence_text=septic complication; mesh=D018805"
+PMC10521634_01,D8,Diagnosis,abdominal abscess,"polarity=present; mentions=m86; mention_texts=[""abdominal abscess""]; spans=[[2762,2779]]; char_start=2762; char_end=2779; evidence_text=abdominal abscess; mesh=D018784"
+PMC10521634_01,D9,Diagnosis,abscess,"polarity=present; mentions=m87; mention_texts=[""abscess""]; spans=[[2772,2779]]; char_start=2772; char_end=2779; evidence_text=abscess; mesh=D000038"
+PMC10521634_01,T6,Treatment,surgery,"polarity=present; mentions=m89; mention_texts=[""surgery""]; spans=[[2830,2837]]; char_start=2830; char_end=2837; evidence_text=surgery; mesh=D013514"
+PMC10521634_01,T7,Treatment,drainage,"polarity=present; mentions=m90; mention_texts=[""drainage""]; spans=[[2842,2850]]; char_start=2842; char_end=2850; evidence_text=drainage; mesh=D004322"
+PMC10521634_01,O7,Outcome,good surgical outcome,"polarity=present; mentions=m91; mention_texts=[""good surgical outcome""]; spans=[[2884,2905]]; char_start=2884; char_end=2905; evidence_text=good surgical outcome"
+PMC10521634_01,E12,Exam,endoscopy,"polarity=present; mentions=m92; mention_texts=[""endoscopy""]; spans=[[2911,2920]]; char_start=2911; char_end=2920; evidence_text=endoscopy; mesh=D004724"
 PMC10521634_01,R7,ExamResult,mayo 2,"polarity=present; mentions=m93; mention_texts=[""Mayo 2""]; spans=[[2935,2941]]; char_start=2935; char_end=2941; evidence_text=Mayo 2"
 PMC10521634_01,F14,Finding,lesions,"polarity=present; mentions=m94; mention_texts=[""lesions""]; spans=[[2942,2949]]; char_start=2942; char_end=2949; evidence_text=lesions"
-PMC10521634_01,F15,Finding,active disease,"polarity=present; mentions=m95; mention_texts=[""active disease""]; spans=[[2962,2976]]; char_start=2962; char_end=2976; evidence_text=active disease"
-PMC10521634_01,F16,Finding,cryptitis,"polarity=present; mentions=m96; mention_texts=[""cryptitis""]; spans=[[2982,2991]]; char_start=2982; char_end=2991; evidence_text=cryptitis"
-PMC10521634_01,F17,Finding,crypt abscesses,"polarity=present; mentions=m97; mention_texts=[""crypt abscesses""]; spans=[[2996,3011]]; char_start=2996; char_end=3011; evidence_text=crypt abscesses"
-PMC10521634_01,M10,Medication,azathioprine,"polarity=present; mentions=m99; mention_texts=[""azathioprine""]; spans=[[3109,3121]]; char_start=3109; char_end=3121; evidence_text=azathioprine"
-PMC10521634_01,M11,Medication,aza,"polarity=present; mentions=m100|m103; mention_texts=[""AZA"",""AZA""]; spans=[[3123,3126],[3236,3239]]; char_start=3123; char_end=3126; evidence_text=AZA"
-PMC10521634_01,O9,Outcome,endoscopic remission,"polarity=present; mentions=m101|m104; mention_texts=[""endoscopic remission"",""endoscopic remission""]; spans=[[3177,3197],[3242,3262]]; char_start=3177; char_end=3197; evidence_text=endoscopic remission"
-PMC10521634_01,M12,Medication,inf-b,"polarity=present; mentions=m102; mention_texts=[""INF-B""]; spans=[[3230,3235]]; char_start=3230; char_end=3235; evidence_text=INF-B"
+PMC10521634_01,F15,Finding,cryptitis,"polarity=present; mentions=m96; mention_texts=[""cryptitis""]; spans=[[2982,2991]]; char_start=2982; char_end=2991; evidence_text=cryptitis"
+PMC10521634_01,F16,Finding,crypt abscesses,"polarity=present; mentions=m97; mention_texts=[""crypt abscesses""]; spans=[[2996,3011]]; char_start=2996; char_end=3011; evidence_text=crypt abscesses; mesh=D000038"
+PMC10521634_01,M7,Medication,azathioprine,"polarity=present; mentions=m99|m100|m103; mention_texts=[""azathioprine"",""AZA"",""AZA""]; spans=[[3109,3121],[3123,3126],[3236,3239]]; char_start=3109; char_end=3121; evidence_text=azathioprine; mesh=D001379"
+PMC10521634_01,O8,Outcome,endoscopic remission,"polarity=present; mentions=m101|m104; mention_texts=[""endoscopic remission"",""endoscopic remission""]; spans=[[3177,3197],[3242,3262]]; char_start=3177; char_end=3197; evidence_text=endoscopic remission"
+PMC10521634_01,M8,Medication,inf-b,"polarity=present; mentions=m102; mention_texts=[""INF-B""]; spans=[[3230,3235]]; char_start=3230; char_end=3235; evidence_text=INF-B; mesh=D016899"
 PMC10521634_01,T8,Treatment,restorative procedure,"polarity=present; mentions=m105; mention_texts=[""restorative procedure""]; spans=[[3316,3337]]; char_start=3316; char_end=3337; evidence_text=restorative procedure"
-PMC10521634_01,T9,Treatment,anastomosis,"polarity=present; mentions=m106; mention_texts=[""anastomosis""]; spans=[[3342,3353]]; char_start=3342; char_end=3353; evidence_text=anastomosis"
+PMC10521634_01,T9,Treatment,anastomosis,"polarity=present; mentions=m106; mention_texts=[""anastomosis""]; spans=[[3342,3353]]; char_start=3342; char_end=3353; evidence_text=anastomosis; mesh=D000714"
+PMC10521634_01,C1,Concept,D004244,code=D004244; vocabulary=MeSH
+PMC10521634_01,C2,Concept,D006470,code=D006470; vocabulary=MeSH
+PMC10521634_01,C3,Concept,D000305,code=D000305; vocabulary=MeSH
+PMC10521634_01,C4,Concept,D019804,code=D019804; vocabulary=MeSH
+PMC10521634_01,C5,Concept,D003967,code=D003967; vocabulary=MeSH
+PMC10521634_01,C6,Concept,D005334,code=D005334; vocabulary=MeSH
+PMC10521634_01,C7,Concept,D015746,code=D015746; vocabulary=MeSH
+PMC10521634_01,C8,Concept,D010538,code=D010538; vocabulary=MeSH
+PMC10521634_01,C9,Concept,D003113,code=D003113; vocabulary=MeSH
+PMC10521634_01,C10,Concept,D003092,code=D003092; vocabulary=MeSH
+PMC10521634_01,C11,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC10521634_01,C12,Concept,D010976,code=D010976; vocabulary=MeSH
+PMC10521634_01,C13,Concept,D002097,code=D002097; vocabulary=MeSH
+PMC10521634_01,C14,Concept,D005293,code=D005293; vocabulary=MeSH
+PMC10521634_01,C15,Concept,D000418,code=D000418; vocabulary=MeSH
+PMC10521634_01,C16,Concept,D007239,code=D007239; vocabulary=MeSH
+PMC10521634_01,C17,Concept,D020246,code=D020246; vocabulary=MeSH
+PMC10521634_01,C18,Concept,D006495,code=D006495; vocabulary=MeSH
+PMC10521634_01,C19,Concept,D007141,code=D007141; vocabulary=MeSH
+PMC10521634_01,C20,Concept,D013922,code=D013922; vocabulary=MeSH
+PMC10521634_01,C21,Concept,D000095384,code=D000095384; vocabulary=MeSH
+PMC10521634_01,C22,Concept,D010359,code=D010359; vocabulary=MeSH
+PMC10521634_01,C23,Concept,D004890,code=D004890; vocabulary=MeSH
+PMC10521634_01,C24,Concept,D014057,code=D014057; vocabulary=MeSH
+PMC10521634_01,C25,Concept,ANAT009,code=ANAT009; vocabulary=AnatomicalSite
+PMC10521634_01,C26,Concept,D003082,code=D003082; vocabulary=MeSH
+PMC10521634_01,C27,Concept,D013156,code=D013156; vocabulary=MeSH
+PMC10521634_01,C28,Concept,D012004,code=D012004; vocabulary=MeSH
+PMC10521634_01,C29,Concept,D007081,code=D007081; vocabulary=MeSH
+PMC10521634_01,C30,Concept,D000068436,code=D000068436; vocabulary=MeSH
+PMC10521634_01,C31,Concept,D009369,code=D009369; vocabulary=MeSH
+PMC10521634_01,C32,Concept,D001848,code=D001848; vocabulary=MeSH
+PMC10521634_01,C33,Concept,D004194,code=D004194; vocabulary=MeSH
+PMC10521634_01,C34,Concept,D014456,code=D014456; vocabulary=MeSH
+PMC10521634_01,C35,Concept,D007249,code=D007249; vocabulary=MeSH
+PMC10521634_01,C36,Concept,D059451,code=D059451; vocabulary=MeSH
+PMC10521634_01,C37,Concept,D010351,code=D010351; vocabulary=MeSH
+PMC10521634_01,C38,Concept,D018805,code=D018805; vocabulary=MeSH
+PMC10521634_01,C39,Concept,D018784,code=D018784; vocabulary=MeSH
+PMC10521634_01,C40,Concept,D000038,code=D000038; vocabulary=MeSH
+PMC10521634_01,C41,Concept,D013514,code=D013514; vocabulary=MeSH
+PMC10521634_01,C42,Concept,D004322,code=D004322; vocabulary=MeSH
+PMC10521634_01,C43,Concept,D004724,code=D004724; vocabulary=MeSH
+PMC10521634_01,C44,Concept,D001379,code=D001379; vocabulary=MeSH
+PMC10521634_01,C45,Concept,D016899,code=D016899; vocabulary=MeSH
+PMC10521634_01,C46,Concept,D000714,code=D000714; vocabulary=MeSH

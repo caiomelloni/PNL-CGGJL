@@ -1,140 +1,194 @@
 case_id,node_id,type,label,attributes
 PMC7519975_01,P1,Patient,case PMC7519975_01,
-PMC7519975_01,H1,History,blind,"polarity=present; mentions=a1; mention_texts=[""blind""]; spans=[[24,29]]; char_start=24; char_end=29; evidence_text=blind; confianca=0.8076"
-PMC7519975_01,H2,History,aphasic,"polarity=present; mentions=a2; mention_texts=[""aphasic""]; spans=[[35,42]]; char_start=35; char_end=42; evidence_text=aphasic; confianca=0.7921"
-PMC7519975_01,H3,History,diabetes mellitus,"polarity=present; mentions=a3; mention_texts=[""diabetes mellitus""]; spans=[[68,85]]; char_start=68; char_end=85; evidence_text=diabetes mellitus; confianca=0.9906"
-PMC7519975_01,M1,Medication,insulin,"polarity=present; mentions=a4|a92; mention_texts=[""insulin"",""insulin""]; spans=[[89,96],[2318,2325]]; char_start=89; char_end=96; evidence_text=insulin; confianca=0.982"
-PMC7519975_01,T1,Treatment,craniotomy,"polarity=present; mentions=a5; mention_texts=[""craniotomy""]; spans=[[106,116]]; char_start=106; char_end=116; evidence_text=craniotomy; confianca=0.9987"
-PMC7519975_01,H4,History,meningioma,"polarity=present; mentions=a6; mention_texts=[""meningioma""]; spans=[[121,131]]; char_start=121; char_end=131; evidence_text=meningioma; confianca=0.5542"
-PMC7519975_01,T2,Treatment,ventriculoperitoneal (vp) shunt placement,"polarity=present; mentions=a7; mention_texts=[""ventriculoperitoneal (VP) shunt placement""]; spans=[[144,185]]; char_start=144; char_end=185; evidence_text=ventriculoperitoneal (VP) shunt placement; confianca=0.9952"
-PMC7519975_01,S1,Symptom,drowsiness,"polarity=present; mentions=a8; mention_texts=[""drowsiness""]; spans=[[239,249]]; char_start=239; char_end=249; evidence_text=drowsiness; confianca=0.9957"
-PMC7519975_01,S2,Symptom,emesis,"polarity=present; mentions=a9; mention_texts=[""emesis""]; spans=[[254,260]]; char_start=254; char_end=260; evidence_text=emesis; confianca=0.9912"
-PMC7519975_01,E1,Exam,computed tomography,"polarity=present; mentions=a10; mention_texts=[""Computed tomography""]; spans=[[262,281]]; char_start=262; char_end=281; evidence_text=Computed tomography; confianca=0.999"
-PMC7519975_01,E2,Exam,ct,"polarity=present; mentions=a11; mention_texts=[""CT""]; spans=[[283,285]]; char_start=283; char_end=285; evidence_text=CT; confianca=0.9986"
-PMC7519975_01,A1,AnatomicalSite,abdomen,"polarity=present; mentions=a12|a27; mention_texts=[""abdomen"",""abdomen""]; spans=[[294,301],[732,739]]; char_start=294; char_end=301; evidence_text=abdomen; confianca=0.9944"
+PMC7519975_01,H1,History,blind,"polarity=present; mentions=a1; mention_texts=[""blind""]; spans=[[24,29]]; char_start=24; char_end=29; evidence_text=blind; mesh=D001766; confianca=0.8076"
+PMC7519975_01,H2,History,aphasic,"polarity=present; mentions=a2; mention_texts=[""aphasic""]; spans=[[35,42]]; char_start=35; char_end=42; evidence_text=aphasic; mesh=D000849; confianca=0.7921"
+PMC7519975_01,H3,History,diabetes mellitus,"polarity=present; mentions=a3; mention_texts=[""diabetes mellitus""]; spans=[[68,85]]; char_start=68; char_end=85; evidence_text=diabetes mellitus; mesh=D003920; confianca=0.9906"
+PMC7519975_01,M1,Medication,insulin,"polarity=present; mentions=a4|a92; mention_texts=[""insulin"",""insulin""]; spans=[[89,96],[2318,2325]]; char_start=89; char_end=96; evidence_text=insulin; mesh=D007328; confianca=0.982"
+PMC7519975_01,T1,Treatment,craniotomy,"polarity=present; mentions=a5; mention_texts=[""craniotomy""]; spans=[[106,116]]; char_start=106; char_end=116; evidence_text=craniotomy; mesh=D003399; confianca=0.9987"
+PMC7519975_01,H4,History,meningioma,"polarity=present; mentions=a6; mention_texts=[""meningioma""]; spans=[[121,131]]; char_start=121; char_end=131; evidence_text=meningioma; mesh=D008579; confianca=0.5542"
+PMC7519975_01,T2,Treatment,ventriculoperitoneal (vp) shunt placement,"polarity=present; mentions=a7|a32; mention_texts=[""ventriculoperitoneal (VP) shunt placement"",""VP shunt""]; spans=[[144,185],[901,909]]; char_start=144; char_end=185; evidence_text=ventriculoperitoneal (VP) shunt placement; mesh=D017287; confianca=0.9952"
+PMC7519975_01,S1,Symptom,drowsiness,"polarity=present; mentions=a8; mention_texts=[""drowsiness""]; spans=[[239,249]]; char_start=239; char_end=249; evidence_text=drowsiness; mesh=D000077260; confianca=0.9957"
+PMC7519975_01,S2,Symptom,emesis,"polarity=present; mentions=a9; mention_texts=[""emesis""]; spans=[[254,260]]; char_start=254; char_end=260; evidence_text=emesis; mesh=D014839; confianca=0.9912"
+PMC7519975_01,E1,Exam,computed tomography,"polarity=present; mentions=a10|a11; mention_texts=[""Computed tomography"",""CT""]; spans=[[262,281],[283,285]]; char_start=262; char_end=281; evidence_text=Computed tomography; mesh=D014054; confianca=0.999"
+PMC7519975_01,A1,AnatomicalSite,abdomen,"polarity=present; mentions=a12|a15|a27|a115; mention_texts=[""abdomen"",""right side of the abdomen"",""abdomen"",""abdominal cavity""]; spans=[[294,301],[347,372],[732,739],[3530,3546]]; char_start=294; char_end=301; evidence_text=abdomen; mesh=ANAT033; confianca=0.9984"
 PMC7519975_01,F1,Finding,loops,"polarity=present; mentions=a13; mention_texts=[""loops""]; spans=[[319,324]]; char_start=319; char_end=324; evidence_text=loops; confianca=0.7018"
-PMC7519975_01,A2,AnatomicalSite,small bowel,"polarity=present; mentions=a14; mention_texts=[""small bowel""]; spans=[[328,339]]; char_start=328; char_end=339; evidence_text=small bowel; confianca=0.6292"
-PMC7519975_01,A3,AnatomicalSite,right side of the abdomen,"polarity=present; mentions=a15; mention_texts=[""right side of the abdomen""]; spans=[[347,372]]; char_start=347; char_end=372; evidence_text=right side of the abdomen; confianca=0.9981"
+PMC7519975_01,A2,AnatomicalSite,small bowel,"polarity=present; mentions=a14; mention_texts=[""small bowel""]; spans=[[328,339]]; char_start=328; char_end=339; evidence_text=small bowel; mesh=ANAT021; confianca=0.6292"
 PMC7519975_01,F2,Finding,thickening,"polarity=present; mentions=a16; mention_texts=[""thickening""]; spans=[[378,388]]; char_start=378; char_end=388; evidence_text=thickening; confianca=0.9958"
-PMC7519975_01,F3,Finding,vp shunt,"polarity=present; mentions=a17|a139; mention_texts=[""VP shunt"",""VP shunt""]; spans=[[417,425],[4278,4286]]; char_start=417; char_end=425; evidence_text=VP shunt; confianca=0.9968"
-PMC7519975_01,F4,Finding,inflammation,"polarity=present; mentions=a18; mention_texts=[""inflammation""]; spans=[[441,453]]; char_start=441; char_end=453; evidence_text=inflammation; confianca=0.952"
-PMC7519975_01,A4,AnatomicalSite,bowel,"polarity=present; mentions=a19; mention_texts=[""bowel""]; spans=[[461,466]]; char_start=461; char_end=466; evidence_text=bowel; confianca=0.9868"
-PMC7519975_01,E3,Exam,ct head,"polarity=present; mentions=a20; mention_texts=[""CT head""]; spans=[[479,486]]; char_start=479; char_end=486; evidence_text=CT head; confianca=0.998"
-PMC7519975_01,F5,Finding,acute infarct,"polarity=present; mentions=a21; mention_texts=[""acute infarct""]; spans=[[505,518]]; char_start=505; char_end=518; evidence_text=acute infarct; confianca=0.9964"
-PMC7519975_01,A5,AnatomicalSite,brain stem,"polarity=present; mentions=a22; mention_texts=[""brain stem""]; spans=[[538,548]]; char_start=538; char_end=548; evidence_text=brain stem; confianca=0.9927"
-PMC7519975_01,A6,AnatomicalSite,cerebellar hemispheres,"polarity=present; mentions=a23; mention_texts=[""cerebellar hemispheres""]; spans=[[564,586]]; char_start=564; char_end=586; evidence_text=cerebellar hemispheres; confianca=0.9961"
+PMC7519975_01,F3,Finding,vp shunt,"polarity=present; mentions=a17|a139; mention_texts=[""VP shunt"",""VP shunt""]; spans=[[417,425],[4278,4286]]; char_start=417; char_end=425; evidence_text=VP shunt; mesh=D017287; confianca=0.9968"
+PMC7519975_01,F4,Finding,inflammation,"polarity=present; mentions=a18|a138; mention_texts=[""inflammation"",""inflammatory response""]; spans=[[441,453],[4246,4267]]; char_start=441; char_end=453; evidence_text=inflammation; mesh=D007249; confianca=0.9989"
+PMC7519975_01,A3,AnatomicalSite,bowel,"polarity=present; mentions=a19; mention_texts=[""bowel""]; spans=[[461,466]]; char_start=461; char_end=466; evidence_text=bowel; confianca=0.9868"
+PMC7519975_01,E2,Exam,ct head,"polarity=present; mentions=a20; mention_texts=[""CT head""]; spans=[[479,486]]; char_start=479; char_end=486; evidence_text=CT head; mesh=ANAT024; confianca=0.998"
+PMC7519975_01,F5,Finding,acute infarct,"polarity=present; mentions=a21|a134; mention_texts=[""acute infarct"",""infarcted""]; spans=[[505,518],[4173,4182]]; char_start=505; char_end=518; evidence_text=acute infarct; mesh=D007238; confianca=0.9964"
+PMC7519975_01,A4,AnatomicalSite,brain stem,"polarity=present; mentions=a22; mention_texts=[""brain stem""]; spans=[[538,548]]; char_start=538; char_end=548; evidence_text=brain stem; mesh=ANAT008; confianca=0.9927"
+PMC7519975_01,A5,AnatomicalSite,cerebellar hemispheres,"polarity=present; mentions=a23; mention_texts=[""cerebellar hemispheres""]; spans=[[564,586]]; char_start=564; char_end=586; evidence_text=cerebellar hemispheres; confianca=0.9961"
 PMC7519975_01,F6,Finding,moderate enlargement,"polarity=present; mentions=a24; mention_texts=[""moderate enlargement""]; spans=[[591,611]]; char_start=591; char_end=611; evidence_text=moderate enlargement; confianca=0.9959"
-PMC7519975_01,A7,AnatomicalSite,ventricular system,"polarity=present; mentions=a25; mention_texts=[""ventricular system""]; spans=[[619,637]]; char_start=619; char_end=637; evidence_text=ventricular system; confianca=0.9762"
-PMC7519975_01,F7,Finding,left-sided intraventricular hemorrhage,"polarity=present; mentions=a26; mention_texts=[""left-sided intraventricular hemorrhage""]; spans=[[643,681]]; char_start=643; char_end=681; evidence_text=left-sided intraventricular hemorrhage; confianca=0.9983"
+PMC7519975_01,A6,AnatomicalSite,ventricular system,"polarity=present; mentions=a25; mention_texts=[""ventricular system""]; spans=[[619,637]]; char_start=619; char_end=637; evidence_text=ventricular system; confianca=0.9762"
+PMC7519975_01,F7,Finding,left-sided intraventricular hemorrhage,"polarity=present; mentions=a26; mention_texts=[""left-sided intraventricular hemorrhage""]; spans=[[643,681]]; char_start=643; char_end=681; evidence_text=left-sided intraventricular hemorrhage; mesh=D006470; confianca=0.9983"
 PMC7519975_01,F8,Finding,seeded vp,"polarity=present; mentions=a28; mention_texts=[""seeded VP""]; spans=[[762,771]]; char_start=762; char_end=771; evidence_text=seeded VP; confianca=0.7941"
 PMC7519975_01,T3,Treatment,shunt,"polarity=present; mentions=a29; mention_texts=[""shunt""]; spans=[[772,777]]; char_start=772; char_end=777; evidence_text=shunt; confianca=0.6387"
-PMC7519975_01,D1,Diagnosis,intra-abdominal infection,"polarity=present; mentions=a30; mention_texts=[""intra-abdominal infection""]; spans=[[788,813]]; char_start=788; char_end=813; evidence_text=intra-abdominal infection; confianca=0.9974"
+PMC7519975_01,D1,Diagnosis,intra-abdominal infection,"polarity=present; mentions=a30; mention_texts=[""intra-abdominal infection""]; spans=[[788,813]]; char_start=788; char_end=813; evidence_text=intra-abdominal infection; mesh=D059413; confianca=0.9974"
 PMC7519975_01,T4,Treatment,externalization,"polarity=present; mentions=a31; mention_texts=[""externalization""]; spans=[[878,893]]; char_start=878; char_end=893; evidence_text=externalization; confianca=0.998"
-PMC7519975_01,T5,Treatment,vp shunt,"polarity=present; mentions=a32; mention_texts=[""VP shunt""]; spans=[[901,909]]; char_start=901; char_end=909; evidence_text=VP shunt; confianca=0.9858"
-PMC7519975_01,A8,AnatomicalSite,neck,"polarity=present; mentions=a33; mention_texts=[""neck""]; spans=[[917,921]]; char_start=917; char_end=921; evidence_text=neck; confianca=0.9934"
-PMC7519975_01,T6,Treatment,explorative laparotomy,"polarity=present; mentions=a34; mention_texts=[""explorative laparotomy""]; spans=[[993,1015]]; char_start=993; char_end=1015; evidence_text=explorative laparotomy; confianca=0.9988"
-PMC7519975_01,D2,Diagnosis,acute abdomen,"polarity=present; mentions=a35; mention_texts=[""acute abdomen""]; spans=[[1024,1037]]; char_start=1024; char_end=1037; evidence_text=acute abdomen; confianca=0.98"
-PMC7519975_01,E4,Exam,preoperative records,"polarity=present; mentions=a36; mention_texts=[""Preoperative records""]; spans=[[1039,1059]]; char_start=1039; char_end=1059; evidence_text=Preoperative records; confianca=0.9974"
-PMC7519975_01,E5,Exam,mean arterial blood pressure,"polarity=present; mentions=a37|a120; mention_texts=[""mean arterial blood pressure"",""mean arterial blood pressure""]; spans=[[1076,1104],[3790,3818]]; char_start=1076; char_end=1104; evidence_text=mean arterial blood pressure; confianca=0.999"
+PMC7519975_01,A7,AnatomicalSite,neck,"polarity=present; mentions=a33; mention_texts=[""neck""]; spans=[[917,921]]; char_start=917; char_end=921; evidence_text=neck; mesh=ANAT031; confianca=0.9934"
+PMC7519975_01,T5,Treatment,explorative laparotomy,"polarity=present; mentions=a34; mention_texts=[""explorative laparotomy""]; spans=[[993,1015]]; char_start=993; char_end=1015; evidence_text=explorative laparotomy; mesh=D007813; confianca=0.9988"
+PMC7519975_01,D2,Diagnosis,acute abdomen,"polarity=present; mentions=a35; mention_texts=[""acute abdomen""]; spans=[[1024,1037]]; char_start=1024; char_end=1037; evidence_text=acute abdomen; mesh=D000006; confianca=0.98"
+PMC7519975_01,E3,Exam,preoperative records,"polarity=present; mentions=a36; mention_texts=[""Preoperative records""]; spans=[[1039,1059]]; char_start=1039; char_end=1059; evidence_text=Preoperative records; confianca=0.9974"
+PMC7519975_01,E4,Exam,mean arterial blood pressure,"polarity=present; mentions=a37|a120; mention_texts=[""mean arterial blood pressure"",""mean arterial blood pressure""]; spans=[[1076,1104],[3790,3818]]; char_start=1076; char_end=1104; evidence_text=mean arterial blood pressure; mesh=D001794; confianca=0.999"
 PMC7519975_01,R1,ExamResult,60,"polarity=present; mentions=a38; mention_texts=[""60""]; spans=[[1122,1124]]; char_start=1122; char_end=1124; evidence_text=60; confianca=0.6096"
 PMC7519975_01,R2,ExamResult,65 mmhg,"polarity=present; mentions=a39; mention_texts=[""65 mmHg""]; spans=[[1128,1135]]; char_start=1128; char_end=1135; evidence_text=65 mmHg; confianca=0.8978"
-PMC7519975_01,E6,Exam,heart rate,"polarity=present; mentions=a40|a123; mention_texts=[""heart rate"",""heart rate""]; spans=[[1137,1147],[3878,3888]]; char_start=1137; char_end=1147; evidence_text=heart rate; confianca=0.9983"
+PMC7519975_01,E5,Exam,heart rate,"polarity=present; mentions=a40|a123; mention_texts=[""heart rate"",""heart rate""]; spans=[[1137,1147],[3878,3888]]; char_start=1137; char_end=1147; evidence_text=heart rate; mesh=D006339; confianca=0.9983"
 PMC7519975_01,R3,ExamResult,70 to 82 normal sinus rhythm,"polarity=present; mentions=a41; mention_texts=[""70 to 82 normal sinus rhythm""]; spans=[[1165,1193]]; char_start=1165; char_end=1193; evidence_text=70 to 82 normal sinus rhythm; confianca=0.9959"
-PMC7519975_01,E7,Exam,temperature,"polarity=present; mentions=a42|a130; mention_texts=[""temperature"",""temperature""]; spans=[[1199,1210],[4037,4048]]; char_start=1199; char_end=1210; evidence_text=temperature; confianca=0.9979"
+PMC7519975_01,E6,Exam,temperature,"polarity=present; mentions=a42|a130; mention_texts=[""temperature"",""temperature""]; spans=[[1199,1210],[4037,4048]]; char_start=1199; char_end=1210; evidence_text=temperature; mesh=D001831; confianca=0.9979"
 PMC7519975_01,R4,ExamResult,98.4 f,"polarity=present; mentions=a43; mention_texts=[""98.4 F""]; spans=[[1215,1221]]; char_start=1215; char_end=1221; evidence_text=98.4 F; confianca=0.9992"
-PMC7519975_01,E8,Exam,oxygen saturation,"polarity=present; mentions=a44|a128; mention_texts=[""oxygen saturation"",""oxygen saturation""]; spans=[[1227,1244],[3990,4007]]; char_start=1227; char_end=1244; evidence_text=oxygen saturation; confianca=0.9983"
+PMC7519975_01,E7,Exam,oxygen saturation,"polarity=present; mentions=a44|a128; mention_texts=[""oxygen saturation"",""oxygen saturation""]; spans=[[1227,1244],[3990,4007]]; char_start=1227; char_end=1244; evidence_text=oxygen saturation; mesh=D010100; confianca=0.9983"
 PMC7519975_01,R5,ExamResult,96-98,"polarity=present; mentions=a45; mention_texts=[""96-98""]; spans=[[1249,1254]]; char_start=1249; char_end=1254; evidence_text=96-98; confianca=0.9934"
-PMC7519975_01,E9,Exam,preoperative electrocardiogram,"polarity=present; mentions=a46; mention_texts=[""preoperative electrocardiogram""]; spans=[[1272,1302]]; char_start=1272; char_end=1302; evidence_text=preoperative electrocardiogram; confianca=0.9537"
-PMC7519975_01,E10,Exam,ecg,"polarity=present; mentions=a47; mention_texts=[""ECG""]; spans=[[1304,1307]]; char_start=1304; char_end=1307; evidence_text=ECG; confianca=0.9974"
+PMC7519975_01,E8,Exam,preoperative electrocardiogram,"polarity=present; mentions=a46|a47; mention_texts=[""preoperative electrocardiogram"",""ECG""]; spans=[[1272,1302],[1304,1307]]; char_start=1272; char_end=1302; evidence_text=preoperative electrocardiogram; mesh=D004562; confianca=0.9974"
 PMC7519975_01,F9,Finding,normal sinus rhythm,"polarity=present; mentions=a48; mention_texts=[""normal sinus rhythm""]; spans=[[1316,1335]]; char_start=1316; char_end=1335; evidence_text=normal sinus rhythm; confianca=0.9971"
 PMC7519975_01,F10,Finding,acute st-t wave changes,"polarity=absent; mentions=a49; mention_texts=[""acute ST-T wave changes""]; spans=[[1344,1367]]; char_start=1344; char_end=1367; evidence_text=acute ST-T wave changes; confianca=0.9935"
-PMC7519975_01,E11,Exam,laboratory values,"polarity=present; mentions=a50; mention_texts=[""laboratory values""]; spans=[[1397,1414]]; char_start=1397; char_end=1414; evidence_text=laboratory values; confianca=0.7282"
-PMC7519975_01,E12,Exam,white blood cell count,"polarity=present; mentions=a51; mention_texts=[""white blood cell count""]; spans=[[1432,1454]]; char_start=1432; char_end=1454; evidence_text=white blood cell count; confianca=0.9991"
+PMC7519975_01,E9,Exam,laboratory values,"polarity=present; mentions=a50; mention_texts=[""laboratory values""]; spans=[[1397,1414]]; char_start=1397; char_end=1414; evidence_text=laboratory values; mesh=D019411; confianca=0.7282"
+PMC7519975_01,E10,Exam,white blood cell count,"polarity=present; mentions=a51; mention_texts=[""white blood cell count""]; spans=[[1432,1454]]; char_start=1432; char_end=1454; evidence_text=white blood cell count; mesh=D007958; confianca=0.9991"
 PMC7519975_01,R6,ExamResult,5300 per microliter,"polarity=present; mentions=a52; mention_texts=[""5300 per microliter""]; spans=[[1455,1474]]; char_start=1455; char_end=1474; evidence_text=5300 per microliter; confianca=0.9989"
-PMC7519975_01,E13,Exam,hemoglobin,"polarity=present; mentions=a53; mention_texts=[""hemoglobin""]; spans=[[1485,1495]]; char_start=1485; char_end=1495; evidence_text=hemoglobin; confianca=0.9922"
+PMC7519975_01,E11,Exam,hemoglobin,"polarity=present; mentions=a53; mention_texts=[""hemoglobin""]; spans=[[1485,1495]]; char_start=1485; char_end=1495; evidence_text=hemoglobin; mesh=D006454; confianca=0.9922"
 PMC7519975_01,R7,ExamResult,8.2 grams/deciliter,"polarity=present; mentions=a54; mention_texts=[""8.2 grams/deciliter""]; spans=[[1496,1515]]; char_start=1496; char_end=1515; evidence_text=8.2 grams/deciliter; confianca=0.9992"
-PMC7519975_01,E14,Exam,platelet,"polarity=present; mentions=a55; mention_texts=[""platelet""]; spans=[[1517,1525]]; char_start=1517; char_end=1525; evidence_text=platelet; confianca=0.9964"
+PMC7519975_01,E12,Exam,platelet,"polarity=present; mentions=a55; mention_texts=[""platelet""]; spans=[[1517,1525]]; char_start=1517; char_end=1525; evidence_text=platelet; mesh=D010976; confianca=0.9964"
 PMC7519975_01,R8,ExamResult,98000 per microliter,"polarity=present; mentions=a56; mention_texts=[""98000 per microliter""]; spans=[[1526,1546]]; char_start=1526; char_end=1546; evidence_text=98000 per microliter; confianca=0.9989"
-PMC7519975_01,E15,Exam,prothrombin time,"polarity=present; mentions=a57; mention_texts=[""prothrombin time""]; spans=[[1557,1573]]; char_start=1557; char_end=1573; evidence_text=prothrombin time; confianca=0.9989"
+PMC7519975_01,E13,Exam,prothrombin time,"polarity=present; mentions=a57; mention_texts=[""prothrombin time""]; spans=[[1557,1573]]; char_start=1557; char_end=1573; evidence_text=prothrombin time; mesh=D011517; confianca=0.9989"
 PMC7519975_01,R9,ExamResult,16.1 seconds,"polarity=present; mentions=a58; mention_texts=[""16.1 seconds""]; spans=[[1574,1586]]; char_start=1574; char_end=1586; evidence_text=16.1 seconds; confianca=0.9991"
-PMC7519975_01,E16,Exam,international normalized ratio,"polarity=present; mentions=a59; mention_texts=[""international normalized ratio""]; spans=[[1588,1618]]; char_start=1588; char_end=1618; evidence_text=international normalized ratio; confianca=0.9988"
+PMC7519975_01,E14,Exam,international normalized ratio,"polarity=present; mentions=a59; mention_texts=[""international normalized ratio""]; spans=[[1588,1618]]; char_start=1588; char_end=1618; evidence_text=international normalized ratio; mesh=D019934; confianca=0.9988"
 PMC7519975_01,R10,ExamResult,1.2,"polarity=present; mentions=a60; mention_texts=[""1.2""]; spans=[[1619,1622]]; char_start=1619; char_end=1622; evidence_text=1.2; confianca=0.9992"
-PMC7519975_01,E17,Exam,serum sodium,"polarity=present; mentions=a61; mention_texts=[""serum sodium""]; spans=[[1624,1636]]; char_start=1624; char_end=1636; evidence_text=serum sodium; confianca=0.9979"
+PMC7519975_01,E15,Exam,serum sodium,"polarity=present; mentions=a61; mention_texts=[""serum sodium""]; spans=[[1624,1636]]; char_start=1624; char_end=1636; evidence_text=serum sodium; mesh=D012964; confianca=0.9979"
 PMC7519975_01,R11,ExamResult,148 meq/liter,"polarity=present; mentions=a62; mention_texts=[""148 meq/liter""]; spans=[[1637,1650]]; char_start=1637; char_end=1650; evidence_text=148 meq/liter; confianca=0.999"
-PMC7519975_01,E18,Exam,serum potassium,"polarity=present; mentions=a63; mention_texts=[""serum potassium""]; spans=[[1652,1667]]; char_start=1652; char_end=1667; evidence_text=serum potassium; confianca=0.9969"
+PMC7519975_01,E16,Exam,serum potassium,"polarity=present; mentions=a63; mention_texts=[""serum potassium""]; spans=[[1652,1667]]; char_start=1652; char_end=1667; evidence_text=serum potassium; mesh=D011188; confianca=0.9969"
 PMC7519975_01,R12,ExamResult,3.7 meq/liter,"polarity=present; mentions=a64; mention_texts=[""3.7 meq/liter""]; spans=[[1668,1681]]; char_start=1668; char_end=1681; evidence_text=3.7 meq/liter; confianca=0.999"
-PMC7519975_01,E19,Exam,chloride,"polarity=present; mentions=a65; mention_texts=[""chloride""]; spans=[[1683,1691]]; char_start=1683; char_end=1691; evidence_text=chloride; confianca=0.9976"
+PMC7519975_01,E17,Exam,chloride,"polarity=present; mentions=a65; mention_texts=[""chloride""]; spans=[[1683,1691]]; char_start=1683; char_end=1691; evidence_text=chloride; mesh=D002712; confianca=0.9976"
 PMC7519975_01,R13,ExamResult,112 meq/liter,"polarity=present; mentions=a66; mention_texts=[""112 meq/liter""]; spans=[[1692,1705]]; char_start=1692; char_end=1705; evidence_text=112 meq/liter; confianca=0.9988"
-PMC7519975_01,E20,Exam,bun,"polarity=present; mentions=a67; mention_texts=[""BUN""]; spans=[[1707,1710]]; char_start=1707; char_end=1710; evidence_text=BUN; confianca=0.9945"
+PMC7519975_01,E18,Exam,bun,"polarity=present; mentions=a67; mention_texts=[""BUN""]; spans=[[1707,1710]]; char_start=1707; char_end=1710; evidence_text=BUN; mesh=D001806; confianca=0.9945"
 PMC7519975_01,R14,ExamResult,17 mg/deciliter,"polarity=present; mentions=a68; mention_texts=[""17 mg/deciliter""]; spans=[[1711,1726]]; char_start=1711; char_end=1726; evidence_text=17 mg/deciliter; confianca=0.9989"
-PMC7519975_01,E21,Exam,creatinine,"polarity=present; mentions=a69; mention_texts=[""creatinine""]; spans=[[1728,1738]]; char_start=1728; char_end=1738; evidence_text=creatinine; confianca=0.9965"
+PMC7519975_01,E19,Exam,creatinine,"polarity=present; mentions=a69; mention_texts=[""creatinine""]; spans=[[1728,1738]]; char_start=1728; char_end=1738; evidence_text=creatinine; mesh=D003404; confianca=0.9965"
 PMC7519975_01,R15,ExamResult,0.4 mg/deciliter,"polarity=present; mentions=a70; mention_texts=[""0.4 mg/deciliter""]; spans=[[1739,1755]]; char_start=1739; char_end=1755; evidence_text=0.4 mg/deciliter; confianca=0.999"
-PMC7519975_01,E22,Exam,serum glucose,"polarity=present; mentions=a71; mention_texts=[""serum glucose""]; spans=[[1757,1770]]; char_start=1757; char_end=1770; evidence_text=serum glucose; confianca=0.9973"
+PMC7519975_01,E20,Exam,serum glucose,"polarity=present; mentions=a71; mention_texts=[""serum glucose""]; spans=[[1757,1770]]; char_start=1757; char_end=1770; evidence_text=serum glucose; mesh=D005947; confianca=0.9973"
 PMC7519975_01,R16,ExamResult,125 mg/deciliter,"polarity=present; mentions=a72; mention_texts=[""125 mg/deciliter""]; spans=[[1771,1787]]; char_start=1771; char_end=1787; evidence_text=125 mg/deciliter; confianca=0.999"
-PMC7519975_01,E23,Exam,serum calcium,"polarity=present; mentions=a73; mention_texts=[""serum calcium""]; spans=[[1789,1802]]; char_start=1789; char_end=1802; evidence_text=serum calcium; confianca=0.9968"
+PMC7519975_01,E21,Exam,serum calcium,"polarity=present; mentions=a73; mention_texts=[""serum calcium""]; spans=[[1789,1802]]; char_start=1789; char_end=1802; evidence_text=serum calcium; mesh=D002118; confianca=0.9968"
 PMC7519975_01,R17,ExamResult,8.2 mg/deciliter,"polarity=present; mentions=a74; mention_texts=[""8.2 mg/deciliter""]; spans=[[1803,1819]]; char_start=1803; char_end=1819; evidence_text=8.2 mg/deciliter; confianca=0.999"
-PMC7519975_01,E24,Exam,magnesium,"polarity=present; mentions=a75; mention_texts=[""magnesium""]; spans=[[1821,1830]]; char_start=1821; char_end=1830; evidence_text=magnesium; confianca=0.9942"
+PMC7519975_01,E22,Exam,magnesium,"polarity=present; mentions=a75; mention_texts=[""magnesium""]; spans=[[1821,1830]]; char_start=1821; char_end=1830; evidence_text=magnesium; mesh=D008274; confianca=0.9942"
 PMC7519975_01,R18,ExamResult,2.4 gm/deciliter,"polarity=present; mentions=a76; mention_texts=[""2.4 gm/deciliter""]; spans=[[1831,1847]]; char_start=1831; char_end=1847; evidence_text=2.4 gm/deciliter; confianca=0.9991"
-PMC7519975_01,E25,Exam,aspartate transaminase,"polarity=present; mentions=a77; mention_texts=[""aspartate transaminase""]; spans=[[1849,1871]]; char_start=1849; char_end=1871; evidence_text=aspartate transaminase; confianca=0.9984"
+PMC7519975_01,E23,Exam,aspartate transaminase,"polarity=present; mentions=a77; mention_texts=[""aspartate transaminase""]; spans=[[1849,1871]]; char_start=1849; char_end=1871; evidence_text=aspartate transaminase; mesh=D001219; confianca=0.9984"
 PMC7519975_01,R19,ExamResult,32 units per liter,"polarity=present; mentions=a78; mention_texts=[""32 units per liter""]; spans=[[1872,1890]]; char_start=1872; char_end=1890; evidence_text=32 units per liter; confianca=0.9991"
-PMC7519975_01,E26,Exam,alanine transaminase,"polarity=present; mentions=a79; mention_texts=[""alanine transaminase""]; spans=[[1896,1916]]; char_start=1896; char_end=1916; evidence_text=alanine transaminase; confianca=0.9983"
+PMC7519975_01,E24,Exam,alanine transaminase,"polarity=present; mentions=a79; mention_texts=[""alanine transaminase""]; spans=[[1896,1916]]; char_start=1896; char_end=1916; evidence_text=alanine transaminase; mesh=D000410; confianca=0.9983"
 PMC7519975_01,R20,ExamResult,43 units per liter,"polarity=present; mentions=a80; mention_texts=[""43 units per liter""]; spans=[[1917,1935]]; char_start=1917; char_end=1935; evidence_text=43 units per liter; confianca=0.9991"
-PMC7519975_01,D3,Diagnosis,major cardiac event,"polarity=present; mentions=a81; mention_texts=[""major cardiac event""]; spans=[[1987,2006]]; char_start=1987; char_end=2006; evidence_text=major cardiac event; confianca=0.8759"
-PMC7519975_01,T7,Treatment,surgery,"polarity=present; mentions=a82|a93|a94|a104|a132|a140; mention_texts=[""surgery"",""surgery"",""surgery"",""surgery"",""Surgery"",""Surgery""]; spans=[[2017,2024],[2370,2377],[2474,2481],[3073,3080],[4069,4076],[4288,4295]]; char_start=2017; char_end=2024; evidence_text=surgery; confianca=0.9974"
-PMC7519975_01,O1,Outcome,death,"polarity=present; mentions=a83; mention_texts=[""death""]; spans=[[2036,2041]]; char_start=2036; char_end=2041; evidence_text=death; confianca=0.9588"
-PMC7519975_01,D4,Diagnosis,myocardial infarction,"polarity=present; mentions=a84; mention_texts=[""myocardial infarction""]; spans=[[2043,2064]]; char_start=2043; char_end=2064; evidence_text=myocardial infarction; confianca=0.9459"
-PMC7519975_01,D5,Diagnosis,cardiac arrest,"polarity=present; mentions=a85|a109; mention_texts=[""cardiac arrest"",""cardiac arrest""]; spans=[[2069,2083],[3320,3334]]; char_start=2069; char_end=2083; evidence_text=cardiac arrest; confianca=0.9927"
-PMC7519975_01,T8,Treatment,noncardiac surgery,"polarity=present; mentions=a86; mention_texts=[""noncardiac surgery""]; spans=[[2105,2123]]; char_start=2105; char_end=2123; evidence_text=noncardiac surgery; confianca=0.9916"
-PMC7519975_01,E27,Exam,cardiac risk index,"polarity=present; mentions=a87; mention_texts=[""Cardiac Risk Index""]; spans=[[2137,2155]]; char_start=2137; char_end=2155; evidence_text=Cardiac Risk Index; confianca=0.9859"
-PMC7519975_01,E28,Exam,rcri,"polarity=present; mentions=a88; mention_texts=[""RCRI""]; spans=[[2157,2161]]; char_start=2157; char_end=2161; evidence_text=RCRI; confianca=0.5257"
+PMC7519975_01,D3,Diagnosis,major cardiac event,"polarity=present; mentions=a81; mention_texts=[""major cardiac event""]; spans=[[1987,2006]]; char_start=1987; char_end=2006; evidence_text=major cardiac event; mesh=D002318; confianca=0.8759"
+PMC7519975_01,T6,Treatment,surgery,"polarity=present; mentions=a82|a93|a94|a104|a132|a140; mention_texts=[""surgery"",""surgery"",""surgery"",""surgery"",""Surgery"",""Surgery""]; spans=[[2017,2024],[2370,2377],[2474,2481],[3073,3080],[4069,4076],[4288,4295]]; char_start=2017; char_end=2024; evidence_text=surgery; mesh=D013514; confianca=0.9974"
+PMC7519975_01,O1,Outcome,death,"polarity=present; mentions=a83|a117|a151; mention_texts=[""death"",""dead"",""died""]; spans=[[2036,2041],[3687,3691],[4719,4723]]; char_start=2036; char_end=2041; evidence_text=death; mesh=D003643; confianca=0.9975"
+PMC7519975_01,D4,Diagnosis,myocardial infarction,"polarity=present; mentions=a84; mention_texts=[""myocardial infarction""]; spans=[[2043,2064]]; char_start=2043; char_end=2064; evidence_text=myocardial infarction; mesh=D009203; confianca=0.9459"
+PMC7519975_01,D5,Diagnosis,cardiac arrest,"polarity=present; mentions=a85|a109; mention_texts=[""cardiac arrest"",""cardiac arrest""]; spans=[[2069,2083],[3320,3334]]; char_start=2069; char_end=2083; evidence_text=cardiac arrest; mesh=D006323; confianca=0.9927"
+PMC7519975_01,T7,Treatment,noncardiac surgery,"polarity=present; mentions=a86; mention_texts=[""noncardiac surgery""]; spans=[[2105,2123]]; char_start=2105; char_end=2123; evidence_text=noncardiac surgery; confianca=0.9916"
+PMC7519975_01,E25,Exam,cardiac risk index,"polarity=present; mentions=a87|a88; mention_texts=[""Cardiac Risk Index"",""RCRI""]; spans=[[2137,2155],[2157,2161]]; char_start=2137; char_end=2155; evidence_text=Cardiac Risk Index; mesh=ANAT006; confianca=0.9859"
 PMC7519975_01,R21,ExamResult,3 points,"polarity=present; mentions=a89; mention_texts=[""3 points""]; spans=[[2189,2197]]; char_start=2189; char_end=2197; evidence_text=3 points; confianca=0.9544"
-PMC7519975_01,T9,Treatment,intraperitoneal surgery,"polarity=present; mentions=a90; mention_texts=[""intraperitoneal surgery""]; spans=[[2236,2259]]; char_start=2236; char_end=2259; evidence_text=intraperitoneal surgery; confianca=0.9958"
-PMC7519975_01,D6,Diagnosis,cerebrovascular disease,"polarity=present; mentions=a91; mention_texts=[""cerebrovascular disease""]; spans=[[2261,2284]]; char_start=2261; char_end=2284; evidence_text=cerebrovascular disease; confianca=0.924"
-PMC7519975_01,F11,Finding,bradycardic,"polarity=present; mentions=a95; mention_texts=[""bradycardic""]; spans=[[2674,2685]]; char_start=2674; char_end=2685; evidence_text=bradycardic; confianca=0.7811"
-PMC7519975_01,S3,Symptom,asystole,"polarity=present; mentions=a96; mention_texts=[""asystole""]; spans=[[2700,2708]]; char_start=2700; char_end=2708; evidence_text=asystole; confianca=0.8738"
-PMC7519975_01,T10,Treatment,cardiopulmonary resuscitative (cpr,"polarity=present; mentions=a97; mention_texts=[""cardiopulmonary resuscitative (CPR""]; spans=[[2720,2754]]; char_start=2720; char_end=2754; evidence_text=cardiopulmonary resuscitative (CPR; confianca=0.9957"
-PMC7519975_01,T11,Treatment,cardiovascular life support,"polarity=present; mentions=a98; mention_texts=[""cardiovascular life support""]; spans=[[2808,2835]]; char_start=2808; char_end=2835; evidence_text=cardiovascular life support; confianca=0.9044"
-PMC7519975_01,T12,Treatment,chest compressions,"polarity=present; mentions=a99; mention_texts=[""chest compressions""]; spans=[[2867,2885]]; char_start=2867; char_end=2885; evidence_text=chest compressions; confianca=0.9966"
-PMC7519975_01,M2,Medication,epinephrine injection,"polarity=present; mentions=a100; mention_texts=[""epinephrine injection""]; spans=[[2890,2911]]; char_start=2890; char_end=2911; evidence_text=epinephrine injection; confianca=0.9953"
-PMC7519975_01,E29,Exam,rhythm checks,"polarity=present; mentions=a101; mention_texts=[""rhythm checks""]; spans=[[2959,2972]]; char_start=2959; char_end=2972; evidence_text=rhythm checks; confianca=0.9928"
-PMC7519975_01,F12,Finding,chest compression,"polarity=present; mentions=a102; mention_texts=[""chest compression""]; spans=[[2988,3005]]; char_start=2988; char_end=3005; evidence_text=chest compression; confianca=0.5039"
+PMC7519975_01,T8,Treatment,intraperitoneal surgery,"polarity=present; mentions=a90; mention_texts=[""intraperitoneal surgery""]; spans=[[2236,2259]]; char_start=2236; char_end=2259; evidence_text=intraperitoneal surgery; confianca=0.9958"
+PMC7519975_01,D6,Diagnosis,cerebrovascular disease,"polarity=present; mentions=a91; mention_texts=[""cerebrovascular disease""]; spans=[[2261,2284]]; char_start=2261; char_end=2284; evidence_text=cerebrovascular disease; mesh=D002561; confianca=0.924"
+PMC7519975_01,F11,Finding,bradycardic,"polarity=present; mentions=a95; mention_texts=[""bradycardic""]; spans=[[2674,2685]]; char_start=2674; char_end=2685; evidence_text=bradycardic; mesh=D001919; confianca=0.7811"
+PMC7519975_01,S3,Symptom,asystole,"polarity=present; mentions=a96; mention_texts=[""asystole""]; spans=[[2700,2708]]; char_start=2700; char_end=2708; evidence_text=asystole; mesh=D006323; confianca=0.8738"
+PMC7519975_01,T9,Treatment,cardiopulmonary resuscitative (cpr,"polarity=present; mentions=a97|a110; mention_texts=[""cardiopulmonary resuscitative (CPR"",""CPR""]; spans=[[2720,2754],[3356,3359]]; char_start=2720; char_end=2754; evidence_text=cardiopulmonary resuscitative (CPR; mesh=D016887; confianca=0.9957"
+PMC7519975_01,T10,Treatment,cardiovascular life support,"polarity=present; mentions=a98; mention_texts=[""cardiovascular life support""]; spans=[[2808,2835]]; char_start=2808; char_end=2835; evidence_text=cardiovascular life support; mesh=D022561; confianca=0.9044"
+PMC7519975_01,T11,Treatment,chest compressions,"polarity=present; mentions=a99; mention_texts=[""chest compressions""]; spans=[[2867,2885]]; char_start=2867; char_end=2885; evidence_text=chest compressions; mesh=ANAT032; confianca=0.9966"
+PMC7519975_01,M2,Medication,epinephrine injection,"polarity=present; mentions=a100; mention_texts=[""epinephrine injection""]; spans=[[2890,2911]]; char_start=2890; char_end=2911; evidence_text=epinephrine injection; mesh=D004837; confianca=0.9953"
+PMC7519975_01,E26,Exam,rhythm checks,"polarity=present; mentions=a101; mention_texts=[""rhythm checks""]; spans=[[2959,2972]]; char_start=2959; char_end=2972; evidence_text=rhythm checks; mesh=D006334; confianca=0.9928"
+PMC7519975_01,F12,Finding,chest compression,"polarity=present; mentions=a102; mention_texts=[""chest compression""]; spans=[[2988,3005]]; char_start=2988; char_end=3005; evidence_text=chest compression; mesh=ANAT032; confianca=0.5039"
 PMC7519975_01,F13,Finding,advanced airway,"polarity=present; mentions=a103; mention_texts=[""advanced airway""]; spans=[[3044,3059]]; char_start=3044; char_end=3059; evidence_text=advanced airway; confianca=0.9808"
-PMC7519975_01,T13,Treatment,peripheral intravenous lines,"polarity=present; mentions=a105; mention_texts=[""peripheral intravenous lines""]; spans=[[3105,3133]]; char_start=3105; char_end=3133; evidence_text=peripheral intravenous lines; confianca=0.9983"
-PMC7519975_01,T14,Treatment,triple lumen central venous catheter,"polarity=present; mentions=a106; mention_texts=[""triple lumen central venous catheter""]; spans=[[3135,3171]]; char_start=3135; char_end=3171; evidence_text=triple lumen central venous catheter; confianca=0.9986"
-PMC7519975_01,T15,Treatment,arterial line,"polarity=present; mentions=a107; mention_texts=[""arterial line""]; spans=[[3177,3190]]; char_start=3177; char_end=3190; evidence_text=arterial line; confianca=0.994"
+PMC7519975_01,T12,Treatment,peripheral intravenous lines,"polarity=present; mentions=a105; mention_texts=[""peripheral intravenous lines""]; spans=[[3105,3133]]; char_start=3105; char_end=3133; evidence_text=peripheral intravenous lines; confianca=0.9983"
+PMC7519975_01,T13,Treatment,triple lumen central venous catheter,"polarity=present; mentions=a106; mention_texts=[""triple lumen central venous catheter""]; spans=[[3135,3171]]; char_start=3135; char_end=3171; evidence_text=triple lumen central venous catheter; confianca=0.9986"
+PMC7519975_01,T14,Treatment,arterial line,"polarity=present; mentions=a107; mention_texts=[""arterial line""]; spans=[[3177,3190]]; char_start=3177; char_end=3190; evidence_text=arterial line; confianca=0.994"
 PMC7519975_01,F14,Finding,shockable rhythm,"polarity=absent; mentions=a108; mention_texts=[""shockable rhythm""]; spans=[[3288,3304]]; char_start=3288; char_end=3304; evidence_text=shockable rhythm; confianca=0.972"
-PMC7519975_01,T16,Treatment,cpr,"polarity=present; mentions=a110; mention_texts=[""CPR""]; spans=[[3356,3359]]; char_start=3356; char_end=3359; evidence_text=CPR; confianca=0.9782"
 PMC7519975_01,F15,Finding,return of spontaneous circulation,"polarity=absent; mentions=a111; mention_texts=[""return of spontaneous circulation""]; spans=[[3403,3436]]; char_start=3403; char_end=3436; evidence_text=return of spontaneous circulation; confianca=0.4454"
 PMC7519975_01,D7,Diagnosis,rosc,"polarity=absent; mentions=a112; mention_texts=[""ROSC""]; spans=[[3438,3442]]; char_start=3438; char_end=3442; evidence_text=ROSC; confianca=0.5148"
-PMC7519975_01,F16,Finding,dead,"polarity=present; mentions=a113; mention_texts=[""dead""]; spans=[[3478,3482]]; char_start=3478; char_end=3482; evidence_text=dead; confianca=0.8874"
-PMC7519975_01,T17,Treatment,resuscitation,"polarity=present; mentions=a114; mention_texts=[""resuscitation""]; spans=[[3491,3504]]; char_start=3491; char_end=3504; evidence_text=resuscitation; confianca=0.8927"
-PMC7519975_01,A9,AnatomicalSite,abdominal cavity,"polarity=present; mentions=a115; mention_texts=[""abdominal cavity""]; spans=[[3530,3546]]; char_start=3530; char_end=3546; evidence_text=abdominal cavity; confianca=0.9984"
-PMC7519975_01,T18,Treatment,disconnected,"polarity=present; mentions=a116; mention_texts=[""disconnected""]; spans=[[3575,3587]]; char_start=3575; char_end=3587; evidence_text=disconnected; confianca=0.5381"
-PMC7519975_01,O2,Outcome,dead,"polarity=present; mentions=a117; mention_texts=[""dead""]; spans=[[3687,3691]]; char_start=3687; char_end=3691; evidence_text=dead; confianca=0.9749"
+PMC7519975_01,F16,Finding,dead,"polarity=present; mentions=a113; mention_texts=[""dead""]; spans=[[3478,3482]]; char_start=3478; char_end=3482; evidence_text=dead; mesh=D003643; confianca=0.8874"
+PMC7519975_01,T15,Treatment,resuscitation,"polarity=present; mentions=a114; mention_texts=[""resuscitation""]; spans=[[3491,3504]]; char_start=3491; char_end=3504; evidence_text=resuscitation; mesh=D012151; confianca=0.8927"
+PMC7519975_01,T16,Treatment,disconnected,"polarity=present; mentions=a116; mention_texts=[""disconnected""]; spans=[[3575,3587]]; char_start=3575; char_end=3587; evidence_text=disconnected; confianca=0.5381"
 PMC7519975_01,F17,Finding,spontaneous circulation,"polarity=present; mentions=a118; mention_texts=[""spontaneous circulation""]; spans=[[3693,3716]]; char_start=3693; char_end=3716; evidence_text=spontaneous circulation; confianca=0.992"
-PMC7519975_01,F18,Finding,breathing,"polarity=present; mentions=a119; mention_texts=[""breathing""]; spans=[[3721,3730]]; char_start=3721; char_end=3730; evidence_text=breathing; confianca=0.9782"
+PMC7519975_01,F18,Finding,breathing,"polarity=present; mentions=a119; mention_texts=[""breathing""]; spans=[[3721,3730]]; char_start=3721; char_end=3730; evidence_text=breathing; mesh=D014939; confianca=0.9782"
 PMC7519975_01,R22,ExamResult,60 mmhg,"polarity=present; mentions=a121; mention_texts=[""60 mmHg""]; spans=[[3835,3842]]; char_start=3835; char_end=3842; evidence_text=60 mmHg; confianca=0.9989"
-PMC7519975_01,M3,Medication,vasopressor agents,"polarity=absent; mentions=a122; mention_texts=[""vasopressor agents""]; spans=[[3855,3873]]; char_start=3855; char_end=3873; evidence_text=vasopressor agents; confianca=0.8397"
+PMC7519975_01,M3,Medication,vasopressor agents,"polarity=absent; mentions=a122; mention_texts=[""vasopressor agents""]; spans=[[3855,3873]]; char_start=3855; char_end=3873; evidence_text=vasopressor agents; mesh=D014662; confianca=0.8397"
 PMC7519975_01,R23,ExamResult,62 bpm,"polarity=present; mentions=a124; mention_texts=[""62 bpm""]; spans=[[3893,3899]]; char_start=3893; char_end=3899; evidence_text=62 bpm; confianca=0.9991"
-PMC7519975_01,R24,ExamResult,sinus rhythm,"polarity=present; mentions=a125; mention_texts=[""sinus rhythm""]; spans=[[3901,3913]]; char_start=3901; char_end=3913; evidence_text=sinus rhythm; confianca=0.7612"
-PMC7519975_01,T19,Treatment,spontaneous respiration,"polarity=present; mentions=a126; mention_texts=[""spontaneous respiration""]; spans=[[3919,3942]]; char_start=3919; char_end=3942; evidence_text=spontaneous respiration; confianca=0.9808"
+PMC7519975_01,R24,ExamResult,sinus rhythm,"polarity=present; mentions=a125; mention_texts=[""sinus rhythm""]; spans=[[3901,3913]]; char_start=3901; char_end=3913; evidence_text=sinus rhythm; mesh=D001146; confianca=0.7612"
+PMC7519975_01,T17,Treatment,spontaneous respiration,"polarity=present; mentions=a126; mention_texts=[""spontaneous respiration""]; spans=[[3919,3942]]; char_start=3919; char_end=3942; evidence_text=spontaneous respiration; confianca=0.9808"
 PMC7519975_01,R25,ExamResult,12 breaths,"polarity=present; mentions=a127; mention_texts=[""12 breaths""]; spans=[[3956,3966]]; char_start=3956; char_end=3966; evidence_text=12 breaths; confianca=0.6627"
 PMC7519975_01,R26,ExamResult,88-90%,"polarity=present; mentions=a129; mention_texts=[""88-90%""]; spans=[[4011,4017]]; char_start=4011; char_end=4017; evidence_text=88-90%; confianca=0.9988"
 PMC7519975_01,R27,ExamResult,98.2 fahrenheit,"polarity=present; mentions=a131; mention_texts=[""98.2 Fahrenheit""]; spans=[[4052,4067]]; char_start=4052; char_end=4067; evidence_text=98.2 Fahrenheit; confianca=0.9989"
-PMC7519975_01,T20,Treatment,reexploration,"polarity=present; mentions=a133; mention_texts=[""reexploration""]; spans=[[4128,4141]]; char_start=4128; char_end=4141; evidence_text=reexploration; confianca=0.9988"
-PMC7519975_01,F19,Finding,infarcted,"polarity=present; mentions=a134; mention_texts=[""infarcted""]; spans=[[4173,4182]]; char_start=4173; char_end=4182; evidence_text=infarcted; confianca=0.9892"
-PMC7519975_01,A10,AnatomicalSite,distal ileum,"polarity=present; mentions=a135; mention_texts=[""distal ileum""]; spans=[[4183,4195]]; char_start=4183; char_end=4195; evidence_text=distal ileum; confianca=0.9561"
-PMC7519975_01,A11,AnatomicalSite,right colon,"polarity=present; mentions=a136; mention_texts=[""right colon""]; spans=[[4200,4211]]; char_start=4200; char_end=4211; evidence_text=right colon; confianca=0.998"
-PMC7519975_01,F20,Finding,scarred adhesion,"polarity=present; mentions=a137; mention_texts=[""scarred adhesion""]; spans=[[4225,4241]]; char_start=4225; char_end=4241; evidence_text=scarred adhesion; confianca=0.9991"
-PMC7519975_01,F21,Finding,inflammatory response,"polarity=present; mentions=a138; mention_texts=[""inflammatory response""]; spans=[[4246,4267]]; char_start=4246; char_end=4267; evidence_text=inflammatory response; confianca=0.9989"
-PMC7519975_01,O3,Outcome,transferred to the intensive care unit,"polarity=present; mentions=a141; mention_texts=[""transferred to the intensive care unit""]; spans=[[4331,4369]]; char_start=4331; char_end=4369; evidence_text=transferred to the intensive care unit; confianca=0.9313"
+PMC7519975_01,T18,Treatment,reexploration,"polarity=present; mentions=a133; mention_texts=[""reexploration""]; spans=[[4128,4141]]; char_start=4128; char_end=4141; evidence_text=reexploration; mesh=D012086; confianca=0.9988"
+PMC7519975_01,A8,AnatomicalSite,distal ileum,"polarity=present; mentions=a135; mention_texts=[""distal ileum""]; spans=[[4183,4195]]; char_start=4183; char_end=4195; evidence_text=distal ileum; confianca=0.9561"
+PMC7519975_01,A9,AnatomicalSite,right colon,"polarity=present; mentions=a136; mention_texts=[""right colon""]; spans=[[4200,4211]]; char_start=4200; char_end=4211; evidence_text=right colon; mesh=ANAT009; confianca=0.998"
+PMC7519975_01,F19,Finding,scarred adhesion,"polarity=present; mentions=a137; mention_texts=[""scarred adhesion""]; spans=[[4225,4241]]; char_start=4225; char_end=4241; evidence_text=scarred adhesion; mesh=D000267; confianca=0.9991"
+PMC7519975_01,O2,Outcome,transferred to the intensive care unit,"polarity=present; mentions=a141; mention_texts=[""transferred to the intensive care unit""]; spans=[[4331,4369]]; char_start=4331; char_end=4369; evidence_text=transferred to the intensive care unit; mesh=D003422; confianca=0.9313"
 PMC7519975_01,M4,Medication,3,"polarity=present; mentions=a142; mention_texts=[""3""]; spans=[[4407,4408]]; char_start=4407; char_end=4408; evidence_text=3; confianca=0.9924"
-PMC7519975_01,M5,Medication,vasopressors,"polarity=present; mentions=a143; mention_texts=[""vasopressors""]; spans=[[4409,4421]]; char_start=4409; char_end=4421; evidence_text=vasopressors; confianca=0.7104"
-PMC7519975_01,M6,Medication,vasopressor,"polarity=present; mentions=a144; mention_texts=[""vasopressor""]; spans=[[4471,4482]]; char_start=4471; char_end=4482; evidence_text=vasopressor; confianca=0.9816"
-PMC7519975_01,O4,Outcome,extubated,"polarity=present; mentions=a145; mention_texts=[""extubated""]; spans=[[4528,4537]]; char_start=4528; char_end=4537; evidence_text=extubated; confianca=0.9875"
-PMC7519975_01,O5,Outcome,transferred,"polarity=present; mentions=a146; mention_texts=[""transferred""]; spans=[[4579,4590]]; char_start=4579; char_end=4590; evidence_text=transferred; confianca=0.7631"
-PMC7519975_01,O6,Outcome,regular,"polarity=present; mentions=a147; mention_texts=[""regular""]; spans=[[4596,4603]]; char_start=4596; char_end=4603; evidence_text=regular; confianca=0.52"
-PMC7519975_01,T21,Treatment,nasal cannula,"polarity=present; mentions=a148; mention_texts=[""nasal cannula""]; spans=[[4620,4633]]; char_start=4620; char_end=4633; evidence_text=nasal cannula; confianca=0.9963"
-PMC7519975_01,O7,Outcome,poor prognosis,"polarity=present; mentions=a149; mention_texts=[""poor prognosis""]; spans=[[4661,4675]]; char_start=4661; char_end=4675; evidence_text=poor prognosis; confianca=0.985"
-PMC7519975_01,O8,Outcome,comfort care,"polarity=present; mentions=a150; mention_texts=[""comfort care""]; spans=[[4702,4714]]; char_start=4702; char_end=4714; evidence_text=comfort care; confianca=0.959"
-PMC7519975_01,O9,Outcome,died,"polarity=present; mentions=a151; mention_texts=[""died""]; spans=[[4719,4723]]; char_start=4719; char_end=4723; evidence_text=died; confianca=0.9975"
+PMC7519975_01,M5,Medication,vasopressors,"polarity=present; mentions=a143|a144; mention_texts=[""vasopressors"",""vasopressor""]; spans=[[4409,4421],[4471,4482]]; char_start=4409; char_end=4421; evidence_text=vasopressors; mesh=D014662; confianca=0.9816"
+PMC7519975_01,O3,Outcome,extubated,"polarity=present; mentions=a145; mention_texts=[""extubated""]; spans=[[4528,4537]]; char_start=4528; char_end=4537; evidence_text=extubated; confianca=0.9875"
+PMC7519975_01,O4,Outcome,transferred,"polarity=present; mentions=a146; mention_texts=[""transferred""]; spans=[[4579,4590]]; char_start=4579; char_end=4590; evidence_text=transferred; mesh=D010360; confianca=0.7631"
+PMC7519975_01,O5,Outcome,regular,"polarity=present; mentions=a147; mention_texts=[""regular""]; spans=[[4596,4603]]; char_start=4596; char_end=4603; evidence_text=regular; confianca=0.52"
+PMC7519975_01,T19,Treatment,nasal cannula,"polarity=present; mentions=a148; mention_texts=[""nasal cannula""]; spans=[[4620,4633]]; char_start=4620; char_end=4633; evidence_text=nasal cannula; mesh=ANAT029; confianca=0.9963"
+PMC7519975_01,O6,Outcome,poor prognosis,"polarity=present; mentions=a149; mention_texts=[""poor prognosis""]; spans=[[4661,4675]]; char_start=4661; char_end=4675; evidence_text=poor prognosis; mesh=D011379; confianca=0.985"
+PMC7519975_01,O7,Outcome,comfort care,"polarity=present; mentions=a150; mention_texts=[""comfort care""]; spans=[[4702,4714]]; char_start=4702; char_end=4714; evidence_text=comfort care; confianca=0.959"
+PMC7519975_01,C1,Concept,D001766,code=D001766; vocabulary=MeSH
+PMC7519975_01,C2,Concept,D000849,code=D000849; vocabulary=MeSH
+PMC7519975_01,C3,Concept,D003920,code=D003920; vocabulary=MeSH
+PMC7519975_01,C4,Concept,D007328,code=D007328; vocabulary=MeSH
+PMC7519975_01,C5,Concept,D003399,code=D003399; vocabulary=MeSH
+PMC7519975_01,C6,Concept,D008579,code=D008579; vocabulary=MeSH
+PMC7519975_01,C7,Concept,D017287,code=D017287; vocabulary=MeSH
+PMC7519975_01,C8,Concept,D000077260,code=D000077260; vocabulary=MeSH
+PMC7519975_01,C9,Concept,D014839,code=D014839; vocabulary=MeSH
+PMC7519975_01,C10,Concept,D014054,code=D014054; vocabulary=MeSH
+PMC7519975_01,C11,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC7519975_01,C12,Concept,ANAT021,code=ANAT021; vocabulary=AnatomicalSite
+PMC7519975_01,C13,Concept,D007249,code=D007249; vocabulary=MeSH
+PMC7519975_01,C14,Concept,ANAT024,code=ANAT024; vocabulary=AnatomicalSite
+PMC7519975_01,C15,Concept,D007238,code=D007238; vocabulary=MeSH
+PMC7519975_01,C16,Concept,ANAT008,code=ANAT008; vocabulary=AnatomicalSite
+PMC7519975_01,C17,Concept,D006470,code=D006470; vocabulary=MeSH
+PMC7519975_01,C18,Concept,D059413,code=D059413; vocabulary=MeSH
+PMC7519975_01,C19,Concept,ANAT031,code=ANAT031; vocabulary=AnatomicalSite
+PMC7519975_01,C20,Concept,D007813,code=D007813; vocabulary=MeSH
+PMC7519975_01,C21,Concept,D000006,code=D000006; vocabulary=MeSH
+PMC7519975_01,C22,Concept,D001794,code=D001794; vocabulary=MeSH
+PMC7519975_01,C23,Concept,D006339,code=D006339; vocabulary=MeSH
+PMC7519975_01,C24,Concept,D001831,code=D001831; vocabulary=MeSH
+PMC7519975_01,C25,Concept,D010100,code=D010100; vocabulary=MeSH
+PMC7519975_01,C26,Concept,D004562,code=D004562; vocabulary=MeSH
+PMC7519975_01,C27,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC7519975_01,C28,Concept,D007958,code=D007958; vocabulary=MeSH
+PMC7519975_01,C29,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC7519975_01,C30,Concept,D010976,code=D010976; vocabulary=MeSH
+PMC7519975_01,C31,Concept,D011517,code=D011517; vocabulary=MeSH
+PMC7519975_01,C32,Concept,D019934,code=D019934; vocabulary=MeSH
+PMC7519975_01,C33,Concept,D012964,code=D012964; vocabulary=MeSH
+PMC7519975_01,C34,Concept,D011188,code=D011188; vocabulary=MeSH
+PMC7519975_01,C35,Concept,D002712,code=D002712; vocabulary=MeSH
+PMC7519975_01,C36,Concept,D001806,code=D001806; vocabulary=MeSH
+PMC7519975_01,C37,Concept,D003404,code=D003404; vocabulary=MeSH
+PMC7519975_01,C38,Concept,D005947,code=D005947; vocabulary=MeSH
+PMC7519975_01,C39,Concept,D002118,code=D002118; vocabulary=MeSH
+PMC7519975_01,C40,Concept,D008274,code=D008274; vocabulary=MeSH
+PMC7519975_01,C41,Concept,D001219,code=D001219; vocabulary=MeSH
+PMC7519975_01,C42,Concept,D000410,code=D000410; vocabulary=MeSH
+PMC7519975_01,C43,Concept,D002318,code=D002318; vocabulary=MeSH
+PMC7519975_01,C44,Concept,D013514,code=D013514; vocabulary=MeSH
+PMC7519975_01,C45,Concept,D003643,code=D003643; vocabulary=MeSH
+PMC7519975_01,C46,Concept,D009203,code=D009203; vocabulary=MeSH
+PMC7519975_01,C47,Concept,D006323,code=D006323; vocabulary=MeSH
+PMC7519975_01,C48,Concept,ANAT006,code=ANAT006; vocabulary=AnatomicalSite
+PMC7519975_01,C49,Concept,D002561,code=D002561; vocabulary=MeSH
+PMC7519975_01,C50,Concept,D001919,code=D001919; vocabulary=MeSH
+PMC7519975_01,C51,Concept,D016887,code=D016887; vocabulary=MeSH
+PMC7519975_01,C52,Concept,D022561,code=D022561; vocabulary=MeSH
+PMC7519975_01,C53,Concept,ANAT032,code=ANAT032; vocabulary=AnatomicalSite
+PMC7519975_01,C54,Concept,D004837,code=D004837; vocabulary=MeSH
+PMC7519975_01,C55,Concept,D006334,code=D006334; vocabulary=MeSH
+PMC7519975_01,C56,Concept,D012151,code=D012151; vocabulary=MeSH
+PMC7519975_01,C57,Concept,D014939,code=D014939; vocabulary=MeSH
+PMC7519975_01,C58,Concept,D014662,code=D014662; vocabulary=MeSH
+PMC7519975_01,C59,Concept,D001146,code=D001146; vocabulary=MeSH
+PMC7519975_01,C60,Concept,D012086,code=D012086; vocabulary=MeSH
+PMC7519975_01,C61,Concept,ANAT009,code=ANAT009; vocabulary=AnatomicalSite
+PMC7519975_01,C62,Concept,D000267,code=D000267; vocabulary=MeSH
+PMC7519975_01,C63,Concept,D003422,code=D003422; vocabulary=MeSH
+PMC7519975_01,C64,Concept,D010360,code=D010360; vocabulary=MeSH
+PMC7519975_01,C65,Concept,ANAT029,code=ANAT029; vocabulary=AnatomicalSite
+PMC7519975_01,C66,Concept,D011379,code=D011379; vocabulary=MeSH

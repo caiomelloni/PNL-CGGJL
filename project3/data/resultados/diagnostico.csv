@@ -1,0 +1,6 @@
+grupo,sistema,casos,casos_sem_predicao,top1,top3,top5,mrr,top1_hier,top3_hier,top5_hier,mrr_hier
+todos,grafo,10,0,0.0,0.1,0.1,0.0333,0.1,0.3,0.3,0.1667
+todos,llm,10,0,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2
+todos,rag_grafo,10,2,0.1,0.1,0.1,0.1,0.3,0.3,0.3,0.3
+todos,rag_grafo_p2,10,6,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1
+todos,rag_texto,10,1,0.2,0.2,0.2,0.2,0.3,0.3,0.4,0.325

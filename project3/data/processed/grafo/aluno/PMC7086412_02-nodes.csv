@@ -2,11 +2,11 @@ case_id,node_id,type,label,attributes
 PMC7086412_02,P1,Patient,case PMC7086412_02,
 PMC7086412_02,H1,History,"gravida one, para zero","polarity=present; mentions=m1; mention_texts=[""gravida one, para zero""]; spans=[[14,36]]; char_start=14; char_end=36; evidence_text=gravida one, para zero"
 PMC7086412_02,S1,Symptom,decreased fetal movement,"polarity=present; mentions=m2; mention_texts=[""decreased fetal movement""]; spans=[[149,173]]; char_start=149; char_end=173; evidence_text=decreased fetal movement"
-PMC7086412_02,D1,Diagnosis,intrauterine fetal demise,"polarity=present; mentions=m3|m31; mention_texts=[""intrauterine fetal demise"",""intrauterine fetal demise""]; spans=[[200,225],[1348,1373]]; char_start=200; char_end=225; evidence_text=intrauterine fetal demise"
-PMC7086412_02,E1,Exam,hemoglobin a1c,"polarity=present; mentions=m4|m9|m32; mention_texts=[""hemoglobin A1c"",""hemoglobin A1c"",""hemoglobin A1c""]; spans=[[291,305],[508,522],[1462,1476]]; char_start=291; char_end=305; evidence_text=hemoglobin A1c"
-PMC7086412_02,E2,Exam,50-gram glucose tolerance test,"polarity=present; mentions=m5; mention_texts=[""50-gram glucose tolerance test""]; spans=[[322,352]]; char_start=322; char_end=352; evidence_text=50-gram glucose tolerance test"
+PMC7086412_02,D1,Diagnosis,intrauterine fetal demise,"polarity=present; mentions=m3|m31; mention_texts=[""intrauterine fetal demise"",""intrauterine fetal demise""]; spans=[[200,225],[1348,1373]]; char_start=200; char_end=225; evidence_text=intrauterine fetal demise; mesh=D005313"
+PMC7086412_02,E1,Exam,hemoglobin a1c,"polarity=present; mentions=m4|m9|m32; mention_texts=[""hemoglobin A1c"",""hemoglobin A1c"",""hemoglobin A1c""]; spans=[[291,305],[508,522],[1462,1476]]; char_start=291; char_end=305; evidence_text=hemoglobin A1c; mesh=D006454"
+PMC7086412_02,E2,Exam,50-gram glucose tolerance test,"polarity=present; mentions=m5; mention_texts=[""50-gram glucose tolerance test""]; spans=[[322,352]]; char_start=322; char_end=352; evidence_text=50-gram glucose tolerance test; mesh=D005951"
 PMC7086412_02,R1,ExamResult,elevated,"polarity=present; mentions=m6|m13|m21|m29; mention_texts=[""elevated"",""elevated"",""elevated"",""elevated""]; spans=[[459,467],[576,584],[829,837],[1224,1232]]; char_start=459; char_end=467; evidence_text=elevated"
-PMC7086412_02,E3,Exam,prepregnancy body mass index,"polarity=present; mentions=m7; mention_texts=[""prepregnancy body mass index""]; spans=[[468,496]]; char_start=468; char_end=496; evidence_text=prepregnancy body mass index"
+PMC7086412_02,E3,Exam,prepregnancy body mass index,"polarity=present; mentions=m7; mention_texts=[""prepregnancy body mass index""]; spans=[[468,496]]; char_start=468; char_end=496; evidence_text=prepregnancy body mass index; mesh=D015992"
 PMC7086412_02,R2,ExamResult,34,"polarity=present; mentions=m8; mention_texts=[""34""]; spans=[[500,502]]; char_start=500; char_end=502; evidence_text=34"
 PMC7086412_02,R3,ExamResult,nondiagnostic,"polarity=present; mentions=m10; mention_texts=[""nondiagnostic""]; spans=[[527,540]]; char_start=527; char_end=540; evidence_text=nondiagnostic"
 PMC7086412_02,R4,ExamResult,5.0%,"polarity=present; mentions=m11; mention_texts=[""5.0%""]; spans=[[542,546]]; char_start=542; char_end=546; evidence_text=5.0%"
@@ -17,46 +17,66 @@ PMC7086412_02,R6,ExamResult,86,"polarity=present; mentions=m16; mention_texts=["
 PMC7086412_02,R7,ExamResult,184,"polarity=present; mentions=m17; mention_texts=[""184""]; spans=[[722,725]]; char_start=722; char_end=725; evidence_text=184"
 PMC7086412_02,R8,ExamResult,147,"polarity=present; mentions=m18; mention_texts=[""147""]; spans=[[727,730]]; char_start=727; char_end=730; evidence_text=147"
 PMC7086412_02,R9,ExamResult,135 mg/dl,"polarity=present; mentions=m19; mention_texts=[""135 mg/dL""]; spans=[[736,745]]; char_start=736; char_end=745; evidence_text=135 mg/dL"
-PMC7086412_02,D2,Diagnosis,glucose intolerance,"polarity=absent; mentions=m20|m28; mention_texts=[""glucose intolerance"",""glucose intolerance""]; spans=[[777,796],[1172,1191]]; char_start=777; char_end=796; evidence_text=glucose intolerance"
+PMC7086412_02,D2,Diagnosis,glucose intolerance,"polarity=absent; mentions=m20|m28; mention_texts=[""glucose intolerance"",""glucose intolerance""]; spans=[[777,796],[1172,1191]]; char_start=777; char_end=796; evidence_text=glucose intolerance; mesh=D018149"
 PMC7086412_02,E6,Exam,three-hour gtt,"polarity=present; mentions=m22; mention_texts=[""three-hour GTT""]; spans=[[916,930]]; char_start=916; char_end=930; evidence_text=three-hour GTT"
 PMC7086412_02,E7,Exam,36-week 100-gram gtt,"polarity=present; mentions=m23; mention_texts=[""36-week 100-gram GTT""]; spans=[[1017,1037]]; char_start=1017; char_end=1037; evidence_text=36-week 100-gram GTT"
 PMC7086412_02,R10,ExamResult,89,"polarity=present; mentions=m24; mention_texts=[""89""]; spans=[[1106,1108]]; char_start=1106; char_end=1108; evidence_text=89"
 PMC7086412_02,R11,ExamResult,216,"polarity=present; mentions=m25; mention_texts=[""216""]; spans=[[1110,1113]]; char_start=1110; char_end=1113; evidence_text=216"
 PMC7086412_02,R12,ExamResult,153,"polarity=present; mentions=m26; mention_texts=[""153""]; spans=[[1115,1118]]; char_start=1115; char_end=1118; evidence_text=153"
 PMC7086412_02,R13,ExamResult,101 mg/dl,"polarity=present; mentions=m27; mention_texts=[""101 mg/dL""]; spans=[[1124,1133]]; char_start=1124; char_end=1133; evidence_text=101 mg/dL"
-PMC7086412_02,E8,Exam,laboratory testing,"polarity=present; mentions=m30; mention_texts=[""laboratory testing""]; spans=[[1301,1319]]; char_start=1301; char_end=1319; evidence_text=laboratory testing"
+PMC7086412_02,E8,Exam,laboratory testing,"polarity=present; mentions=m30; mention_texts=[""laboratory testing""]; spans=[[1301,1319]]; char_start=1301; char_end=1319; evidence_text=laboratory testing; mesh=D019411"
 PMC7086412_02,R14,ExamResult,6.6%,"polarity=present; mentions=m33; mention_texts=[""6.6%""]; spans=[[1486,1490]]; char_start=1486; char_end=1490; evidence_text=6.6%"
-PMC7086412_02,D3,Diagnosis,diabetes,"polarity=present; mentions=m34; mention_texts=[""diabetes""]; spans=[[1507,1515]]; char_start=1507; char_end=1515; evidence_text=diabetes"
-PMC7086412_02,T1,Treatment,induction of labor,"polarity=present; mentions=m35; mention_texts=[""induction of labor""]; spans=[[1607,1625]]; char_start=1607; char_end=1625; evidence_text=induction of labor"
-PMC7086412_02,M1,Medication,misoprostol,"polarity=present; mentions=m36; mention_texts=[""misoprostol""]; spans=[[1647,1658]]; char_start=1647; char_end=1658; evidence_text=misoprostol"
-PMC7086412_02,M2,Medication,pitocin,"polarity=present; mentions=m37; mention_texts=[""Pitocin""]; spans=[[1671,1678]]; char_start=1671; char_end=1678; evidence_text=Pitocin"
+PMC7086412_02,D3,Diagnosis,diabetes,"polarity=present; mentions=m34; mention_texts=[""diabetes""]; spans=[[1507,1515]]; char_start=1507; char_end=1515; evidence_text=diabetes; mesh=D003920"
+PMC7086412_02,T1,Treatment,induction of labor,"polarity=present; mentions=m35; mention_texts=[""induction of labor""]; spans=[[1607,1625]]; char_start=1607; char_end=1625; evidence_text=induction of labor; mesh=D007751"
+PMC7086412_02,M1,Medication,misoprostol,"polarity=present; mentions=m36; mention_texts=[""misoprostol""]; spans=[[1647,1658]]; char_start=1647; char_end=1658; evidence_text=misoprostol; mesh=D016595"
+PMC7086412_02,M2,Medication,pitocin,"polarity=present; mentions=m37; mention_texts=[""Pitocin""]; spans=[[1671,1678]]; char_start=1671; char_end=1678; evidence_text=Pitocin; mesh=D010121"
 PMC7086412_02,T2,Treatment,augmentation,"polarity=present; mentions=m38; mention_texts=[""augmentation""]; spans=[[1679,1691]]; char_start=1679; char_end=1691; evidence_text=augmentation"
-PMC7086412_02,T3,Treatment,artificial rupture of membranes,"polarity=present; mentions=m39; mention_texts=[""artificial rupture of membranes""]; spans=[[1696,1727]]; char_start=1696; char_end=1727; evidence_text=artificial rupture of membranes"
-PMC7086412_02,D4,Diagnosis,preeclampsia with severe features,"polarity=present; mentions=m40; mention_texts=[""preeclampsia with severe features""]; spans=[[1750,1783]]; char_start=1750; char_end=1783; evidence_text=preeclampsia with severe features"
+PMC7086412_02,T3,Treatment,artificial rupture of membranes,"polarity=present; mentions=m39; mention_texts=[""artificial rupture of membranes""]; spans=[[1696,1727]]; char_start=1696; char_end=1727; evidence_text=artificial rupture of membranes; mesh=D000074885"
+PMC7086412_02,D4,Diagnosis,preeclampsia with severe features,"polarity=present; mentions=m40; mention_texts=[""preeclampsia with severe features""]; spans=[[1750,1783]]; char_start=1750; char_end=1783; evidence_text=preeclampsia with severe features; mesh=D011225"
 PMC7086412_02,F1,Finding,complete dilation,"polarity=present; mentions=m41; mention_texts=[""complete dilation""]; spans=[[1833,1850]]; char_start=1833; char_end=1850; evidence_text=complete dilation"
-PMC7086412_02,O1,Outcome,delivery,"polarity=present; mentions=m42; mention_texts=[""delivery""]; spans=[[1940,1948]]; char_start=1940; char_end=1948; evidence_text=delivery"
-PMC7086412_02,A1,AnatomicalSite,fetal head,"polarity=present; mentions=m43; mention_texts=[""fetal head""]; spans=[[1956,1966]]; char_start=1956; char_end=1966; evidence_text=fetal head"
+PMC7086412_02,O1,Outcome,delivery,"polarity=present; mentions=m42|m68; mention_texts=[""delivery"",""delivery of an infant""]; spans=[[1940,1948],[3041,3062]]; char_start=1940; char_end=1948; evidence_text=delivery; mesh=D036861"
+PMC7086412_02,A1,AnatomicalSite,fetal head,"polarity=present; mentions=m43; mention_texts=[""fetal head""]; spans=[[1956,1966]]; char_start=1956; char_end=1966; evidence_text=fetal head; mesh=ANAT024"
 PMC7086412_02,A2,AnatomicalSite,anterior shoulder,"polarity=present; mentions=m44; mention_texts=[""anterior shoulder""]; spans=[[1981,1998]]; char_start=1981; char_end=1998; evidence_text=anterior shoulder"
 PMC7086412_02,A3,AnatomicalSite,shoulder,"polarity=present; mentions=m45; mention_texts=[""shoulder""]; spans=[[1990,1998]]; char_start=1990; char_end=1998; evidence_text=shoulder"
-PMC7086412_02,D5,Diagnosis,shoulder dystocia,"polarity=present; mentions=m46|m62|m67|m72; mention_texts=[""shoulder dystocia"",""shoulder dystocia"",""shoulder dystocia"",""shoulder dystocia""]; spans=[[2048,2065],[2731,2748],[3006,3023],[3142,3159]]; char_start=2048; char_end=2065; evidence_text=shoulder dystocia"
-PMC7086412_02,D6,Diagnosis,dystocia,"polarity=present; mentions=m47; mention_texts=[""dystocia""]; spans=[[2057,2065]]; char_start=2057; char_end=2065; evidence_text=dystocia"
+PMC7086412_02,D5,Diagnosis,shoulder dystocia,"polarity=present; mentions=m46|m62|m67|m72; mention_texts=[""shoulder dystocia"",""shoulder dystocia"",""shoulder dystocia"",""shoulder dystocia""]; spans=[[2048,2065],[2731,2748],[3006,3023],[3142,3159]]; char_start=2048; char_end=2065; evidence_text=shoulder dystocia; mesh=D000080883"
+PMC7086412_02,D6,Diagnosis,dystocia,"polarity=present; mentions=m47; mention_texts=[""dystocia""]; spans=[[2057,2065]]; char_start=2057; char_end=2065; evidence_text=dystocia; mesh=D004420"
 PMC7086412_02,T4,Treatment,mcroberts maneuver,"polarity=present; mentions=m48; mention_texts=[""McRoberts maneuver""]; spans=[[2082,2100]]; char_start=2082; char_end=2100; evidence_text=McRoberts maneuver"
 PMC7086412_02,T5,Treatment,suprapubic pressure,"polarity=present; mentions=m49|m55; mention_texts=[""suprapubic pressure"",""suprapubic pressure""]; spans=[[2106,2125],[2368,2387]]; char_start=2106; char_end=2125; evidence_text=suprapubic pressure"
 PMC7086412_02,T6,Treatment,rubin ii,"polarity=present; mentions=m50; mention_texts=[""Rubin II""]; spans=[[2160,2168]]; char_start=2160; char_end=2168; evidence_text=Rubin II"
 PMC7086412_02,T7,Treatment,wood's screw maneuvers,"polarity=present; mentions=m51; mention_texts=[""Wood's Screw maneuvers""]; spans=[[2173,2195]]; char_start=2173; char_end=2195; evidence_text=Wood's Screw maneuvers"
 PMC7086412_02,T8,Treatment,gaskin position,"polarity=present; mentions=m52; mention_texts=[""Gaskin position""]; spans=[[2258,2273]]; char_start=2258; char_end=2273; evidence_text=Gaskin position"
-PMC7086412_02,F2,Finding,impacted,"polarity=present; mentions=m53; mention_texts=[""impacted""]; spans=[[2300,2308]]; char_start=2300; char_end=2308; evidence_text=impacted"
+PMC7086412_02,F2,Finding,impacted,"polarity=present; mentions=m53; mention_texts=[""impacted""]; spans=[[2300,2308]]; char_start=2300; char_end=2308; evidence_text=impacted; mesh=D014095"
 PMC7086412_02,T9,Treatment,mcroberts position,"polarity=present; mentions=m54; mention_texts=[""McRoberts position""]; spans=[[2343,2361]]; char_start=2343; char_end=2361; evidence_text=McRoberts position"
 PMC7086412_02,T10,Treatment,rotational maneuvers,"polarity=present; mentions=m56; mention_texts=[""rotational maneuvers""]; spans=[[2416,2436]]; char_start=2416; char_end=2436; evidence_text=rotational maneuvers"
-PMC7086412_02,T11,Treatment,delivery,"polarity=absent; mentions=m57; mention_texts=[""Delivery""]; spans=[[2473,2481]]; char_start=2473; char_end=2481; evidence_text=Delivery"
-PMC7086412_02,A4,AnatomicalSite,posterior arm,"polarity=present; mentions=m58; mention_texts=[""posterior arm""]; spans=[[2489,2502]]; char_start=2489; char_end=2502; evidence_text=posterior arm"
+PMC7086412_02,T11,Treatment,delivery,"polarity=absent; mentions=m57; mention_texts=[""Delivery""]; spans=[[2473,2481]]; char_start=2473; char_end=2481; evidence_text=Delivery; mesh=D036861"
+PMC7086412_02,A4,AnatomicalSite,posterior arm,"polarity=present; mentions=m58; mention_texts=[""posterior arm""]; spans=[[2489,2502]]; char_start=2489; char_end=2502; evidence_text=posterior arm; mesh=ANAT037"
 PMC7086412_02,T12,Treatment,posterior axilla sling,"polarity=present; mentions=m59; mention_texts=[""posterior axilla sling""]; spans=[[2550,2572]]; char_start=2550; char_end=2572; evidence_text=posterior axilla sling"
 PMC7086412_02,T13,Treatment,sling,"polarity=present; mentions=m60|m64; mention_texts=[""sling"",""sling""]; spans=[[2567,2572],[2766,2771]]; char_start=2567; char_end=2572; evidence_text=sling"
-PMC7086412_02,T14,Treatment,pediatric feeding tube,"polarity=present; mentions=m61; mention_texts=[""pediatric feeding tube""]; spans=[[2592,2614]]; char_start=2592; char_end=2614; evidence_text=pediatric feeding tube"
-PMC7086412_02,T15,Treatment,traction,"polarity=present; mentions=m63; mention_texts=[""Traction""]; spans=[[2750,2758]]; char_start=2750; char_end=2758; evidence_text=Traction"
+PMC7086412_02,T14,Treatment,pediatric feeding tube,"polarity=present; mentions=m61; mention_texts=[""pediatric feeding tube""]; spans=[[2592,2614]]; char_start=2592; char_end=2614; evidence_text=pediatric feeding tube; mesh=D004750"
+PMC7086412_02,T15,Treatment,traction,"polarity=present; mentions=m63; mention_texts=[""Traction""]; spans=[[2750,2758]]; char_start=2750; char_end=2758; evidence_text=Traction; mesh=D014143"
 PMC7086412_02,A5,AnatomicalSite,posterior shoulder,"polarity=present; mentions=m65; mention_texts=[""posterior shoulder""]; spans=[[2809,2827]]; char_start=2809; char_end=2827; evidence_text=posterior shoulder"
 PMC7086412_02,T16,Treatment,wood's screw maneuver,"polarity=present; mentions=m66; mention_texts=[""Wood's Screw maneuver""]; spans=[[2911,2932]]; char_start=2911; char_end=2932; evidence_text=Wood's Screw maneuver"
-PMC7086412_02,O2,Outcome,delivery of an infant,"polarity=present; mentions=m68; mention_texts=[""delivery of an infant""]; spans=[[3041,3062]]; char_start=3041; char_end=3062; evidence_text=delivery of an infant"
-PMC7086412_02,E9,Exam,weighing,"polarity=present; mentions=m69; mention_texts=[""weighing""]; spans=[[3063,3071]]; char_start=3063; char_end=3071; evidence_text=weighing"
+PMC7086412_02,E9,Exam,weighing,"polarity=present; mentions=m69; mention_texts=[""weighing""]; spans=[[3063,3071]]; char_start=3063; char_end=3071; evidence_text=weighing; mesh=D001835"
 PMC7086412_02,R15,ExamResult,3590 g,"polarity=present; mentions=m70; mention_texts=[""3590 g""]; spans=[[3072,3078]]; char_start=3072; char_end=3078; evidence_text=3590 g"
 PMC7086412_02,R16,ExamResult,92nd percentile for gestational age,"polarity=present; mentions=m71; mention_texts=[""92nd percentile for gestational age""]; spans=[[3080,3115]]; char_start=3080; char_end=3115; evidence_text=92nd percentile for gestational age"
+PMC7086412_02,C1,Concept,D005313,code=D005313; vocabulary=MeSH
+PMC7086412_02,C2,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC7086412_02,C3,Concept,D005951,code=D005951; vocabulary=MeSH
+PMC7086412_02,C4,Concept,D015992,code=D015992; vocabulary=MeSH
+PMC7086412_02,C5,Concept,D018149,code=D018149; vocabulary=MeSH
+PMC7086412_02,C6,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC7086412_02,C7,Concept,D003920,code=D003920; vocabulary=MeSH
+PMC7086412_02,C8,Concept,D007751,code=D007751; vocabulary=MeSH
+PMC7086412_02,C9,Concept,D016595,code=D016595; vocabulary=MeSH
+PMC7086412_02,C10,Concept,D010121,code=D010121; vocabulary=MeSH
+PMC7086412_02,C11,Concept,D000074885,code=D000074885; vocabulary=MeSH
+PMC7086412_02,C12,Concept,D011225,code=D011225; vocabulary=MeSH
+PMC7086412_02,C13,Concept,D036861,code=D036861; vocabulary=MeSH
+PMC7086412_02,C14,Concept,ANAT024,code=ANAT024; vocabulary=AnatomicalSite
+PMC7086412_02,C15,Concept,D000080883,code=D000080883; vocabulary=MeSH
+PMC7086412_02,C16,Concept,D004420,code=D004420; vocabulary=MeSH
+PMC7086412_02,C17,Concept,D014095,code=D014095; vocabulary=MeSH
+PMC7086412_02,C18,Concept,ANAT037,code=ANAT037; vocabulary=AnatomicalSite
+PMC7086412_02,C19,Concept,D004750,code=D004750; vocabulary=MeSH
+PMC7086412_02,C20,Concept,D014143,code=D014143; vocabulary=MeSH
+PMC7086412_02,C21,Concept,D001835,code=D001835; vocabulary=MeSH

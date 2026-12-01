@@ -3,56 +3,79 @@ PMC3917415_01,e1,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m1""],[""P1"",""
 PMC3917415_01,e2,P1,S1,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m2""]]; evidence_spans=[[79,94]]; char_start=79; char_end=94; evidence_text=severe headache; confianca=1.0"
 PMC3917415_01,e3,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m3""]]; evidence_spans=[[181,193]]; char_start=181; char_end=193; evidence_text=prednisolone; confianca=1.0"
 PMC3917415_01,e4,P1,M2,TREATED_WITH,"mention_pairs=[[""P1"",""m4""]]; evidence_spans=[[212,228]]; char_start=212; char_end=228; evidence_text=cyclophosphamide; confianca=1.0"
-PMC3917415_01,e5,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m5""]]; evidence_spans=[[263,289]]; char_start=263; char_end=289; evidence_text=glomerular filtration rate; confianca=1.0"
-PMC3917415_01,e6,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m6""]]; evidence_spans=[[291,294]]; char_start=291; char_end=294; evidence_text=GFR; confianca=1.0"
-PMC3917415_01,e7,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m9""]]; evidence_spans=[[371,393]]; char_start=371; char_end=393; evidence_text=chronic kidney disease; confianca=1.0"
-PMC3917415_01,e8,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m10""]]; evidence_spans=[[395,398]]; char_start=395; char_end=398; evidence_text=CKD; confianca=1.0"
-PMC3917415_01,e9,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m11""]]; evidence_spans=[[414,437]]; char_start=414; char_end=437; evidence_text=Laboratory examinations; confianca=1.0"
-PMC3917415_01,e10,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m13""]]; evidence_spans=[[467,480]]; char_start=467; char_end=480; evidence_text=complement C3; confianca=1.0"
-PMC3917415_01,e11,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m15""]]; evidence_spans=[[491,493]]; char_start=491; char_end=493; evidence_text=C4; confianca=1.0"
-PMC3917415_01,e12,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m17""]]; evidence_spans=[[509,572]]; char_start=509; char_end=572; evidence_text=anti-double-stranded deoxyribonucleic acid (DNA) antibody (IgG); confianca=1.0"
-PMC3917415_01,e13,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m19""]]; evidence_spans=[[606,625]]; char_start=606; char_end=625; evidence_text=Computed tomography; confianca=1.0"
-PMC3917415_01,e14,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m20""]]; evidence_spans=[[627,629]]; char_start=627; char_end=629; evidence_text=CT; confianca=1.0"
-PMC3917415_01,e15,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m21""]]; evidence_spans=[[644,647]]; char_start=644; char_end=647; evidence_text=SAH; confianca=1.0"
-PMC3917415_01,e16,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m24""]]; evidence_spans=[[737,758]]; char_start=737; char_end=758; evidence_text=chronic renal failure; confianca=1.0"
-PMC3917415_01,e17,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[767,781]]; char_start=767; char_end=781; evidence_text=renal dialysis; confianca=1.0"
-PMC3917415_01,e18,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m26""],[""P1"",""m28""],[""P1"",""m33""]]; evidence_spans=[[783,786],[831,834],[1131,1134]]; char_start=783; char_end=786; evidence_text=MRA; confianca=1.0"
-PMC3917415_01,e19,P1,D6,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m27""],[""P1"",""m40""],[""P1"",""m46""]]; evidence_spans=[[812,829],[1306,1323],[1443,1460]]; char_start=812; char_end=829; evidence_text=ruptured aneurysm; confianca=1.0"
-PMC3917415_01,e20,P1,M3,TREATED_WITH,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[911,928]]; char_start=911; char_end=928; evidence_text=Contrast material; confianca=1.0"
-PMC3917415_01,e21,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m30""]]; evidence_spans=[[947,975]]; char_start=947; char_end=975; evidence_text=volume rendering (VR) method; confianca=1.0"
-PMC3917415_01,e22,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m31""]]; evidence_spans=[[981,1023]]; char_start=981; char_end=1023; evidence_text=three-dimensional time-of-flight (TOF) MRA; confianca=1.0"
-PMC3917415_01,e23,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m32""]]; evidence_spans=[[1077,1117]]; char_start=1077; char_end=1117; evidence_text=maximum intensity projection (MIP) image; confianca=1.0"
-PMC3917415_01,e24,P1,D7,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m38""],[""P1"",""m41""]]; evidence_spans=[[1215,1223],[1315,1323]]; char_start=1215; char_end=1223; evidence_text=aneurysm; confianca=1.0"
-PMC3917415_01,e25,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m42""]]; evidence_spans=[[1327,1357]]; char_start=1327; char_end=1357; evidence_text=left frontotemporal craniotomy; confianca=1.0"
-PMC3917415_01,e26,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m43""]]; evidence_spans=[[1375,1379]]; char_start=1375; char_end=1379; evidence_text=clip; confianca=1.0"
-PMC3917415_01,e27,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m47""]]; evidence_spans=[[1482,1501]]; char_start=1482; char_end=1501; evidence_text=surgical microscopy; confianca=1.0"
-PMC3917415_01,e28,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m48""]]; evidence_spans=[[1561,1610]]; char_start=1561; char_end=1610; evidence_text=Intraoperative indocyanine green videoangiography; confianca=1.0"
-PMC3917415_01,e29,P1,D8,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m49""]]; evidence_spans=[[1697,1715]]; char_start=1697; char_end=1715; evidence_text=cerebral vasospasm; confianca=1.0"
-PMC3917415_01,e30,P1,D9,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m50""]]; evidence_spans=[[1720,1741]]; char_start=1720; char_end=1741; evidence_text=general complications; confianca=1.0"
-PMC3917415_01,e31,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m51""]]; evidence_spans=[[1778,1792]]; char_start=1778; char_end=1792; evidence_text=renal dialysis; confianca=1.0"
-PMC3917415_01,e32,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m52""]]; evidence_spans=[[1839,1856]]; char_start=1839; char_end=1856; evidence_text=favorable outcome; confianca=1.0"
-PMC3917415_01,e33,P1,D10,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m53""]]; evidence_spans=[[1889,1918]]; char_start=1889; char_end=1918; evidence_text=normal pressure hydrocephalus; confianca=1.0"
-PMC3917415_01,e34,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m54""]]; evidence_spans=[[1945,1971]]; char_start=1945; char_end=1971; evidence_text=ventriculoperitoneal shunt; confianca=1.0"
-PMC3917415_01,e35,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m55""]]; evidence_spans=[[1992,2025]]; char_start=1992; char_end=2025; evidence_text=discharged home in good condition; confianca=1.0"
-PMC3917415_01,e36,S1,D1,SUPPORTS,"mention_pairs=[[""m2"",""m1""]]; evidence_spans=[[55,94]]; char_start=55; char_end=94; evidence_text=SLE had sudden onset of severe headache; confianca=0.967"
-PMC3917415_01,e37,F1,D2,SUPPORTS,"mention_pairs=[[""m12"",""m9""]]; evidence_spans=[[371,465]]; char_start=371; char_end=465; evidence_text=chronic kidney disease (CKD) on admission. Laboratory examinations revealed hypocomplementemia; confianca=0.9383"
-PMC3917415_01,e38,F1,D3,SUPPORTS,"mention_pairs=[[""m12"",""m10""]]; evidence_spans=[[395,465]]; char_start=395; char_end=465; evidence_text=CKD) on admission. Laboratory examinations revealed hypocomplementemia; confianca=0.9393"
-PMC3917415_01,e39,F1,D4,SUPPORTS,"mention_pairs=[[""m12"",""m21""]]; evidence_spans=[[447,647]]; char_start=447; char_end=647; evidence_text=hypocomplementemia (complement C3: 66mg/dL, C4: 14mg/dL). Her anti-double-stranded deoxyribonucleic acid (DNA) antibody (IgG) was 6.5IU/mL (normal range <20). Computed tomography (CT) demonstrated SAH; confianca=0.8473"
-PMC3917415_01,e40,F2,D7,SUPPORTS,"mention_pairs=[[""m34"",""m38""],[""m34"",""m41""],[""m39"",""m38""],[""m39"",""m41""],[""m45"",""m41""]]; evidence_spans=[[1146,1223],[1146,1323],[1215,1263],[1251,1323],[1315,1438]]; char_start=1146; char_end=1223; evidence_text=fenestration at the M1 portion of her right MCA and a small saccular aneurysm; confianca=0.971"
-PMC3917415_01,e41,F2,D6,SUPPORTS,"mention_pairs=[[""m34"",""m40""],[""m39"",""m40""],[""m39"",""m46""],[""m45"",""m40""],[""m45"",""m46""]]; evidence_spans=[[1146,1323],[1251,1323],[1251,1460],[1306,1438],[1426,1460]]; char_start=1146; char_end=1323; evidence_text=fenestration at the M1 portion of her right MCA and a small saccular aneurysm at the proximal end of the fenestration (Figure 1c,d). This was consistent with a ruptured aneurysm; confianca=0.9718"
-PMC3917415_01,e42,F3,D7,SUPPORTS,"mention_pairs=[[""m37"",""m38""],[""m37"",""m41""]]; evidence_spans=[[1200,1223],[1200,1323]]; char_start=1200; char_end=1223; evidence_text=small saccular aneurysm; confianca=0.9507"
-PMC3917415_01,e43,F3,D6,SUPPORTS,"mention_pairs=[[""m37"",""m40""]]; evidence_spans=[[1200,1323]]; char_start=1200; char_end=1323; evidence_text=small saccular aneurysm at the proximal end of the fenestration (Figure 1c,d). This was consistent with a ruptured aneurysm; confianca=0.9523"
-PMC3917415_01,e44,E2,R1,HAS_RESULT,"mention_pairs=[[""m6"",""m7""]]; evidence_spans=[[291,320]]; char_start=291; char_end=320; evidence_text=GFR) was 5.6mL/minute /1.73m2; confianca=0.9508"
-PMC3917415_01,e45,E3,R2,HAS_RESULT,"mention_pairs=[[""m11"",""m8""]]; evidence_spans=[[353,437]]; char_start=353; char_end=437; evidence_text=G5 (end stage) of chronic kidney disease (CKD) on admission. Laboratory examinations; confianca=0.961"
-PMC3917415_01,e46,E4,F1,REVEALS,"mention_pairs=[[""m13"",""m12""]]; evidence_spans=[[447,480]]; char_start=447; char_end=480; evidence_text=hypocomplementemia (complement C3; confianca=0.9853"
-PMC3917415_01,e47,E5,R3,HAS_RESULT,"mention_pairs=[[""m15"",""m14""]]; evidence_spans=[[482,493]]; char_start=482; char_end=493; evidence_text=66mg/dL, C4; confianca=0.9788"
-PMC3917415_01,e48,E5,R4,HAS_RESULT,"mention_pairs=[[""m15"",""m16""]]; evidence_spans=[[491,502]]; char_start=491; char_end=502; evidence_text=C4: 14mg/dL; confianca=0.8905"
-PMC3917415_01,e49,E7,R5,HAS_RESULT,"mention_pairs=[[""m19"",""m18""]]; evidence_spans=[[577,625]]; char_start=577; char_end=625; evidence_text=6.5IU/mL (normal range <20). Computed tomography; confianca=0.958"
-PMC3917415_01,e50,T1,A1,LOCATED_IN,"mention_pairs=[[""m25"",""m22""]]; evidence_spans=[[655,781]]; char_start=655; char_end=781; evidence_text=right Sylvian fissure (Figure 1a). Considering that she had SLE and had developed chronic renal failure without renal dialysis; confianca=0.9498"
-PMC3917415_01,e51,E9,F2,REVEALS,"mention_pairs=[[""m33"",""m34""]]; evidence_spans=[[1131,1158]]; char_start=1131; char_end=1158; evidence_text=MRA revealed a fenestration; confianca=0.9654"
-PMC3917415_01,e52,E9,F3,REVEALS,"mention_pairs=[[""m33"",""m37""]]; evidence_spans=[[1131,1223]]; char_start=1131; char_end=1223; evidence_text=MRA revealed a fenestration at the M1 portion of her right MCA and a small saccular aneurysm; confianca=0.947"
-PMC3917415_01,e53,T2,F2,REVEALS,"mention_pairs=[[""m42"",""m39""]]; evidence_spans=[[1251,1357]]; char_start=1251; char_end=1357; evidence_text=fenestration (Figure 1c,d). This was consistent with a ruptured aneurysm. A left frontotemporal craniotomy; confianca=0.811"
-PMC3917415_01,e54,F2,A2,LOCATED_IN,"mention_pairs=[[""m34"",""m35""]]; evidence_spans=[[1146,1176]]; char_start=1146; char_end=1176; evidence_text=fenestration at the M1 portion; confianca=0.9637"
-PMC3917415_01,e55,F3,A3,LOCATED_IN,"mention_pairs=[[""m37"",""m36""]]; evidence_spans=[[1184,1223]]; char_start=1184; char_end=1223; evidence_text=right MCA and a small saccular aneurysm; confianca=0.994"
-PMC3917415_01,e56,T3,A4,LOCATED_IN,"mention_pairs=[[""m43"",""m44""]]; evidence_spans=[[1375,1388]]; char_start=1375; char_end=1388; evidence_text=clip the neck; confianca=0.6467"
-PMC3917415_01,e57,E13,F2,REVEALS,"mention_pairs=[[""m47"",""m45""]]; evidence_spans=[[1426,1501]]; char_start=1426; char_end=1501; evidence_text=fenestration and ruptured aneurysm were confirmed under surgical microscopy; confianca=0.9868"
+PMC3917415_01,e5,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m5""],[""P1"",""m6""]]; evidence_spans=[[263,289],[291,294]]; char_start=263; char_end=289; evidence_text=glomerular filtration rate; confianca=1.0"
+PMC3917415_01,e6,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m9""],[""P1"",""m10""]]; evidence_spans=[[371,393],[395,398]]; char_start=371; char_end=393; evidence_text=chronic kidney disease; confianca=1.0"
+PMC3917415_01,e7,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m11""]]; evidence_spans=[[414,437]]; char_start=414; char_end=437; evidence_text=Laboratory examinations; confianca=1.0"
+PMC3917415_01,e8,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m13""]]; evidence_spans=[[467,480]]; char_start=467; char_end=480; evidence_text=complement C3; confianca=1.0"
+PMC3917415_01,e9,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m15""]]; evidence_spans=[[491,493]]; char_start=491; char_end=493; evidence_text=C4; confianca=1.0"
+PMC3917415_01,e10,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m17""]]; evidence_spans=[[509,572]]; char_start=509; char_end=572; evidence_text=anti-double-stranded deoxyribonucleic acid (DNA) antibody (IgG); confianca=1.0"
+PMC3917415_01,e11,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m19""],[""P1"",""m20""]]; evidence_spans=[[606,625],[627,629]]; char_start=606; char_end=625; evidence_text=Computed tomography; confianca=1.0"
+PMC3917415_01,e12,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m21""]]; evidence_spans=[[644,647]]; char_start=644; char_end=647; evidence_text=SAH; confianca=1.0"
+PMC3917415_01,e13,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m24""]]; evidence_spans=[[737,758]]; char_start=737; char_end=758; evidence_text=chronic renal failure; confianca=1.0"
+PMC3917415_01,e14,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[767,781]]; char_start=767; char_end=781; evidence_text=renal dialysis; confianca=1.0"
+PMC3917415_01,e15,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m26""],[""P1"",""m28""],[""P1"",""m31""],[""P1"",""m33""]]; evidence_spans=[[783,786],[831,834],[981,1023],[1131,1134]]; char_start=783; char_end=786; evidence_text=MRA; confianca=1.0"
+PMC3917415_01,e16,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m27""],[""P1"",""m40""],[""P1"",""m46""]]; evidence_spans=[[812,829],[1306,1323],[1443,1460]]; char_start=812; char_end=829; evidence_text=ruptured aneurysm; confianca=1.0"
+PMC3917415_01,e17,P1,M3,TREATED_WITH,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[911,928]]; char_start=911; char_end=928; evidence_text=Contrast material; confianca=1.0"
+PMC3917415_01,e18,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m30""]]; evidence_spans=[[947,975]]; char_start=947; char_end=975; evidence_text=volume rendering (VR) method; confianca=1.0"
+PMC3917415_01,e19,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m32""]]; evidence_spans=[[1077,1117]]; char_start=1077; char_end=1117; evidence_text=maximum intensity projection (MIP) image; confianca=1.0"
+PMC3917415_01,e20,P1,D6,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m38""],[""P1"",""m41""]]; evidence_spans=[[1215,1223],[1315,1323]]; char_start=1215; char_end=1223; evidence_text=aneurysm; confianca=1.0"
+PMC3917415_01,e21,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m42""]]; evidence_spans=[[1327,1357]]; char_start=1327; char_end=1357; evidence_text=left frontotemporal craniotomy; confianca=1.0"
+PMC3917415_01,e22,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m43""]]; evidence_spans=[[1375,1379]]; char_start=1375; char_end=1379; evidence_text=clip; confianca=1.0"
+PMC3917415_01,e23,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m47""]]; evidence_spans=[[1482,1501]]; char_start=1482; char_end=1501; evidence_text=surgical microscopy; confianca=1.0"
+PMC3917415_01,e24,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m48""]]; evidence_spans=[[1561,1610]]; char_start=1561; char_end=1610; evidence_text=Intraoperative indocyanine green videoangiography; confianca=1.0"
+PMC3917415_01,e25,P1,D7,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m49""]]; evidence_spans=[[1697,1715]]; char_start=1697; char_end=1715; evidence_text=cerebral vasospasm; confianca=1.0"
+PMC3917415_01,e26,P1,D8,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m50""]]; evidence_spans=[[1720,1741]]; char_start=1720; char_end=1741; evidence_text=general complications; confianca=1.0"
+PMC3917415_01,e27,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m51""]]; evidence_spans=[[1778,1792]]; char_start=1778; char_end=1792; evidence_text=renal dialysis; confianca=1.0"
+PMC3917415_01,e28,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m52""]]; evidence_spans=[[1839,1856]]; char_start=1839; char_end=1856; evidence_text=favorable outcome; confianca=1.0"
+PMC3917415_01,e29,P1,D9,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m53""]]; evidence_spans=[[1889,1918]]; char_start=1889; char_end=1918; evidence_text=normal pressure hydrocephalus; confianca=1.0"
+PMC3917415_01,e30,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m54""]]; evidence_spans=[[1945,1971]]; char_start=1945; char_end=1971; evidence_text=ventriculoperitoneal shunt; confianca=1.0"
+PMC3917415_01,e31,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m55""]]; evidence_spans=[[1992,2025]]; char_start=1992; char_end=2025; evidence_text=discharged home in good condition; confianca=1.0"
+PMC3917415_01,e32,S1,D1,SUPPORTS,"mention_pairs=[[""m2"",""m1""]]; evidence_spans=[[55,94]]; char_start=55; char_end=94; evidence_text=SLE had sudden onset of severe headache; confianca=0.967"
+PMC3917415_01,e33,F1,D2,SUPPORTS,"mention_pairs=[[""m12"",""m9""],[""m12"",""m10""]]; evidence_spans=[[371,465],[395,465]]; char_start=371; char_end=465; evidence_text=chronic kidney disease (CKD) on admission. Laboratory examinations revealed hypocomplementemia; confianca=0.9393"
+PMC3917415_01,e34,F1,D3,SUPPORTS,"mention_pairs=[[""m12"",""m21""]]; evidence_spans=[[447,647]]; char_start=447; char_end=647; evidence_text=hypocomplementemia (complement C3: 66mg/dL, C4: 14mg/dL). Her anti-double-stranded deoxyribonucleic acid (DNA) antibody (IgG) was 6.5IU/mL (normal range <20). Computed tomography (CT) demonstrated SAH; confianca=0.8473"
+PMC3917415_01,e35,F2,D6,SUPPORTS,"mention_pairs=[[""m34"",""m38""],[""m34"",""m41""],[""m39"",""m38""],[""m39"",""m41""],[""m45"",""m41""]]; evidence_spans=[[1146,1223],[1146,1323],[1215,1263],[1251,1323],[1315,1438]]; char_start=1146; char_end=1223; evidence_text=fenestration at the M1 portion of her right MCA and a small saccular aneurysm; confianca=0.971"
+PMC3917415_01,e36,F2,D5,SUPPORTS,"mention_pairs=[[""m34"",""m40""],[""m39"",""m40""],[""m39"",""m46""],[""m45"",""m40""],[""m45"",""m46""]]; evidence_spans=[[1146,1323],[1251,1323],[1251,1460],[1306,1438],[1426,1460]]; char_start=1146; char_end=1323; evidence_text=fenestration at the M1 portion of her right MCA and a small saccular aneurysm at the proximal end of the fenestration (Figure 1c,d). This was consistent with a ruptured aneurysm; confianca=0.9718"
+PMC3917415_01,e37,F3,D6,SUPPORTS,"mention_pairs=[[""m37"",""m38""],[""m37"",""m41""]]; evidence_spans=[[1200,1223],[1200,1323]]; char_start=1200; char_end=1223; evidence_text=small saccular aneurysm; confianca=0.9507"
+PMC3917415_01,e38,F3,D5,SUPPORTS,"mention_pairs=[[""m37"",""m40""]]; evidence_spans=[[1200,1323]]; char_start=1200; char_end=1323; evidence_text=small saccular aneurysm at the proximal end of the fenestration (Figure 1c,d). This was consistent with a ruptured aneurysm; confianca=0.9523"
+PMC3917415_01,e39,E1,R1,HAS_RESULT,"mention_pairs=[[""m6"",""m7""]]; evidence_spans=[[291,320]]; char_start=291; char_end=320; evidence_text=GFR) was 5.6mL/minute /1.73m2; confianca=0.9508"
+PMC3917415_01,e40,E2,R2,HAS_RESULT,"mention_pairs=[[""m11"",""m8""]]; evidence_spans=[[353,437]]; char_start=353; char_end=437; evidence_text=G5 (end stage) of chronic kidney disease (CKD) on admission. Laboratory examinations; confianca=0.961"
+PMC3917415_01,e41,E3,F1,REVEALS,"mention_pairs=[[""m13"",""m12""]]; evidence_spans=[[447,480]]; char_start=447; char_end=480; evidence_text=hypocomplementemia (complement C3; confianca=0.9853"
+PMC3917415_01,e42,E4,R3,HAS_RESULT,"mention_pairs=[[""m15"",""m14""]]; evidence_spans=[[482,493]]; char_start=482; char_end=493; evidence_text=66mg/dL, C4; confianca=0.9788"
+PMC3917415_01,e43,E4,R4,HAS_RESULT,"mention_pairs=[[""m15"",""m16""]]; evidence_spans=[[491,502]]; char_start=491; char_end=502; evidence_text=C4: 14mg/dL; confianca=0.8905"
+PMC3917415_01,e44,E6,R5,HAS_RESULT,"mention_pairs=[[""m19"",""m18""]]; evidence_spans=[[577,625]]; char_start=577; char_end=625; evidence_text=6.5IU/mL (normal range <20). Computed tomography; confianca=0.958"
+PMC3917415_01,e45,T1,A1,LOCATED_IN,"mention_pairs=[[""m25"",""m22""]]; evidence_spans=[[655,781]]; char_start=655; char_end=781; evidence_text=right Sylvian fissure (Figure 1a). Considering that she had SLE and had developed chronic renal failure without renal dialysis; confianca=0.9498"
+PMC3917415_01,e46,E7,F2,REVEALS,"mention_pairs=[[""m33"",""m34""]]; evidence_spans=[[1131,1158]]; char_start=1131; char_end=1158; evidence_text=MRA revealed a fenestration; confianca=0.9654"
+PMC3917415_01,e47,E7,F3,REVEALS,"mention_pairs=[[""m33"",""m37""]]; evidence_spans=[[1131,1223]]; char_start=1131; char_end=1223; evidence_text=MRA revealed a fenestration at the M1 portion of her right MCA and a small saccular aneurysm; confianca=0.947"
+PMC3917415_01,e48,T2,F2,REVEALS,"mention_pairs=[[""m42"",""m39""]]; evidence_spans=[[1251,1357]]; char_start=1251; char_end=1357; evidence_text=fenestration (Figure 1c,d). This was consistent with a ruptured aneurysm. A left frontotemporal craniotomy; confianca=0.811"
+PMC3917415_01,e49,F2,A2,LOCATED_IN,"mention_pairs=[[""m34"",""m35""]]; evidence_spans=[[1146,1176]]; char_start=1146; char_end=1176; evidence_text=fenestration at the M1 portion; confianca=0.9637"
+PMC3917415_01,e50,F3,A3,LOCATED_IN,"mention_pairs=[[""m37"",""m36""]]; evidence_spans=[[1184,1223]]; char_start=1184; char_end=1223; evidence_text=right MCA and a small saccular aneurysm; confianca=0.994"
+PMC3917415_01,e51,T3,A4,LOCATED_IN,"mention_pairs=[[""m43"",""m44""]]; evidence_spans=[[1375,1388]]; char_start=1375; char_end=1388; evidence_text=clip the neck; confianca=0.6467"
+PMC3917415_01,e52,E10,F2,REVEALS,"mention_pairs=[[""m47"",""m45""]]; evidence_spans=[[1426,1501]]; char_start=1426; char_end=1501; evidence_text=fenestration and ruptured aneurysm were confirmed under surgical microscopy; confianca=0.9868"
+PMC3917415_01,e53,D1,C1,SAME_AS,
+PMC3917415_01,e54,S1,C2,SAME_AS,
+PMC3917415_01,e55,M1,C3,SAME_AS,
+PMC3917415_01,e56,M2,C4,SAME_AS,
+PMC3917415_01,e57,E1,C5,SAME_AS,
+PMC3917415_01,e58,D2,C6,SAME_AS,
+PMC3917415_01,e59,E2,C7,SAME_AS,
+PMC3917415_01,e60,E3,C8,SAME_AS,
+PMC3917415_01,e61,E4,C9,SAME_AS,
+PMC3917415_01,e62,E5,C10,SAME_AS,
+PMC3917415_01,e63,E6,C11,SAME_AS,
+PMC3917415_01,e64,D3,C12,SAME_AS,
+PMC3917415_01,e65,D4,C13,SAME_AS,
+PMC3917415_01,e66,T1,C14,SAME_AS,
+PMC3917415_01,e67,E7,C15,SAME_AS,
+PMC3917415_01,e68,D5,C16,SAME_AS,
+PMC3917415_01,e69,M3,C17,SAME_AS,
+PMC3917415_01,e70,F2,C18,SAME_AS,
+PMC3917415_01,e71,F3,C19,SAME_AS,
+PMC3917415_01,e72,D6,C19,SAME_AS,
+PMC3917415_01,e73,T2,C20,SAME_AS,
+PMC3917415_01,e74,A4,C21,SAME_AS,
+PMC3917415_01,e75,E10,C22,SAME_AS,
+PMC3917415_01,e76,E11,C23,SAME_AS,
+PMC3917415_01,e77,D7,C24,SAME_AS,
+PMC3917415_01,e78,T4,C14,SAME_AS,
+PMC3917415_01,e79,D9,C25,SAME_AS,
+PMC3917415_01,e80,T5,C26,SAME_AS,

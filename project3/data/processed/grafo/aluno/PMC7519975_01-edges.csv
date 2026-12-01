@@ -5,150 +5,212 @@ PMC7519975_01,e3,P1,H3,HAS_HISTORY,"mention_pairs=[[""P1"",""a3""]]; evidence_sp
 PMC7519975_01,e4,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""a4""],[""P1"",""a92""]]; evidence_spans=[[89,96],[2318,2325]]; char_start=89; char_end=96; evidence_text=insulin; confianca=1.0"
 PMC7519975_01,e5,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""a5""]]; evidence_spans=[[106,116]]; char_start=106; char_end=116; evidence_text=craniotomy; confianca=1.0"
 PMC7519975_01,e6,P1,H4,HAS_HISTORY,"mention_pairs=[[""P1"",""a6""]]; evidence_spans=[[121,131]]; char_start=121; char_end=131; evidence_text=meningioma; confianca=1.0"
-PMC7519975_01,e7,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""a7""]]; evidence_spans=[[144,185]]; char_start=144; char_end=185; evidence_text=ventriculoperitoneal (VP) shunt placement; confianca=1.0"
+PMC7519975_01,e7,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""a7""],[""P1"",""a32""]]; evidence_spans=[[144,185],[901,909]]; char_start=144; char_end=185; evidence_text=ventriculoperitoneal (VP) shunt placement; confianca=1.0"
 PMC7519975_01,e8,P1,S1,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a8""]]; evidence_spans=[[239,249]]; char_start=239; char_end=249; evidence_text=drowsiness; confianca=1.0"
 PMC7519975_01,e9,P1,S2,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a9""]]; evidence_spans=[[254,260]]; char_start=254; char_end=260; evidence_text=emesis; confianca=1.0"
-PMC7519975_01,e10,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a10""]]; evidence_spans=[[262,281]]; char_start=262; char_end=281; evidence_text=Computed tomography; confianca=1.0"
-PMC7519975_01,e11,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a11""]]; evidence_spans=[[283,285]]; char_start=283; char_end=285; evidence_text=CT; confianca=1.0"
-PMC7519975_01,e12,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a20""]]; evidence_spans=[[479,486]]; char_start=479; char_end=486; evidence_text=CT head; confianca=1.0"
-PMC7519975_01,e13,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a29""]]; evidence_spans=[[772,777]]; char_start=772; char_end=777; evidence_text=shunt; confianca=1.0"
-PMC7519975_01,e14,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a30""]]; evidence_spans=[[788,813]]; char_start=788; char_end=813; evidence_text=intra-abdominal infection; confianca=1.0"
-PMC7519975_01,e15,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a31""]]; evidence_spans=[[878,893]]; char_start=878; char_end=893; evidence_text=externalization; confianca=1.0"
-PMC7519975_01,e16,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""a32""]]; evidence_spans=[[901,909]]; char_start=901; char_end=909; evidence_text=VP shunt; confianca=1.0"
-PMC7519975_01,e17,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""a34""]]; evidence_spans=[[993,1015]]; char_start=993; char_end=1015; evidence_text=explorative laparotomy; confianca=1.0"
-PMC7519975_01,e18,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a35""]]; evidence_spans=[[1024,1037]]; char_start=1024; char_end=1037; evidence_text=acute abdomen; confianca=1.0"
-PMC7519975_01,e19,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a36""]]; evidence_spans=[[1039,1059]]; char_start=1039; char_end=1059; evidence_text=Preoperative records; confianca=1.0"
-PMC7519975_01,e20,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a37""],[""P1"",""a120""]]; evidence_spans=[[1076,1104],[3790,3818]]; char_start=1076; char_end=1104; evidence_text=mean arterial blood pressure; confianca=1.0"
-PMC7519975_01,e21,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a40""],[""P1"",""a123""]]; evidence_spans=[[1137,1147],[3878,3888]]; char_start=1137; char_end=1147; evidence_text=heart rate; confianca=1.0"
-PMC7519975_01,e22,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a42""],[""P1"",""a130""]]; evidence_spans=[[1199,1210],[4037,4048]]; char_start=1199; char_end=1210; evidence_text=temperature; confianca=1.0"
-PMC7519975_01,e23,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a44""],[""P1"",""a128""]]; evidence_spans=[[1227,1244],[3990,4007]]; char_start=1227; char_end=1244; evidence_text=oxygen saturation; confianca=1.0"
-PMC7519975_01,e24,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a46""]]; evidence_spans=[[1272,1302]]; char_start=1272; char_end=1302; evidence_text=preoperative electrocardiogram; confianca=1.0"
-PMC7519975_01,e25,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a47""]]; evidence_spans=[[1304,1307]]; char_start=1304; char_end=1307; evidence_text=ECG; confianca=1.0"
-PMC7519975_01,e26,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a50""]]; evidence_spans=[[1397,1414]]; char_start=1397; char_end=1414; evidence_text=laboratory values; confianca=1.0"
-PMC7519975_01,e27,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a51""]]; evidence_spans=[[1432,1454]]; char_start=1432; char_end=1454; evidence_text=white blood cell count; confianca=1.0"
-PMC7519975_01,e28,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a53""]]; evidence_spans=[[1485,1495]]; char_start=1485; char_end=1495; evidence_text=hemoglobin; confianca=1.0"
-PMC7519975_01,e29,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a55""]]; evidence_spans=[[1517,1525]]; char_start=1517; char_end=1525; evidence_text=platelet; confianca=1.0"
-PMC7519975_01,e30,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a57""]]; evidence_spans=[[1557,1573]]; char_start=1557; char_end=1573; evidence_text=prothrombin time; confianca=1.0"
-PMC7519975_01,e31,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a59""]]; evidence_spans=[[1588,1618]]; char_start=1588; char_end=1618; evidence_text=international normalized ratio; confianca=1.0"
-PMC7519975_01,e32,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a61""]]; evidence_spans=[[1624,1636]]; char_start=1624; char_end=1636; evidence_text=serum sodium; confianca=1.0"
-PMC7519975_01,e33,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a63""]]; evidence_spans=[[1652,1667]]; char_start=1652; char_end=1667; evidence_text=serum potassium; confianca=1.0"
-PMC7519975_01,e34,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a65""]]; evidence_spans=[[1683,1691]]; char_start=1683; char_end=1691; evidence_text=chloride; confianca=1.0"
-PMC7519975_01,e35,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a67""]]; evidence_spans=[[1707,1710]]; char_start=1707; char_end=1710; evidence_text=BUN; confianca=1.0"
-PMC7519975_01,e36,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a69""]]; evidence_spans=[[1728,1738]]; char_start=1728; char_end=1738; evidence_text=creatinine; confianca=1.0"
-PMC7519975_01,e37,P1,E22,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a71""]]; evidence_spans=[[1757,1770]]; char_start=1757; char_end=1770; evidence_text=serum glucose; confianca=1.0"
-PMC7519975_01,e38,P1,E23,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a73""]]; evidence_spans=[[1789,1802]]; char_start=1789; char_end=1802; evidence_text=serum calcium; confianca=1.0"
-PMC7519975_01,e39,P1,E24,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a75""]]; evidence_spans=[[1821,1830]]; char_start=1821; char_end=1830; evidence_text=magnesium; confianca=1.0"
-PMC7519975_01,e40,P1,E25,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a77""]]; evidence_spans=[[1849,1871]]; char_start=1849; char_end=1871; evidence_text=aspartate transaminase; confianca=1.0"
-PMC7519975_01,e41,P1,E26,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a79""]]; evidence_spans=[[1896,1916]]; char_start=1896; char_end=1916; evidence_text=alanine transaminase; confianca=1.0"
-PMC7519975_01,e42,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a81""]]; evidence_spans=[[1987,2006]]; char_start=1987; char_end=2006; evidence_text=major cardiac event; confianca=1.0"
-PMC7519975_01,e43,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""a82""],[""P1"",""a93""],[""P1"",""a94""],[""P1"",""a104""],[""P1"",""a132""],[""P1"",""a140""]]; evidence_spans=[[2017,2024],[2370,2377],[2474,2481],[3073,3080],[4069,4076],[4288,4295]]; char_start=2017; char_end=2024; evidence_text=surgery; confianca=1.0"
-PMC7519975_01,e44,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""a83""]]; evidence_spans=[[2036,2041]]; char_start=2036; char_end=2041; evidence_text=death; confianca=1.0"
-PMC7519975_01,e45,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a84""]]; evidence_spans=[[2043,2064]]; char_start=2043; char_end=2064; evidence_text=myocardial infarction; confianca=1.0"
-PMC7519975_01,e46,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a85""],[""P1"",""a109""]]; evidence_spans=[[2069,2083],[3320,3334]]; char_start=2069; char_end=2083; evidence_text=cardiac arrest; confianca=1.0"
-PMC7519975_01,e47,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""a86""]]; evidence_spans=[[2105,2123]]; char_start=2105; char_end=2123; evidence_text=noncardiac surgery; confianca=1.0"
-PMC7519975_01,e48,P1,E27,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a87""]]; evidence_spans=[[2137,2155]]; char_start=2137; char_end=2155; evidence_text=Cardiac Risk Index; confianca=1.0"
-PMC7519975_01,e49,P1,E28,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a88""]]; evidence_spans=[[2157,2161]]; char_start=2157; char_end=2161; evidence_text=RCRI; confianca=1.0"
-PMC7519975_01,e50,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""a90""]]; evidence_spans=[[2236,2259]]; char_start=2236; char_end=2259; evidence_text=intraperitoneal surgery; confianca=1.0"
-PMC7519975_01,e51,P1,D6,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a91""]]; evidence_spans=[[2261,2284]]; char_start=2261; char_end=2284; evidence_text=cerebrovascular disease; confianca=1.0"
-PMC7519975_01,e52,P1,S3,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a96""]]; evidence_spans=[[2700,2708]]; char_start=2700; char_end=2708; evidence_text=asystole; confianca=1.0"
-PMC7519975_01,e53,P1,T10,TREATED_WITH,"mention_pairs=[[""P1"",""a97""]]; evidence_spans=[[2720,2754]]; char_start=2720; char_end=2754; evidence_text=cardiopulmonary resuscitative (CPR; confianca=1.0"
-PMC7519975_01,e54,P1,T11,TREATED_WITH,"mention_pairs=[[""P1"",""a98""]]; evidence_spans=[[2808,2835]]; char_start=2808; char_end=2835; evidence_text=cardiovascular life support; confianca=1.0"
-PMC7519975_01,e55,P1,T12,TREATED_WITH,"mention_pairs=[[""P1"",""a99""]]; evidence_spans=[[2867,2885]]; char_start=2867; char_end=2885; evidence_text=chest compressions; confianca=1.0"
-PMC7519975_01,e56,P1,M2,TREATED_WITH,"mention_pairs=[[""P1"",""a100""]]; evidence_spans=[[2890,2911]]; char_start=2890; char_end=2911; evidence_text=epinephrine injection; confianca=1.0"
-PMC7519975_01,e57,P1,E29,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a101""]]; evidence_spans=[[2959,2972]]; char_start=2959; char_end=2972; evidence_text=rhythm checks; confianca=1.0"
-PMC7519975_01,e58,P1,T13,TREATED_WITH,"mention_pairs=[[""P1"",""a105""]]; evidence_spans=[[3105,3133]]; char_start=3105; char_end=3133; evidence_text=peripheral intravenous lines; confianca=1.0"
-PMC7519975_01,e59,P1,T14,TREATED_WITH,"mention_pairs=[[""P1"",""a106""]]; evidence_spans=[[3135,3171]]; char_start=3135; char_end=3171; evidence_text=triple lumen central venous catheter; confianca=1.0"
-PMC7519975_01,e60,P1,T15,TREATED_WITH,"mention_pairs=[[""P1"",""a107""]]; evidence_spans=[[3177,3190]]; char_start=3177; char_end=3190; evidence_text=arterial line; confianca=1.0"
-PMC7519975_01,e61,P1,T16,TREATED_WITH,"mention_pairs=[[""P1"",""a110""]]; evidence_spans=[[3356,3359]]; char_start=3356; char_end=3359; evidence_text=CPR; confianca=1.0"
-PMC7519975_01,e62,P1,D7,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a112""]]; evidence_spans=[[3438,3442]]; char_start=3438; char_end=3442; evidence_text=ROSC; confianca=1.0"
-PMC7519975_01,e63,P1,T17,TREATED_WITH,"mention_pairs=[[""P1"",""a114""]]; evidence_spans=[[3491,3504]]; char_start=3491; char_end=3504; evidence_text=resuscitation; confianca=1.0"
-PMC7519975_01,e64,P1,T18,TREATED_WITH,"mention_pairs=[[""P1"",""a116""]]; evidence_spans=[[3575,3587]]; char_start=3575; char_end=3587; evidence_text=disconnected; confianca=1.0"
-PMC7519975_01,e65,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""a117""]]; evidence_spans=[[3687,3691]]; char_start=3687; char_end=3691; evidence_text=dead; confianca=1.0"
-PMC7519975_01,e66,P1,M3,TREATED_WITH,"mention_pairs=[[""P1"",""a122""]]; evidence_spans=[[3855,3873]]; char_start=3855; char_end=3873; evidence_text=vasopressor agents; confianca=1.0"
-PMC7519975_01,e67,P1,T19,TREATED_WITH,"mention_pairs=[[""P1"",""a126""]]; evidence_spans=[[3919,3942]]; char_start=3919; char_end=3942; evidence_text=spontaneous respiration; confianca=1.0"
-PMC7519975_01,e68,P1,T20,TREATED_WITH,"mention_pairs=[[""P1"",""a133""]]; evidence_spans=[[4128,4141]]; char_start=4128; char_end=4141; evidence_text=reexploration; confianca=1.0"
-PMC7519975_01,e69,P1,O3,HAS_OUTCOME,"mention_pairs=[[""P1"",""a141""]]; evidence_spans=[[4331,4369]]; char_start=4331; char_end=4369; evidence_text=transferred to the intensive care unit; confianca=1.0"
-PMC7519975_01,e70,P1,M4,TREATED_WITH,"mention_pairs=[[""P1"",""a142""]]; evidence_spans=[[4407,4408]]; char_start=4407; char_end=4408; evidence_text=3; confianca=1.0"
-PMC7519975_01,e71,P1,M5,TREATED_WITH,"mention_pairs=[[""P1"",""a143""]]; evidence_spans=[[4409,4421]]; char_start=4409; char_end=4421; evidence_text=vasopressors; confianca=1.0"
-PMC7519975_01,e72,P1,M6,TREATED_WITH,"mention_pairs=[[""P1"",""a144""]]; evidence_spans=[[4471,4482]]; char_start=4471; char_end=4482; evidence_text=vasopressor; confianca=1.0"
-PMC7519975_01,e73,P1,O4,HAS_OUTCOME,"mention_pairs=[[""P1"",""a145""]]; evidence_spans=[[4528,4537]]; char_start=4528; char_end=4537; evidence_text=extubated; confianca=1.0"
-PMC7519975_01,e74,P1,O5,HAS_OUTCOME,"mention_pairs=[[""P1"",""a146""]]; evidence_spans=[[4579,4590]]; char_start=4579; char_end=4590; evidence_text=transferred; confianca=1.0"
-PMC7519975_01,e75,P1,O6,HAS_OUTCOME,"mention_pairs=[[""P1"",""a147""]]; evidence_spans=[[4596,4603]]; char_start=4596; char_end=4603; evidence_text=regular; confianca=1.0"
-PMC7519975_01,e76,P1,T21,TREATED_WITH,"mention_pairs=[[""P1"",""a148""]]; evidence_spans=[[4620,4633]]; char_start=4620; char_end=4633; evidence_text=nasal cannula; confianca=1.0"
-PMC7519975_01,e77,P1,O7,HAS_OUTCOME,"mention_pairs=[[""P1"",""a149""]]; evidence_spans=[[4661,4675]]; char_start=4661; char_end=4675; evidence_text=poor prognosis; confianca=1.0"
-PMC7519975_01,e78,P1,O8,HAS_OUTCOME,"mention_pairs=[[""P1"",""a150""]]; evidence_spans=[[4702,4714]]; char_start=4702; char_end=4714; evidence_text=comfort care; confianca=1.0"
-PMC7519975_01,e79,P1,O9,HAS_OUTCOME,"mention_pairs=[[""P1"",""a151""]]; evidence_spans=[[4719,4723]]; char_start=4719; char_end=4723; evidence_text=died; confianca=1.0"
-PMC7519975_01,e80,F6,D1,SUPPORTS,"mention_pairs=[[""a24"",""a30""]]; evidence_spans=[[591,813]]; char_start=591; char_end=813; evidence_text=moderate enlargement of the ventricular system with left-sided intraventricular hemorrhage (Figures 2 and 3). Due to the acute nature of her abdomen and the concern for a seeded VP shunt from this intra-abdominal infection; confianca=0.8444"
-PMC7519975_01,e81,F7,D1,SUPPORTS,"mention_pairs=[[""a26"",""a30""]]; evidence_spans=[[643,813]]; char_start=643; char_end=813; evidence_text=left-sided intraventricular hemorrhage (Figures 2 and 3). Due to the acute nature of her abdomen and the concern for a seeded VP shunt from this intra-abdominal infection; confianca=0.8694"
-PMC7519975_01,e82,F8,D1,SUPPORTS,"mention_pairs=[[""a28"",""a30""]]; evidence_spans=[[762,813]]; char_start=762; char_end=813; evidence_text=seeded VP shunt from this intra-abdominal infection; confianca=0.9397"
-PMC7519975_01,e83,F14,D5,SUPPORTS,"mention_pairs=[[""a108"",""a109""]]; evidence_spans=[[3288,3334]]; char_start=3288; char_end=3334; evidence_text=shockable rhythm throughout the cardiac arrest; confianca=0.938"
-PMC7519975_01,e84,F14,D7,SUPPORTS,"mention_pairs=[[""a108"",""a112""]]; evidence_spans=[[3288,3442]]; char_start=3288; char_end=3442; evidence_text=shockable rhythm throughout the cardiac arrest. After 30 minutes of CPR, the patient did not have any signs of the return of spontaneous circulation (ROSC; confianca=0.9052"
-PMC7519975_01,e85,F15,D5,SUPPORTS,"mention_pairs=[[""a111"",""a109""]]; evidence_spans=[[3320,3436]]; char_start=3320; char_end=3436; evidence_text=cardiac arrest. After 30 minutes of CPR, the patient did not have any signs of the return of spontaneous circulation; confianca=0.9404"
-PMC7519975_01,e86,F15,D7,SUPPORTS,"mention_pairs=[[""a111"",""a112""]]; evidence_spans=[[3403,3442]]; char_start=3403; char_end=3442; evidence_text=return of spontaneous circulation (ROSC; confianca=0.9469"
-PMC7519975_01,e87,F16,D5,SUPPORTS,"mention_pairs=[[""a113"",""a109""]]; evidence_spans=[[3320,3482]]; char_start=3320; char_end=3482; evidence_text=cardiac arrest. After 30 minutes of CPR, the patient did not have any signs of the return of spontaneous circulation (ROSC). Thus, the patient was pronounced dead; confianca=0.9328"
-PMC7519975_01,e88,F16,D7,SUPPORTS,"mention_pairs=[[""a113"",""a112""]]; evidence_spans=[[3438,3482]]; char_start=3438; char_end=3482; evidence_text=ROSC). Thus, the patient was pronounced dead; confianca=0.9261"
-PMC7519975_01,e89,F1,A1,LOCATED_IN,"mention_pairs=[[""a13"",""a12""]]; evidence_spans=[[294,324]]; char_start=294; char_end=324; evidence_text=abdomen revealed several loops; confianca=0.9946"
-PMC7519975_01,e90,F1,A2,LOCATED_IN,"mention_pairs=[[""a13"",""a14""]]; evidence_spans=[[319,339]]; char_start=319; char_end=339; evidence_text=loops of small bowel; confianca=0.9745"
-PMC7519975_01,e91,F1,A3,LOCATED_IN,"mention_pairs=[[""a13"",""a15""]]; evidence_spans=[[319,372]]; char_start=319; char_end=372; evidence_text=loops of small bowel in the right side of the abdomen; confianca=0.9685"
-PMC7519975_01,e92,E2,F1,REVEALS,"mention_pairs=[[""a11"",""a13""]]; evidence_spans=[[283,324]]; char_start=283; char_end=324; evidence_text=CT) of the abdomen revealed several loops; confianca=0.9776"
-PMC7519975_01,e93,E2,F2,REVEALS,"mention_pairs=[[""a11"",""a16""]]; evidence_spans=[[283,388]]; char_start=283; char_end=388; evidence_text=CT) of the abdomen revealed several loops of small bowel in the right side of the abdomen with thickening; confianca=0.966"
-PMC7519975_01,e94,E3,F3,REVEALS,"mention_pairs=[[""a20"",""a17""]]; evidence_spans=[[417,486]]; char_start=417; char_end=486; evidence_text=VP shunt concerning for inflammation of the bowel (Figure 1). CT head; confianca=0.9877"
-PMC7519975_01,e95,E3,F4,REVEALS,"mention_pairs=[[""a20"",""a18""]]; evidence_spans=[[441,486]]; char_start=441; char_end=486; evidence_text=inflammation of the bowel (Figure 1). CT head; confianca=0.9887"
-PMC7519975_01,e96,F4,A4,LOCATED_IN,"mention_pairs=[[""a18"",""a19""]]; evidence_spans=[[441,466]]; char_start=441; char_end=466; evidence_text=inflammation of the bowel; confianca=0.9618"
-PMC7519975_01,e97,F5,A5,LOCATED_IN,"mention_pairs=[[""a21"",""a22""]]; evidence_spans=[[505,548]]; char_start=505; char_end=548; evidence_text=acute infarct seen involving the brain stem; confianca=0.9655"
-PMC7519975_01,e98,F6,A6,LOCATED_IN,"mention_pairs=[[""a24"",""a23""]]; evidence_spans=[[564,611]]; char_start=564; char_end=611; evidence_text=cerebellar hemispheres and moderate enlargement; confianca=0.9938"
-PMC7519975_01,e99,F7,A7,LOCATED_IN,"mention_pairs=[[""a26"",""a25""]]; evidence_spans=[[619,681]]; char_start=619; char_end=681; evidence_text=ventricular system with left-sided intraventricular hemorrhage; confianca=0.9955"
-PMC7519975_01,e100,E3,F5,REVEALS,"mention_pairs=[[""a20"",""a21""]]; evidence_spans=[[479,518]]; char_start=479; char_end=518; evidence_text=CT head revealed areas of acute infarct; confianca=0.9706"
-PMC7519975_01,e101,E3,F6,REVEALS,"mention_pairs=[[""a20"",""a24""]]; evidence_spans=[[479,611]]; char_start=479; char_end=611; evidence_text=CT head revealed areas of acute infarct seen involving the brain stem as well as the cerebellar hemispheres and moderate enlargement; confianca=0.9438"
-PMC7519975_01,e102,T3,F7,REVEALS,"mention_pairs=[[""a29"",""a26""]]; evidence_spans=[[643,777]]; char_start=643; char_end=777; evidence_text=left-sided intraventricular hemorrhage (Figures 2 and 3). Due to the acute nature of her abdomen and the concern for a seeded VP shunt; confianca=0.7636"
-PMC7519975_01,e103,F8,A1,LOCATED_IN,"mention_pairs=[[""a28"",""a27""]]; evidence_spans=[[732,771]]; char_start=732; char_end=771; evidence_text=abdomen and the concern for a seeded VP; confianca=0.9931"
-PMC7519975_01,e104,T5,A8,LOCATED_IN,"mention_pairs=[[""a32"",""a33""]]; evidence_spans=[[901,921]]; char_start=901; char_end=921; evidence_text=VP shunt at the neck; confianca=0.711"
-PMC7519975_01,e105,T3,F8,REVEALS,"mention_pairs=[[""a29"",""a28""]]; evidence_spans=[[762,777]]; char_start=762; char_end=777; evidence_text=seeded VP shunt; confianca=0.8105"
-PMC7519975_01,e106,E6,R1,HAS_RESULT,"mention_pairs=[[""a40"",""a38""]]; evidence_spans=[[1122,1147]]; char_start=1122; char_end=1147; evidence_text=60 to 65 mmHg, heart rate; confianca=0.9606"
-PMC7519975_01,e107,E6,R2,HAS_RESULT,"mention_pairs=[[""a40"",""a39""]]; evidence_spans=[[1128,1147]]; char_start=1128; char_end=1147; evidence_text=65 mmHg, heart rate; confianca=0.9788"
-PMC7519975_01,e108,E6,R3,HAS_RESULT,"mention_pairs=[[""a40"",""a41""]]; evidence_spans=[[1137,1193]]; char_start=1137; char_end=1193; evidence_text=heart rate was ranging from 70 to 82 normal sinus rhythm; confianca=0.8849"
-PMC7519975_01,e109,E8,R4,HAS_RESULT,"mention_pairs=[[""a44"",""a43""]]; evidence_spans=[[1215,1244]]; char_start=1215; char_end=1244; evidence_text=98.4 F, and oxygen saturation; confianca=0.9669"
-PMC7519975_01,e110,E8,R5,HAS_RESULT,"mention_pairs=[[""a44"",""a45""]]; evidence_spans=[[1227,1254]]; char_start=1227; char_end=1254; evidence_text=oxygen saturation was 96-98; confianca=0.9442"
-PMC7519975_01,e111,E10,F9,REVEALS,"mention_pairs=[[""a47"",""a48""]]; evidence_spans=[[1304,1335]]; char_start=1304; char_end=1335; evidence_text=ECG) showed normal sinus rhythm; confianca=0.976"
-PMC7519975_01,e112,E10,F10,REVEALS,"mention_pairs=[[""a47"",""a49""]]; evidence_spans=[[1304,1367]]; char_start=1304; char_end=1367; evidence_text=ECG) showed normal sinus rhythm with no acute ST-T wave changes; confianca=0.9602"
-PMC7519975_01,e113,E12,R6,HAS_RESULT,"mention_pairs=[[""a51"",""a52""]]; evidence_spans=[[1432,1474]]; char_start=1432; char_end=1474; evidence_text=white blood cell count 5300 per microliter; confianca=0.8697"
-PMC7519975_01,e114,E13,R7,HAS_RESULT,"mention_pairs=[[""a53"",""a54""]]; evidence_spans=[[1485,1515]]; char_start=1485; char_end=1515; evidence_text=hemoglobin 8.2 grams/deciliter; confianca=0.8832"
-PMC7519975_01,e115,E14,R8,HAS_RESULT,"mention_pairs=[[""a55"",""a56""]]; evidence_spans=[[1517,1546]]; char_start=1517; char_end=1546; evidence_text=platelet 98000 per microliter; confianca=0.8853"
-PMC7519975_01,e116,E16,R9,HAS_RESULT,"mention_pairs=[[""a59"",""a58""]]; evidence_spans=[[1574,1618]]; char_start=1574; char_end=1618; evidence_text=16.1 seconds, international normalized ratio; confianca=0.9778"
-PMC7519975_01,e117,E17,R10,HAS_RESULT,"mention_pairs=[[""a61"",""a60""]]; evidence_spans=[[1619,1636]]; char_start=1619; char_end=1636; evidence_text=1.2, serum sodium; confianca=0.9795"
-PMC7519975_01,e118,E17,R11,HAS_RESULT,"mention_pairs=[[""a61"",""a62""]]; evidence_spans=[[1624,1650]]; char_start=1624; char_end=1650; evidence_text=serum sodium 148 meq/liter; confianca=0.881"
-PMC7519975_01,e119,E19,R12,HAS_RESULT,"mention_pairs=[[""a65"",""a64""]]; evidence_spans=[[1668,1691]]; char_start=1668; char_end=1691; evidence_text=3.7 meq/liter, chloride; confianca=0.9776"
-PMC7519975_01,e120,E19,R13,HAS_RESULT,"mention_pairs=[[""a65"",""a66""]]; evidence_spans=[[1683,1705]]; char_start=1683; char_end=1705; evidence_text=chloride 112 meq/liter; confianca=0.8853"
-PMC7519975_01,e121,E20,R14,HAS_RESULT,"mention_pairs=[[""a67"",""a68""]]; evidence_spans=[[1707,1726]]; char_start=1707; char_end=1726; evidence_text=BUN 17 mg/deciliter; confianca=0.8905"
-PMC7519975_01,e122,E21,R15,HAS_RESULT,"mention_pairs=[[""a69"",""a70""]]; evidence_spans=[[1728,1755]]; char_start=1728; char_end=1755; evidence_text=creatinine 0.4 mg/deciliter; confianca=0.8832"
-PMC7519975_01,e123,E22,R16,HAS_RESULT,"mention_pairs=[[""a71"",""a72""]]; evidence_spans=[[1757,1787]]; char_start=1757; char_end=1787; evidence_text=serum glucose 125 mg/deciliter; confianca=0.8799"
-PMC7519975_01,e124,E23,R17,HAS_RESULT,"mention_pairs=[[""a73"",""a74""]]; evidence_spans=[[1789,1819]]; char_start=1789; char_end=1819; evidence_text=serum calcium 8.2 mg/deciliter; confianca=0.8799"
-PMC7519975_01,e125,E24,R18,HAS_RESULT,"mention_pairs=[[""a75"",""a76""]]; evidence_spans=[[1821,1847]]; char_start=1821; char_end=1847; evidence_text=magnesium 2.4 gm/deciliter; confianca=0.8842"
-PMC7519975_01,e126,E25,R19,HAS_RESULT,"mention_pairs=[[""a77"",""a78""]]; evidence_spans=[[1849,1890]]; char_start=1849; char_end=1890; evidence_text=aspartate transaminase 32 units per liter; confianca=0.8697"
-PMC7519975_01,e127,E26,R20,HAS_RESULT,"mention_pairs=[[""a79"",""a80""]]; evidence_spans=[[1896,1935]]; char_start=1896; char_end=1935; evidence_text=alanine transaminase 43 units per liter; confianca=0.872"
-PMC7519975_01,e128,E28,R21,HAS_RESULT,"mention_pairs=[[""a88"",""a89""]]; evidence_spans=[[2157,2197]]; char_start=2157; char_end=2197; evidence_text=RCRI) for preoperative risk was 3 points; confianca=0.8758"
-PMC7519975_01,e129,T10,F11,REVEALS,"mention_pairs=[[""a97"",""a95""]]; evidence_spans=[[2674,2754]]; char_start=2674; char_end=2754; evidence_text=bradycardic and went into asystole. Immediate cardiopulmonary resuscitative (CPR; confianca=0.7965"
-PMC7519975_01,e130,E29,F12,REVEALS,"mention_pairs=[[""a101"",""a102""]]; evidence_spans=[[2959,3005]]; char_start=2959; char_end=3005; evidence_text=rhythm checks in between the chest compression; confianca=0.9518"
-PMC7519975_01,e131,T7,F13,REVEALS,"mention_pairs=[[""a104"",""a103""]]; evidence_spans=[[3044,3080]]; char_start=3044; char_end=3080; evidence_text=advanced airway in place for surgery; confianca=0.7595"
-PMC7519975_01,e132,T16,F14,REVEALS,"mention_pairs=[[""a110"",""a108""]]; evidence_spans=[[3288,3359]]; char_start=3288; char_end=3359; evidence_text=shockable rhythm throughout the cardiac arrest. After 30 minutes of CPR; confianca=0.7979"
-PMC7519975_01,e133,T16,F15,REVEALS,"mention_pairs=[[""a110"",""a111""]]; evidence_spans=[[3356,3436]]; char_start=3356; char_end=3436; evidence_text=CPR, the patient did not have any signs of the return of spontaneous circulation; confianca=0.4837"
-PMC7519975_01,e134,T17,A9,LOCATED_IN,"mention_pairs=[[""a114"",""a115""]]; evidence_spans=[[3491,3546]]; char_start=3491; char_end=3546; evidence_text=resuscitation efforts were ceased. The abdominal cavity; confianca=0.5371"
-PMC7519975_01,e135,T17,F16,REVEALS,"mention_pairs=[[""a114"",""a113""]]; evidence_spans=[[3478,3504]]; char_start=3478; char_end=3504; evidence_text=dead and all resuscitation; confianca=0.8334"
-PMC7519975_01,e136,E5,F17,REVEALS,"mention_pairs=[[""a120"",""a118""]]; evidence_spans=[[3693,3818]]; char_start=3693; char_end=3818; evidence_text=spontaneous circulation and breathing were noted by the operating room (OR) staff. The patient's mean arterial blood pressure; confianca=0.9791"
-PMC7519975_01,e137,E5,F18,REVEALS,"mention_pairs=[[""a120"",""a119""]]; evidence_spans=[[3721,3818]]; char_start=3721; char_end=3818; evidence_text=breathing were noted by the operating room (OR) staff. The patient's mean arterial blood pressure; confianca=0.9811"
-PMC7519975_01,e138,E6,R22,HAS_RESULT,"mention_pairs=[[""a123"",""a121""]]; evidence_spans=[[3835,3888]]; char_start=3835; char_end=3888; evidence_text=60 mmHg without any vasopressor agents and heart rate; confianca=0.966"
-PMC7519975_01,e139,E6,R23,HAS_RESULT,"mention_pairs=[[""a123"",""a124""]]; evidence_spans=[[3878,3899]]; char_start=3878; char_end=3899; evidence_text=heart rate was 62 bpm; confianca=0.9479"
-PMC7519975_01,e140,E6,R24,HAS_RESULT,"mention_pairs=[[""a123"",""a125""]]; evidence_spans=[[3878,3913]]; char_start=3878; char_end=3913; evidence_text=heart rate was 62 bpm, sinus rhythm; confianca=0.9437"
-PMC7519975_01,e141,E8,R25,HAS_RESULT,"mention_pairs=[[""a128"",""a127""]]; evidence_spans=[[3956,4007]]; char_start=3956; char_end=4007; evidence_text=12 breaths per minute. She had an oxygen saturation; confianca=0.9672"
-PMC7519975_01,e142,E8,R26,HAS_RESULT,"mention_pairs=[[""a128"",""a129""]]; evidence_spans=[[3990,4017]]; char_start=3990; char_end=4017; evidence_text=oxygen saturation of 88-90%; confianca=0.9082"
-PMC7519975_01,e143,E7,R27,HAS_RESULT,"mention_pairs=[[""a130"",""a131""]]; evidence_spans=[[4037,4067]]; char_start=4037; char_end=4067; evidence_text=temperature of 98.2 Fahrenheit; confianca=0.9132"
-PMC7519975_01,e144,T7,F19,REVEALS,"mention_pairs=[[""a140"",""a134""]]; evidence_spans=[[4173,4295]]; char_start=4173; char_end=4295; evidence_text=infarcted distal ileum and right colon secondary to scarred adhesion and inflammatory response involving VP shunt.
+PMC7519975_01,e10,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a10""],[""P1"",""a11""]]; evidence_spans=[[262,281],[283,285]]; char_start=262; char_end=281; evidence_text=Computed tomography; confianca=1.0"
+PMC7519975_01,e11,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a20""]]; evidence_spans=[[479,486]]; char_start=479; char_end=486; evidence_text=CT head; confianca=1.0"
+PMC7519975_01,e12,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a29""]]; evidence_spans=[[772,777]]; char_start=772; char_end=777; evidence_text=shunt; confianca=1.0"
+PMC7519975_01,e13,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a30""]]; evidence_spans=[[788,813]]; char_start=788; char_end=813; evidence_text=intra-abdominal infection; confianca=1.0"
+PMC7519975_01,e14,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a31""]]; evidence_spans=[[878,893]]; char_start=878; char_end=893; evidence_text=externalization; confianca=1.0"
+PMC7519975_01,e15,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""a34""]]; evidence_spans=[[993,1015]]; char_start=993; char_end=1015; evidence_text=explorative laparotomy; confianca=1.0"
+PMC7519975_01,e16,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a35""]]; evidence_spans=[[1024,1037]]; char_start=1024; char_end=1037; evidence_text=acute abdomen; confianca=1.0"
+PMC7519975_01,e17,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a36""]]; evidence_spans=[[1039,1059]]; char_start=1039; char_end=1059; evidence_text=Preoperative records; confianca=1.0"
+PMC7519975_01,e18,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a37""],[""P1"",""a120""]]; evidence_spans=[[1076,1104],[3790,3818]]; char_start=1076; char_end=1104; evidence_text=mean arterial blood pressure; confianca=1.0"
+PMC7519975_01,e19,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a40""],[""P1"",""a123""]]; evidence_spans=[[1137,1147],[3878,3888]]; char_start=1137; char_end=1147; evidence_text=heart rate; confianca=1.0"
+PMC7519975_01,e20,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a42""],[""P1"",""a130""]]; evidence_spans=[[1199,1210],[4037,4048]]; char_start=1199; char_end=1210; evidence_text=temperature; confianca=1.0"
+PMC7519975_01,e21,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a44""],[""P1"",""a128""]]; evidence_spans=[[1227,1244],[3990,4007]]; char_start=1227; char_end=1244; evidence_text=oxygen saturation; confianca=1.0"
+PMC7519975_01,e22,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a46""],[""P1"",""a47""]]; evidence_spans=[[1272,1302],[1304,1307]]; char_start=1272; char_end=1302; evidence_text=preoperative electrocardiogram; confianca=1.0"
+PMC7519975_01,e23,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a50""]]; evidence_spans=[[1397,1414]]; char_start=1397; char_end=1414; evidence_text=laboratory values; confianca=1.0"
+PMC7519975_01,e24,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a51""]]; evidence_spans=[[1432,1454]]; char_start=1432; char_end=1454; evidence_text=white blood cell count; confianca=1.0"
+PMC7519975_01,e25,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a53""]]; evidence_spans=[[1485,1495]]; char_start=1485; char_end=1495; evidence_text=hemoglobin; confianca=1.0"
+PMC7519975_01,e26,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a55""]]; evidence_spans=[[1517,1525]]; char_start=1517; char_end=1525; evidence_text=platelet; confianca=1.0"
+PMC7519975_01,e27,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a57""]]; evidence_spans=[[1557,1573]]; char_start=1557; char_end=1573; evidence_text=prothrombin time; confianca=1.0"
+PMC7519975_01,e28,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a59""]]; evidence_spans=[[1588,1618]]; char_start=1588; char_end=1618; evidence_text=international normalized ratio; confianca=1.0"
+PMC7519975_01,e29,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a61""]]; evidence_spans=[[1624,1636]]; char_start=1624; char_end=1636; evidence_text=serum sodium; confianca=1.0"
+PMC7519975_01,e30,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a63""]]; evidence_spans=[[1652,1667]]; char_start=1652; char_end=1667; evidence_text=serum potassium; confianca=1.0"
+PMC7519975_01,e31,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a65""]]; evidence_spans=[[1683,1691]]; char_start=1683; char_end=1691; evidence_text=chloride; confianca=1.0"
+PMC7519975_01,e32,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a67""]]; evidence_spans=[[1707,1710]]; char_start=1707; char_end=1710; evidence_text=BUN; confianca=1.0"
+PMC7519975_01,e33,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a69""]]; evidence_spans=[[1728,1738]]; char_start=1728; char_end=1738; evidence_text=creatinine; confianca=1.0"
+PMC7519975_01,e34,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a71""]]; evidence_spans=[[1757,1770]]; char_start=1757; char_end=1770; evidence_text=serum glucose; confianca=1.0"
+PMC7519975_01,e35,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a73""]]; evidence_spans=[[1789,1802]]; char_start=1789; char_end=1802; evidence_text=serum calcium; confianca=1.0"
+PMC7519975_01,e36,P1,E22,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a75""]]; evidence_spans=[[1821,1830]]; char_start=1821; char_end=1830; evidence_text=magnesium; confianca=1.0"
+PMC7519975_01,e37,P1,E23,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a77""]]; evidence_spans=[[1849,1871]]; char_start=1849; char_end=1871; evidence_text=aspartate transaminase; confianca=1.0"
+PMC7519975_01,e38,P1,E24,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a79""]]; evidence_spans=[[1896,1916]]; char_start=1896; char_end=1916; evidence_text=alanine transaminase; confianca=1.0"
+PMC7519975_01,e39,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a81""]]; evidence_spans=[[1987,2006]]; char_start=1987; char_end=2006; evidence_text=major cardiac event; confianca=1.0"
+PMC7519975_01,e40,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""a82""],[""P1"",""a93""],[""P1"",""a94""],[""P1"",""a104""],[""P1"",""a132""],[""P1"",""a140""]]; evidence_spans=[[2017,2024],[2370,2377],[2474,2481],[3073,3080],[4069,4076],[4288,4295]]; char_start=2017; char_end=2024; evidence_text=surgery; confianca=1.0"
+PMC7519975_01,e41,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""a83""],[""P1"",""a117""],[""P1"",""a151""]]; evidence_spans=[[2036,2041],[3687,3691],[4719,4723]]; char_start=2036; char_end=2041; evidence_text=death; confianca=1.0"
+PMC7519975_01,e42,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a84""]]; evidence_spans=[[2043,2064]]; char_start=2043; char_end=2064; evidence_text=myocardial infarction; confianca=1.0"
+PMC7519975_01,e43,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a85""],[""P1"",""a109""]]; evidence_spans=[[2069,2083],[3320,3334]]; char_start=2069; char_end=2083; evidence_text=cardiac arrest; confianca=1.0"
+PMC7519975_01,e44,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""a86""]]; evidence_spans=[[2105,2123]]; char_start=2105; char_end=2123; evidence_text=noncardiac surgery; confianca=1.0"
+PMC7519975_01,e45,P1,E25,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a87""],[""P1"",""a88""]]; evidence_spans=[[2137,2155],[2157,2161]]; char_start=2137; char_end=2155; evidence_text=Cardiac Risk Index; confianca=1.0"
+PMC7519975_01,e46,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""a90""]]; evidence_spans=[[2236,2259]]; char_start=2236; char_end=2259; evidence_text=intraperitoneal surgery; confianca=1.0"
+PMC7519975_01,e47,P1,D6,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a91""]]; evidence_spans=[[2261,2284]]; char_start=2261; char_end=2284; evidence_text=cerebrovascular disease; confianca=1.0"
+PMC7519975_01,e48,P1,S3,HAS_SYMPTOM,"mention_pairs=[[""P1"",""a96""]]; evidence_spans=[[2700,2708]]; char_start=2700; char_end=2708; evidence_text=asystole; confianca=1.0"
+PMC7519975_01,e49,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""a97""],[""P1"",""a110""]]; evidence_spans=[[2720,2754],[3356,3359]]; char_start=2720; char_end=2754; evidence_text=cardiopulmonary resuscitative (CPR; confianca=1.0"
+PMC7519975_01,e50,P1,T10,TREATED_WITH,"mention_pairs=[[""P1"",""a98""]]; evidence_spans=[[2808,2835]]; char_start=2808; char_end=2835; evidence_text=cardiovascular life support; confianca=1.0"
+PMC7519975_01,e51,P1,T11,TREATED_WITH,"mention_pairs=[[""P1"",""a99""]]; evidence_spans=[[2867,2885]]; char_start=2867; char_end=2885; evidence_text=chest compressions; confianca=1.0"
+PMC7519975_01,e52,P1,M2,TREATED_WITH,"mention_pairs=[[""P1"",""a100""]]; evidence_spans=[[2890,2911]]; char_start=2890; char_end=2911; evidence_text=epinephrine injection; confianca=1.0"
+PMC7519975_01,e53,P1,E26,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a101""]]; evidence_spans=[[2959,2972]]; char_start=2959; char_end=2972; evidence_text=rhythm checks; confianca=1.0"
+PMC7519975_01,e54,P1,T12,TREATED_WITH,"mention_pairs=[[""P1"",""a105""]]; evidence_spans=[[3105,3133]]; char_start=3105; char_end=3133; evidence_text=peripheral intravenous lines; confianca=1.0"
+PMC7519975_01,e55,P1,T13,TREATED_WITH,"mention_pairs=[[""P1"",""a106""]]; evidence_spans=[[3135,3171]]; char_start=3135; char_end=3171; evidence_text=triple lumen central venous catheter; confianca=1.0"
+PMC7519975_01,e56,P1,T14,TREATED_WITH,"mention_pairs=[[""P1"",""a107""]]; evidence_spans=[[3177,3190]]; char_start=3177; char_end=3190; evidence_text=arterial line; confianca=1.0"
+PMC7519975_01,e57,P1,D7,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a112""]]; evidence_spans=[[3438,3442]]; char_start=3438; char_end=3442; evidence_text=ROSC; confianca=1.0"
+PMC7519975_01,e58,P1,T15,TREATED_WITH,"mention_pairs=[[""P1"",""a114""]]; evidence_spans=[[3491,3504]]; char_start=3491; char_end=3504; evidence_text=resuscitation; confianca=1.0"
+PMC7519975_01,e59,P1,T16,TREATED_WITH,"mention_pairs=[[""P1"",""a116""]]; evidence_spans=[[3575,3587]]; char_start=3575; char_end=3587; evidence_text=disconnected; confianca=1.0"
+PMC7519975_01,e60,P1,M3,TREATED_WITH,"mention_pairs=[[""P1"",""a122""]]; evidence_spans=[[3855,3873]]; char_start=3855; char_end=3873; evidence_text=vasopressor agents; confianca=1.0"
+PMC7519975_01,e61,P1,T17,TREATED_WITH,"mention_pairs=[[""P1"",""a126""]]; evidence_spans=[[3919,3942]]; char_start=3919; char_end=3942; evidence_text=spontaneous respiration; confianca=1.0"
+PMC7519975_01,e62,P1,T18,TREATED_WITH,"mention_pairs=[[""P1"",""a133""]]; evidence_spans=[[4128,4141]]; char_start=4128; char_end=4141; evidence_text=reexploration; confianca=1.0"
+PMC7519975_01,e63,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""a141""]]; evidence_spans=[[4331,4369]]; char_start=4331; char_end=4369; evidence_text=transferred to the intensive care unit; confianca=1.0"
+PMC7519975_01,e64,P1,M4,TREATED_WITH,"mention_pairs=[[""P1"",""a142""]]; evidence_spans=[[4407,4408]]; char_start=4407; char_end=4408; evidence_text=3; confianca=1.0"
+PMC7519975_01,e65,P1,M5,TREATED_WITH,"mention_pairs=[[""P1"",""a143""],[""P1"",""a144""]]; evidence_spans=[[4409,4421],[4471,4482]]; char_start=4409; char_end=4421; evidence_text=vasopressors; confianca=1.0"
+PMC7519975_01,e66,P1,O3,HAS_OUTCOME,"mention_pairs=[[""P1"",""a145""]]; evidence_spans=[[4528,4537]]; char_start=4528; char_end=4537; evidence_text=extubated; confianca=1.0"
+PMC7519975_01,e67,P1,O4,HAS_OUTCOME,"mention_pairs=[[""P1"",""a146""]]; evidence_spans=[[4579,4590]]; char_start=4579; char_end=4590; evidence_text=transferred; confianca=1.0"
+PMC7519975_01,e68,P1,O5,HAS_OUTCOME,"mention_pairs=[[""P1"",""a147""]]; evidence_spans=[[4596,4603]]; char_start=4596; char_end=4603; evidence_text=regular; confianca=1.0"
+PMC7519975_01,e69,P1,T19,TREATED_WITH,"mention_pairs=[[""P1"",""a148""]]; evidence_spans=[[4620,4633]]; char_start=4620; char_end=4633; evidence_text=nasal cannula; confianca=1.0"
+PMC7519975_01,e70,P1,O6,HAS_OUTCOME,"mention_pairs=[[""P1"",""a149""]]; evidence_spans=[[4661,4675]]; char_start=4661; char_end=4675; evidence_text=poor prognosis; confianca=1.0"
+PMC7519975_01,e71,P1,O7,HAS_OUTCOME,"mention_pairs=[[""P1"",""a150""]]; evidence_spans=[[4702,4714]]; char_start=4702; char_end=4714; evidence_text=comfort care; confianca=1.0"
+PMC7519975_01,e72,F6,D1,SUPPORTS,"mention_pairs=[[""a24"",""a30""]]; evidence_spans=[[591,813]]; char_start=591; char_end=813; evidence_text=moderate enlargement of the ventricular system with left-sided intraventricular hemorrhage (Figures 2 and 3). Due to the acute nature of her abdomen and the concern for a seeded VP shunt from this intra-abdominal infection; confianca=0.8444"
+PMC7519975_01,e73,F7,D1,SUPPORTS,"mention_pairs=[[""a26"",""a30""]]; evidence_spans=[[643,813]]; char_start=643; char_end=813; evidence_text=left-sided intraventricular hemorrhage (Figures 2 and 3). Due to the acute nature of her abdomen and the concern for a seeded VP shunt from this intra-abdominal infection; confianca=0.8694"
+PMC7519975_01,e74,F8,D1,SUPPORTS,"mention_pairs=[[""a28"",""a30""]]; evidence_spans=[[762,813]]; char_start=762; char_end=813; evidence_text=seeded VP shunt from this intra-abdominal infection; confianca=0.9397"
+PMC7519975_01,e75,F14,D5,SUPPORTS,"mention_pairs=[[""a108"",""a109""]]; evidence_spans=[[3288,3334]]; char_start=3288; char_end=3334; evidence_text=shockable rhythm throughout the cardiac arrest; confianca=0.938"
+PMC7519975_01,e76,F14,D7,SUPPORTS,"mention_pairs=[[""a108"",""a112""]]; evidence_spans=[[3288,3442]]; char_start=3288; char_end=3442; evidence_text=shockable rhythm throughout the cardiac arrest. After 30 minutes of CPR, the patient did not have any signs of the return of spontaneous circulation (ROSC; confianca=0.9052"
+PMC7519975_01,e77,F15,D5,SUPPORTS,"mention_pairs=[[""a111"",""a109""]]; evidence_spans=[[3320,3436]]; char_start=3320; char_end=3436; evidence_text=cardiac arrest. After 30 minutes of CPR, the patient did not have any signs of the return of spontaneous circulation; confianca=0.9404"
+PMC7519975_01,e78,F15,D7,SUPPORTS,"mention_pairs=[[""a111"",""a112""]]; evidence_spans=[[3403,3442]]; char_start=3403; char_end=3442; evidence_text=return of spontaneous circulation (ROSC; confianca=0.9469"
+PMC7519975_01,e79,F16,D5,SUPPORTS,"mention_pairs=[[""a113"",""a109""]]; evidence_spans=[[3320,3482]]; char_start=3320; char_end=3482; evidence_text=cardiac arrest. After 30 minutes of CPR, the patient did not have any signs of the return of spontaneous circulation (ROSC). Thus, the patient was pronounced dead; confianca=0.9328"
+PMC7519975_01,e80,F16,D7,SUPPORTS,"mention_pairs=[[""a113"",""a112""]]; evidence_spans=[[3438,3482]]; char_start=3438; char_end=3482; evidence_text=ROSC). Thus, the patient was pronounced dead; confianca=0.9261"
+PMC7519975_01,e81,F1,A1,LOCATED_IN,"mention_pairs=[[""a13"",""a12""],[""a13"",""a15""]]; evidence_spans=[[294,324],[319,372]]; char_start=294; char_end=324; evidence_text=abdomen revealed several loops; confianca=0.9946"
+PMC7519975_01,e82,F1,A2,LOCATED_IN,"mention_pairs=[[""a13"",""a14""]]; evidence_spans=[[319,339]]; char_start=319; char_end=339; evidence_text=loops of small bowel; confianca=0.9745"
+PMC7519975_01,e83,E1,F1,REVEALS,"mention_pairs=[[""a11"",""a13""]]; evidence_spans=[[283,324]]; char_start=283; char_end=324; evidence_text=CT) of the abdomen revealed several loops; confianca=0.9776"
+PMC7519975_01,e84,E1,F2,REVEALS,"mention_pairs=[[""a11"",""a16""]]; evidence_spans=[[283,388]]; char_start=283; char_end=388; evidence_text=CT) of the abdomen revealed several loops of small bowel in the right side of the abdomen with thickening; confianca=0.966"
+PMC7519975_01,e85,E2,F3,REVEALS,"mention_pairs=[[""a20"",""a17""]]; evidence_spans=[[417,486]]; char_start=417; char_end=486; evidence_text=VP shunt concerning for inflammation of the bowel (Figure 1). CT head; confianca=0.9877"
+PMC7519975_01,e86,E2,F4,REVEALS,"mention_pairs=[[""a20"",""a18""]]; evidence_spans=[[441,486]]; char_start=441; char_end=486; evidence_text=inflammation of the bowel (Figure 1). CT head; confianca=0.9887"
+PMC7519975_01,e87,F4,A3,LOCATED_IN,"mention_pairs=[[""a18"",""a19""]]; evidence_spans=[[441,466]]; char_start=441; char_end=466; evidence_text=inflammation of the bowel; confianca=0.9618"
+PMC7519975_01,e88,F5,A4,LOCATED_IN,"mention_pairs=[[""a21"",""a22""]]; evidence_spans=[[505,548]]; char_start=505; char_end=548; evidence_text=acute infarct seen involving the brain stem; confianca=0.9655"
+PMC7519975_01,e89,F6,A5,LOCATED_IN,"mention_pairs=[[""a24"",""a23""]]; evidence_spans=[[564,611]]; char_start=564; char_end=611; evidence_text=cerebellar hemispheres and moderate enlargement; confianca=0.9938"
+PMC7519975_01,e90,F7,A6,LOCATED_IN,"mention_pairs=[[""a26"",""a25""]]; evidence_spans=[[619,681]]; char_start=619; char_end=681; evidence_text=ventricular system with left-sided intraventricular hemorrhage; confianca=0.9955"
+PMC7519975_01,e91,E2,F5,REVEALS,"mention_pairs=[[""a20"",""a21""]]; evidence_spans=[[479,518]]; char_start=479; char_end=518; evidence_text=CT head revealed areas of acute infarct; confianca=0.9706"
+PMC7519975_01,e92,E2,F6,REVEALS,"mention_pairs=[[""a20"",""a24""]]; evidence_spans=[[479,611]]; char_start=479; char_end=611; evidence_text=CT head revealed areas of acute infarct seen involving the brain stem as well as the cerebellar hemispheres and moderate enlargement; confianca=0.9438"
+PMC7519975_01,e93,T3,F7,REVEALS,"mention_pairs=[[""a29"",""a26""]]; evidence_spans=[[643,777]]; char_start=643; char_end=777; evidence_text=left-sided intraventricular hemorrhage (Figures 2 and 3). Due to the acute nature of her abdomen and the concern for a seeded VP shunt; confianca=0.7636"
+PMC7519975_01,e94,F8,A1,LOCATED_IN,"mention_pairs=[[""a28"",""a27""]]; evidence_spans=[[732,771]]; char_start=732; char_end=771; evidence_text=abdomen and the concern for a seeded VP; confianca=0.9931"
+PMC7519975_01,e95,T2,A7,LOCATED_IN,"mention_pairs=[[""a32"",""a33""]]; evidence_spans=[[901,921]]; char_start=901; char_end=921; evidence_text=VP shunt at the neck; confianca=0.711"
+PMC7519975_01,e96,T3,F8,REVEALS,"mention_pairs=[[""a29"",""a28""]]; evidence_spans=[[762,777]]; char_start=762; char_end=777; evidence_text=seeded VP shunt; confianca=0.8105"
+PMC7519975_01,e97,E5,R1,HAS_RESULT,"mention_pairs=[[""a40"",""a38""]]; evidence_spans=[[1122,1147]]; char_start=1122; char_end=1147; evidence_text=60 to 65 mmHg, heart rate; confianca=0.9606"
+PMC7519975_01,e98,E5,R2,HAS_RESULT,"mention_pairs=[[""a40"",""a39""]]; evidence_spans=[[1128,1147]]; char_start=1128; char_end=1147; evidence_text=65 mmHg, heart rate; confianca=0.9788"
+PMC7519975_01,e99,E5,R3,HAS_RESULT,"mention_pairs=[[""a40"",""a41""]]; evidence_spans=[[1137,1193]]; char_start=1137; char_end=1193; evidence_text=heart rate was ranging from 70 to 82 normal sinus rhythm; confianca=0.8849"
+PMC7519975_01,e100,E7,R4,HAS_RESULT,"mention_pairs=[[""a44"",""a43""]]; evidence_spans=[[1215,1244]]; char_start=1215; char_end=1244; evidence_text=98.4 F, and oxygen saturation; confianca=0.9669"
+PMC7519975_01,e101,E7,R5,HAS_RESULT,"mention_pairs=[[""a44"",""a45""]]; evidence_spans=[[1227,1254]]; char_start=1227; char_end=1254; evidence_text=oxygen saturation was 96-98; confianca=0.9442"
+PMC7519975_01,e102,E8,F9,REVEALS,"mention_pairs=[[""a47"",""a48""]]; evidence_spans=[[1304,1335]]; char_start=1304; char_end=1335; evidence_text=ECG) showed normal sinus rhythm; confianca=0.976"
+PMC7519975_01,e103,E8,F10,REVEALS,"mention_pairs=[[""a47"",""a49""]]; evidence_spans=[[1304,1367]]; char_start=1304; char_end=1367; evidence_text=ECG) showed normal sinus rhythm with no acute ST-T wave changes; confianca=0.9602"
+PMC7519975_01,e104,E10,R6,HAS_RESULT,"mention_pairs=[[""a51"",""a52""]]; evidence_spans=[[1432,1474]]; char_start=1432; char_end=1474; evidence_text=white blood cell count 5300 per microliter; confianca=0.8697"
+PMC7519975_01,e105,E11,R7,HAS_RESULT,"mention_pairs=[[""a53"",""a54""]]; evidence_spans=[[1485,1515]]; char_start=1485; char_end=1515; evidence_text=hemoglobin 8.2 grams/deciliter; confianca=0.8832"
+PMC7519975_01,e106,E12,R8,HAS_RESULT,"mention_pairs=[[""a55"",""a56""]]; evidence_spans=[[1517,1546]]; char_start=1517; char_end=1546; evidence_text=platelet 98000 per microliter; confianca=0.8853"
+PMC7519975_01,e107,E14,R9,HAS_RESULT,"mention_pairs=[[""a59"",""a58""]]; evidence_spans=[[1574,1618]]; char_start=1574; char_end=1618; evidence_text=16.1 seconds, international normalized ratio; confianca=0.9778"
+PMC7519975_01,e108,E15,R10,HAS_RESULT,"mention_pairs=[[""a61"",""a60""]]; evidence_spans=[[1619,1636]]; char_start=1619; char_end=1636; evidence_text=1.2, serum sodium; confianca=0.9795"
+PMC7519975_01,e109,E15,R11,HAS_RESULT,"mention_pairs=[[""a61"",""a62""]]; evidence_spans=[[1624,1650]]; char_start=1624; char_end=1650; evidence_text=serum sodium 148 meq/liter; confianca=0.881"
+PMC7519975_01,e110,E17,R12,HAS_RESULT,"mention_pairs=[[""a65"",""a64""]]; evidence_spans=[[1668,1691]]; char_start=1668; char_end=1691; evidence_text=3.7 meq/liter, chloride; confianca=0.9776"
+PMC7519975_01,e111,E17,R13,HAS_RESULT,"mention_pairs=[[""a65"",""a66""]]; evidence_spans=[[1683,1705]]; char_start=1683; char_end=1705; evidence_text=chloride 112 meq/liter; confianca=0.8853"
+PMC7519975_01,e112,E18,R14,HAS_RESULT,"mention_pairs=[[""a67"",""a68""]]; evidence_spans=[[1707,1726]]; char_start=1707; char_end=1726; evidence_text=BUN 17 mg/deciliter; confianca=0.8905"
+PMC7519975_01,e113,E19,R15,HAS_RESULT,"mention_pairs=[[""a69"",""a70""]]; evidence_spans=[[1728,1755]]; char_start=1728; char_end=1755; evidence_text=creatinine 0.4 mg/deciliter; confianca=0.8832"
+PMC7519975_01,e114,E20,R16,HAS_RESULT,"mention_pairs=[[""a71"",""a72""]]; evidence_spans=[[1757,1787]]; char_start=1757; char_end=1787; evidence_text=serum glucose 125 mg/deciliter; confianca=0.8799"
+PMC7519975_01,e115,E21,R17,HAS_RESULT,"mention_pairs=[[""a73"",""a74""]]; evidence_spans=[[1789,1819]]; char_start=1789; char_end=1819; evidence_text=serum calcium 8.2 mg/deciliter; confianca=0.8799"
+PMC7519975_01,e116,E22,R18,HAS_RESULT,"mention_pairs=[[""a75"",""a76""]]; evidence_spans=[[1821,1847]]; char_start=1821; char_end=1847; evidence_text=magnesium 2.4 gm/deciliter; confianca=0.8842"
+PMC7519975_01,e117,E23,R19,HAS_RESULT,"mention_pairs=[[""a77"",""a78""]]; evidence_spans=[[1849,1890]]; char_start=1849; char_end=1890; evidence_text=aspartate transaminase 32 units per liter; confianca=0.8697"
+PMC7519975_01,e118,E24,R20,HAS_RESULT,"mention_pairs=[[""a79"",""a80""]]; evidence_spans=[[1896,1935]]; char_start=1896; char_end=1935; evidence_text=alanine transaminase 43 units per liter; confianca=0.872"
+PMC7519975_01,e119,E25,R21,HAS_RESULT,"mention_pairs=[[""a88"",""a89""]]; evidence_spans=[[2157,2197]]; char_start=2157; char_end=2197; evidence_text=RCRI) for preoperative risk was 3 points; confianca=0.8758"
+PMC7519975_01,e120,T9,F11,REVEALS,"mention_pairs=[[""a97"",""a95""]]; evidence_spans=[[2674,2754]]; char_start=2674; char_end=2754; evidence_text=bradycardic and went into asystole. Immediate cardiopulmonary resuscitative (CPR; confianca=0.7965"
+PMC7519975_01,e121,E26,F12,REVEALS,"mention_pairs=[[""a101"",""a102""]]; evidence_spans=[[2959,3005]]; char_start=2959; char_end=3005; evidence_text=rhythm checks in between the chest compression; confianca=0.9518"
+PMC7519975_01,e122,T6,F13,REVEALS,"mention_pairs=[[""a104"",""a103""]]; evidence_spans=[[3044,3080]]; char_start=3044; char_end=3080; evidence_text=advanced airway in place for surgery; confianca=0.7595"
+PMC7519975_01,e123,T9,F14,REVEALS,"mention_pairs=[[""a110"",""a108""]]; evidence_spans=[[3288,3359]]; char_start=3288; char_end=3359; evidence_text=shockable rhythm throughout the cardiac arrest. After 30 minutes of CPR; confianca=0.7979"
+PMC7519975_01,e124,T9,F15,REVEALS,"mention_pairs=[[""a110"",""a111""]]; evidence_spans=[[3356,3436]]; char_start=3356; char_end=3436; evidence_text=CPR, the patient did not have any signs of the return of spontaneous circulation; confianca=0.4837"
+PMC7519975_01,e125,T15,A1,LOCATED_IN,"mention_pairs=[[""a114"",""a115""]]; evidence_spans=[[3491,3546]]; char_start=3491; char_end=3546; evidence_text=resuscitation efforts were ceased. The abdominal cavity; confianca=0.5371"
+PMC7519975_01,e126,T15,F16,REVEALS,"mention_pairs=[[""a114"",""a113""]]; evidence_spans=[[3478,3504]]; char_start=3478; char_end=3504; evidence_text=dead and all resuscitation; confianca=0.8334"
+PMC7519975_01,e127,E4,F17,REVEALS,"mention_pairs=[[""a120"",""a118""]]; evidence_spans=[[3693,3818]]; char_start=3693; char_end=3818; evidence_text=spontaneous circulation and breathing were noted by the operating room (OR) staff. The patient's mean arterial blood pressure; confianca=0.9791"
+PMC7519975_01,e128,E4,F18,REVEALS,"mention_pairs=[[""a120"",""a119""]]; evidence_spans=[[3721,3818]]; char_start=3721; char_end=3818; evidence_text=breathing were noted by the operating room (OR) staff. The patient's mean arterial blood pressure; confianca=0.9811"
+PMC7519975_01,e129,E5,R22,HAS_RESULT,"mention_pairs=[[""a123"",""a121""]]; evidence_spans=[[3835,3888]]; char_start=3835; char_end=3888; evidence_text=60 mmHg without any vasopressor agents and heart rate; confianca=0.966"
+PMC7519975_01,e130,E5,R23,HAS_RESULT,"mention_pairs=[[""a123"",""a124""]]; evidence_spans=[[3878,3899]]; char_start=3878; char_end=3899; evidence_text=heart rate was 62 bpm; confianca=0.9479"
+PMC7519975_01,e131,E5,R24,HAS_RESULT,"mention_pairs=[[""a123"",""a125""]]; evidence_spans=[[3878,3913]]; char_start=3878; char_end=3913; evidence_text=heart rate was 62 bpm, sinus rhythm; confianca=0.9437"
+PMC7519975_01,e132,E7,R25,HAS_RESULT,"mention_pairs=[[""a128"",""a127""]]; evidence_spans=[[3956,4007]]; char_start=3956; char_end=4007; evidence_text=12 breaths per minute. She had an oxygen saturation; confianca=0.9672"
+PMC7519975_01,e133,E7,R26,HAS_RESULT,"mention_pairs=[[""a128"",""a129""]]; evidence_spans=[[3990,4017]]; char_start=3990; char_end=4017; evidence_text=oxygen saturation of 88-90%; confianca=0.9082"
+PMC7519975_01,e134,E6,R27,HAS_RESULT,"mention_pairs=[[""a130"",""a131""]]; evidence_spans=[[4037,4067]]; char_start=4037; char_end=4067; evidence_text=temperature of 98.2 Fahrenheit; confianca=0.9132"
+PMC7519975_01,e135,T6,F5,REVEALS,"mention_pairs=[[""a140"",""a134""]]; evidence_spans=[[4173,4295]]; char_start=4173; char_end=4295; evidence_text=infarcted distal ileum and right colon secondary to scarred adhesion and inflammatory response involving VP shunt.
 Surgery; confianca=0.7313"
-PMC7519975_01,e145,T7,F20,REVEALS,"mention_pairs=[[""a140"",""a137""]]; evidence_spans=[[4225,4295]]; char_start=4225; char_end=4295; evidence_text=scarred adhesion and inflammatory response involving VP shunt.
+PMC7519975_01,e136,T6,F19,REVEALS,"mention_pairs=[[""a140"",""a137""]]; evidence_spans=[[4225,4295]]; char_start=4225; char_end=4295; evidence_text=scarred adhesion and inflammatory response involving VP shunt.
 Surgery; confianca=0.7851"
-PMC7519975_01,e146,F19,A10,LOCATED_IN,"mention_pairs=[[""a134"",""a135""]]; evidence_spans=[[4173,4195]]; char_start=4173; char_end=4195; evidence_text=infarcted distal ileum; confianca=0.9734"
-PMC7519975_01,e147,F20,A11,LOCATED_IN,"mention_pairs=[[""a137"",""a136""]]; evidence_spans=[[4200,4241]]; char_start=4200; char_end=4241; evidence_text=right colon secondary to scarred adhesion; confianca=0.9943"
-PMC7519975_01,e148,T7,F21,REVEALS,"mention_pairs=[[""a140"",""a138""]]; evidence_spans=[[4246,4295]]; char_start=4246; char_end=4295; evidence_text=inflammatory response involving VP shunt.
+PMC7519975_01,e137,F5,A8,LOCATED_IN,"mention_pairs=[[""a134"",""a135""]]; evidence_spans=[[4173,4195]]; char_start=4173; char_end=4195; evidence_text=infarcted distal ileum; confianca=0.9734"
+PMC7519975_01,e138,F19,A9,LOCATED_IN,"mention_pairs=[[""a137"",""a136""]]; evidence_spans=[[4200,4241]]; char_start=4200; char_end=4241; evidence_text=right colon secondary to scarred adhesion; confianca=0.9943"
+PMC7519975_01,e139,T6,F4,REVEALS,"mention_pairs=[[""a140"",""a138""]]; evidence_spans=[[4246,4295]]; char_start=4246; char_end=4295; evidence_text=inflammatory response involving VP shunt.
 Surgery; confianca=0.7946"
-PMC7519975_01,e149,T7,F3,REVEALS,"mention_pairs=[[""a140"",""a139""]]; evidence_spans=[[4278,4295]]; char_start=4278; char_end=4295; evidence_text=VP shunt.
+PMC7519975_01,e140,T6,F3,REVEALS,"mention_pairs=[[""a140"",""a139""]]; evidence_spans=[[4278,4295]]; char_start=4278; char_end=4295; evidence_text=VP shunt.
 Surgery; confianca=0.8105"
+PMC7519975_01,e141,H1,C1,SAME_AS,
+PMC7519975_01,e142,H2,C2,SAME_AS,
+PMC7519975_01,e143,H3,C3,SAME_AS,
+PMC7519975_01,e144,M1,C4,SAME_AS,
+PMC7519975_01,e145,T1,C5,SAME_AS,
+PMC7519975_01,e146,H4,C6,SAME_AS,
+PMC7519975_01,e147,T2,C7,SAME_AS,
+PMC7519975_01,e148,S1,C8,SAME_AS,
+PMC7519975_01,e149,S2,C9,SAME_AS,
+PMC7519975_01,e150,E1,C10,SAME_AS,
+PMC7519975_01,e151,A1,C11,SAME_AS,
+PMC7519975_01,e152,A2,C12,SAME_AS,
+PMC7519975_01,e153,F3,C7,SAME_AS,
+PMC7519975_01,e154,F4,C13,SAME_AS,
+PMC7519975_01,e155,E2,C14,SAME_AS,
+PMC7519975_01,e156,F5,C15,SAME_AS,
+PMC7519975_01,e157,A4,C16,SAME_AS,
+PMC7519975_01,e158,F7,C17,SAME_AS,
+PMC7519975_01,e159,D1,C18,SAME_AS,
+PMC7519975_01,e160,A7,C19,SAME_AS,
+PMC7519975_01,e161,T5,C20,SAME_AS,
+PMC7519975_01,e162,D2,C21,SAME_AS,
+PMC7519975_01,e163,E4,C22,SAME_AS,
+PMC7519975_01,e164,E5,C23,SAME_AS,
+PMC7519975_01,e165,E6,C24,SAME_AS,
+PMC7519975_01,e166,E7,C25,SAME_AS,
+PMC7519975_01,e167,E8,C26,SAME_AS,
+PMC7519975_01,e168,E9,C27,SAME_AS,
+PMC7519975_01,e169,E10,C28,SAME_AS,
+PMC7519975_01,e170,E11,C29,SAME_AS,
+PMC7519975_01,e171,E12,C30,SAME_AS,
+PMC7519975_01,e172,E13,C31,SAME_AS,
+PMC7519975_01,e173,E14,C32,SAME_AS,
+PMC7519975_01,e174,E15,C33,SAME_AS,
+PMC7519975_01,e175,E16,C34,SAME_AS,
+PMC7519975_01,e176,E17,C35,SAME_AS,
+PMC7519975_01,e177,E18,C36,SAME_AS,
+PMC7519975_01,e178,E19,C37,SAME_AS,
+PMC7519975_01,e179,E20,C38,SAME_AS,
+PMC7519975_01,e180,E21,C39,SAME_AS,
+PMC7519975_01,e181,E22,C40,SAME_AS,
+PMC7519975_01,e182,E23,C41,SAME_AS,
+PMC7519975_01,e183,E24,C42,SAME_AS,
+PMC7519975_01,e184,D3,C43,SAME_AS,
+PMC7519975_01,e185,T6,C44,SAME_AS,
+PMC7519975_01,e186,O1,C45,SAME_AS,
+PMC7519975_01,e187,D4,C46,SAME_AS,
+PMC7519975_01,e188,D5,C47,SAME_AS,
+PMC7519975_01,e189,E25,C48,SAME_AS,
+PMC7519975_01,e190,D6,C49,SAME_AS,
+PMC7519975_01,e191,F11,C50,SAME_AS,
+PMC7519975_01,e192,S3,C47,SAME_AS,
+PMC7519975_01,e193,T9,C51,SAME_AS,
+PMC7519975_01,e194,T10,C52,SAME_AS,
+PMC7519975_01,e195,T11,C53,SAME_AS,
+PMC7519975_01,e196,M2,C54,SAME_AS,
+PMC7519975_01,e197,E26,C55,SAME_AS,
+PMC7519975_01,e198,F12,C53,SAME_AS,
+PMC7519975_01,e199,F16,C45,SAME_AS,
+PMC7519975_01,e200,T15,C56,SAME_AS,
+PMC7519975_01,e201,F18,C57,SAME_AS,
+PMC7519975_01,e202,M3,C58,SAME_AS,
+PMC7519975_01,e203,R24,C59,SAME_AS,
+PMC7519975_01,e204,T18,C60,SAME_AS,
+PMC7519975_01,e205,A9,C61,SAME_AS,
+PMC7519975_01,e206,F19,C62,SAME_AS,
+PMC7519975_01,e207,O2,C63,SAME_AS,
+PMC7519975_01,e208,M5,C58,SAME_AS,
+PMC7519975_01,e209,O4,C64,SAME_AS,
+PMC7519975_01,e210,T19,C65,SAME_AS,
+PMC7519975_01,e211,O6,C66,SAME_AS,
