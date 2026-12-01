@@ -239,13 +239,41 @@ As menções da amostra são as do professor nos 39 casos de `treino` e as do al
 
 **Exemplo de grafo** (trecho de `PMC5137649_01`, [nós](data/processed/grafo/aluno/PMC5137649_01-nodes.csv) e [arestas](data/processed/grafo/aluno/PMC5137649_01-edges.csv)).
 
-> TODO: diagrama mermaid de um trecho do grafo do P3 desse caso, para comparar com o do P2.
+O mesmo achado de texto ("malignancy") vira tipos diferentes conforme o extrator: o P2 (CRF) marca como `Finding` revelado pelo exame; o P3 (professor/aluno) marca como `Diagnosis` direto do paciente — ambos ausentes (`polarity=absent`), mas em lugares distintos do grafo.
+
+```mermaid
+graph LR
+  subgraph P2["Grafo P2 (CRF + regras)"]
+    P1a["Patient<br/>case PMC5137649_01"] -->|HAS_SYMPTOM| S1a["Symptom<br/>right flank and lower<br/>quadrant abdominal pain"]
+    P1a -->|HAS_FINDING| F1a["Finding<br/>cyst"]
+    F1a -->|LOCATED_IN| A1a["AnatomicalSite<br/>pancreatic"]
+    F1a -->|LOCATED_IN| A2a["AnatomicalSite<br/>stomach"]
+    P1a -->|UNDERWENT_EXAM| E3a["Exam<br/>FNA"]
+    E3a -->|REVEALS| F2a["Finding (absent)<br/>malignancy"]
+    P1a -->|DIAGNOSED_WITH| D1a["Diagnosis<br/>mucinous pancreatic<br/>cystic neoplasm"]
+  end
+
+  subgraph P3["Grafo P3 (professor/aluno)"]
+    P1b["Patient<br/>case PMC5137649_01"] -->|HAS_SYMPTOM| S1b["Symptom<br/>right flank and lower<br/>quadrant abdominal pain"]
+    P1b -->|UNDERWENT_EXAM| E2b["Exam<br/>contrast enhanced CT"]
+    E2b -->|REVEALS| F1b["Finding<br/>cystic lesion<br/>(mesh D018297)"]
+    F1b -->|LOCATED_IN| A1b["AnatomicalSite<br/>stomach"]
+    F1b -->|LOCATED_IN| A2b["AnatomicalSite<br/>body/tail of the pancreas"]
+    P1b -->|DIAGNOSED_WITH| D1b["Diagnosis (absent)<br/>malignancy"]
+  end
+```
+
+O P3 também junta mais menções do mesmo achado num só nó (`stomach` aparece em 9 trechos diferentes do relato, contra 4 no P2) e usa um local anatômico mais específico (`body/tail of the pancreas` em vez de só `pancreatic`) — reflexo de menções extraídas pelo professor/aluno (LLM e BERT) em vez de CRF.
 
 ### Aplicação
 
 O usuário digita sintomas e achados, em texto livre ou numa tabela, e marca os que estão ausentes. O botão "carregar caso de exemplo" preenche o formulário com a consulta de um caso de teste. A aplicação mostra os 5 diagnósticos sugeridos com pontuação. Para cada um, lista os casos de origem com os achados e o trecho do relato que os sustenta. O subgrafo do caso fica no detalhe "Ver estrutura técnica". A seção "Comparar outros sistemas" roda a mesma consulta nos outros sistemas do motor.
 
-> TODO: capturas de tela da consulta, da lista de sugestões e da evidência de um caso de origem (`assets/images/`).
+![Consulta preenchida com sintomas e achados](assets/images/app-consulta.png)
+
+![Lista de diagnósticos sugeridos com pontuação](assets/images/app-sugestoes.png)
+
+![Evidência de um caso de origem: achados e trecho do relato](assets/images/app-evidencia.png)
 
 ## Como Modelos de Linguagem foram Usados
 
