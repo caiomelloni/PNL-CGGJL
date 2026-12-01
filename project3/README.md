@@ -5,82 +5,239 @@ Equipe `CGGJL`: Caio Melloni (167974), Gabriel Lorhan Rodrigues Dourado (197496)
 
 ## Slides
 
-> Coloque aqui o link para o PDF da apresentação da parte 3.
+[Apresentação do Projeto 3 (PDF)](assets/slides/CGGJL-P3.pdf)
 
 ## Demonstração Executável
 
-> Coloque aqui um link para uma demonstração executável do seu código. Pode ser um Jupyter notebook (rodando no Binder ou no Colab) e/ou uma página Web que apresente visualmente seus resultados.
-> Aqui deve constar também um link para a aplicação que usará a árvore de conhecimento.
+O [visualizador interativo](https://caiomelloni.github.io/PNL-CGGJL/) ganhou a aba **Projeto 3**, ao lado das abas P1 e P2. Ela mostra os grafos dos 56 casos da amostra montados com as menções do LLM e do aluno. Ao clicar num nó ou numa aresta, o trecho de evidência aparece destacado no `case_text` original.
+
+A **aplicação de diagnóstico diferencial** é uma interface Streamlit. Ela chama um LLM, por isso não roda no GitHub Pages e só tem execução local. A partir da raiz do repositório:
+
+~~~bash
+python3 -m pip install -r project3/src/app/requirements.txt
+export P3_LLM_PROVEDOR=claude_cli   # ou P3_LLM_API_KEY=..., ou Ollama (ver src/llm/README.md)
+streamlit run project3/src/app/app.py
+# abrir http://localhost:8501
+~~~
+
+Sem um provedor de LLM configurado, só o sistema `grafo` (votação entre casos vizinhos) dá resposta real. Os outros caem numa sugestão de exemplo fixa. Detalhes em [`src/app/README.md`](src/app/README.md).
+
+O notebook [`pipelines/notebooks/pipeline_projeto3_app.ipynb`](pipelines/notebooks/pipeline_projeto3_app.ipynb) roda o mesmo motor em consultas de exemplo e mostra o subgrafo e a evidência de um caso de origem.
 
 ## Metodologia
 
-O Projeto 3 estende o pipeline do [Projeto 2](../project2/README.md) com modelos de linguagem. Um LLM ("professor") extrai menções clínicas de parte do MultiCaRe. Um modelo pequeno ("aluno") é treinado com essas extrações (destilação) e extrai o corpus completo. As etapas de relações e montagem do P2 geram os grafos. Uma aplicação de diagnóstico diferencial com RAG busca casos parecidos nesse grafo.
+O Projeto 3 ataca o gargalo do [Projeto 2](../project2/README.md): o CRF encontrava só 28 das 224 menções do gabarito, porque aprendeu com um silver gerado pelas regras do P1. A solução foi trocar o professor:
+
+1. Um **LLM (professor)** extrai menções tipadas de parte do MultiCaRe.
+2. Um **modelo pequeno (aluno)** é treinado com essas extrações (destilação) e processa o resto do corpus sem custo de LLM.
+3. As etapas de relações e de montagem do P2 geram os grafos, sem alteração.
+4. Uma **aplicação de diagnóstico diferencial com RAG** busca casos parecidos nos grafos e sugere diagnósticos citando os casos de origem.
 
 ~~~mermaid
 flowchart LR
     C["MultiCaRe completo"] --> L["Etapa 2: LLM professor<br/>menções tipadas"]
     M["MACCROBAT"] --> L
     L --> A["Etapa 3: aluno<br/>destilação"]
-    A --> G["Etapa 4: corpus inteiro<br/>relações + montagem do P2"]
-    G --> N["Etapa 5: normalização<br/>embeddings → MeSH"]
+    A --> G["Etapa 4: grafos<br/>relações + montagem do P2"]
+    G --> N["Etapa 5: normalização<br/>léxico + SapBERT → MeSH"]
     N --> R["Etapa 7: diagnóstico<br/>diferencial com RAG"]
     L --> V1["Etapa 6: avaliação<br/>P1 × P2 × P3"]
     A --> V1
     R --> V2["Etapa 8: avaliação<br/>top-k"]
 ~~~
 
-O plano detalhado está em [`docs/visao-geral.md`](docs/visao-geral.md), as tarefas e contratos entre módulos em [`docs/tarefas.md`](docs/tarefas.md) e os cuidados de avaliação em [`docs/vazamento-de-dados.md`](docs/vazamento-de-dados.md).
+O plano em linguagem simples está em [`docs/visao-geral.md`](docs/visao-geral.md), as tarefas e os contratos entre módulos em [`docs/tarefas.md`](docs/tarefas.md) e as regras contra vazamento de dados em [`docs/vazamento-de-dados.md`](docs/vazamento-de-dados.md).
 
-> Nesta seção podem aparecer destaques de código como indicado a seguir. Note que foi usada uma técnica de highlight de código, que envolve colocar o nome da linguagem na abertura de um trecho com `~~~`, tal como `~~~python`.
->
-> Os destaques de código devem ser trechos pequenos de poucas linhas, que estejam diretamente ligados a alguma explicação. Não utilize trechos extensos de código. Se algum código funcionar online (tal como um Jupyter Notebook), aqui pode haver links. No caso do Jupyter, preferencialmente para o Binder abrindo diretamente o notebook em questão.
+### Divisão de Responsabilidades por Issue
+
+| Frente | Etapas | Issue | Responsável | Código |
+|---|---|---|---|---|
+| **A. Dados e avaliação da extração** | 1, 4 e 6 | [#47](https://github.com/caiomelloni/PNL-CGGJL/issues/47) | George Henrique de Lima Sá | [`src/dados`](src/dados/), [`src/avaliacao`](src/avaliacao/) |
+| **B. Professor e destilação** | 2 e 3 | [#48](https://github.com/caiomelloni/PNL-CGGJL/issues/48) | Caio Melloni | [`src/llm`](src/llm/), [`src/professor`](src/professor/), [`src/aluno`](src/aluno/) |
+| **C. Normalização e avaliação do diagnóstico** | 5 e 8 | [#49](https://github.com/caiomelloni/PNL-CGGJL/issues/49) | Lucas Guarnieri | [`src/normalizacao`](src/normalizacao/), [`src/avaliacao_diagnostico`](src/avaliacao_diagnostico/) |
+| **D. Motor de diagnóstico** | 7 | [#50](https://github.com/caiomelloni/PNL-CGGJL/issues/50) | Gabriel Lorhan R. Dourado | [`src/diagnostico`](src/diagnostico/) |
+| **E. Interface e visualizador** | 7 | [#51](https://github.com/caiomelloni/PNL-CGGJL/issues/51) | João Vitor G. Oliveira | [`src/app`](src/app/), visualizador |
+
+Cada módulo tem um README com os comandos para rodar, as entradas e saídas e os resultados.
+
+**Etapa 1 — dados e divisão.** O MultiCaRe completo (v3.0.1) tem 98.641 casos em 76.137 artigos. O MACCROBAT tem 200 relatos anotados à mão, convertidos para o contrato de menções do P2 com um mapeamento de tipos escrito à mão ([`mapa_maccrobat.csv`](src/dados/mapa_maccrobat.csv)). [`divisoes.csv`](data/divisoes.csv) separa treino, validação e teste **por artigo**, com semente fixa: casos do mesmo artigo nunca ficam em partições diferentes, e os 8 casos do gabarito do P2 estão sempre em `teste`. Prompts, hiperparâmetros e limiares foram ajustados só na `validacao`.
+
+**Etapa 2 — professor.** Toda chamada de LLM passa por um cliente comum ([`src/llm`](src/llm/)), que guarda as respostas em cache em disco e troca de provedor (API da Anthropic, CLI do Claude Code ou Ollama) por variável de ambiente. O professor (`claude-sonnet-5-5`) recebe trechos de frases inteiras e devolve, em JSON, o texto, o tipo e a polaridade de cada menção. O prompt ([`prompts/extracao.md`](src/professor/prompts/extracao.md)) traz as definições dos 10 tipos do guia de anotação e exemplos few-shot do treino do MACCROBAT. O LLM não devolve offsets. A ancoragem procura o texto no trecho e descarta como alucinação o que não existe:
+
+~~~python
+ocorrencias = list(padrao(alvo).finditer(trecho))
+if not ocorrencias:
+    alucinacoes.append({"texto": alvo, "tipo": tipo, "motivo": "nao_encontrado"})
+    continue
+~~~
+
+Também testamos a quebra de frases em proposições antes da extração, conforme proposto no material da disciplina.
+
+**Etapa 3 — aluno.** O rótulo BIO de cada palavra carrega o tipo e a polaridade (`B-Symptom-absent`), então um único classificador de tokens gera menções tipadas completas. Comparamos dois alunos com a mesma rotulagem: o CRF do P2 retreinado com os rótulos do professor e o BioBERT (`dmis-lab/biobert-base-cased-v1.2`) com *fine-tuning*. O treino usa só casos de `treino`, e a função que monta o conjunto falha se receber um caso de teste. O modelo treinado está no release [`p3-aluno-bert-v1`](https://github.com/caiomelloni/PNL-CGGJL/releases/tag/p3-aluno-bert-v1).
+
+**Etapa 4 — grafos.** [`grafo_corpus.py`](src/dados/grafo_corpus.py) encadeia o classificador de relações e a montagem do P2 em lotes de 500 casos, com retomada. O código do P2 é importado, não copiado.
+
+**Etapa 5 — normalização.** O léxico do P2 responde primeiro (casamento exato e siglas definidas no caso). O que ele não conhece vai para o vizinho mais próximo no espaço de embeddings do SapBERT, sobre os ~171 mil termos dos gazetteers MeSH e anatômico do P1. Abaixo do limiar de similaridade (0,78), a menção fica sem código. O limiar foi calibrado sem o gabarito: escondemos 5.000 sinônimos do MeSH do índice e pegamos o ponto em que o vizinho mais próximo passa a errar mais do que acertar.
+
+**Etapa 6 — avaliação da extração.** [`extracao.py`](src/avaliacao/extracao.py) reusa as métricas do P2 e compara P1, P2, professor e aluno no gabarito do P2 e no teste do MACCROBAT, com colunas extras de alucinações, segundos e custo por caso.
+
+**Etapa 7 — diagnóstico diferencial.** A consulta é montada a partir do grafo, e não do texto, porque o texto quase sempre já nomeia o diagnóstico. Só entram sintomas, achados e resultados de exame, com a polaridade preservada. É uma lista do que pode entrar, e não do que deve sair:
+
+~~~python
+TIPOS_PERMITIDOS = frozenset({"Symptom", "Finding", "ExamResult"})
+~~~
+
+A busca combina similaridade de códigos MeSH (65%) e textual (35%) e sempre remove os casos do mesmo artigo do caso testado. O motor tem cinco sistemas, com a mesma assinatura `sugerir(consulta, k=5, sistema=...)`:
+
+| `sistema` | Como funciona |
+|---|---|
+| `grafo` | Sem LLM: os casos vizinhos votam nos seus diagnósticos, com peso pela similaridade |
+| `llm` | Sem busca: o LLM recebe só a consulta e mede o que ele sabe de memória |
+| `rag_texto` | O LLM recebe o texto integral dos casos vizinhos |
+| `rag_grafo` | **Proposta principal:** o LLM recebe os achados e diagnósticos dos vizinhos, tirados do grafo |
+| `rag_grafo_p2` | `rag_grafo` com o grafo do P2, para medir se um grafo melhor gera um diagnóstico melhor |
+
+No RAG, o LLM devolve uma lista ordenada em JSON e cada item cita os casos de origem. O motor descarta citações a casos que não foram recuperados, e cada diagnóstico sugerido é normalizado para MeSH pela Etapa 5.
+
+**Etapa 8 — avaliação do diagnóstico.** Para cada caso de teste com um `Diagnosis` codificado, escondemos o diagnóstico e verificamos se o código certo aparece entre as sugestões (top-1, top-3, top-5 e MRR). Há também um acerto hierárquico (pai ou filho na árvore MeSH), reportado à parte. Testes automáticos falham se o nome ou o código do diagnóstico aparecer na consulta ou se alguma fonte citada for do mesmo artigo.
 
 ### Confronto com Trabalho Anterior
 
-> Apresente dentro desta subseção um texto confrontando esta versão com a anterior. O confronto pode ser qualitativo ou baseado em comparações experimentais.
+As três versões foram medidas no mesmo gabarito de 8 casos do P2. A tabela completa está em [Resultados](#resultados).
+
+* **Fronteiras das menções:** o gargalo do P2 foi resolvido. A revocação exata vai de 0,05 (P2) e 0,11 (P1) para 0,91 (professor) e 0,86 (aluno). O F1 por sobreposição vai de 0,21 (P2) e 0,33 (P1) para 0,65.
+* **Pipeline ponta a ponta:** no P2, as Etapas 3 e 4 só eram boas com as menções do gabarito. No modo ponta a ponta o P2 ficava abaixo do P1. Com as menções do P3, o pipeline completo supera os dois: Macro-F1 de tipos 0,53–0,57 (contra 0,10 do P2 e 0,18 do P1) e F1 de relações 0,34 (contra 0,09 e 0,10), em casamento exato.
+* **Grafo:** com menções suficientes, o grafo dos 8 casos passa de 44 nós e 35 arestas (P2) para cerca de 410 nós e 500 arestas, com grau médio de 2,45 (P2: 1,59).
+* **Aluno × professor:** o aluno perde 0,03 de F1 exato para o professor (0,58 contra 0,61) e roda em 0,13 s por caso, contra 19 s, sem custo de LLM.
+* **Custo da mudança:** a extração deixa de ser só regras e modelos clássicos e passa a depender de uma rodada de LLM paga (ou de cota de assinatura) e de GPU para treinar o aluno.
 
 ## Trabalhos Estudados
 
-> Se foram feitas pesquisas de outros trabalhos, debata brevemente as referências.
+* **Hinton, Vinyals & Dean (2015):** destilação de conhecimento, em que um modelo pequeno aprende a imitar as saídas de um modelo maior. É a ideia da Etapa 3. Aqui o aluno aprende com os rótulos finais do professor, e não com probabilidades.
+* **Lee et al. (2020), BioBERT:** BERT pré-treinado em PubMed e PMC. É a base do aluno.
+* **Liu et al. (2021), SapBERT:** embeddings treinados para aproximar sinônimos do UMLS, feitos para *entity linking* biomédico. Usado na normalização.
+* **Lewis et al. (2020), RAG:** geração aumentada por recuperação. A aplicação aplica a ideia com o grafo como base recuperada, o que permite esconder o diagnóstico da consulta.
+* **Caufield et al. (2019), MACCROBAT:** corpus de relatos de caso com anotação manual de entidades. Serviu de exemplos para o prompt, de gabarito de validação e de teste fora do MultiCaRe.
+* **Brown et al. (2020):** aprendizado *few-shot* por exemplos no prompt, comparado com *zero-shot* na Etapa 2.
 
 ## Fonte de Dados Adicionais
 
-* **MACCROBAT** ([figshare](https://figshare.com/articles/dataset/MACCROBAT2018/9764942)): relatos de caso clínico anotados à mão com entidades. Serve de exemplos para o LLM, de dados de treino e de gabarito extra para avaliar a extração fora do MultiCaRe.
-* **MeSH** (NLM): vocabulário controlado usado para normalizar as menções. Os códigos permitem comparar casos diferentes na aplicação de diagnóstico.
+* **MACCROBAT2020** ([figshare](https://figshare.com/articles/dataset/MACCROBAT2018/9764942), CC BY 4.0): 200 relatos de caso clínico anotados à mão (140 treino, 30 validação, 30 teste), 17.739 menções convertidas. O MACCROBAT não separa `Finding` de `Sign_symptom`. As negações anotadas viraram `polaridade=absent`, e as relações dele não foram usadas, porque não correspondem às nossas.
+* **MeSH 2026** (NLM): vocabulário dos códigos dos nós `Concept`. O XML dos descritores dá a árvore usada no acerto hierárquico da Etapa 8.
+* **MultiCaRe completo** (v3.0.1, Zenodo `20416562`): os projetos anteriores usavam só a amostra de 56 casos. O `metadata.csv` traz o ano de publicação, o que permite separar os casos publicados depois da data de corte do LLM.
 
 ## Modelo Lógico
 
-O modelo de grafo de propriedades é o mesmo do [Projeto 2](../project2/README.md#modelo-lógico).
+O modelo de grafo de propriedades é o mesmo do [Projeto 2](../project2/README.md#modelo-lógico). Os grafos do P3 seguem o mesmo contrato de nós e arestas e abrem nas mesmas ferramentas.
 
 ![Modelo lógico do grafo de conhecimento clínico](../project2/assets/images/modelo-logico.svg)
 
 ## Análises que podem ser realizadas
 
-> Apresente aqui uma análise  uma discussão de análises que podem ser realizadas com o seu grafo.
+* **Diagnóstico diferencial por casos parecidos:** a aplicação deste projeto. A partir de um conjunto de sintomas e achados, recupera os casos mais parecidos e propõe diagnósticos com a evidência de cada um.
+* **Achados negados como evidência:** a polaridade vem do LLM e do aluno com F1 `absent` de 0,75–0,87. Isso permite consultas como "febre presente e sopro ausente", e a busca do motor usa essa informação.
+* **Comparação entre extratores:** o mesmo caso existe em quatro grafos (P1, P2, professor e aluno). O visualizador permite ver lado a lado o que cada abordagem encontrou.
+* **Concordância entre professor e aluno:** onde o aluno discorda do professor nos casos em que os dois rodaram, temos candidatos a revisão manual ou a mais exemplos de treino.
+* **Auditoria:** cada nó e cada aresta mantêm os spans e o `evidence_text`, e a aplicação mostra esse trecho para cada caso citado.
 
 ## Ferramentas
 
-> Panorama das ferramentas utilizadas incluindo discussão sobre o uso das mesmas.
+| Ferramenta | Uso |
+|---|---|
+| Python 3.10+ e o pipeline do P2 | Relações, montagem e métricas, importados sem cópia |
+| Claude (`claude-sonnet-5-5`), SDK `anthropic` e CLI do Claude Code | Professor (Etapa 2) e LLM do RAG (Etapa 7) |
+| Ollama | Provedor local alternativo do cliente LLM |
+| PyTorch + Hugging Face Transformers | *Fine-tuning* do BioBERT (aluno), GPU MPS de um MacBook |
+| sklearn-crfsuite | CRF do P2 retreinado como aluno de comparação |
+| SapBERT + sentence-transformers | Embeddings da normalização e da busca semântica |
+| scikit-learn | TF-IDF da busca e classificador de relações do P2 |
+| Streamlit + Graphviz | Aplicação de diagnóstico e subgrafo dos casos de origem |
+| Cytoscape.js | Visualizador com a aba Projeto 3, publicado no GitHub Pages |
+| `unittest` | Testes de contrato, de vazamento e com provedor de LLM falso, sem rede |
 
 ## Resultados
 
-> Descrição e discussão dos resultados mais importantes obtidos.
->
-> Você pode apresentar imagens apresentando o grafo e discutir o que obteve.
+Os números vêm de [`data/resultados/`](data/resultados/).
+
+**Etapa 2 — professor.** Na validação, contra o gabarito humano de 30 documentos do MACCROBAT ([`few_shot.csv`](data/resultados/few_shot.csv), [`quebra_frases.csv`](data/resultados/quebra_frases.csv)):
+
+| Configuração | F1 exato | F1 sobreposição | Acerto de tipo | F1 `absent` | US$/caso |
+|---|---:|---:|---:|---:|---:|
+| zero-shot, direta | 0,572 | 0,829 | 0,566 | 0,726 | 0,061 |
+| **few-shot, direta** (escolhida) | **0,604** | **0,834** | **0,589** | **0,745** | 0,063 |
+| zero-shot, proposições | 0,571 | 0,827 | 0,565 | 0,744 | 0,107 |
+
+Quebrar em proposições não melhorou o F1 e custou 77% mais. O professor rodou em 117 casos: os 17 de teste e validação da amostra e N = 100 de treino. Em 10.823 menções, nenhuma foi descartada como alucinação. A rodada de treino levou 56 min e custou o equivalente a US$ 6,42 na API, pagos com cota da assinatura. No mesmo ritmo, rodar o professor nos ~10 mil casos de teste do MultiCaRe levaria ~94 h e ~US$ 650.
+
+**Etapa 3 — aluno.** Curva de aprendizado na validação do MACCROBAT ([`curva_aluno.csv`](data/resultados/curva_aluno.csv)):
+
+| Aluno | Casos de treino | F1 exato | F1 sobreposição | Acerto de tipo | F1 `absent` |
+|---|---:|---:|---:|---:|---:|
+| CRF | 10 | 0,374 | 0,670 | 0,291 | 0,317 |
+| CRF | 99 | 0,488 | 0,768 | 0,434 | 0,571 |
+| BioBERT | 10 | 0,551 | 0,809 | 0,575 | 0,429 |
+| BioBERT | 25 | 0,564 | 0,823 | 0,575 | 0,707 |
+| **BioBERT** | **99** | **0,579** | **0,833** | **0,584** | **0,735** |
+
+O BioBERT supera o CRF em todas as medidas e chega perto do próprio professor (F1 exato 0,604) com só 99 casos. Acima de 25 casos ele quase não melhora, então mais rótulos do professor não devem mudar muito o resultado.
+
+**Etapa 6 — comparação da extração.** Gabarito do P2, 8 casos, 224 menções e 193 relações ([`extracao.csv`](data/resultados/extracao.csv)):
+
+| Sistema | Menções P | Menções R | Menções F1 | F1 sobrep. | Macro-F1 tipos | F1 `absent` | Relações F1 | Nós / arestas | s/caso | US$/caso |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Regras P1 | 0,397 | 0,112 | 0,174 | 0,335 | 0,177 | 1,000 | 0,103 | 85 / 87 | — | 0 |
+| P2 (CRF) | 0,429 | 0,054 | 0,095 | 0,206 | 0,100 | 1,000 | 0,091 | 44 / 35 | — | 0 |
+| **Professor (LLM)** | **0,453** | **0,911** | **0,605** | **0,647** | **0,571** | 0,750 | 0,340 | 415 / 501 | 19,4 | 0,037 |
+| **Aluno (BioBERT)** | 0,434 | 0,857 | 0,577 | 0,646 | 0,533 | **0,824** | **0,342** | 410 / 503 | **0,13** | **0** |
+
+Casamento exato, exceto na coluna "F1 sobrep.". O F1 `absent` de 1,000 do P1 e do P2 foi medido sobre as poucas menções que eles encontraram, e não é comparável. No teste do MACCROBAT (30 documentos, 2.434 menções), o aluno tem F1 exato de 0,59, F1 por sobreposição de 0,85 e F1 `absent` de 0,87.
+
+A revocação agora é alta, e o limite passou a ser a precisão: professor e aluno marcam cerca de 450 menções onde o gabarito tem 224. Parte disso pode ser menção correta que o gabarito não marcou, mas não verificamos caso a caso.
+
+**Etapa 5 — normalização.** Acurácia de código nas 130 menções do gabarito do P2 que têm código ([`normalizacao.csv`](data/resultados/normalizacao.csv)):
+
+| Sistema | Acurácia | Acurácia hierárquica | Precisão | Cobertura |
+|---|---:|---:|---:|---:|
+| Léxico do P2 | 0,885 | 0,892 | 0,966 | 0,915 |
+| SapBERT | 0,646 | 0,677 | 0,824 | 0,785 |
+| **Léxico do P2 + SapBERT** | **0,915** | **0,923** | 0,952 | **0,962** |
+
+A combinação foi escolhida depois de ver essa tabela, ou seja, no conjunto de teste. O limiar não foi. O SapBERT sozinho perde para o léxico em parte porque o gabarito segue a convenção do léxico, que é o código da palavra principal ("Chest X-rays" → Chest). Quando o SapBERT acerta um conceito mais específico ("fall in blood pressure" → Hypotension), ele conta como erro.
+
+**Etapa 8 — diagnóstico.**
+
+> TODO: tabela top-1/top-3/top-5/MRR por sistema (`data/resultados/diagnostico.csv`). Ainda não existe: falta rodar o lote da Frente D (`predicoes.csv`) e a avaliação da Frente C. Antes disso, os grafos do P3 precisam passar pela normalização: hoje nenhum nó deles tem código MeSH (`grafo_pct_mesh = 0` em `extracao.csv`), e sem código nenhum caso de teste tem resposta certa.
+
+**Exemplo de grafo** (trecho de `PMC5137649_01`, [nós](data/processed/grafo/aluno/PMC5137649_01-nodes.csv) e [arestas](data/processed/grafo/aluno/PMC5137649_01-edges.csv)).
+
+> TODO: diagrama mermaid de um trecho do grafo do P3 desse caso, para comparar com o do P2.
 
 ### Aplicação
 
-> Como parte dos resultados, descreva a aplicação desenvolvida. Coloque capturas de tela de seu funcionamento.
+O usuário digita sintomas e achados, em texto livre ou numa tabela, e marca os que estão ausentes. O botão "carregar caso de exemplo" preenche o formulário com a consulta de um caso de teste. A aplicação mostra os 5 diagnósticos sugeridos com pontuação. Para cada um, lista os casos de origem com os achados e o trecho do relato que os sustenta. O subgrafo do caso fica no detalhe "Ver estrutura técnica". A seção "Comparar outros sistemas" roda a mesma consulta nos outros sistemas do motor.
+
+> TODO: capturas de tela da consulta, da lista de sugestões e da evidência de um caso de origem (`assets/images/`).
 
 ## Como Modelos de Linguagem foram Usados
 
-* **Extração (professor):** um LLM extrai menções, tipo e polaridade dos casos. Cada menção é ancorada no texto original e as que não existem no texto são descartadas e contadas como alucinação.
-* **Destilação:** as extrações do LLM servem de dados de treino para um modelo pequeno, que extrai o corpus completo.
-* **Normalização:** embeddings ligam cada menção ao código MeSH mais próximo.
-* **Aplicação:** no RAG, o LLM recebe os casos mais parecidos recuperados do grafo e produz uma lista ordenada de diagnósticos, citando os casos de origem.
+* **Extração (professor):** `claude-sonnet-5-5`, few-shot, extrai texto, tipo e polaridade das menções. Cada menção é ancorada no texto original. As que não existem no texto são descartadas e contadas como alucinação.
+* **Destilação:** as extrações do professor em 100 casos de treino são os dados de treino do aluno (BioBERT), que processa o resto do corpus sem LLM.
+* **Normalização:** embeddings do SapBERT ligam a menção ao termo MeSH mais próximo quando o léxico não conhece a menção.
+* **Diagnóstico (RAG):** o LLM recebe a consulta e os achados e diagnósticos dos casos recuperados do grafo. Ele devolve uma lista ordenada de diagnósticos em JSON, cada um citando os casos de origem.
+* **Controle de custo e reprodutibilidade:** todas as chamadas passam por um cliente com cache em disco. O cache da Frente B está versionado, então o professor roda de novo sem chamar o LLM.
+
+Assistentes de IA (Claude) também foram usados no apoio à programação: implementação, revisão de código, testes e redação da documentação. A definição das etapas, a validação dos resultados e as decisões de avaliação foram feitas pelos integrantes do grupo.
 
 ## Referências Bibliográficas
 
-> Lista de artigos, links e referências bibliográficas.
->
-> Fiquem à vontade para escolher o padrão de referenciamento preferido pelo grupo.
+* Brown, T. B. et al. (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems*, 33, 1877–1901.
+* Caufield, J. H. et al. (2019). A Comprehensive Typing System for Information Extraction from Clinical Narratives. *medRxiv* 19009118. https://doi.org/10.1101/19009118
+* Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. *Proceedings of NAACL-HLT 2019*, 4171–4186.
+* Hinton, G., Vinyals, O., & Dean, J. (2015). Distilling the Knowledge in a Neural Network. *arXiv:1503.02531*.
+* Lee, J. et al. (2020). BioBERT: a pre-trained biomedical language representation model for biomedical text mining. *Bioinformatics*, 36(4), 1234–1240.
+* Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. *Advances in Neural Information Processing Systems*, 33, 9459–9474.
+* Liu, F., Shareghi, E., Meng, Z., Basaldella, M., & Collier, N. (2021). Self-Alignment Pretraining for Biomedical Entity Representations. *Proceedings of NAACL-HLT 2021*, 4228–4238.
+* Nievas Offidani, M., Roffet, F., González Galtier, M. C., Massiris, M., & Delrieux, C. (2025). An Open-Source Clinical Case Dataset for Medical Image Classification and Multimodal AI Applications. *Data*, 10(8), 123. https://doi.org/10.3390/DATA10080123
+* National Library of Medicine. *MeSH XML Data Files*. https://www.nlm.nih.gov/mesh/xmlmesh.html
+* Wolf, T. et al. (2020). Transformers: State-of-the-Art Natural Language Processing. *Proceedings of EMNLP 2020: System Demonstrations*, 38–45.
+* Santanchè, A. *nlp2learn — Projeto 3 (2026)*. https://github.com/santanche/nlp2learn
