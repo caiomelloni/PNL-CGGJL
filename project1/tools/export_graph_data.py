@@ -19,9 +19,10 @@ from graph_csv import read_case_texts, read_edges_csv, read_nodes_csv
 
 # A chave é o nome da fonte; o valor é o caminho de onde vêm os CSVs daquela
 # fonte, resolvido a partir da raiz de project1/ (o project_root recebido por
-# discover_cases) — a maioria fica dentro de project1/, mas "projeto2" sobe um
-# nível para o diretório-irmão project2/. A ordem das abas no site vem de
-# STRATEGY_ORDER em app.js, não da ordem deste dict.
+# discover_cases) — a maioria fica dentro de project1/, mas "projeto2" e
+# "projeto3" sobem um nível para os diretórios-irmãos project2/ e project3/.
+# A ordem das abas no site vem de STRATEGY_ORDER em app.js, não da ordem
+# deste dict.
 STRATEGY_SOURCES = {
     "combinado": Path("data/processed"),
     "tokenizacao": Path("src/tokenizacao/output"),
@@ -34,6 +35,10 @@ STRATEGY_SOURCES = {
     # project2/src/montagem/montagem.py). Ver build_case_payload para o alias
     # "projeto1" que depende desta chave existir.
     "projeto2": Path("../project2/data/grafo"),
+    # project3/ também é diretório-irmão de project1/. Essa é a saída do aluno
+    # do Projeto 3 (project3/src/dados/grafo_corpus.py, mesmo contrato do P2).
+    # Sem alias: aparece como sua própria aba "Projeto 3", nunca renomeada.
+    "projeto3": Path("../project3/data/processed/grafo/aluno"),
 }
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
