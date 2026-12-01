@@ -1,116 +1,151 @@
 case_id,node_id,type,label,attributes
 PMC12832199_01,P1,Patient,case PMC12832199_01,
-PMC12832199_01,D1,Diagnosis,obesity,"polarity=present; mentions=m1; mention_texts=[""obesity""]; spans=[[26,33]]; char_start=26; char_end=33; evidence_text=obesity"
-PMC12832199_01,S1,Symptom,upper abdominal pain,"polarity=present; mentions=m2; mention_texts=[""upper abdominal pain""]; spans=[[77,97]]; char_start=77; char_end=97; evidence_text=upper abdominal pain"
-PMC12832199_01,S2,Symptom,vomiting,"polarity=present; mentions=m3|m4; mention_texts=[""vomiting"",""vomiting""]; spans=[[102,110],[153,161]]; char_start=102; char_end=110; evidence_text=vomiting"
+PMC12832199_01,D1,Diagnosis,obesity,"polarity=present; mentions=m1; mention_texts=[""obesity""]; spans=[[26,33]]; char_start=26; char_end=33; evidence_text=obesity; mesh=D009765"
+PMC12832199_01,S1,Symptom,upper abdominal pain,"polarity=present; mentions=m2|m51; mention_texts=[""upper abdominal pain"",""abdominal pain""]; spans=[[77,97],[1745,1759]]; char_start=77; char_end=97; evidence_text=upper abdominal pain; mesh=D015746"
+PMC12832199_01,S2,Symptom,vomiting,"polarity=present; mentions=m3|m4; mention_texts=[""vomiting"",""vomiting""]; spans=[[102,110],[153,161]]; char_start=102; char_end=110; evidence_text=vomiting; mesh=D014839"
 PMC12832199_01,S3,Symptom,unable to maintain adequate oral intake,"polarity=present; mentions=m5; mention_texts=[""unable to maintain adequate oral intake""]; spans=[[196,235]]; char_start=196; char_end=235; evidence_text=unable to maintain adequate oral intake"
-PMC12832199_01,H1,History,buerger's disease,"polarity=present; mentions=m6; mention_texts=[""Buerger's disease""]; spans=[[278,295]]; char_start=278; char_end=295; evidence_text=Buerger's disease"
-PMC12832199_01,T1,Treatment,bilateral below-knee amputations,"polarity=present; mentions=m7; mention_texts=[""bilateral below-knee amputations""]; spans=[[315,347]]; char_start=315; char_end=347; evidence_text=bilateral below-knee amputations"
-PMC12832199_01,H2,History,central adrenal insufficiency,"polarity=present; mentions=m8; mention_texts=[""central adrenal insufficiency""]; spans=[[349,378]]; char_start=349; char_end=378; evidence_text=central adrenal insufficiency"
-PMC12832199_01,M1,Medication,corticosteroids,"polarity=present; mentions=m9; mention_texts=[""corticosteroids""]; spans=[[392,407]]; char_start=392; char_end=407; evidence_text=corticosteroids"
-PMC12832199_01,T2,Treatment,abdominal surgeries,"polarity=present; mentions=m10; mention_texts=[""abdominal surgeries""]; spans=[[422,441]]; char_start=422; char_end=441; evidence_text=abdominal surgeries"
-PMC12832199_01,T3,Treatment,left hemicolectomy,"polarity=present; mentions=m11; mention_texts=[""left hemicolectomy""]; spans=[[480,498]]; char_start=480; char_end=498; evidence_text=left hemicolectomy"
-PMC12832199_01,T4,Treatment,transverse colostomy,"polarity=present; mentions=m12; mention_texts=[""transverse colostomy""]; spans=[[504,524]]; char_start=504; char_end=524; evidence_text=transverse colostomy"
-PMC12832199_01,D2,Diagnosis,ischemic colitis,"polarity=present; mentions=m13; mention_texts=[""ischemic colitis""]; spans=[[529,545]]; char_start=529; char_end=545; evidence_text=ischemic colitis"
-PMC12832199_01,D3,Diagnosis,recurrent stoma prolapse,"polarity=present; mentions=m14|m72; mention_texts=[""recurrent stoma prolapse"",""recurrent stoma prolapse""]; spans=[[575,599],[2428,2452]]; char_start=575; char_end=599; evidence_text=recurrent stoma prolapse"
-PMC12832199_01,A1,AnatomicalSite,stoma,"polarity=present; mentions=m15|m64|m73|m80|m91|m104|m111|m114; mention_texts=[""stoma"",""stoma"",""stoma"",""stoma"",""stoma"",""stoma"",""stoma"",""stoma""]; spans=[[585,590],[2187,2192],[2438,2443],[2648,2653],[2994,2999],[3580,3585],[3813,3818],[3906,3911]]; char_start=585; char_end=590; evidence_text=stoma"
-PMC12832199_01,T5,Treatment,colonic resections,"polarity=present; mentions=m16|m63; mention_texts=[""colonic resections"",""colonic resections""]; spans=[[616,634],[2164,2182]]; char_start=616; char_end=634; evidence_text=colonic resections"
+PMC12832199_01,H1,History,buerger's disease,"polarity=present; mentions=m6; mention_texts=[""Buerger's disease""]; spans=[[278,295]]; char_start=278; char_end=295; evidence_text=Buerger's disease; mesh=D013919"
+PMC12832199_01,T1,Treatment,bilateral below-knee amputations,"polarity=present; mentions=m7; mention_texts=[""bilateral below-knee amputations""]; spans=[[315,347]]; char_start=315; char_end=347; evidence_text=bilateral below-knee amputations; mesh=D000671"
+PMC12832199_01,H2,History,central adrenal insufficiency,"polarity=present; mentions=m8; mention_texts=[""central adrenal insufficiency""]; spans=[[349,378]]; char_start=349; char_end=378; evidence_text=central adrenal insufficiency; mesh=D000309"
+PMC12832199_01,M1,Medication,corticosteroids,"polarity=present; mentions=m9; mention_texts=[""corticosteroids""]; spans=[[392,407]]; char_start=392; char_end=407; evidence_text=corticosteroids; mesh=D000305"
+PMC12832199_01,T2,Treatment,abdominal surgeries,"polarity=present; mentions=m10; mention_texts=[""abdominal surgeries""]; spans=[[422,441]]; char_start=422; char_end=441; evidence_text=abdominal surgeries; mesh=ANAT033"
+PMC12832199_01,T3,Treatment,left hemicolectomy,"polarity=present; mentions=m11; mention_texts=[""left hemicolectomy""]; spans=[[480,498]]; char_start=480; char_end=498; evidence_text=left hemicolectomy; mesh=D003082"
+PMC12832199_01,T4,Treatment,transverse colostomy,"polarity=present; mentions=m12; mention_texts=[""transverse colostomy""]; spans=[[504,524]]; char_start=504; char_end=524; evidence_text=transverse colostomy; mesh=D003125"
+PMC12832199_01,D2,Diagnosis,ischemic colitis,"polarity=present; mentions=m13; mention_texts=[""ischemic colitis""]; spans=[[529,545]]; char_start=529; char_end=545; evidence_text=ischemic colitis; mesh=D017091"
+PMC12832199_01,D3,Diagnosis,recurrent stoma prolapse,"polarity=present; mentions=m14|m65|m72|m74; mention_texts=[""recurrent stoma prolapse"",""stoma prolapse"",""recurrent stoma prolapse"",""stoma prolapse""]; spans=[[575,599],[2187,2201],[2428,2452],[2438,2452]]; char_start=575; char_end=599; evidence_text=recurrent stoma prolapse; mesh=D011391"
+PMC12832199_01,A1,AnatomicalSite,stoma,"polarity=present; mentions=m15|m64|m73|m80|m91|m104|m111|m112|m114; mention_texts=[""stoma"",""stoma"",""stoma"",""stoma"",""stoma"",""stoma"",""stoma"",""stoma opening"",""stoma""]; spans=[[585,590],[2187,2192],[2438,2443],[2648,2653],[2994,2999],[3580,3585],[3813,3818],[3813,3826],[3906,3911]]; char_start=585; char_end=590; evidence_text=stoma; mesh=D010030"
+PMC12832199_01,T5,Treatment,colonic resections,"polarity=present; mentions=m16|m63|m66; mention_texts=[""colonic resections"",""colonic resections"",""colonic resection""]; spans=[[616,634],[2164,2182],[2211,2228]]; char_start=616; char_end=634; evidence_text=colonic resections; mesh=ANAT009"
 PMC12832199_01,T6,Treatment,stoma revisions,"polarity=present; mentions=m17; mention_texts=[""stoma revisions""]; spans=[[639,654]]; char_start=639; char_end=654; evidence_text=stoma revisions"
-PMC12832199_01,A2,AnatomicalSite,abdomen,"polarity=present; mentions=m18; mention_texts=[""abdomen""]; spans=[[726,733]]; char_start=726; char_end=733; evidence_text=abdomen"
-PMC12832199_01,F1,Finding,distended,"polarity=present; mentions=m19; mention_texts=[""distended""]; spans=[[755,764]]; char_start=755; char_end=764; evidence_text=distended"
+PMC12832199_01,A2,AnatomicalSite,abdomen,"polarity=present; mentions=m18|m100|m133|m137; mention_texts=[""abdomen"",""abdominal wall"",""abdominal wall"",""abdominal wall""]; spans=[[726,733],[3401,3415],[4592,4606],[4766,4780]]; char_start=726; char_end=733; evidence_text=abdomen; mesh=ANAT033"
+PMC12832199_01,F1,Finding,distended,"polarity=present; mentions=m19; mention_texts=[""distended""]; spans=[[755,764]]; char_start=755; char_end=764; evidence_text=distended; mesh=D004108"
 PMC12832199_01,F2,Finding,mild tenderness,"polarity=present; mentions=m20; mention_texts=[""mild tenderness""]; spans=[[770,785]]; char_start=770; char_end=785; evidence_text=mild tenderness"
-PMC12832199_01,F3,Finding,dehydrated,"polarity=present; mentions=m21; mention_texts=[""dehydrated""]; spans=[[795,805]]; char_start=795; char_end=805; evidence_text=dehydrated"
-PMC12832199_01,F4,Finding,hypoxemic,"polarity=present; mentions=m22; mention_texts=[""hypoxemic""]; spans=[[810,819]]; char_start=810; char_end=819; evidence_text=hypoxemic"
-PMC12832199_01,D4,Diagnosis,aspiration pneumonia,"polarity=present; mentions=m23|m43; mention_texts=[""aspiration pneumonia"",""aspiration pneumonia""]; spans=[[831,851],[1344,1364]]; char_start=831; char_end=851; evidence_text=aspiration pneumonia"
-PMC12832199_01,E1,Exam,laboratory investigations,"polarity=present; mentions=m24; mention_texts=[""Laboratory investigations""]; spans=[[853,878]]; char_start=853; char_end=878; evidence_text=Laboratory investigations"
-PMC12832199_01,F5,Finding,leukocytosis,"polarity=present; mentions=m25; mention_texts=[""leukocytosis""]; spans=[[888,900]]; char_start=888; char_end=900; evidence_text=leukocytosis"
-PMC12832199_01,E2,Exam,white blood cell count,"polarity=present; mentions=m26; mention_texts=[""white blood cell count""]; spans=[[902,924]]; char_start=902; char_end=924; evidence_text=white blood cell count"
+PMC12832199_01,F3,Finding,dehydrated,"polarity=present; mentions=m21; mention_texts=[""dehydrated""]; spans=[[795,805]]; char_start=795; char_end=805; evidence_text=dehydrated; mesh=D003681"
+PMC12832199_01,F4,Finding,hypoxemic,"polarity=present; mentions=m22; mention_texts=[""hypoxemic""]; spans=[[810,819]]; char_start=810; char_end=819; evidence_text=hypoxemic; mesh=D000860"
+PMC12832199_01,D4,Diagnosis,aspiration pneumonia,"polarity=present; mentions=m23|m43; mention_texts=[""aspiration pneumonia"",""aspiration pneumonia""]; spans=[[831,851],[1344,1364]]; char_start=831; char_end=851; evidence_text=aspiration pneumonia; mesh=D011015"
+PMC12832199_01,E1,Exam,laboratory investigations,"polarity=present; mentions=m24|m55; mention_texts=[""Laboratory investigations"",""Laboratory data""]; spans=[[853,878],[1824,1839]]; char_start=853; char_end=878; evidence_text=Laboratory investigations; mesh=D019411"
+PMC12832199_01,F5,Finding,leukocytosis,"polarity=present; mentions=m25; mention_texts=[""leukocytosis""]; spans=[[888,900]]; char_start=888; char_end=900; evidence_text=leukocytosis; mesh=D007964"
+PMC12832199_01,E2,Exam,white blood cell count,"polarity=present; mentions=m26; mention_texts=[""white blood cell count""]; spans=[[902,924]]; char_start=902; char_end=924; evidence_text=white blood cell count; mesh=D007958"
 PMC12832199_01,R1,ExamResult,26000/mul,"polarity=present; mentions=m27; mention_texts=[""26000/muL""]; spans=[[926,935]]; char_start=926; char_end=935; evidence_text=26000/muL"
-PMC12832199_01,F6,Finding,anemia,"polarity=present; mentions=m28; mention_texts=[""anemia""]; spans=[[938,944]]; char_start=938; char_end=944; evidence_text=anemia"
-PMC12832199_01,E3,Exam,hemoglobin,"polarity=present; mentions=m29; mention_texts=[""hemoglobin""]; spans=[[946,956]]; char_start=946; char_end=956; evidence_text=hemoglobin"
+PMC12832199_01,F6,Finding,anemia,"polarity=present; mentions=m28; mention_texts=[""anemia""]; spans=[[938,944]]; char_start=938; char_end=944; evidence_text=anemia; mesh=D000740"
+PMC12832199_01,E3,Exam,hemoglobin,"polarity=present; mentions=m29; mention_texts=[""hemoglobin""]; spans=[[946,956]]; char_start=946; char_end=956; evidence_text=hemoglobin; mesh=D006454"
 PMC12832199_01,R2,ExamResult,9.6 g/dl,"polarity=present; mentions=m30; mention_texts=[""9.6 g/dL""]; spans=[[958,966]]; char_start=958; char_end=966; evidence_text=9.6 g/dL"
-PMC12832199_01,F7,Finding,hypoalbuminemia,"polarity=present; mentions=m31; mention_texts=[""hypoalbuminemia""]; spans=[[969,984]]; char_start=969; char_end=984; evidence_text=hypoalbuminemia"
+PMC12832199_01,F7,Finding,hypoalbuminemia,"polarity=present; mentions=m31; mention_texts=[""hypoalbuminemia""]; spans=[[969,984]]; char_start=969; char_end=984; evidence_text=hypoalbuminemia; mesh=D034141"
 PMC12832199_01,R3,ExamResult,2.8 g/dl,"polarity=present; mentions=m32; mention_texts=[""2.8 g/dL""]; spans=[[986,994]]; char_start=986; char_end=994; evidence_text=2.8 g/dL"
-PMC12832199_01,D5,Diagnosis,acute kidney injury,"polarity=present; mentions=m33; mention_texts=[""acute kidney injury""]; spans=[[1001,1020]]; char_start=1001; char_end=1020; evidence_text=acute kidney injury"
-PMC12832199_01,E4,Exam,creatinine,"polarity=present; mentions=m34; mention_texts=[""creatinine""]; spans=[[1022,1032]]; char_start=1022; char_end=1032; evidence_text=creatinine"
+PMC12832199_01,D5,Diagnosis,acute kidney injury,"polarity=present; mentions=m33; mention_texts=[""acute kidney injury""]; spans=[[1001,1020]]; char_start=1001; char_end=1020; evidence_text=acute kidney injury; mesh=D058186"
+PMC12832199_01,E4,Exam,creatinine,"polarity=present; mentions=m34; mention_texts=[""creatinine""]; spans=[[1022,1032]]; char_start=1022; char_end=1032; evidence_text=creatinine; mesh=D003404"
 PMC12832199_01,R4,ExamResult,2.2 mg/dl,"polarity=present; mentions=m35; mention_texts=[""2.2 mg/dL""]; spans=[[1034,1043]]; char_start=1034; char_end=1043; evidence_text=2.2 mg/dL"
-PMC12832199_01,E5,Exam,ct,"polarity=present; mentions=m36|m128; mention_texts=[""CT"",""CT""]; spans=[[1046,1048],[4434,4436]]; char_start=1046; char_end=1048; evidence_text=CT"
-PMC12832199_01,F8,Finding,gastric distention,"polarity=present; mentions=m37; mention_texts=[""gastric distention""]; spans=[[1065,1083]]; char_start=1065; char_end=1083; evidence_text=gastric distention"
+PMC12832199_01,E5,Exam,ct,"polarity=present; mentions=m36|m128; mention_texts=[""CT"",""CT""]; spans=[[1046,1048],[4434,4436]]; char_start=1046; char_end=1048; evidence_text=CT; mesh=D014057"
+PMC12832199_01,F8,Finding,gastric distention,"polarity=present; mentions=m37|m50|m87; mention_texts=[""gastric distention"",""non-bloody, normal gastric fluid"",""incarcerated stomach""]; spans=[[1065,1083],[1695,1727],[2899,2919]]; char_start=1065; char_end=1083; evidence_text=gastric distention; mesh=ANAT001"
 PMC12832199_01,F9,Finding,incarceration,"polarity=present; mentions=m38; mention_texts=[""incarceration""]; spans=[[1097,1110]]; char_start=1097; char_end=1110; evidence_text=incarceration"
 PMC12832199_01,A3,AnatomicalSite,parastomal hernial sac,"polarity=present; mentions=m39; mention_texts=[""parastomal hernial sac""]; spans=[[1122,1144]]; char_start=1122; char_end=1144; evidence_text=parastomal hernial sac"
-PMC12832199_01,F10,Finding,gastric outlet obstruction,"polarity=present; mentions=m40; mention_texts=[""gastric outlet obstruction""]; spans=[[1163,1189]]; char_start=1163; char_end=1189; evidence_text=gastric outlet obstruction"
-PMC12832199_01,F11,Finding,hernial orifice,"polarity=present; mentions=m41; mention_texts=[""hernial orifice""]; spans=[[1204,1219]]; char_start=1204; char_end=1219; evidence_text=hernial orifice"
-PMC12832199_01,F12,Finding,pulmonary consolidation,"polarity=present; mentions=m42; mention_texts=[""pulmonary consolidation""]; spans=[[1304,1327]]; char_start=1304; char_end=1327; evidence_text=pulmonary consolidation"
-PMC12832199_01,M2,Medication,intravenous fluids,"polarity=present; mentions=m44; mention_texts=[""intravenous fluids""]; spans=[[1439,1457]]; char_start=1439; char_end=1457; evidence_text=intravenous fluids"
-PMC12832199_01,T7,Treatment,nasogastric decompression,"polarity=present; mentions=m45; mention_texts=[""nasogastric decompression""]; spans=[[1459,1484]]; char_start=1459; char_end=1484; evidence_text=nasogastric decompression"
-PMC12832199_01,T8,Treatment,gastric tube placement,"polarity=present; mentions=m46; mention_texts=[""gastric tube placement""]; spans=[[1502,1524]]; char_start=1502; char_end=1524; evidence_text=gastric tube placement"
-PMC12832199_01,M3,Medication,antibiotic therapy,"polarity=present; mentions=m47; mention_texts=[""antibiotic therapy""]; spans=[[1549,1567]]; char_start=1549; char_end=1567; evidence_text=antibiotic therapy"
-PMC12832199_01,M4,Medication,proton pump inhibitor,"polarity=present; mentions=m48; mention_texts=[""proton pump inhibitor""]; spans=[[1574,1595]]; char_start=1574; char_end=1595; evidence_text=proton pump inhibitor"
+PMC12832199_01,F10,Finding,gastric outlet obstruction,"polarity=present; mentions=m40; mention_texts=[""gastric outlet obstruction""]; spans=[[1163,1189]]; char_start=1163; char_end=1189; evidence_text=gastric outlet obstruction; mesh=D017219"
+PMC12832199_01,F11,Finding,hernial orifice,"polarity=present; mentions=m41|m97; mention_texts=[""hernial orifice"",""hernial defect""]; spans=[[1204,1219],[3236,3250]]; char_start=1204; char_end=1219; evidence_text=hernial orifice; mesh=D006547"
+PMC12832199_01,F12,Finding,pulmonary consolidation,"polarity=present; mentions=m42; mention_texts=[""pulmonary consolidation""]; spans=[[1304,1327]]; char_start=1304; char_end=1327; evidence_text=pulmonary consolidation; mesh=ANAT007"
+PMC12832199_01,M2,Medication,intravenous fluids,"polarity=present; mentions=m44; mention_texts=[""intravenous fluids""]; spans=[[1439,1457]]; char_start=1439; char_end=1457; evidence_text=intravenous fluids; mesh=D007262"
+PMC12832199_01,T7,Treatment,nasogastric decompression,"polarity=present; mentions=m45; mention_texts=[""nasogastric decompression""]; spans=[[1459,1484]]; char_start=1459; char_end=1484; evidence_text=nasogastric decompression; mesh=D003664"
+PMC12832199_01,T8,Treatment,gastric tube placement,"polarity=present; mentions=m46; mention_texts=[""gastric tube placement""]; spans=[[1502,1524]]; char_start=1502; char_end=1524; evidence_text=gastric tube placement; mesh=ANAT001"
+PMC12832199_01,M3,Medication,antibiotic therapy,"polarity=present; mentions=m47; mention_texts=[""antibiotic therapy""]; spans=[[1549,1567]]; char_start=1549; char_end=1567; evidence_text=antibiotic therapy; mesh=D000900"
+PMC12832199_01,M4,Medication,proton pump inhibitor,"polarity=present; mentions=m48; mention_texts=[""proton pump inhibitor""]; spans=[[1574,1595]]; char_start=1574; char_end=1595; evidence_text=proton pump inhibitor; mesh=D054328"
 PMC12832199_01,F13,Finding,fluid,"polarity=present; mentions=m49; mention_texts=[""fluid""]; spans=[[1642,1647]]; char_start=1642; char_end=1647; evidence_text=fluid"
-PMC12832199_01,F14,Finding,"non-bloody, normal gastric fluid","polarity=present; mentions=m50; mention_texts=[""non-bloody, normal gastric fluid""]; spans=[[1695,1727]]; char_start=1695; char_end=1727; evidence_text=non-bloody, normal gastric fluid"
-PMC12832199_01,S4,Symptom,abdominal pain,"polarity=present; mentions=m51; mention_texts=[""abdominal pain""]; spans=[[1745,1759]]; char_start=1745; char_end=1759; evidence_text=abdominal pain"
-PMC12832199_01,S5,Symptom,distension,"polarity=present; mentions=m52; mention_texts=[""distension""]; spans=[[1764,1774]]; char_start=1764; char_end=1774; evidence_text=distension"
+PMC12832199_01,S4,Symptom,distension,"polarity=present; mentions=m52; mention_texts=[""distension""]; spans=[[1764,1774]]; char_start=1764; char_end=1774; evidence_text=distension; mesh=D004108"
 PMC12832199_01,O1,Outcome,improved,"polarity=present; mentions=m53; mention_texts=[""improved""]; spans=[[1775,1783]]; char_start=1775; char_end=1783; evidence_text=improved"
-PMC12832199_01,F15,Finding,peritoneal signs,"polarity=absent; mentions=m54; mention_texts=[""peritoneal signs""]; spans=[[1792,1808]]; char_start=1792; char_end=1808; evidence_text=peritoneal signs"
-PMC12832199_01,E6,Exam,laboratory data,"polarity=present; mentions=m55; mention_texts=[""Laboratory data""]; spans=[[1824,1839]]; char_start=1824; char_end=1839; evidence_text=Laboratory data"
-PMC12832199_01,D6,Diagnosis,anemia,"polarity=present; mentions=m56; mention_texts=[""anemia""]; spans=[[1865,1871]]; char_start=1865; char_end=1871; evidence_text=anemia"
+PMC12832199_01,F14,Finding,peritoneal signs,"polarity=absent; mentions=m54; mention_texts=[""peritoneal signs""]; spans=[[1792,1808]]; char_start=1792; char_end=1808; evidence_text=peritoneal signs"
+PMC12832199_01,D6,Diagnosis,anemia,"polarity=present; mentions=m56; mention_texts=[""anemia""]; spans=[[1865,1871]]; char_start=1865; char_end=1871; evidence_text=anemia; mesh=D000740"
 PMC12832199_01,R5,ExamResult,improvement,"polarity=present; mentions=m57; mention_texts=[""improvement""]; spans=[[1876,1887]]; char_start=1876; char_end=1887; evidence_text=improvement"
-PMC12832199_01,E7,Exam,inflammatory markers,"polarity=present; mentions=m58; mention_texts=[""inflammatory markers""]; spans=[[1891,1911]]; char_start=1891; char_end=1911; evidence_text=inflammatory markers"
-PMC12832199_01,D7,Diagnosis,gastric perforation,"polarity=present; mentions=m59; mention_texts=[""gastric perforation""]; spans=[[1989,2008]]; char_start=1989; char_end=2008; evidence_text=gastric perforation"
-PMC12832199_01,D8,Diagnosis,ischemic necrosis,"polarity=present; mentions=m60; mention_texts=[""ischemic necrosis""]; spans=[[2012,2029]]; char_start=2012; char_end=2029; evidence_text=ischemic necrosis"
+PMC12832199_01,E6,Exam,inflammatory markers,"polarity=present; mentions=m58; mention_texts=[""inflammatory markers""]; spans=[[1891,1911]]; char_start=1891; char_end=1911; evidence_text=inflammatory markers; mesh=D018836"
+PMC12832199_01,D7,Diagnosis,gastric perforation,"polarity=present; mentions=m59; mention_texts=[""gastric perforation""]; spans=[[1989,2008]]; char_start=1989; char_end=2008; evidence_text=gastric perforation; mesh=ANAT001"
+PMC12832199_01,D8,Diagnosis,ischemic necrosis,"polarity=present; mentions=m60; mention_texts=[""ischemic necrosis""]; spans=[[2012,2029]]; char_start=2012; char_end=2029; evidence_text=ischemic necrosis; mesh=D009336"
 PMC12832199_01,O2,Outcome,clinical stability,"polarity=present; mentions=m61; mention_texts=[""clinical stability""]; spans=[[2067,2085]]; char_start=2067; char_end=2085; evidence_text=clinical stability"
-PMC12832199_01,T9,Treatment,parastomal hernia repair,"polarity=present; mentions=m62; mention_texts=[""parastomal hernia repair""]; spans=[[2096,2120]]; char_start=2096; char_end=2120; evidence_text=parastomal hernia repair"
-PMC12832199_01,D9,Diagnosis,stoma prolapse,"polarity=present; mentions=m65|m74; mention_texts=[""stoma prolapse"",""stoma prolapse""]; spans=[[2187,2201],[2438,2452]]; char_start=2187; char_end=2201; evidence_text=stoma prolapse"
-PMC12832199_01,T10,Treatment,colonic resection,"polarity=present; mentions=m66; mention_texts=[""colonic resection""]; spans=[[2211,2228]]; char_start=2211; char_end=2228; evidence_text=colonic resection"
-PMC12832199_01,T11,Treatment,relocation,"polarity=present; mentions=m67; mention_texts=[""relocation""]; spans=[[2233,2243]]; char_start=2233; char_end=2243; evidence_text=relocation"
+PMC12832199_01,T9,Treatment,parastomal hernia repair,"polarity=present; mentions=m62; mention_texts=[""parastomal hernia repair""]; spans=[[2096,2120]]; char_start=2096; char_end=2120; evidence_text=parastomal hernia repair; mesh=D059685"
+PMC12832199_01,T10,Treatment,relocation,"polarity=present; mentions=m67; mention_texts=[""relocation""]; spans=[[2233,2243]]; char_start=2233; char_end=2243; evidence_text=relocation"
 PMC12832199_01,A4,AnatomicalSite,right side,"polarity=present; mentions=m68; mention_texts=[""right side""]; spans=[[2264,2274]]; char_start=2264; char_end=2274; evidence_text=right side"
-PMC12832199_01,F16,Finding,excessive shortening,"polarity=present; mentions=m69; mention_texts=[""excessive shortening""]; spans=[[2293,2313]]; char_start=2293; char_end=2313; evidence_text=excessive shortening"
-PMC12832199_01,A5,AnatomicalSite,colon,"polarity=present; mentions=m70|m77; mention_texts=[""colon"",""colon""]; spans=[[2321,2326],[2485,2490]]; char_start=2321; char_end=2326; evidence_text=colon"
-PMC12832199_01,D10,Diagnosis,high-output stoma,"polarity=present; mentions=m71; mention_texts=[""high-output stoma""]; spans=[[2353,2370]]; char_start=2353; char_end=2370; evidence_text=high-output stoma"
-PMC12832199_01,F17,Finding,sagging,"polarity=present; mentions=m75; mention_texts=[""sagging""]; spans=[[2460,2467]]; char_start=2460; char_end=2467; evidence_text=sagging"
-PMC12832199_01,A6,AnatomicalSite,remaining colon,"polarity=present; mentions=m76; mention_texts=[""remaining colon""]; spans=[[2475,2490]]; char_start=2475; char_end=2490; evidence_text=remaining colon"
-PMC12832199_01,T12,Treatment,laparoscopic sugarbaker technique,"polarity=present; mentions=m78; mention_texts=[""laparoscopic Sugarbaker technique""]; spans=[[2523,2556]]; char_start=2523; char_end=2556; evidence_text=laparoscopic Sugarbaker technique"
-PMC12832199_01,D11,Diagnosis,recurrent parastomal herniation,"polarity=present; mentions=m79; mention_texts=[""recurrent parastomal herniation""]; spans=[[2612,2643]]; char_start=2612; char_end=2643; evidence_text=recurrent parastomal herniation"
-PMC12832199_01,T13,Treatment,laparoscopic sugarbaker repair,"polarity=present; mentions=m81|m107; mention_texts=[""laparoscopic Sugarbaker repair"",""laparoscopic Sugarbaker repair""]; spans=[[2699,2729],[3671,3701]]; char_start=2699; char_end=2729; evidence_text=laparoscopic Sugarbaker repair"
-PMC12832199_01,A7,AnatomicalSite,stomach,"polarity=present; mentions=m82|m88; mention_texts=[""stomach"",""stomach""]; spans=[[2777,2784],[2912,2919]]; char_start=2777; char_end=2784; evidence_text=stomach"
-PMC12832199_01,F18,Finding,parastomal hernial sac,"polarity=present; mentions=m83; mention_texts=[""parastomal hernial sac""]; spans=[[2804,2826]]; char_start=2804; char_end=2826; evidence_text=parastomal hernial sac"
-PMC12832199_01,F19,Finding,traction,"polarity=present; mentions=m84; mention_texts=[""traction""]; spans=[[2835,2843]]; char_start=2835; char_end=2843; evidence_text=traction"
-PMC12832199_01,A8,AnatomicalSite,gastrocolic ligament,"polarity=present; mentions=m85|m90; mention_texts=[""gastrocolic ligament"",""gastrocolic ligament""]; spans=[[2851,2871],[2957,2977]]; char_start=2851; char_end=2871; evidence_text=gastrocolic ligament"
-PMC12832199_01,T14,Treatment,reduction,"polarity=present; mentions=m86|m93; mention_texts=[""Reduction"",""reduction""]; spans=[[2882,2891],[3026,3035]]; char_start=2882; char_end=2891; evidence_text=Reduction"
-PMC12832199_01,F20,Finding,incarcerated stomach,"polarity=present; mentions=m87; mention_texts=[""incarcerated stomach""]; spans=[[2899,2919]]; char_start=2899; char_end=2919; evidence_text=incarcerated stomach"
-PMC12832199_01,A9,AnatomicalSite,left gastrocolic ligament,"polarity=present; mentions=m89; mention_texts=[""left gastrocolic ligament""]; spans=[[2952,2977]]; char_start=2952; char_end=2977; evidence_text=left gastrocolic ligament"
-PMC12832199_01,T15,Treatment,divided,"polarity=present; mentions=m92|m94; mention_texts=[""divided"",""divided""]; spans=[[3004,3011],[3088,3095]]; char_start=3004; char_end=3011; evidence_text=divided"
-PMC12832199_01,T16,Treatment,dissected,"polarity=present; mentions=m95; mention_texts=[""dissected""]; spans=[[3117,3126]]; char_start=3117; char_end=3126; evidence_text=dissected"
-PMC12832199_01,A10,AnatomicalSite,mesocolon,"polarity=present; mentions=m96; mention_texts=[""mesocolon""]; spans=[[3136,3145]]; char_start=3136; char_end=3145; evidence_text=mesocolon"
-PMC12832199_01,F21,Finding,hernial defect,"polarity=present; mentions=m97; mention_texts=[""hernial defect""]; spans=[[3236,3250]]; char_start=3236; char_end=3250; evidence_text=hernial defect"
-PMC12832199_01,F22,Finding,defect,"polarity=present; mentions=m98; mention_texts=[""defect""]; spans=[[3244,3250]]; char_start=3244; char_end=3250; evidence_text=defect"
-PMC12832199_01,T17,Treatment,running barbed suture,"polarity=present; mentions=m99; mention_texts=[""running barbed suture""]; spans=[[3338,3359]]; char_start=3338; char_end=3359; evidence_text=running barbed suture"
-PMC12832199_01,A11,AnatomicalSite,abdominal wall,"polarity=present; mentions=m100|m133|m137; mention_texts=[""abdominal wall"",""abdominal wall"",""abdominal wall""]; spans=[[3401,3415],[4592,4606],[4766,4780]]; char_start=3401; char_end=3415; evidence_text=abdominal wall"
-PMC12832199_01,A12,AnatomicalSite,bowel,"polarity=present; mentions=m101|m105; mention_texts=[""bowel"",""bowel""]; spans=[[3433,3438],[3597,3602]]; char_start=3433; char_end=3438; evidence_text=bowel"
-PMC12832199_01,A13,AnatomicalSite,mesentery,"polarity=present; mentions=m102|m131; mention_texts=[""mesentery"",""mesentery""]; spans=[[3443,3452],[4549,4558]]; char_start=3443; char_end=3452; evidence_text=mesentery"
-PMC12832199_01,T18,Treatment,closure,"polarity=present; mentions=m103; mention_texts=[""closure""]; spans=[[3525,3532]]; char_start=3525; char_end=3532; evidence_text=closure"
-PMC12832199_01,T19,Treatment,defect closure,"polarity=present; mentions=m106; mention_texts=[""defect closure""]; spans=[[3655,3669]]; char_start=3655; char_end=3669; evidence_text=defect closure"
-PMC12832199_01,T20,Treatment,intraperitoneal mesh,"polarity=present; mentions=m108; mention_texts=[""intraperitoneal mesh""]; spans=[[3725,3745]]; char_start=3725; char_end=3745; evidence_text=intraperitoneal mesh"
-PMC12832199_01,T21,Treatment,mesh,"polarity=present; mentions=m109|m135; mention_texts=[""mesh"",""mesh""]; spans=[[3741,3745],[4693,4697]]; char_start=3741; char_end=3745; evidence_text=mesh"
-PMC12832199_01,A14,AnatomicalSite,suture line,"polarity=present; mentions=m110; mention_texts=[""suture line""]; spans=[[3793,3804]]; char_start=3793; char_end=3804; evidence_text=suture line"
-PMC12832199_01,A15,AnatomicalSite,stoma opening,"polarity=present; mentions=m112; mention_texts=[""stoma opening""]; spans=[[3813,3826]]; char_start=3813; char_end=3826; evidence_text=stoma opening"
-PMC12832199_01,A16,AnatomicalSite,proximal colon,"polarity=present; mentions=m113|m115|m136; mention_texts=[""proximal colon"",""proximal colon"",""proximal colon""]; spans=[[3854,3868],[3916,3930],[4737,4751]]; char_start=3854; char_end=3868; evidence_text=proximal colon"
-PMC12832199_01,F23,Finding,blood loss,"polarity=present; mentions=m116; mention_texts=[""blood loss""]; spans=[[4052,4062]]; char_start=4052; char_end=4062; evidence_text=blood loss"
+PMC12832199_01,F15,Finding,excessive shortening,"polarity=present; mentions=m69; mention_texts=[""excessive shortening""]; spans=[[2293,2313]]; char_start=2293; char_end=2313; evidence_text=excessive shortening"
+PMC12832199_01,A5,AnatomicalSite,colon,"polarity=present; mentions=m70|m76|m77|m113|m115|m130|m136; mention_texts=[""colon"",""remaining colon"",""colon"",""proximal colon"",""proximal colon"",""elevated colon"",""proximal colon""]; spans=[[2321,2326],[2475,2490],[2485,2490],[3854,3868],[3916,3930],[4526,4540],[4737,4751]]; char_start=2321; char_end=2326; evidence_text=colon; mesh=ANAT009"
+PMC12832199_01,D9,Diagnosis,high-output stoma,"polarity=present; mentions=m71; mention_texts=[""high-output stoma""]; spans=[[2353,2370]]; char_start=2353; char_end=2370; evidence_text=high-output stoma"
+PMC12832199_01,F16,Finding,sagging,"polarity=present; mentions=m75; mention_texts=[""sagging""]; spans=[[2460,2467]]; char_start=2460; char_end=2467; evidence_text=sagging"
+PMC12832199_01,T11,Treatment,laparoscopic sugarbaker technique,"polarity=present; mentions=m78; mention_texts=[""laparoscopic Sugarbaker technique""]; spans=[[2523,2556]]; char_start=2523; char_end=2556; evidence_text=laparoscopic Sugarbaker technique"
+PMC12832199_01,D10,Diagnosis,recurrent parastomal herniation,"polarity=present; mentions=m79; mention_texts=[""recurrent parastomal herniation""]; spans=[[2612,2643]]; char_start=2612; char_end=2643; evidence_text=recurrent parastomal herniation"
+PMC12832199_01,T12,Treatment,laparoscopic sugarbaker repair,"polarity=present; mentions=m81|m107; mention_texts=[""laparoscopic Sugarbaker repair"",""laparoscopic Sugarbaker repair""]; spans=[[2699,2729],[3671,3701]]; char_start=2699; char_end=2729; evidence_text=laparoscopic Sugarbaker repair"
+PMC12832199_01,A6,AnatomicalSite,stomach,"polarity=present; mentions=m82|m88|m124; mention_texts=[""stomach"",""stomach"",""gastric body""]; spans=[[2777,2784],[2912,2919],[4307,4319]]; char_start=2777; char_end=2784; evidence_text=stomach; mesh=ANAT001"
+PMC12832199_01,F17,Finding,parastomal hernial sac,"polarity=present; mentions=m83; mention_texts=[""parastomal hernial sac""]; spans=[[2804,2826]]; char_start=2804; char_end=2826; evidence_text=parastomal hernial sac"
+PMC12832199_01,F18,Finding,traction,"polarity=present; mentions=m84; mention_texts=[""traction""]; spans=[[2835,2843]]; char_start=2835; char_end=2843; evidence_text=traction; mesh=D014143"
+PMC12832199_01,A7,AnatomicalSite,gastrocolic ligament,"polarity=present; mentions=m85|m90; mention_texts=[""gastrocolic ligament"",""gastrocolic ligament""]; spans=[[2851,2871],[2957,2977]]; char_start=2851; char_end=2871; evidence_text=gastrocolic ligament"
+PMC12832199_01,T13,Treatment,reduction,"polarity=present; mentions=m86|m93; mention_texts=[""Reduction"",""reduction""]; spans=[[2882,2891],[3026,3035]]; char_start=2882; char_end=2891; evidence_text=Reduction"
+PMC12832199_01,A8,AnatomicalSite,left gastrocolic ligament,"polarity=present; mentions=m89; mention_texts=[""left gastrocolic ligament""]; spans=[[2952,2977]]; char_start=2952; char_end=2977; evidence_text=left gastrocolic ligament"
+PMC12832199_01,T14,Treatment,divided,"polarity=present; mentions=m92|m94; mention_texts=[""divided"",""divided""]; spans=[[3004,3011],[3088,3095]]; char_start=3004; char_end=3011; evidence_text=divided"
+PMC12832199_01,T15,Treatment,dissected,"polarity=present; mentions=m95; mention_texts=[""dissected""]; spans=[[3117,3126]]; char_start=3117; char_end=3126; evidence_text=dissected; mesh=D004210"
+PMC12832199_01,A9,AnatomicalSite,mesocolon,"polarity=present; mentions=m96; mention_texts=[""mesocolon""]; spans=[[3136,3145]]; char_start=3136; char_end=3145; evidence_text=mesocolon"
+PMC12832199_01,F19,Finding,defect,"polarity=present; mentions=m98; mention_texts=[""defect""]; spans=[[3244,3250]]; char_start=3244; char_end=3250; evidence_text=defect; mesh=D000013"
+PMC12832199_01,T16,Treatment,running barbed suture,"polarity=present; mentions=m99; mention_texts=[""running barbed suture""]; spans=[[3338,3359]]; char_start=3338; char_end=3359; evidence_text=running barbed suture"
+PMC12832199_01,A10,AnatomicalSite,bowel,"polarity=present; mentions=m101|m105; mention_texts=[""bowel"",""bowel""]; spans=[[3433,3438],[3597,3602]]; char_start=3433; char_end=3438; evidence_text=bowel"
+PMC12832199_01,A11,AnatomicalSite,mesentery,"polarity=present; mentions=m102|m131; mention_texts=[""mesentery"",""mesentery""]; spans=[[3443,3452],[4549,4558]]; char_start=3443; char_end=3452; evidence_text=mesentery"
+PMC12832199_01,T17,Treatment,closure,"polarity=present; mentions=m103; mention_texts=[""closure""]; spans=[[3525,3532]]; char_start=3525; char_end=3532; evidence_text=closure"
+PMC12832199_01,T18,Treatment,defect closure,"polarity=present; mentions=m106; mention_texts=[""defect closure""]; spans=[[3655,3669]]; char_start=3655; char_end=3669; evidence_text=defect closure"
+PMC12832199_01,T19,Treatment,intraperitoneal mesh,"polarity=present; mentions=m108; mention_texts=[""intraperitoneal mesh""]; spans=[[3725,3745]]; char_start=3725; char_end=3745; evidence_text=intraperitoneal mesh"
+PMC12832199_01,T20,Treatment,mesh,"polarity=present; mentions=m109|m135; mention_texts=[""mesh"",""mesh""]; spans=[[3741,3745],[4693,4697]]; char_start=3741; char_end=3745; evidence_text=mesh"
+PMC12832199_01,A12,AnatomicalSite,suture line,"polarity=present; mentions=m110; mention_texts=[""suture line""]; spans=[[3793,3804]]; char_start=3793; char_end=3804; evidence_text=suture line"
+PMC12832199_01,F20,Finding,blood loss,"polarity=present; mentions=m116; mention_texts=[""blood loss""]; spans=[[4052,4062]]; char_start=4052; char_end=4062; evidence_text=blood loss; mesh=D016063"
 PMC12832199_01,O3,Outcome,uneventful,"polarity=present; mentions=m117; mention_texts=[""uneventful""]; spans=[[4089,4099]]; char_start=4089; char_end=4099; evidence_text=uneventful"
-PMC12832199_01,O4,Outcome,discharged,"polarity=present; mentions=m118; mention_texts=[""discharged""]; spans=[[4121,4131]]; char_start=4121; char_end=4131; evidence_text=discharged"
-PMC12832199_01,E8,Exam,endoscopy,"polarity=present; mentions=m119; mention_texts=[""Endoscopy""]; spans=[[4143,4152]]; char_start=4143; char_end=4152; evidence_text=Endoscopy"
-PMC12832199_01,D12,Diagnosis,chronic gastritis,"polarity=present; mentions=m120; mention_texts=[""chronic gastritis""]; spans=[[4182,4199]]; char_start=4182; char_end=4199; evidence_text=chronic gastritis"
-PMC12832199_01,F24,Finding,linear duodenal ulceration,"polarity=present; mentions=m121; mention_texts=[""linear duodenal ulceration""]; spans=[[4204,4230]]; char_start=4204; char_end=4230; evidence_text=linear duodenal ulceration"
-PMC12832199_01,D13,Diagnosis,severe esophagitis,"polarity=present; mentions=m122; mention_texts=[""severe esophagitis""]; spans=[[4263,4281]]; char_start=4263; char_end=4281; evidence_text=severe esophagitis"
-PMC12832199_01,D14,Diagnosis,reflux,"polarity=present; mentions=m123; mention_texts=[""reflux""]; spans=[[4295,4301]]; char_start=4295; char_end=4301; evidence_text=reflux"
-PMC12832199_01,A17,AnatomicalSite,gastric body,"polarity=present; mentions=m124; mention_texts=[""gastric body""]; spans=[[4307,4319]]; char_start=4307; char_end=4319; evidence_text=gastric body"
-PMC12832199_01,A18,AnatomicalSite,antrum,"polarity=present; mentions=m125; mention_texts=[""antrum""]; spans=[[4324,4330]]; char_start=4324; char_end=4330; evidence_text=antrum"
-PMC12832199_01,F25,Finding,impaired distension,"polarity=present; mentions=m126; mention_texts=[""impaired distension""]; spans=[[4343,4362]]; char_start=4343; char_end=4362; evidence_text=impaired distension"
-PMC12832199_01,D15,Diagnosis,incarceration,"polarity=present; mentions=m127; mention_texts=[""incarceration""]; spans=[[4403,4416]]; char_start=4403; char_end=4416; evidence_text=incarceration"
-PMC12832199_01,D16,Diagnosis,gastric herniation,"polarity=absent; mentions=m129; mention_texts=[""gastric herniation""]; spans=[[4475,4493]]; char_start=4475; char_end=4493; evidence_text=gastric herniation"
-PMC12832199_01,A19,AnatomicalSite,elevated colon,"polarity=present; mentions=m130; mention_texts=[""elevated colon""]; spans=[[4526,4540]]; char_start=4526; char_end=4540; evidence_text=elevated colon"
-PMC12832199_01,F26,Finding,protruding,"polarity=present; mentions=m132; mention_texts=[""protruding""]; spans=[[4569,4579]]; char_start=4569; char_end=4579; evidence_text=protruding"
-PMC12832199_01,D17,Diagnosis,parastomal hernia,"polarity=absent; mentions=m134; mention_texts=[""parastomal hernia""]; spans=[[4646,4663]]; char_start=4646; char_end=4663; evidence_text=parastomal hernia"
-PMC12832199_01,F27,Finding,abdominal wall-anchoring,"polarity=present; mentions=m138; mention_texts=[""abdominal wall-anchoring""]; spans=[[4824,4848]]; char_start=4824; char_end=4848; evidence_text=abdominal wall-anchoring"
-PMC12832199_01,T22,Treatment,sugarbaker technique,"polarity=present; mentions=m139; mention_texts=[""Sugarbaker technique""]; spans=[[4865,4885]]; char_start=4865; char_end=4885; evidence_text=Sugarbaker technique"
-PMC12832199_01,O5,Outcome,hernia recurrence,"polarity=absent; mentions=m140; mention_texts=[""hernia recurrence""]; spans=[[4890,4907]]; char_start=4890; char_end=4907; evidence_text=hernia recurrence"
+PMC12832199_01,O4,Outcome,discharged,"polarity=present; mentions=m118; mention_texts=[""discharged""]; spans=[[4121,4131]]; char_start=4121; char_end=4131; evidence_text=discharged; mesh=D010351"
+PMC12832199_01,E7,Exam,endoscopy,"polarity=present; mentions=m119; mention_texts=[""Endoscopy""]; spans=[[4143,4152]]; char_start=4143; char_end=4152; evidence_text=Endoscopy; mesh=D004724"
+PMC12832199_01,D11,Diagnosis,chronic gastritis,"polarity=present; mentions=m120; mention_texts=[""chronic gastritis""]; spans=[[4182,4199]]; char_start=4182; char_end=4199; evidence_text=chronic gastritis; mesh=D005756"
+PMC12832199_01,F21,Finding,linear duodenal ulceration,"polarity=present; mentions=m121; mention_texts=[""linear duodenal ulceration""]; spans=[[4204,4230]]; char_start=4204; char_end=4230; evidence_text=linear duodenal ulceration"
+PMC12832199_01,D12,Diagnosis,severe esophagitis,"polarity=present; mentions=m122; mention_texts=[""severe esophagitis""]; spans=[[4263,4281]]; char_start=4263; char_end=4281; evidence_text=severe esophagitis; mesh=D004941"
+PMC12832199_01,D13,Diagnosis,reflux,"polarity=present; mentions=m123; mention_texts=[""reflux""]; spans=[[4295,4301]]; char_start=4295; char_end=4301; evidence_text=reflux; mesh=D005764"
+PMC12832199_01,A13,AnatomicalSite,antrum,"polarity=present; mentions=m125; mention_texts=[""antrum""]; spans=[[4324,4330]]; char_start=4324; char_end=4330; evidence_text=antrum"
+PMC12832199_01,F22,Finding,impaired distension,"polarity=present; mentions=m126; mention_texts=[""impaired distension""]; spans=[[4343,4362]]; char_start=4343; char_end=4362; evidence_text=impaired distension"
+PMC12832199_01,D14,Diagnosis,incarceration,"polarity=present; mentions=m127; mention_texts=[""incarceration""]; spans=[[4403,4416]]; char_start=4403; char_end=4416; evidence_text=incarceration"
+PMC12832199_01,D15,Diagnosis,gastric herniation,"polarity=absent; mentions=m129; mention_texts=[""gastric herniation""]; spans=[[4475,4493]]; char_start=4475; char_end=4493; evidence_text=gastric herniation; mesh=ANAT001"
+PMC12832199_01,F23,Finding,protruding,"polarity=present; mentions=m132; mention_texts=[""protruding""]; spans=[[4569,4579]]; char_start=4569; char_end=4579; evidence_text=protruding"
+PMC12832199_01,D16,Diagnosis,parastomal hernia,"polarity=absent; mentions=m134; mention_texts=[""parastomal hernia""]; spans=[[4646,4663]]; char_start=4646; char_end=4663; evidence_text=parastomal hernia; mesh=D006547"
+PMC12832199_01,F24,Finding,abdominal wall-anchoring,"polarity=present; mentions=m138; mention_texts=[""abdominal wall-anchoring""]; spans=[[4824,4848]]; char_start=4824; char_end=4848; evidence_text=abdominal wall-anchoring; mesh=ANAT033"
+PMC12832199_01,T21,Treatment,sugarbaker technique,"polarity=present; mentions=m139; mention_texts=[""Sugarbaker technique""]; spans=[[4865,4885]]; char_start=4865; char_end=4885; evidence_text=Sugarbaker technique"
+PMC12832199_01,O5,Outcome,hernia recurrence,"polarity=absent; mentions=m140; mention_texts=[""hernia recurrence""]; spans=[[4890,4907]]; char_start=4890; char_end=4907; evidence_text=hernia recurrence; mesh=D012008"
+PMC12832199_01,C1,Concept,D009765,code=D009765; vocabulary=MeSH
+PMC12832199_01,C2,Concept,D015746,code=D015746; vocabulary=MeSH
+PMC12832199_01,C3,Concept,D014839,code=D014839; vocabulary=MeSH
+PMC12832199_01,C4,Concept,D013919,code=D013919; vocabulary=MeSH
+PMC12832199_01,C5,Concept,D000671,code=D000671; vocabulary=MeSH
+PMC12832199_01,C6,Concept,D000309,code=D000309; vocabulary=MeSH
+PMC12832199_01,C7,Concept,D000305,code=D000305; vocabulary=MeSH
+PMC12832199_01,C8,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC12832199_01,C9,Concept,D003082,code=D003082; vocabulary=MeSH
+PMC12832199_01,C10,Concept,D003125,code=D003125; vocabulary=MeSH
+PMC12832199_01,C11,Concept,D017091,code=D017091; vocabulary=MeSH
+PMC12832199_01,C12,Concept,D011391,code=D011391; vocabulary=MeSH
+PMC12832199_01,C13,Concept,D010030,code=D010030; vocabulary=MeSH
+PMC12832199_01,C14,Concept,ANAT009,code=ANAT009; vocabulary=AnatomicalSite
+PMC12832199_01,C15,Concept,D004108,code=D004108; vocabulary=MeSH
+PMC12832199_01,C16,Concept,D003681,code=D003681; vocabulary=MeSH
+PMC12832199_01,C17,Concept,D000860,code=D000860; vocabulary=MeSH
+PMC12832199_01,C18,Concept,D011015,code=D011015; vocabulary=MeSH
+PMC12832199_01,C19,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC12832199_01,C20,Concept,D007964,code=D007964; vocabulary=MeSH
+PMC12832199_01,C21,Concept,D007958,code=D007958; vocabulary=MeSH
+PMC12832199_01,C22,Concept,D000740,code=D000740; vocabulary=MeSH
+PMC12832199_01,C23,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC12832199_01,C24,Concept,D034141,code=D034141; vocabulary=MeSH
+PMC12832199_01,C25,Concept,D058186,code=D058186; vocabulary=MeSH
+PMC12832199_01,C26,Concept,D003404,code=D003404; vocabulary=MeSH
+PMC12832199_01,C27,Concept,D014057,code=D014057; vocabulary=MeSH
+PMC12832199_01,C28,Concept,ANAT001,code=ANAT001; vocabulary=AnatomicalSite
+PMC12832199_01,C29,Concept,D017219,code=D017219; vocabulary=MeSH
+PMC12832199_01,C30,Concept,D006547,code=D006547; vocabulary=MeSH
+PMC12832199_01,C31,Concept,ANAT007,code=ANAT007; vocabulary=AnatomicalSite
+PMC12832199_01,C32,Concept,D007262,code=D007262; vocabulary=MeSH
+PMC12832199_01,C33,Concept,D003664,code=D003664; vocabulary=MeSH
+PMC12832199_01,C34,Concept,D000900,code=D000900; vocabulary=MeSH
+PMC12832199_01,C35,Concept,D054328,code=D054328; vocabulary=MeSH
+PMC12832199_01,C36,Concept,D018836,code=D018836; vocabulary=MeSH
+PMC12832199_01,C37,Concept,D009336,code=D009336; vocabulary=MeSH
+PMC12832199_01,C38,Concept,D059685,code=D059685; vocabulary=MeSH
+PMC12832199_01,C39,Concept,D014143,code=D014143; vocabulary=MeSH
+PMC12832199_01,C40,Concept,D004210,code=D004210; vocabulary=MeSH
+PMC12832199_01,C41,Concept,D000013,code=D000013; vocabulary=MeSH
+PMC12832199_01,C42,Concept,D016063,code=D016063; vocabulary=MeSH
+PMC12832199_01,C43,Concept,D010351,code=D010351; vocabulary=MeSH
+PMC12832199_01,C44,Concept,D004724,code=D004724; vocabulary=MeSH
+PMC12832199_01,C45,Concept,D005756,code=D005756; vocabulary=MeSH
+PMC12832199_01,C46,Concept,D004941,code=D004941; vocabulary=MeSH
+PMC12832199_01,C47,Concept,D005764,code=D005764; vocabulary=MeSH
+PMC12832199_01,C48,Concept,D012008,code=D012008; vocabulary=MeSH

@@ -1,32 +1,48 @@
 case_id,node_id,type,label,attributes
 PMC9532611_01,P1,Patient,case PMC9532611_01,
-PMC9532611_01,F1,Finding,hypokalemic,"polarity=present; mentions=a1; mention_texts=[""hypokalemic""]; spans=[[113,124]]; char_start=113; char_end=124; evidence_text=hypokalemic; confianca=0.6211"
+PMC9532611_01,F1,Finding,hypokalemic,"polarity=present; mentions=a1; mention_texts=[""hypokalemic""]; spans=[[113,124]]; char_start=113; char_end=124; evidence_text=hypokalemic; mesh=D007008; confianca=0.6211"
 PMC9532611_01,R1,ExamResult,1.8 mmol/l,"polarity=present; mentions=a2; mention_texts=[""1.8 mmol/l""]; spans=[[126,136]]; char_start=126; char_end=136; evidence_text=1.8 mmol/l; confianca=0.9988"
-PMC9532611_01,S1,Symptom,weakness,"polarity=present; mentions=a3; mention_texts=["") weakness""]; spans=[[136,146]]; char_start=136; char_end=146; evidence_text=) weakness; confianca=0.5923"
-PMC9532611_01,D1,Diagnosis,hypertension,"polarity=present; mentions=a4|a27; mention_texts=[""hypertension"",""hypertension""]; spans=[[171,183],[778,790]]; char_start=171; char_end=183; evidence_text=hypertension; confianca=0.9757"
+PMC9532611_01,S1,Symptom,weakness,"polarity=present; mentions=a3; mention_texts=["") weakness""]; spans=[[136,146]]; char_start=136; char_end=146; evidence_text=) weakness; mesh=D018908; confianca=0.5923"
+PMC9532611_01,D1,Diagnosis,hypertension,"polarity=present; mentions=a4|a27; mention_texts=[""hypertension"",""hypertension""]; spans=[[171,183],[778,790]]; char_start=171; char_end=183; evidence_text=hypertension; mesh=D006973; confianca=0.9757"
 PMC9532611_01,R2,ExamResult,138/94 mmhg,"polarity=present; mentions=a5; mention_texts=[""138/94 mmHg""]; spans=[[185,196]]; char_start=185; char_end=196; evidence_text=138/94 mmHg; confianca=0.9988"
 PMC9532611_01,O1,Outcome,born,"polarity=present; mentions=a6; mention_texts=[""born""]; spans=[[207,211]]; char_start=207; char_end=211; evidence_text=born; confianca=0.5219"
 PMC9532611_01,O2,Outcome,uneventful pregnancy,"polarity=present; mentions=a7; mention_texts=[""uneventful pregnancy""]; spans=[[221,241]]; char_start=221; char_end=241; evidence_text=uneventful pregnancy; confianca=0.95"
-PMC9532611_01,E1,Exam,height,"polarity=present; mentions=a8; mention_texts=[""height""]; spans=[[285,291]]; char_start=285; char_end=291; evidence_text=height; confianca=0.9677"
+PMC9532611_01,E1,Exam,height,"polarity=present; mentions=a8; mention_texts=[""height""]; spans=[[285,291]]; char_start=285; char_end=291; evidence_text=height; mesh=D001827; confianca=0.9677"
 PMC9532611_01,R3,ExamResult,142 cm,"polarity=present; mentions=a9; mention_texts=[""142 cm""]; spans=[[296,302]]; char_start=296; char_end=302; evidence_text=142 cm; size=142 cm; confianca=0.9953"
-PMC9532611_01,E2,Exam,weight,"polarity=present; mentions=a10; mention_texts=[""weight""]; spans=[[311,317]]; char_start=311; char_end=317; evidence_text=weight; confianca=0.7927"
+PMC9532611_01,E2,Exam,weight,"polarity=present; mentions=a10; mention_texts=[""weight""]; spans=[[311,317]]; char_start=311; char_end=317; evidence_text=weight; mesh=D001835; confianca=0.7927"
 PMC9532611_01,R4,ExamResult,44 kg,"polarity=present; mentions=a11; mention_texts=[""44 kg""]; spans=[[322,327]]; char_start=322; char_end=327; evidence_text=44 kg; confianca=0.9926"
 PMC9532611_01,R5,ExamResult,tanner stage 1,"polarity=present; mentions=a12; mention_texts=[""Tanner stage 1""]; spans=[[337,351]]; char_start=337; char_end=351; evidence_text=Tanner stage 1; confianca=0.8231"
-PMC9532611_01,F2,Finding,breasts,"polarity=present; mentions=a13; mention_texts=[""breasts""]; spans=[[352,359]]; char_start=352; char_end=359; evidence_text=breasts; confianca=0.6393"
-PMC9532611_01,F3,Finding,pubic hair,"polarity=present; mentions=a14; mention_texts=[""pubic hair""]; spans=[[361,371]]; char_start=361; char_end=371; evidence_text=pubic hair; confianca=0.9949"
-PMC9532611_01,F4,Finding,axillary hair,"polarity=absent; mentions=a15; mention_texts=[""axillary hair""]; spans=[[380,393]]; char_start=380; char_end=393; evidence_text=axillary hair; confianca=0.6323"
+PMC9532611_01,F2,Finding,breasts,"polarity=present; mentions=a13; mention_texts=[""breasts""]; spans=[[352,359]]; char_start=352; char_end=359; evidence_text=breasts; mesh=ANAT016; confianca=0.6393"
+PMC9532611_01,F3,Finding,pubic hair,"polarity=present; mentions=a14; mention_texts=[""pubic hair""]; spans=[[361,371]]; char_start=361; char_end=371; evidence_text=pubic hair; mesh=ANAT034; confianca=0.9949"
+PMC9532611_01,F4,Finding,axillary hair,"polarity=absent; mentions=a15; mention_texts=[""axillary hair""]; spans=[[380,393]]; char_start=380; char_end=393; evidence_text=axillary hair; mesh=ANAT036; confianca=0.6323"
 PMC9532611_01,A1,AnatomicalSite,external genitalia,"polarity=present; mentions=a16; mention_texts=[""external genitalia""]; spans=[[399,417]]; char_start=399; char_end=417; evidence_text=external genitalia; confianca=0.9981"
 PMC9532611_01,F5,Finding,female type,"polarity=present; mentions=a17; mention_texts=[""female type""]; spans=[[423,434]]; char_start=423; char_end=434; evidence_text=female type; confianca=0.8381"
-PMC9532611_01,D2,Diagnosis,infantilism,"polarity=present; mentions=a18; mention_texts=[""infantilism""]; spans=[[445,456]]; char_start=445; char_end=456; evidence_text=infantilism; confianca=0.9897"
+PMC9532611_01,D2,Diagnosis,infantilism,"polarity=present; mentions=a18; mention_texts=[""infantilism""]; spans=[[445,456]]; char_start=445; char_end=456; evidence_text=infantilism; mesh=D050035; confianca=0.9897"
 PMC9532611_01,F6,Finding,female,"polarity=present; mentions=a19; mention_texts=[""female""]; spans=[[499,505]]; char_start=499; char_end=505; evidence_text=female; confianca=0.6183"
 PMC9532611_01,S2,Symptom,external genitalia,"polarity=present; mentions=a20; mention_texts=[""external genitalia""]; spans=[[506,524]]; char_start=506; char_end=524; evidence_text=external genitalia; confianca=0.6226"
-PMC9532611_01,S3,Symptom,asymptomatic,"polarity=present; mentions=a21; mention_texts=[""asymptomatic""]; spans=[[562,574]]; char_start=562; char_end=574; evidence_text=asymptomatic; confianca=0.8758"
-PMC9532611_01,H1,History,hypertension,"polarity=absent; mentions=a22; mention_texts=[""hypertension""]; spans=[[627,639]]; char_start=627; char_end=639; evidence_text=hypertension; confianca=0.818"
-PMC9532611_01,H2,History,periodic,"polarity=absent; mentions=a23; mention_texts=[""periodic""]; spans=[[644,652]]; char_start=644; char_end=652; evidence_text=periodic; confianca=0.5271"
-PMC9532611_01,H3,History,paralysis,"polarity=present; mentions=a24; mention_texts=[""paralysis""]; spans=[[653,662]]; char_start=653; char_end=662; evidence_text=paralysis; confianca=0.8064"
-PMC9532611_01,R6,ExamResult,"46, xy","polarity=present; mentions=a25; mention_texts=[""46, XY""]; spans=[[690,696]]; char_start=690; char_end=696; evidence_text=46, XY; confianca=0.9973"
-PMC9532611_01,R7,ExamResult,"46, xx","polarity=present; mentions=a26; mention_texts=[""46, XX""]; spans=[[731,737]]; char_start=731; char_end=737; evidence_text=46, XX; confianca=0.9927"
-PMC9532611_01,T1,Treatment,surgery,"polarity=present; mentions=a28; mention_texts=[""surgery""]; spans=[[866,873]]; char_start=866; char_end=873; evidence_text=surgery; confianca=0.9942"
-PMC9532611_01,D3,Diagnosis,inguinal hernia,"polarity=present; mentions=a29; mention_texts=[""inguinal hernia""]; spans=[[903,918]]; char_start=903; char_end=918; evidence_text=inguinal hernia; confianca=0.9964"
+PMC9532611_01,S3,Symptom,asymptomatic,"polarity=present; mentions=a21; mention_texts=[""asymptomatic""]; spans=[[562,574]]; char_start=562; char_end=574; evidence_text=asymptomatic; mesh=D058070; confianca=0.8758"
+PMC9532611_01,H1,History,hypertension,"polarity=absent; mentions=a22; mention_texts=[""hypertension""]; spans=[[627,639]]; char_start=627; char_end=639; evidence_text=hypertension; mesh=D006973; confianca=0.818"
+PMC9532611_01,H2,History,periodic,"polarity=absent; mentions=a23; mention_texts=[""periodic""]; spans=[[644,652]]; char_start=644; char_end=652; evidence_text=periodic; mesh=D010505; confianca=0.5271"
+PMC9532611_01,H3,History,paralysis,"polarity=present; mentions=a24; mention_texts=[""paralysis""]; spans=[[653,662]]; char_start=653; char_end=662; evidence_text=paralysis; mesh=D010243; confianca=0.8064"
+PMC9532611_01,R6,ExamResult,"46, xy","polarity=present; mentions=a25; mention_texts=[""46, XY""]; spans=[[690,696]]; char_start=690; char_end=696; evidence_text=46, XY; mesh=D014997; confianca=0.9973"
+PMC9532611_01,R7,ExamResult,"46, xx","polarity=present; mentions=a26; mention_texts=[""46, XX""]; spans=[[731,737]]; char_start=731; char_end=737; evidence_text=46, XX; mesh=D058489; confianca=0.9927"
+PMC9532611_01,T1,Treatment,surgery,"polarity=present; mentions=a28; mention_texts=[""surgery""]; spans=[[866,873]]; char_start=866; char_end=873; evidence_text=surgery; mesh=D013514; confianca=0.9942"
+PMC9532611_01,D3,Diagnosis,inguinal hernia,"polarity=present; mentions=a29; mention_texts=[""inguinal hernia""]; spans=[[903,918]]; char_start=903; char_end=918; evidence_text=inguinal hernia; mesh=D006552; confianca=0.9964"
 PMC9532611_01,A2,AnatomicalSite,left side,"polarity=present; mentions=a30; mention_texts=[""left side""]; spans=[[926,935]]; char_start=926; char_end=935; evidence_text=left side; confianca=0.9657"
 PMC9532611_01,E3,Exam,pathological analysis,"polarity=absent; mentions=a31; mention_texts=[""pathological analysis""]; spans=[[953,974]]; char_start=953; char_end=974; evidence_text=pathological analysis; confianca=0.9477"
+PMC9532611_01,C1,Concept,D007008,code=D007008; vocabulary=MeSH
+PMC9532611_01,C2,Concept,D018908,code=D018908; vocabulary=MeSH
+PMC9532611_01,C3,Concept,D006973,code=D006973; vocabulary=MeSH
+PMC9532611_01,C4,Concept,D001827,code=D001827; vocabulary=MeSH
+PMC9532611_01,C5,Concept,D001835,code=D001835; vocabulary=MeSH
+PMC9532611_01,C6,Concept,ANAT016,code=ANAT016; vocabulary=AnatomicalSite
+PMC9532611_01,C7,Concept,ANAT034,code=ANAT034; vocabulary=AnatomicalSite
+PMC9532611_01,C8,Concept,ANAT036,code=ANAT036; vocabulary=AnatomicalSite
+PMC9532611_01,C9,Concept,D050035,code=D050035; vocabulary=MeSH
+PMC9532611_01,C10,Concept,D058070,code=D058070; vocabulary=MeSH
+PMC9532611_01,C11,Concept,D010505,code=D010505; vocabulary=MeSH
+PMC9532611_01,C12,Concept,D010243,code=D010243; vocabulary=MeSH
+PMC9532611_01,C13,Concept,D014997,code=D014997; vocabulary=MeSH
+PMC9532611_01,C14,Concept,D058489,code=D058489; vocabulary=MeSH
+PMC9532611_01,C15,Concept,D013514,code=D013514; vocabulary=MeSH
+PMC9532611_01,C16,Concept,D006552,code=D006552; vocabulary=MeSH

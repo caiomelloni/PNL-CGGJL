@@ -1,37 +1,49 @@
 case_id,edge_id,source_id,target_id,relation,attributes
 PMC5875137_01,e1,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m1""]]; evidence_spans=[[62,75]]; char_start=62; char_end=75; evidence_text=breast cancer; confianca=1.0"
-PMC5875137_01,e2,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m2""]]; evidence_spans=[[94,119]]; char_start=94; char_end=119; evidence_text=chest computed tomography; confianca=1.0"
-PMC5875137_01,e3,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m3""]]; evidence_spans=[[121,123]]; char_start=121; char_end=123; evidence_text=CT; confianca=1.0"
-PMC5875137_01,e4,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m4""]]; evidence_spans=[[156,181]]; char_start=156; char_end=181; evidence_text=ascending aortic aneurysm; confianca=1.0"
-PMC5875137_01,e5,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m5""]]; evidence_spans=[[224,243]]; char_start=224; char_end=243; evidence_text=surgical correction; confianca=1.0"
-PMC5875137_01,e6,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m6""]]; evidence_spans=[[274,294]]; char_start=274; char_end=294; evidence_text=elective replacement; confianca=1.0"
-PMC5875137_01,e7,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m9""]]; evidence_spans=[[325,355]]; char_start=325; char_end=355; evidence_text=Hemashield platinum prosthesis; confianca=1.0"
-PMC5875137_01,e8,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m10""]]; evidence_spans=[[360,371]]; char_start=360; char_end=371; evidence_text=anastomosis; confianca=1.0"
-PMC5875137_01,e9,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m14""]]; evidence_spans=[[492,514]]; char_start=492; char_end=514; evidence_text=cardiac rehabilitation; confianca=1.0"
-PMC5875137_01,e10,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m15""]]; evidence_spans=[[541,554]]; char_start=541; char_end=554; evidence_text=complications; confianca=1.0"
-PMC5875137_01,e11,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m16""]]; evidence_spans=[[615,618]]; char_start=615; char_end=618; evidence_text=TTE; confianca=1.0"
-PMC5875137_01,e12,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m18""]]; evidence_spans=[[631,662]]; char_start=631; char_end=662; evidence_text=biventricular systolic function; confianca=1.0"
-PMC5875137_01,e13,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m20""]]; evidence_spans=[[697,714]]; char_start=697; char_end=714; evidence_text=aortic prosthesis; confianca=1.0"
-PMC5875137_01,e14,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m24""]]; evidence_spans=[[780,797]]; char_start=780; char_end=797; evidence_text=four-chamber view; confianca=1.0"
-PMC5875137_01,e15,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[830,843]]; char_start=830; char_end=843; evidence_text=chest CT scan; confianca=1.0"
-PMC5875137_01,e16,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[966,982]]; char_start=966; char_end=982; evidence_text=echocardiography; confianca=1.0"
-PMC5875137_01,e17,T2,A1,LOCATED_IN,"mention_pairs=[[""m6"",""m7""]]; evidence_spans=[[274,313]]; char_start=274; char_end=313; evidence_text=elective replacement of ascending aorta; confianca=0.7947"
-PMC5875137_01,e18,T3,A2,LOCATED_IN,"mention_pairs=[[""m9"",""m8""]]; evidence_spans=[[308,355]]; char_start=308; char_end=355; evidence_text=aorta with 30 mm Hemashield platinum prosthesis; confianca=0.9617"
-PMC5875137_01,e19,T4,A3,LOCATED_IN,"mention_pairs=[[""m10"",""m11""]]; evidence_spans=[[360,407]]; char_start=360; char_end=407; evidence_text=anastomosis of the left internal mammary artery; confianca=0.7013"
-PMC5875137_01,e20,F1,A4,LOCATED_IN,"mention_pairs=[[""m13"",""m12""]]; evidence_spans=[[415,476]]; char_start=415; char_end=476; evidence_text=descending anterior coronary artery that had a tight stenosis; confianca=0.9957"
-PMC5875137_01,e21,T5,F1,REVEALS,"mention_pairs=[[""m14"",""m13""]]; evidence_spans=[[462,514]]; char_start=462; char_end=514; evidence_text=tight stenosis.
+PMC5875137_01,e2,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m2""],[""P1"",""m3""]]; evidence_spans=[[94,119],[121,123]]; char_start=94; char_end=119; evidence_text=chest computed tomography; confianca=1.0"
+PMC5875137_01,e3,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m4""]]; evidence_spans=[[156,181]]; char_start=156; char_end=181; evidence_text=ascending aortic aneurysm; confianca=1.0"
+PMC5875137_01,e4,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m5""]]; evidence_spans=[[224,243]]; char_start=224; char_end=243; evidence_text=surgical correction; confianca=1.0"
+PMC5875137_01,e5,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m6""]]; evidence_spans=[[274,294]]; char_start=274; char_end=294; evidence_text=elective replacement; confianca=1.0"
+PMC5875137_01,e6,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m9""]]; evidence_spans=[[325,355]]; char_start=325; char_end=355; evidence_text=Hemashield platinum prosthesis; confianca=1.0"
+PMC5875137_01,e7,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m10""]]; evidence_spans=[[360,371]]; char_start=360; char_end=371; evidence_text=anastomosis; confianca=1.0"
+PMC5875137_01,e8,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m14""]]; evidence_spans=[[492,514]]; char_start=492; char_end=514; evidence_text=cardiac rehabilitation; confianca=1.0"
+PMC5875137_01,e9,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m15""]]; evidence_spans=[[541,554]]; char_start=541; char_end=554; evidence_text=complications; confianca=1.0"
+PMC5875137_01,e10,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m16""]]; evidence_spans=[[615,618]]; char_start=615; char_end=618; evidence_text=TTE; confianca=1.0"
+PMC5875137_01,e11,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m18""]]; evidence_spans=[[631,662]]; char_start=631; char_end=662; evidence_text=biventricular systolic function; confianca=1.0"
+PMC5875137_01,e12,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m20""]]; evidence_spans=[[697,714]]; char_start=697; char_end=714; evidence_text=aortic prosthesis; confianca=1.0"
+PMC5875137_01,e13,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m24""]]; evidence_spans=[[780,797]]; char_start=780; char_end=797; evidence_text=four-chamber view; confianca=1.0"
+PMC5875137_01,e14,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[830,843]]; char_start=830; char_end=843; evidence_text=chest CT scan; confianca=1.0"
+PMC5875137_01,e15,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[966,982]]; char_start=966; char_end=982; evidence_text=echocardiography; confianca=1.0"
+PMC5875137_01,e16,T2,A1,LOCATED_IN,"mention_pairs=[[""m6"",""m7""]]; evidence_spans=[[274,313]]; char_start=274; char_end=313; evidence_text=elective replacement of ascending aorta; confianca=0.7947"
+PMC5875137_01,e17,T3,A2,LOCATED_IN,"mention_pairs=[[""m9"",""m8""]]; evidence_spans=[[308,355]]; char_start=308; char_end=355; evidence_text=aorta with 30 mm Hemashield platinum prosthesis; confianca=0.9617"
+PMC5875137_01,e18,T4,A3,LOCATED_IN,"mention_pairs=[[""m10"",""m11""]]; evidence_spans=[[360,407]]; char_start=360; char_end=407; evidence_text=anastomosis of the left internal mammary artery; confianca=0.7013"
+PMC5875137_01,e19,F1,A4,LOCATED_IN,"mention_pairs=[[""m13"",""m12""]]; evidence_spans=[[415,476]]; char_start=415; char_end=476; evidence_text=descending anterior coronary artery that had a tight stenosis; confianca=0.9957"
+PMC5875137_01,e20,T5,F1,REVEALS,"mention_pairs=[[""m14"",""m13""]]; evidence_spans=[[462,514]]; char_start=462; char_end=514; evidence_text=tight stenosis.
 She underwent cardiac rehabilitation; confianca=0.7972"
-PMC5875137_01,e22,E4,R1,HAS_RESULT,"mention_pairs=[[""m18"",""m17""]]; evidence_spans=[[626,662]]; char_start=626; char_end=662; evidence_text=good biventricular systolic function; confianca=0.9795"
-PMC5875137_01,e23,E4,R2,HAS_RESULT,"mention_pairs=[[""m18"",""m19""]]; evidence_spans=[[631,681]]; char_start=631; char_end=681; evidence_text=biventricular systolic function, normal appearance; confianca=0.8574"
-PMC5875137_01,e24,E5,R3,HAS_RESULT,"mention_pairs=[[""m24"",""m21""]]; evidence_spans=[[723,797]]; char_start=723; char_end=797; evidence_text=unclear LA image, looking hyperechoic, especially in the four-chamber view; confianca=0.9552"
-PMC5875137_01,e25,E5,F2,REVEALS,"mention_pairs=[[""m24"",""m23""]]; evidence_spans=[[749,797]]; char_start=749; char_end=797; evidence_text=hyperechoic, especially in the four-chamber view; confianca=0.9879"
-PMC5875137_01,e26,F2,A5,LOCATED_IN,"mention_pairs=[[""m23"",""m22""]]; evidence_spans=[[731,760]]; char_start=731; char_end=760; evidence_text=LA image, looking hyperechoic; confianca=0.9955"
-PMC5875137_01,e27,F3,A6,LOCATED_IN,"mention_pairs=[[""m27"",""m26""]]; evidence_spans=[[874,926]]; char_start=874; char_end=926; evidence_text=heart and aorta, which showed no intracardiac masses; confianca=0.9945"
-PMC5875137_01,e28,E7,F3,REVEALS,"mention_pairs=[[""m29"",""m27""]]; evidence_spans=[[907,982]]; char_start=907; char_end=982; evidence_text=intracardiac masses.
+PMC5875137_01,e21,E3,R1,HAS_RESULT,"mention_pairs=[[""m18"",""m17""]]; evidence_spans=[[626,662]]; char_start=626; char_end=662; evidence_text=good biventricular systolic function; confianca=0.9795"
+PMC5875137_01,e22,E3,R2,HAS_RESULT,"mention_pairs=[[""m18"",""m19""]]; evidence_spans=[[631,681]]; char_start=631; char_end=681; evidence_text=biventricular systolic function, normal appearance; confianca=0.8574"
+PMC5875137_01,e23,E4,R3,HAS_RESULT,"mention_pairs=[[""m24"",""m21""]]; evidence_spans=[[723,797]]; char_start=723; char_end=797; evidence_text=unclear LA image, looking hyperechoic, especially in the four-chamber view; confianca=0.9552"
+PMC5875137_01,e24,E4,F2,REVEALS,"mention_pairs=[[""m24"",""m23""]]; evidence_spans=[[749,797]]; char_start=749; char_end=797; evidence_text=hyperechoic, especially in the four-chamber view; confianca=0.9879"
+PMC5875137_01,e25,F2,A5,LOCATED_IN,"mention_pairs=[[""m23"",""m22""]]; evidence_spans=[[731,760]]; char_start=731; char_end=760; evidence_text=LA image, looking hyperechoic; confianca=0.9955"
+PMC5875137_01,e26,F3,A6,LOCATED_IN,"mention_pairs=[[""m27"",""m26""]]; evidence_spans=[[874,926]]; char_start=874; char_end=926; evidence_text=heart and aorta, which showed no intracardiac masses; confianca=0.9945"
+PMC5875137_01,e27,E6,F3,REVEALS,"mention_pairs=[[""m29"",""m27""]]; evidence_spans=[[907,982]]; char_start=907; char_end=982; evidence_text=intracardiac masses.
 Consequently, the mass visible during echocardiography; confianca=0.9851"
-PMC5875137_01,e29,E7,F4,REVEALS,"mention_pairs=[[""m29"",""m28""]]; evidence_spans=[[946,982]]; char_start=946; char_end=982; evidence_text=mass visible during echocardiography; confianca=0.9854"
-PMC5875137_01,e30,E7,F5,REVEALS,"mention_pairs=[[""m29"",""m30""]]; evidence_spans=[[966,1011]]; char_start=966; char_end=1011; evidence_text=echocardiography was referred to a pseudomass; confianca=0.9502"
-PMC5875137_01,e31,E7,F6,REVEALS,"mention_pairs=[[""m29"",""m31""]]; evidence_spans=[[966,1031]]; char_start=966; char_end=1031; evidence_text=echocardiography was referred to a pseudomass due to the tortuous; confianca=0.9402"
-PMC5875137_01,e32,F7,A7,LOCATED_IN,"mention_pairs=[[""m32"",""m33""]]; evidence_spans=[[1037,1072]]; char_start=1037; char_end=1072; evidence_text=C-shaped"" descending thoracic aorta; confianca=0.9734"
-PMC5875137_01,e33,E7,F7,REVEALS,"mention_pairs=[[""m29"",""m32""]]; evidence_spans=[[966,1045]]; char_start=966; char_end=1045; evidence_text=echocardiography was referred to a pseudomass due to the tortuous and ""C-shaped; confianca=0.9351"
-PMC5875137_01,e34,E7,F8,REVEALS,"mention_pairs=[[""m29"",""m34""]]; evidence_spans=[[966,1119]]; char_start=966; char_end=1119; evidence_text=echocardiography was referred to a pseudomass due to the tortuous and ""C-shaped"" descending thoracic aorta, which had, at this level, an horizontal trait; confianca=0.9108"
+PMC5875137_01,e28,E6,F4,REVEALS,"mention_pairs=[[""m29"",""m28""]]; evidence_spans=[[946,982]]; char_start=946; char_end=982; evidence_text=mass visible during echocardiography; confianca=0.9854"
+PMC5875137_01,e29,E6,F5,REVEALS,"mention_pairs=[[""m29"",""m30""]]; evidence_spans=[[966,1011]]; char_start=966; char_end=1011; evidence_text=echocardiography was referred to a pseudomass; confianca=0.9502"
+PMC5875137_01,e30,E6,F6,REVEALS,"mention_pairs=[[""m29"",""m31""]]; evidence_spans=[[966,1031]]; char_start=966; char_end=1031; evidence_text=echocardiography was referred to a pseudomass due to the tortuous; confianca=0.9402"
+PMC5875137_01,e31,F7,A7,LOCATED_IN,"mention_pairs=[[""m32"",""m33""]]; evidence_spans=[[1037,1072]]; char_start=1037; char_end=1072; evidence_text=C-shaped"" descending thoracic aorta; confianca=0.9734"
+PMC5875137_01,e32,E6,F7,REVEALS,"mention_pairs=[[""m29"",""m32""]]; evidence_spans=[[966,1045]]; char_start=966; char_end=1045; evidence_text=echocardiography was referred to a pseudomass due to the tortuous and ""C-shaped; confianca=0.9351"
+PMC5875137_01,e33,E6,F8,REVEALS,"mention_pairs=[[""m29"",""m34""]]; evidence_spans=[[966,1119]]; char_start=966; char_end=1119; evidence_text=echocardiography was referred to a pseudomass due to the tortuous and ""C-shaped"" descending thoracic aorta, which had, at this level, an horizontal trait; confianca=0.9108"
+PMC5875137_01,e34,D1,C1,SAME_AS,
+PMC5875137_01,e35,E1,C2,SAME_AS,
+PMC5875137_01,e36,D2,C3,SAME_AS,
+PMC5875137_01,e37,T3,C4,SAME_AS,
+PMC5875137_01,e38,T4,C5,SAME_AS,
+PMC5875137_01,e39,A3,C6,SAME_AS,
+PMC5875137_01,e40,F1,C7,SAME_AS,
+PMC5875137_01,e41,T5,C8,SAME_AS,
+PMC5875137_01,e42,E5,C9,SAME_AS,
+PMC5875137_01,e43,A6,C10,SAME_AS,
+PMC5875137_01,e44,F3,C11,SAME_AS,
+PMC5875137_01,e45,E6,C12,SAME_AS,
+PMC5875137_01,e46,A7,C9,SAME_AS,

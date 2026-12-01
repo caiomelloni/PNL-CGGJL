@@ -1,6 +1,6 @@
 case_id,edge_id,source_id,target_id,relation,attributes
 PMC11722600_02,e1,P1,H1,HAS_HISTORY,"mention_pairs=[[""P1"",""m1""]]; evidence_spans=[[39,52]]; char_start=39; char_end=52; evidence_text=endometriosis; confianca=1.0"
-PMC11722600_02,e2,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m2""]]; evidence_spans=[[56,74]]; char_start=56; char_end=74; evidence_text=hormonal treatment; confianca=1.0"
+PMC11722600_02,e2,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m2""],[""P1"",""m44""]]; evidence_spans=[[56,74],[1074,1097]]; char_start=56; char_end=74; evidence_text=hormonal treatment; confianca=1.0"
 PMC11722600_02,e3,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m3""]]; evidence_spans=[[85,94]]; char_start=85; char_end=94; evidence_text=surgeries; confianca=1.0"
 PMC11722600_02,e4,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m4""]]; evidence_spans=[[109,126]]; char_start=109; char_end=126; evidence_text=cesarean sections; confianca=1.0"
 PMC11722600_02,e5,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m5""]]; evidence_spans=[[133,157]]; char_start=133; char_end=157; evidence_text=laparoscopic exploration; confianca=1.0"
@@ -18,111 +18,147 @@ PMC11722600_02,e16,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m27""]]; evide
 PMC11722600_02,e17,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[645,661]]; char_start=645; char_end=661; evidence_text=Laboratory tests; confianca=1.0"
 PMC11722600_02,e18,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m32""]]; evidence_spans=[[701,718]]; char_start=701; char_end=718; evidence_text=white blood cells; confianca=1.0"
 PMC11722600_02,e19,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m33""]]; evidence_spans=[[741,744]]; char_start=741; char_end=744; evidence_text=CRP; confianca=1.0"
-PMC11722600_02,e20,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m35""]]; evidence_spans=[[798,816]]; char_start=798; char_end=816; evidence_text=acute appendicitis; confianca=1.0"
+PMC11722600_02,e20,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m35""],[""P1"",""m43""]]; evidence_spans=[[798,816],[1051,1072]]; char_start=798; char_end=816; evidence_text=acute appendicitis; confianca=1.0"
 PMC11722600_02,e21,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m36""]]; evidence_spans=[[834,857]]; char_start=834; char_end=857; evidence_text=abdominal and pelvic CT; confianca=1.0"
 PMC11722600_02,e22,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m42""]]; evidence_spans=[[1009,1029]]; char_start=1009; char_end=1029; evidence_text=appendiceal phlegmon; confianca=1.0"
-PMC11722600_02,e23,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m43""]]; evidence_spans=[[1051,1072]]; char_start=1051; char_end=1072; evidence_text=advanced appendicitis; confianca=1.0"
-PMC11722600_02,e24,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m44""]]; evidence_spans=[[1074,1097]]; char_start=1074; char_end=1097; evidence_text=non-operative treatment; confianca=1.0"
-PMC11722600_02,e25,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m45""]]; evidence_spans=[[1103,1126]]; char_start=1103; char_end=1126; evidence_text=intravenous antibiotics; confianca=1.0"
-PMC11722600_02,e26,P1,S7,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m46""]]; evidence_spans=[[1186,1191]]; char_start=1186; char_end=1191; evidence_text=fever; confianca=1.0"
-PMC11722600_02,e27,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m50""]]; evidence_spans=[[1243,1264]]; char_start=1243; char_end=1264; evidence_text=acute phase reactants; confianca=1.0"
-PMC11722600_02,e28,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m51""]]; evidence_spans=[[1277,1300]]; char_start=1277; char_end=1300; evidence_text=exploratory laparoscopy; confianca=1.0"
-PMC11722600_02,e29,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""m60""]]; evidence_spans=[[1496,1503]]; char_start=1496; char_end=1503; evidence_text=drained; confianca=1.0"
-PMC11722600_02,e30,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""m61""]]; evidence_spans=[[1516,1523]]; char_start=1516; char_end=1523; evidence_text=surgery; confianca=1.0"
-PMC11722600_02,e31,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""m63""]]; evidence_spans=[[1591,1616]]; char_start=1591; char_end=1616; evidence_text=Jackson Pratt (JP) drains; confianca=1.0"
-PMC11722600_02,e32,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m66""]]; evidence_spans=[[1670,1691]]; char_start=1670; char_end=1691; evidence_text=Bacteriological study; confianca=1.0"
-PMC11722600_02,e33,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m69""]]; evidence_spans=[[1745,1753]]; char_start=1745; char_end=1753; evidence_text=improved; confianca=1.0"
-PMC11722600_02,e34,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m70""],[""P1"",""m89""]]; evidence_spans=[[1762,1772],[2592,2602]]; char_start=1762; char_end=1772; evidence_text=discharged; confianca=1.0"
-PMC11722600_02,e35,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m71""]]; evidence_spans=[[1814,1824]]; char_start=1814; char_end=1824; evidence_text=control CT; confianca=1.0"
-PMC11722600_02,e36,P1,T10,TREATED_WITH,"mention_pairs=[[""P1"",""m72""]]; evidence_spans=[[1858,1866]]; char_start=1858; char_end=1866; evidence_text=drainage; confianca=1.0"
-PMC11722600_02,e37,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m74""]]; evidence_spans=[[1975,1987]]; char_start=1975; char_end=1987; evidence_text=follow-up CT; confianca=1.0"
-PMC11722600_02,e38,P1,S8,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m81""]]; evidence_spans=[[2144,2156]]; char_start=2144; char_end=2156; evidence_text=asymptomatic; confianca=1.0"
-PMC11722600_02,e39,P1,T11,TREATED_WITH,"mention_pairs=[[""P1"",""m82""],[""P1"",""m85""]]; evidence_spans=[[2170,2195],[2350,2375]]; char_start=2170; char_end=2195; evidence_text=laparoscopic appendectomy; confianca=1.0"
-PMC11722600_02,e40,P1,F17,HAS_FINDING,"mention_pairs=[[""P1"",""m87""]]; evidence_spans=[[2437,2459]]; char_start=2437; char_end=2459; evidence_text=inflammatory component; confianca=1.0"
-PMC11722600_02,e41,P1,O3,HAS_OUTCOME,"mention_pairs=[[""P1"",""m90""]]; evidence_spans=[[2642,2655]]; char_start=2642; char_end=2655; evidence_text=complications; confianca=1.0"
-PMC11722600_02,e42,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m91""]]; evidence_spans=[[2657,2686]]; char_start=2657; char_end=2686; evidence_text=Histopathological examination; confianca=1.0"
-PMC11722600_02,e43,P1,F22,HAS_FINDING,"mention_pairs=[[""P1"",""m100""]]; evidence_spans=[[2890,2922]]; char_start=2890; char_end=2922; evidence_text=normal columnar epithelial cells; confianca=1.0"
-PMC11722600_02,e44,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m101""]]; evidence_spans=[[2958,2971]]; char_start=2958; char_end=2971; evidence_text=endometriosis; confianca=1.0"
-PMC11722600_02,e45,P1,F23,HAS_FINDING,"mention_pairs=[[""P1"",""m102""]]; evidence_spans=[[2998,3024]]; char_start=2998; char_end=3024; evidence_text=fusocellular stromal cells; confianca=1.0"
-PMC11722600_02,e46,P1,F24,HAS_FINDING,"mention_pairs=[[""P1"",""m105""]]; evidence_spans=[[3117,3140]]; char_start=3117; char_end=3140; evidence_text=foci of recent bleeding; confianca=1.0"
-PMC11722600_02,e47,P1,F25,HAS_FINDING,"mention_pairs=[[""P1"",""m106""]]; evidence_spans=[[3157,3167]]; char_start=3157; char_end=3167; evidence_text=hemorrhage; confianca=1.0"
-PMC11722600_02,e48,P1,F26,HAS_FINDING,"mention_pairs=[[""P1"",""m107""]]; evidence_spans=[[3229,3246]]; char_start=3229; char_end=3246; evidence_text=malignant lesions; confianca=1.0"
-PMC11722600_02,e49,P1,O4,HAS_OUTCOME,"mention_pairs=[[""P1"",""m108""]]; evidence_spans=[[3314,3326]]; char_start=3314; char_end=3326; evidence_text=asymptomatic; confianca=1.0"
-PMC11722600_02,e50,P1,O5,HAS_OUTCOME,"mention_pairs=[[""P1"",""m109""]]; evidence_spans=[[3346,3369]]; char_start=3346; char_end=3369; evidence_text=gynecological follow-up; confianca=1.0"
-PMC11722600_02,e51,F4,D1,SUPPORTS,"mention_pairs=[[""m30"",""m35""]]; evidence_spans=[[672,816]]; char_start=672; char_end=816; evidence_text=leukocytosis with 17,200/mm3 white blood cells (NR 3800-10,000/mm3), CRP at 85 mg/L (NR <5 mg/dL). A presumptive diagnosis of acute appendicitis; confianca=0.8539"
-PMC11722600_02,e52,F5,D1,SUPPORTS,"mention_pairs=[[""m37"",""m35""]]; evidence_spans=[[798,878]]; char_start=798; char_end=878; evidence_text=acute appendicitis was made, and an abdominal and pelvic CT revealed an enlarged; confianca=0.9356"
-PMC11722600_02,e53,F5,D2,SUPPORTS,"mention_pairs=[[""m37"",""m42""]]; evidence_spans=[[870,1029]]; char_start=870; char_end=1029; evidence_text=enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon; confianca=0.8963"
-PMC11722600_02,e54,F5,D3,SUPPORTS,"mention_pairs=[[""m37"",""m43""]]; evidence_spans=[[870,1072]]; char_start=870; char_end=1072; evidence_text=enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon.
-With a diagnosis of advanced appendicitis; confianca=0.8815"
-PMC11722600_02,e55,F6,D1,SUPPORTS,"mention_pairs=[[""m39"",""m35""]]; evidence_spans=[[798,954]]; char_start=798; char_end=954; evidence_text=acute appendicitis was made, and an abdominal and pelvic CT revealed an enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process; confianca=0.9291"
-PMC11722600_02,e56,F6,D2,SUPPORTS,"mention_pairs=[[""m39"",""m42""]]; evidence_spans=[[927,1029]]; char_start=927; char_end=1029; evidence_text=marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon; confianca=0.9238"
-PMC11722600_02,e57,F6,D3,SUPPORTS,"mention_pairs=[[""m39"",""m43""]]; evidence_spans=[[927,1072]]; char_start=927; char_end=1072; evidence_text=marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon.
-With a diagnosis of advanced appendicitis; confianca=0.9141"
-PMC11722600_02,e58,S7,D2,SUPPORTS,"mention_pairs=[[""m46"",""m42""]]; evidence_spans=[[1009,1191]]; char_start=1009; char_end=1191; evidence_text=appendiceal phlegmon.
+PMC11722600_02,e23,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m45""]]; evidence_spans=[[1103,1126]]; char_start=1103; char_end=1126; evidence_text=intravenous antibiotics; confianca=1.0"
+PMC11722600_02,e24,P1,S7,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m46""]]; evidence_spans=[[1186,1191]]; char_start=1186; char_end=1191; evidence_text=fever; confianca=1.0"
+PMC11722600_02,e25,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m50""]]; evidence_spans=[[1243,1264]]; char_start=1243; char_end=1264; evidence_text=acute phase reactants; confianca=1.0"
+PMC11722600_02,e26,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m51""]]; evidence_spans=[[1277,1300]]; char_start=1277; char_end=1300; evidence_text=exploratory laparoscopy; confianca=1.0"
+PMC11722600_02,e27,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m60""],[""P1"",""m72""]]; evidence_spans=[[1496,1503],[1858,1866]]; char_start=1496; char_end=1503; evidence_text=drained; confianca=1.0"
+PMC11722600_02,e28,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""m61""]]; evidence_spans=[[1516,1523]]; char_start=1516; char_end=1523; evidence_text=surgery; confianca=1.0"
+PMC11722600_02,e29,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""m63""]]; evidence_spans=[[1591,1616]]; char_start=1591; char_end=1616; evidence_text=Jackson Pratt (JP) drains; confianca=1.0"
+PMC11722600_02,e30,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m66""]]; evidence_spans=[[1670,1691]]; char_start=1670; char_end=1691; evidence_text=Bacteriological study; confianca=1.0"
+PMC11722600_02,e31,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m69""]]; evidence_spans=[[1745,1753]]; char_start=1745; char_end=1753; evidence_text=improved; confianca=1.0"
+PMC11722600_02,e32,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m70""],[""P1"",""m89""]]; evidence_spans=[[1762,1772],[2592,2602]]; char_start=1762; char_end=1772; evidence_text=discharged; confianca=1.0"
+PMC11722600_02,e33,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m71""]]; evidence_spans=[[1814,1824]]; char_start=1814; char_end=1824; evidence_text=control CT; confianca=1.0"
+PMC11722600_02,e34,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m74""]]; evidence_spans=[[1975,1987]]; char_start=1975; char_end=1987; evidence_text=follow-up CT; confianca=1.0"
+PMC11722600_02,e35,P1,S8,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m81""]]; evidence_spans=[[2144,2156]]; char_start=2144; char_end=2156; evidence_text=asymptomatic; confianca=1.0"
+PMC11722600_02,e36,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""m82""],[""P1"",""m85""]]; evidence_spans=[[2170,2195],[2350,2375]]; char_start=2170; char_end=2195; evidence_text=laparoscopic appendectomy; confianca=1.0"
+PMC11722600_02,e37,P1,F6,HAS_FINDING,"mention_pairs=[[""P1"",""m87""]]; evidence_spans=[[2437,2459]]; char_start=2437; char_end=2459; evidence_text=inflammatory component; confianca=1.0"
+PMC11722600_02,e38,P1,O3,HAS_OUTCOME,"mention_pairs=[[""P1"",""m90""]]; evidence_spans=[[2642,2655]]; char_start=2642; char_end=2655; evidence_text=complications; confianca=1.0"
+PMC11722600_02,e39,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m91""]]; evidence_spans=[[2657,2686]]; char_start=2657; char_end=2686; evidence_text=Histopathological examination; confianca=1.0"
+PMC11722600_02,e40,P1,F19,HAS_FINDING,"mention_pairs=[[""P1"",""m100""]]; evidence_spans=[[2890,2922]]; char_start=2890; char_end=2922; evidence_text=normal columnar epithelial cells; confianca=1.0"
+PMC11722600_02,e41,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m101""]]; evidence_spans=[[2958,2971]]; char_start=2958; char_end=2971; evidence_text=endometriosis; confianca=1.0"
+PMC11722600_02,e42,P1,F20,HAS_FINDING,"mention_pairs=[[""P1"",""m102""]]; evidence_spans=[[2998,3024]]; char_start=2998; char_end=3024; evidence_text=fusocellular stromal cells; confianca=1.0"
+PMC11722600_02,e43,P1,F21,HAS_FINDING,"mention_pairs=[[""P1"",""m105""],[""P1"",""m106""]]; evidence_spans=[[3117,3140],[3157,3167]]; char_start=3117; char_end=3140; evidence_text=foci of recent bleeding; confianca=1.0"
+PMC11722600_02,e44,P1,F22,HAS_FINDING,"mention_pairs=[[""P1"",""m107""]]; evidence_spans=[[3229,3246]]; char_start=3229; char_end=3246; evidence_text=malignant lesions; confianca=1.0"
+PMC11722600_02,e45,P1,O4,HAS_OUTCOME,"mention_pairs=[[""P1"",""m108""]]; evidence_spans=[[3314,3326]]; char_start=3314; char_end=3326; evidence_text=asymptomatic; confianca=1.0"
+PMC11722600_02,e46,P1,O5,HAS_OUTCOME,"mention_pairs=[[""P1"",""m109""]]; evidence_spans=[[3346,3369]]; char_start=3346; char_end=3369; evidence_text=gynecological follow-up; confianca=1.0"
+PMC11722600_02,e47,F4,D1,SUPPORTS,"mention_pairs=[[""m30"",""m35""]]; evidence_spans=[[672,816]]; char_start=672; char_end=816; evidence_text=leukocytosis with 17,200/mm3 white blood cells (NR 3800-10,000/mm3), CRP at 85 mg/L (NR <5 mg/dL). A presumptive diagnosis of acute appendicitis; confianca=0.8539"
+PMC11722600_02,e48,F5,D1,SUPPORTS,"mention_pairs=[[""m37"",""m35""],[""m37"",""m43""]]; evidence_spans=[[798,878],[870,1072]]; char_start=798; char_end=878; evidence_text=acute appendicitis was made, and an abdominal and pelvic CT revealed an enlarged; confianca=0.9356"
+PMC11722600_02,e49,F5,D2,SUPPORTS,"mention_pairs=[[""m37"",""m42""]]; evidence_spans=[[870,1029]]; char_start=870; char_end=1029; evidence_text=enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon; confianca=0.8963"
+PMC11722600_02,e50,F6,D1,SUPPORTS,"mention_pairs=[[""m39"",""m35""],[""m39"",""m43""]]; evidence_spans=[[798,954],[927,1072]]; char_start=798; char_end=954; evidence_text=acute appendicitis was made, and an abdominal and pelvic CT revealed an enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process; confianca=0.9291"
+PMC11722600_02,e51,F6,D2,SUPPORTS,"mention_pairs=[[""m39"",""m42""]]; evidence_spans=[[927,1029]]; char_start=927; char_end=1029; evidence_text=marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon; confianca=0.9238"
+PMC11722600_02,e52,S7,D2,SUPPORTS,"mention_pairs=[[""m46"",""m42""]]; evidence_spans=[[1009,1191]]; char_start=1009; char_end=1191; evidence_text=appendiceal phlegmon.
 With a diagnosis of advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever; confianca=0.961"
-PMC11722600_02,e59,S7,D3,SUPPORTS,"mention_pairs=[[""m46"",""m43""]]; evidence_spans=[[1051,1191]]; char_start=1051; char_end=1191; evidence_text=advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever; confianca=0.9623"
-PMC11722600_02,e60,S1,D2,SUPPORTS,"mention_pairs=[[""m47"",""m42""]]; evidence_spans=[[1009,1217]]; char_start=1009; char_end=1217; evidence_text=appendiceal phlegmon.
+PMC11722600_02,e53,S7,D1,SUPPORTS,"mention_pairs=[[""m46"",""m43""]]; evidence_spans=[[1051,1191]]; char_start=1051; char_end=1191; evidence_text=advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever; confianca=0.9623"
+PMC11722600_02,e54,S1,D2,SUPPORTS,"mention_pairs=[[""m47"",""m42""]]; evidence_spans=[[1009,1217]]; char_start=1009; char_end=1217; evidence_text=appendiceal phlegmon.
 With a diagnosis of advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever, increased abdominal pain; confianca=0.9599"
-PMC11722600_02,e61,S1,D3,SUPPORTS,"mention_pairs=[[""m47"",""m43""]]; evidence_spans=[[1051,1217]]; char_start=1051; char_end=1217; evidence_text=advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever, increased abdominal pain; confianca=0.9618"
-PMC11722600_02,e62,F7,D3,SUPPORTS,"mention_pairs=[[""m48"",""m43""]]; evidence_spans=[[1051,1230]]; char_start=1051; char_end=1230; evidence_text=advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever, increased abdominal pain, tachycardia; confianca=0.9301"
-PMC11722600_02,e63,F19,D4,SUPPORTS,"mention_pairs=[[""m96"",""m101""]]; evidence_spans=[[2784,2971]]; char_start=2784; char_end=2971; evidence_text=endometrial glands lined by cylindrical cells without atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9162"
-PMC11722600_02,e64,F20,D4,SUPPORTS,"mention_pairs=[[""m97"",""m101""]]; evidence_spans=[[2812,2971]]; char_start=2812; char_end=2971; evidence_text=cylindrical cells without atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9206"
-PMC11722600_02,e65,F21,D4,SUPPORTS,"mention_pairs=[[""m98"",""m101""]]; evidence_spans=[[2838,2971]]; char_start=2838; char_end=2971; evidence_text=atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9285"
-PMC11722600_02,e66,F22,D4,SUPPORTS,"mention_pairs=[[""m100"",""m101""]]; evidence_spans=[[2890,2971]]; char_start=2890; char_end=2971; evidence_text=normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9452"
-PMC11722600_02,e67,F23,D4,SUPPORTS,"mention_pairs=[[""m102"",""m101""]]; evidence_spans=[[2958,3024]]; char_start=2958; char_end=3024; evidence_text=endometriosis; these were surrounded by fusocellular stromal cells; confianca=0.9327"
-PMC11722600_02,e68,F24,D4,SUPPORTS,"mention_pairs=[[""m105"",""m101""]]; evidence_spans=[[2958,3140]]; char_start=2958; char_end=3140; evidence_text=endometriosis; these were surrounded by fusocellular stromal cells with a spindle shape that resembles the endometrial stroma found in the uterine lining with foci of recent bleeding; confianca=0.9315"
-PMC11722600_02,e69,F25,D4,SUPPORTS,"mention_pairs=[[""m106"",""m101""]]; evidence_spans=[[2958,3167]]; char_start=2958; char_end=3167; evidence_text=endometriosis; these were surrounded by fusocellular stromal cells with a spindle shape that resembles the endometrial stroma found in the uterine lining with foci of recent bleeding, that indicates hemorrhage; confianca=0.9275"
-PMC11722600_02,e70,S1,A1,LOCATED_IN,"mention_pairs=[[""m8"",""m9""]]; evidence_spans=[[234,287]]; char_start=234; char_end=287; evidence_text=abdominal pain for 72 h, initially in the epigastrium; confianca=0.95"
-PMC11722600_02,e71,T5,F1,REVEALS,"mention_pairs=[[""m6"",""m7""]]; evidence_spans=[[163,201]]; char_start=163; char_end=201; evidence_text=resection of pelvic endometriotic foci; confianca=0.6631"
-PMC11722600_02,e72,S2,A2,LOCATED_IN,"mention_pairs=[[""m11"",""m10""]]; evidence_spans=[[311,348]]; char_start=311; char_end=348; evidence_text=RIF, associated with oral intolerance; confianca=0.9921"
-PMC11722600_02,e73,F2,A2,LOCATED_IN,"mention_pairs=[[""m19"",""m18""]]; evidence_spans=[[478,508]]; char_start=478; char_end=508; evidence_text=RIF, with localized tenderness; confianca=0.9956"
-PMC11722600_02,e74,F3,A2,LOCATED_IN,"mention_pairs=[[""m22"",""m24""]]; evidence_spans=[[539,581]]; char_start=539; char_end=581; evidence_text=Rebound tenderness was positive in the RIF; confianca=0.9653"
-PMC11722600_02,e75,E2,F2,REVEALS,"mention_pairs=[[""m21"",""m19""]]; evidence_spans=[[488,537]]; char_start=488; char_end=537; evidence_text=localized tenderness and positive McBurney's sign; confianca=0.9856"
-PMC11722600_02,e76,E2,R1,HAS_RESULT,"mention_pairs=[[""m21"",""m20""]]; evidence_spans=[[513,537]]; char_start=513; char_end=537; evidence_text=positive McBurney's sign; confianca=0.9788"
-PMC11722600_02,e77,E2,F3,REVEALS,"mention_pairs=[[""m21"",""m22""]]; evidence_spans=[[522,557]]; char_start=522; char_end=557; evidence_text=McBurney's sign. Rebound tenderness; confianca=0.9563"
-PMC11722600_02,e78,E3,R1,HAS_RESULT,"mention_pairs=[[""m26"",""m23""],[""m26"",""m25""]]; evidence_spans=[[562,614],[592,614]]; char_start=562; char_end=614; evidence_text=positive in the RIF showing a positive Blumberg sign; confianca=0.9788"
-PMC11722600_02,e79,E5,R2,HAS_RESULT,"mention_pairs=[[""m29"",""m28""]]; evidence_spans=[[635,661]]; char_start=635; char_end=661; evidence_text=negative.
+PMC11722600_02,e55,S1,D1,SUPPORTS,"mention_pairs=[[""m47"",""m43""]]; evidence_spans=[[1051,1217]]; char_start=1051; char_end=1217; evidence_text=advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever, increased abdominal pain; confianca=0.9618"
+PMC11722600_02,e56,F7,D1,SUPPORTS,"mention_pairs=[[""m48"",""m43""]]; evidence_spans=[[1051,1230]]; char_start=1051; char_end=1230; evidence_text=advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever, increased abdominal pain, tachycardia; confianca=0.9301"
+PMC11722600_02,e57,F16,D3,SUPPORTS,"mention_pairs=[[""m96"",""m101""]]; evidence_spans=[[2784,2971]]; char_start=2784; char_end=2971; evidence_text=endometrial glands lined by cylindrical cells without atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9162"
+PMC11722600_02,e58,F17,D3,SUPPORTS,"mention_pairs=[[""m97"",""m101""]]; evidence_spans=[[2812,2971]]; char_start=2812; char_end=2971; evidence_text=cylindrical cells without atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9206"
+PMC11722600_02,e59,F18,D3,SUPPORTS,"mention_pairs=[[""m98"",""m101""]]; evidence_spans=[[2838,2971]]; char_start=2838; char_end=2971; evidence_text=atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9285"
+PMC11722600_02,e60,F19,D3,SUPPORTS,"mention_pairs=[[""m100"",""m101""]]; evidence_spans=[[2890,2971]]; char_start=2890; char_end=2971; evidence_text=normal columnar epithelial cells, a classic histological feature of endometriosis; confianca=0.9452"
+PMC11722600_02,e61,F20,D3,SUPPORTS,"mention_pairs=[[""m102"",""m101""]]; evidence_spans=[[2958,3024]]; char_start=2958; char_end=3024; evidence_text=endometriosis; these were surrounded by fusocellular stromal cells; confianca=0.9327"
+PMC11722600_02,e62,F21,D3,SUPPORTS,"mention_pairs=[[""m105"",""m101""],[""m106"",""m101""]]; evidence_spans=[[2958,3140],[2958,3167]]; char_start=2958; char_end=3140; evidence_text=endometriosis; these were surrounded by fusocellular stromal cells with a spindle shape that resembles the endometrial stroma found in the uterine lining with foci of recent bleeding; confianca=0.9315"
+PMC11722600_02,e63,S1,A1,LOCATED_IN,"mention_pairs=[[""m8"",""m9""]]; evidence_spans=[[234,287]]; char_start=234; char_end=287; evidence_text=abdominal pain for 72 h, initially in the epigastrium; confianca=0.95"
+PMC11722600_02,e64,T5,F1,REVEALS,"mention_pairs=[[""m6"",""m7""]]; evidence_spans=[[163,201]]; char_start=163; char_end=201; evidence_text=resection of pelvic endometriotic foci; confianca=0.6631"
+PMC11722600_02,e65,S2,A2,LOCATED_IN,"mention_pairs=[[""m11"",""m10""]]; evidence_spans=[[311,348]]; char_start=311; char_end=348; evidence_text=RIF, associated with oral intolerance; confianca=0.9921"
+PMC11722600_02,e66,F2,A2,LOCATED_IN,"mention_pairs=[[""m19"",""m18""]]; evidence_spans=[[478,508]]; char_start=478; char_end=508; evidence_text=RIF, with localized tenderness; confianca=0.9956"
+PMC11722600_02,e67,F3,A2,LOCATED_IN,"mention_pairs=[[""m22"",""m24""]]; evidence_spans=[[539,581]]; char_start=539; char_end=581; evidence_text=Rebound tenderness was positive in the RIF; confianca=0.9653"
+PMC11722600_02,e68,E2,F2,REVEALS,"mention_pairs=[[""m21"",""m19""]]; evidence_spans=[[488,537]]; char_start=488; char_end=537; evidence_text=localized tenderness and positive McBurney's sign; confianca=0.9856"
+PMC11722600_02,e69,E2,R1,HAS_RESULT,"mention_pairs=[[""m21"",""m20""]]; evidence_spans=[[513,537]]; char_start=513; char_end=537; evidence_text=positive McBurney's sign; confianca=0.9788"
+PMC11722600_02,e70,E2,F3,REVEALS,"mention_pairs=[[""m21"",""m22""]]; evidence_spans=[[522,557]]; char_start=522; char_end=557; evidence_text=McBurney's sign. Rebound tenderness; confianca=0.9563"
+PMC11722600_02,e71,E3,R1,HAS_RESULT,"mention_pairs=[[""m26"",""m23""],[""m26"",""m25""]]; evidence_spans=[[562,614],[592,614]]; char_start=562; char_end=614; evidence_text=positive in the RIF showing a positive Blumberg sign; confianca=0.9788"
+PMC11722600_02,e72,E5,R2,HAS_RESULT,"mention_pairs=[[""m29"",""m28""]]; evidence_spans=[[635,661]]; char_start=635; char_end=661; evidence_text=negative.
 Laboratory tests; confianca=0.9786"
-PMC11722600_02,e80,E5,F4,REVEALS,"mention_pairs=[[""m29"",""m30""]]; evidence_spans=[[645,684]]; char_start=645; char_end=684; evidence_text=Laboratory tests indicated leukocytosis; confianca=0.9532"
-PMC11722600_02,e81,E6,R3,HAS_RESULT,"mention_pairs=[[""m32"",""m31""]]; evidence_spans=[[690,718]]; char_start=690; char_end=718; evidence_text=17,200/mm3 white blood cells; confianca=0.9784"
-PMC11722600_02,e82,E7,R4,HAS_RESULT,"mention_pairs=[[""m33"",""m34""]]; evidence_spans=[[741,755]]; char_start=741; char_end=755; evidence_text=CRP at 85 mg/L; confianca=0.9176"
-PMC11722600_02,e83,E8,F5,REVEALS,"mention_pairs=[[""m36"",""m37""]]; evidence_spans=[[834,878]]; char_start=834; char_end=878; evidence_text=abdominal and pelvic CT revealed an enlarged; confianca=0.961"
-PMC11722600_02,e84,E8,F6,REVEALS,"mention_pairs=[[""m36"",""m39""]]; evidence_spans=[[834,954]]; char_start=834; char_end=954; evidence_text=abdominal and pelvic CT revealed an enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process; confianca=0.923"
-PMC11722600_02,e85,F5,A3,LOCATED_IN,"mention_pairs=[[""m37"",""m38""],[""m75"",""m76""]]; evidence_spans=[[870,893],[2019,2042]]; char_start=870; char_end=893; evidence_text=enlarged cecal appendix; confianca=0.9735"
-PMC11722600_02,e86,F6,A4,LOCATED_IN,"mention_pairs=[[""m39"",""m40""]]; evidence_spans=[[927,971]]; char_start=927; char_end=971; evidence_text=marked inflammatory process around the cecum; confianca=0.9611"
-PMC11722600_02,e87,F6,A5,LOCATED_IN,"mention_pairs=[[""m39"",""m41""]]; evidence_spans=[[927,990]]; char_start=927; char_end=990; evidence_text=marked inflammatory process around the cecum and terminal ileum; confianca=0.9577"
-PMC11722600_02,e88,F8,A2,LOCATED_IN,"mention_pairs=[[""m52"",""m53""]]; evidence_spans=[[1316,1343]]; char_start=1316; char_end=1343; evidence_text=inflammatory process in RIF; confianca=0.9706"
-PMC11722600_02,e89,F8,A6,LOCATED_IN,"mention_pairs=[[""m52"",""m54""]]; evidence_spans=[[1316,1399]]; char_start=1316; char_end=1399; evidence_text=inflammatory process in RIF adhered to the anterior and lateral parietal peritoneum; confianca=0.953"
-PMC11722600_02,e90,F9,A4,LOCATED_IN,"mention_pairs=[[""m58"",""m55""]]; evidence_spans=[[1414,1473]]; char_start=1414; char_end=1473; evidence_text=cecum, terminal ileum, and greater omentum. A 75 cc abscess; confianca=0.9948"
-PMC11722600_02,e91,E9,F7,REVEALS,"mention_pairs=[[""m50"",""m48""]]; evidence_spans=[[1219,1264]]; char_start=1219; char_end=1264; evidence_text=tachycardia, and rising acute phase reactants; confianca=0.9877"
-PMC11722600_02,e92,E9,R5,HAS_RESULT,"mention_pairs=[[""m50"",""m49""]]; evidence_spans=[[1236,1264]]; char_start=1236; char_end=1264; evidence_text=rising acute phase reactants; confianca=0.9792"
-PMC11722600_02,e93,E10,F8,REVEALS,"mention_pairs=[[""m51"",""m52""]]; evidence_spans=[[1277,1336]]; char_start=1277; char_end=1336; evidence_text=exploratory laparoscopy which revealed inflammatory process; confianca=0.96"
-PMC11722600_02,e94,T7,F9,REVEALS,"mention_pairs=[[""m60"",""m58""]]; evidence_spans=[[1466,1503]]; char_start=1466; char_end=1503; evidence_text=abscess of purulent fluid was drained; confianca=0.8259"
-PMC11722600_02,e95,T7,F10,REVEALS,"mention_pairs=[[""m60"",""m59""]]; evidence_spans=[[1477,1503]]; char_start=1477; char_end=1503; evidence_text=purulent fluid was drained; confianca=0.8407"
-PMC11722600_02,e96,F9,A5,LOCATED_IN,"mention_pairs=[[""m58"",""m56""]]; evidence_spans=[[1421,1473]]; char_start=1421; char_end=1473; evidence_text=terminal ileum, and greater omentum. A 75 cc abscess; confianca=0.9947"
-PMC11722600_02,e97,F9,A7,LOCATED_IN,"mention_pairs=[[""m58"",""m57""]]; evidence_spans=[[1441,1473]]; char_start=1441; char_end=1473; evidence_text=greater omentum. A 75 cc abscess; confianca=0.9954"
-PMC11722600_02,e98,T9,A8,LOCATED_IN,"mention_pairs=[[""m63"",""m64""]]; evidence_spans=[[1591,1642]]; char_start=1591; char_end=1642; evidence_text=Jackson Pratt (JP) drains were placed in the pelvis; confianca=0.6454"
-PMC11722600_02,e99,F11,A9,LOCATED_IN,"mention_pairs=[[""m67"",""m65""]]; evidence_spans=[[1647,1709]]; char_start=1647; char_end=1709; evidence_text=right paracolic space. Bacteriological study of the collection; confianca=0.9941"
-PMC11722600_02,e100,T9,F8,REVEALS,"mention_pairs=[[""m63"",""m62""]]; evidence_spans=[[1565,1616]]; char_start=1565; char_end=1616; evidence_text=inflammatory process. Two Jackson Pratt (JP) drains; confianca=0.7943"
-PMC11722600_02,e101,E11,F11,REVEALS,"mention_pairs=[[""m66"",""m67""]]; evidence_spans=[[1670,1709]]; char_start=1670; char_end=1709; evidence_text=Bacteriological study of the collection; confianca=0.9701"
-PMC11722600_02,e102,E11,R6,HAS_RESULT,"mention_pairs=[[""m66"",""m68""]]; evidence_spans=[[1670,1731]]; char_start=1670; char_end=1731; evidence_text=Bacteriological study of the collection showed no germ growth; confianca=0.7905"
-PMC11722600_02,e103,T10,F12,REVEALS,"mention_pairs=[[""m72"",""m73""]]; evidence_spans=[[1858,1900]]; char_start=1858; char_end=1900; evidence_text=drainage of the periappendiceal collection; confianca=0.6292"
-PMC11722600_02,e104,F5,A10,LOCATED_IN,"mention_pairs=[[""m75"",""m77""]]; evidence_spans=[[2019,2042]]; char_start=2019; char_end=2042; evidence_text=enlarged cecal appendix; confianca=0.9694"
-PMC11722600_02,e105,E13,F5,REVEALS,"mention_pairs=[[""m74"",""m75""]]; evidence_spans=[[1975,2027]]; char_start=1975; char_end=2027; evidence_text=follow-up CT (Image 5A, Image 5B) showed an enlarged; confianca=0.9573"
-PMC11722600_02,e106,E13,F13,REVEALS,"mention_pairs=[[""m74"",""m78""]]; evidence_spans=[[1975,2059]]; char_start=1975; char_end=2059; evidence_text=follow-up CT (Image 5A, Image 5B) showed an enlarged cecal appendix with a coprolite; confianca=0.946"
-PMC11722600_02,e107,T11,F14,REVEALS,"mention_pairs=[[""m82"",""m79""]]; evidence_spans=[[2076,2195]]; char_start=2076; char_end=2195; evidence_text=acute inflammatory process or collections. Although the patient was asymptomatic, a scheduled laparoscopic appendectomy; confianca=0.7214"
-PMC11722600_02,e108,T11,F15,REVEALS,"mention_pairs=[[""m82"",""m80""]]; evidence_spans=[[2106,2195]]; char_start=2106; char_end=2195; evidence_text=collections. Although the patient was asymptomatic, a scheduled laparoscopic appendectomy; confianca=0.801"
-PMC11722600_02,e109,F17,A3,LOCATED_IN,"mention_pairs=[[""m87"",""m86""]]; evidence_spans=[[2403,2459]]; char_start=2403; char_end=2459; evidence_text=cecal appendix with a significant inflammatory component; confianca=0.9951"
-PMC11722600_02,e110,T11,F16,REVEALS,"mention_pairs=[[""m85"",""m83""]]; evidence_spans=[[2232,2375]]; char_start=2232; char_end=2375; evidence_text=enlargement of the appendix, coprolite, and the young age of the patient with a risk of future inflammatory episodes. Laparoscopic appendectomy; confianca=0.7805"
-PMC11722600_02,e111,T11,F13,REVEALS,"mention_pairs=[[""m85"",""m84""]]; evidence_spans=[[2261,2375]]; char_start=2261; char_end=2375; evidence_text=coprolite, and the young age of the patient with a risk of future inflammatory episodes. Laparoscopic appendectomy; confianca=0.7946"
-PMC11722600_02,e112,F17,A11,LOCATED_IN,"mention_pairs=[[""m87"",""m88""]]; evidence_spans=[[2437,2485]]; char_start=2437; char_end=2485; evidence_text=inflammatory component. The base of the appendix; confianca=0.9502"
-PMC11722600_02,e113,E14,F13,REVEALS,"mention_pairs=[[""m91"",""m93""]]; evidence_spans=[[2657,2727]]; char_start=2657; char_end=2727; evidence_text=Histopathological examination showed a cecal appendix with a coprolite; confianca=0.9531"
-PMC11722600_02,e114,E14,F18,REVEALS,"mention_pairs=[[""m91"",""m95""]]; evidence_spans=[[2657,2777]]; char_start=2657; char_end=2777; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process; confianca=0.9436"
-PMC11722600_02,e115,E14,F19,REVEALS,"mention_pairs=[[""m91"",""m96""]]; evidence_spans=[[2657,2802]]; char_start=2657; char_end=2802; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands; confianca=0.9285"
-PMC11722600_02,e116,E14,F20,REVEALS,"mention_pairs=[[""m91"",""m97""]]; evidence_spans=[[2657,2829]]; char_start=2657; char_end=2829; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands lined by cylindrical cells; confianca=0.9161"
-PMC11722600_02,e117,E14,F21,REVEALS,"mention_pairs=[[""m91"",""m98""]]; evidence_spans=[[2657,2844]]; char_start=2657; char_end=2844; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands lined by cylindrical cells without atypia; confianca=0.906"
-PMC11722600_02,e118,F13,A3,LOCATED_IN,"mention_pairs=[[""m93"",""m92""]]; evidence_spans=[[2696,2727]]; char_start=2696; char_end=2727; evidence_text=cecal appendix with a coprolite; confianca=0.9955"
-PMC11722600_02,e119,F18,A12,LOCATED_IN,"mention_pairs=[[""m95"",""m94""]]; evidence_spans=[[2739,2777]]; char_start=2739; char_end=2777; evidence_text=lumen and chronic inflammatory process; confianca=0.9941"
-PMC11722600_02,e120,F21,A13,LOCATED_IN,"mention_pairs=[[""m98"",""m99""]]; evidence_spans=[[2838,2879]]; char_start=2838; char_end=2879; evidence_text=atypia in the muscular and serosal layers; confianca=0.9626"
-PMC11722600_02,e121,F24,A14,LOCATED_IN,"mention_pairs=[[""m105"",""m103""]]; evidence_spans=[[3065,3140]]; char_start=3065; char_end=3140; evidence_text=endometrial stroma found in the uterine lining with foci of recent bleeding; confianca=0.9951"
-PMC11722600_02,e122,F24,A15,LOCATED_IN,"mention_pairs=[[""m105"",""m104""]]; evidence_spans=[[3097,3140]]; char_start=3097; char_end=3140; evidence_text=uterine lining with foci of recent bleeding; confianca=0.9955"
+PMC11722600_02,e73,E5,F4,REVEALS,"mention_pairs=[[""m29"",""m30""]]; evidence_spans=[[645,684]]; char_start=645; char_end=684; evidence_text=Laboratory tests indicated leukocytosis; confianca=0.9532"
+PMC11722600_02,e74,E6,R3,HAS_RESULT,"mention_pairs=[[""m32"",""m31""]]; evidence_spans=[[690,718]]; char_start=690; char_end=718; evidence_text=17,200/mm3 white blood cells; confianca=0.9784"
+PMC11722600_02,e75,E7,R4,HAS_RESULT,"mention_pairs=[[""m33"",""m34""]]; evidence_spans=[[741,755]]; char_start=741; char_end=755; evidence_text=CRP at 85 mg/L; confianca=0.9176"
+PMC11722600_02,e76,E8,F5,REVEALS,"mention_pairs=[[""m36"",""m37""]]; evidence_spans=[[834,878]]; char_start=834; char_end=878; evidence_text=abdominal and pelvic CT revealed an enlarged; confianca=0.961"
+PMC11722600_02,e77,E8,F6,REVEALS,"mention_pairs=[[""m36"",""m39""]]; evidence_spans=[[834,954]]; char_start=834; char_end=954; evidence_text=abdominal and pelvic CT revealed an enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process; confianca=0.923"
+PMC11722600_02,e78,F5,A3,LOCATED_IN,"mention_pairs=[[""m37"",""m38""],[""m75"",""m76""],[""m75"",""m77""]]; evidence_spans=[[870,893],[2019,2042],[2019,2042]]; char_start=870; char_end=893; evidence_text=enlarged cecal appendix; confianca=0.9735"
+PMC11722600_02,e79,F6,A4,LOCATED_IN,"mention_pairs=[[""m39"",""m40""]]; evidence_spans=[[927,971]]; char_start=927; char_end=971; evidence_text=marked inflammatory process around the cecum; confianca=0.9611"
+PMC11722600_02,e80,F6,A5,LOCATED_IN,"mention_pairs=[[""m39"",""m41""]]; evidence_spans=[[927,990]]; char_start=927; char_end=990; evidence_text=marked inflammatory process around the cecum and terminal ileum; confianca=0.9577"
+PMC11722600_02,e81,F6,A2,LOCATED_IN,"mention_pairs=[[""m52"",""m53""]]; evidence_spans=[[1316,1343]]; char_start=1316; char_end=1343; evidence_text=inflammatory process in RIF; confianca=0.9706"
+PMC11722600_02,e82,F6,A6,LOCATED_IN,"mention_pairs=[[""m52"",""m54""]]; evidence_spans=[[1316,1399]]; char_start=1316; char_end=1399; evidence_text=inflammatory process in RIF adhered to the anterior and lateral parietal peritoneum; confianca=0.953"
+PMC11722600_02,e83,F8,A4,LOCATED_IN,"mention_pairs=[[""m58"",""m55""]]; evidence_spans=[[1414,1473]]; char_start=1414; char_end=1473; evidence_text=cecum, terminal ileum, and greater omentum. A 75 cc abscess; confianca=0.9948"
+PMC11722600_02,e84,E9,F7,REVEALS,"mention_pairs=[[""m50"",""m48""]]; evidence_spans=[[1219,1264]]; char_start=1219; char_end=1264; evidence_text=tachycardia, and rising acute phase reactants; confianca=0.9877"
+PMC11722600_02,e85,E9,R5,HAS_RESULT,"mention_pairs=[[""m50"",""m49""]]; evidence_spans=[[1236,1264]]; char_start=1236; char_end=1264; evidence_text=rising acute phase reactants; confianca=0.9792"
+PMC11722600_02,e86,E10,F6,REVEALS,"mention_pairs=[[""m51"",""m52""]]; evidence_spans=[[1277,1336]]; char_start=1277; char_end=1336; evidence_text=exploratory laparoscopy which revealed inflammatory process; confianca=0.96"
+PMC11722600_02,e87,T6,F8,REVEALS,"mention_pairs=[[""m60"",""m58""]]; evidence_spans=[[1466,1503]]; char_start=1466; char_end=1503; evidence_text=abscess of purulent fluid was drained; confianca=0.8259"
+PMC11722600_02,e88,T6,F9,REVEALS,"mention_pairs=[[""m60"",""m59""]]; evidence_spans=[[1477,1503]]; char_start=1477; char_end=1503; evidence_text=purulent fluid was drained; confianca=0.8407"
+PMC11722600_02,e89,F8,A5,LOCATED_IN,"mention_pairs=[[""m58"",""m56""]]; evidence_spans=[[1421,1473]]; char_start=1421; char_end=1473; evidence_text=terminal ileum, and greater omentum. A 75 cc abscess; confianca=0.9947"
+PMC11722600_02,e90,F8,A7,LOCATED_IN,"mention_pairs=[[""m58"",""m57""]]; evidence_spans=[[1441,1473]]; char_start=1441; char_end=1473; evidence_text=greater omentum. A 75 cc abscess; confianca=0.9954"
+PMC11722600_02,e91,T8,A8,LOCATED_IN,"mention_pairs=[[""m63"",""m64""]]; evidence_spans=[[1591,1642]]; char_start=1591; char_end=1642; evidence_text=Jackson Pratt (JP) drains were placed in the pelvis; confianca=0.6454"
+PMC11722600_02,e92,F10,A9,LOCATED_IN,"mention_pairs=[[""m67"",""m65""]]; evidence_spans=[[1647,1709]]; char_start=1647; char_end=1709; evidence_text=right paracolic space. Bacteriological study of the collection; confianca=0.9941"
+PMC11722600_02,e93,T8,F6,REVEALS,"mention_pairs=[[""m63"",""m62""]]; evidence_spans=[[1565,1616]]; char_start=1565; char_end=1616; evidence_text=inflammatory process. Two Jackson Pratt (JP) drains; confianca=0.7943"
+PMC11722600_02,e94,E11,F10,REVEALS,"mention_pairs=[[""m66"",""m67""]]; evidence_spans=[[1670,1709]]; char_start=1670; char_end=1709; evidence_text=Bacteriological study of the collection; confianca=0.9701"
+PMC11722600_02,e95,E11,R6,HAS_RESULT,"mention_pairs=[[""m66"",""m68""]]; evidence_spans=[[1670,1731]]; char_start=1670; char_end=1731; evidence_text=Bacteriological study of the collection showed no germ growth; confianca=0.7905"
+PMC11722600_02,e96,T6,F11,REVEALS,"mention_pairs=[[""m72"",""m73""]]; evidence_spans=[[1858,1900]]; char_start=1858; char_end=1900; evidence_text=drainage of the periappendiceal collection; confianca=0.6292"
+PMC11722600_02,e97,E13,F5,REVEALS,"mention_pairs=[[""m74"",""m75""]]; evidence_spans=[[1975,2027]]; char_start=1975; char_end=2027; evidence_text=follow-up CT (Image 5A, Image 5B) showed an enlarged; confianca=0.9573"
+PMC11722600_02,e98,E13,F12,REVEALS,"mention_pairs=[[""m74"",""m78""]]; evidence_spans=[[1975,2059]]; char_start=1975; char_end=2059; evidence_text=follow-up CT (Image 5A, Image 5B) showed an enlarged cecal appendix with a coprolite; confianca=0.946"
+PMC11722600_02,e99,T9,F13,REVEALS,"mention_pairs=[[""m82"",""m79""]]; evidence_spans=[[2076,2195]]; char_start=2076; char_end=2195; evidence_text=acute inflammatory process or collections. Although the patient was asymptomatic, a scheduled laparoscopic appendectomy; confianca=0.7214"
+PMC11722600_02,e100,T9,F14,REVEALS,"mention_pairs=[[""m82"",""m80""]]; evidence_spans=[[2106,2195]]; char_start=2106; char_end=2195; evidence_text=collections. Although the patient was asymptomatic, a scheduled laparoscopic appendectomy; confianca=0.801"
+PMC11722600_02,e101,F6,A3,LOCATED_IN,"mention_pairs=[[""m87"",""m86""],[""m87"",""m88""]]; evidence_spans=[[2403,2459],[2437,2485]]; char_start=2403; char_end=2459; evidence_text=cecal appendix with a significant inflammatory component; confianca=0.9951"
+PMC11722600_02,e102,T9,F5,REVEALS,"mention_pairs=[[""m85"",""m83""]]; evidence_spans=[[2232,2375]]; char_start=2232; char_end=2375; evidence_text=enlargement of the appendix, coprolite, and the young age of the patient with a risk of future inflammatory episodes. Laparoscopic appendectomy; confianca=0.7805"
+PMC11722600_02,e103,T9,F12,REVEALS,"mention_pairs=[[""m85"",""m84""]]; evidence_spans=[[2261,2375]]; char_start=2261; char_end=2375; evidence_text=coprolite, and the young age of the patient with a risk of future inflammatory episodes. Laparoscopic appendectomy; confianca=0.7946"
+PMC11722600_02,e104,E14,F12,REVEALS,"mention_pairs=[[""m91"",""m93""]]; evidence_spans=[[2657,2727]]; char_start=2657; char_end=2727; evidence_text=Histopathological examination showed a cecal appendix with a coprolite; confianca=0.9531"
+PMC11722600_02,e105,E14,F15,REVEALS,"mention_pairs=[[""m91"",""m95""]]; evidence_spans=[[2657,2777]]; char_start=2657; char_end=2777; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process; confianca=0.9436"
+PMC11722600_02,e106,E14,F16,REVEALS,"mention_pairs=[[""m91"",""m96""]]; evidence_spans=[[2657,2802]]; char_start=2657; char_end=2802; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands; confianca=0.9285"
+PMC11722600_02,e107,E14,F17,REVEALS,"mention_pairs=[[""m91"",""m97""]]; evidence_spans=[[2657,2829]]; char_start=2657; char_end=2829; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands lined by cylindrical cells; confianca=0.9161"
+PMC11722600_02,e108,E14,F18,REVEALS,"mention_pairs=[[""m91"",""m98""]]; evidence_spans=[[2657,2844]]; char_start=2657; char_end=2844; evidence_text=Histopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands lined by cylindrical cells without atypia; confianca=0.906"
+PMC11722600_02,e109,F12,A3,LOCATED_IN,"mention_pairs=[[""m93"",""m92""]]; evidence_spans=[[2696,2727]]; char_start=2696; char_end=2727; evidence_text=cecal appendix with a coprolite; confianca=0.9955"
+PMC11722600_02,e110,F15,A10,LOCATED_IN,"mention_pairs=[[""m95"",""m94""]]; evidence_spans=[[2739,2777]]; char_start=2739; char_end=2777; evidence_text=lumen and chronic inflammatory process; confianca=0.9941"
+PMC11722600_02,e111,F18,A11,LOCATED_IN,"mention_pairs=[[""m98"",""m99""]]; evidence_spans=[[2838,2879]]; char_start=2838; char_end=2879; evidence_text=atypia in the muscular and serosal layers; confianca=0.9626"
+PMC11722600_02,e112,F21,A12,LOCATED_IN,"mention_pairs=[[""m105"",""m103""]]; evidence_spans=[[3065,3140]]; char_start=3065; char_end=3140; evidence_text=endometrial stroma found in the uterine lining with foci of recent bleeding; confianca=0.9951"
+PMC11722600_02,e113,F21,A13,LOCATED_IN,"mention_pairs=[[""m105"",""m104""]]; evidence_spans=[[3097,3140]]; char_start=3097; char_end=3140; evidence_text=uterine lining with foci of recent bleeding; confianca=0.9955"
+PMC11722600_02,e114,H1,C1,SAME_AS,
+PMC11722600_02,e115,T1,C2,SAME_AS,
+PMC11722600_02,e116,T2,C3,SAME_AS,
+PMC11722600_02,e117,T3,C4,SAME_AS,
+PMC11722600_02,e118,T4,C5,SAME_AS,
+PMC11722600_02,e119,F1,C6,SAME_AS,
+PMC11722600_02,e120,S1,C7,SAME_AS,
+PMC11722600_02,e121,A2,C8,SAME_AS,
+PMC11722600_02,e122,S2,C9,SAME_AS,
+PMC11722600_02,e123,S3,C10,SAME_AS,
+PMC11722600_02,e124,S4,C11,SAME_AS,
+PMC11722600_02,e125,S5,C12,SAME_AS,
+PMC11722600_02,e126,S6,C7,SAME_AS,
+PMC11722600_02,e127,E1,C13,SAME_AS,
+PMC11722600_02,e128,R2,C14,SAME_AS,
+PMC11722600_02,e129,E5,C15,SAME_AS,
+PMC11722600_02,e130,F4,C16,SAME_AS,
+PMC11722600_02,e131,E6,C17,SAME_AS,
+PMC11722600_02,e132,E7,C18,SAME_AS,
+PMC11722600_02,e133,D1,C19,SAME_AS,
+PMC11722600_02,e134,E8,C20,SAME_AS,
+PMC11722600_02,e135,F5,C21,SAME_AS,
+PMC11722600_02,e136,A3,C22,SAME_AS,
+PMC11722600_02,e137,F6,C23,SAME_AS,
+PMC11722600_02,e138,D2,C22,SAME_AS,
+PMC11722600_02,e139,M1,C24,SAME_AS,
+PMC11722600_02,e140,S7,C10,SAME_AS,
+PMC11722600_02,e141,F7,C25,SAME_AS,
+PMC11722600_02,e142,E9,C26,SAME_AS,
+PMC11722600_02,e143,E10,C5,SAME_AS,
+PMC11722600_02,e144,F8,C27,SAME_AS,
+PMC11722600_02,e145,T6,C28,SAME_AS,
+PMC11722600_02,e146,T7,C3,SAME_AS,
+PMC11722600_02,e147,A8,C6,SAME_AS,
+PMC11722600_02,e148,E11,C29,SAME_AS,
+PMC11722600_02,e149,F10,C30,SAME_AS,
+PMC11722600_02,e150,O2,C31,SAME_AS,
+PMC11722600_02,e151,F13,C23,SAME_AS,
+PMC11722600_02,e152,F14,C30,SAME_AS,
+PMC11722600_02,e153,S8,C32,SAME_AS,
+PMC11722600_02,e154,T9,C33,SAME_AS,
+PMC11722600_02,e155,E14,C34,SAME_AS,
+PMC11722600_02,e156,D3,C1,SAME_AS,
+PMC11722600_02,e157,A13,C35,SAME_AS,
+PMC11722600_02,e158,F21,C36,SAME_AS,
+PMC11722600_02,e159,F22,C37,SAME_AS,
+PMC11722600_02,e160,O4,C32,SAME_AS,

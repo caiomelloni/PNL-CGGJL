@@ -38,3 +38,20 @@ PMC9532611_01,e36,E2,F5,REVEALS,"mention_pairs=[[""a10"",""a17""]]; evidence_spa
 PMC9532611_01,e37,E2,F6,REVEALS,"mention_pairs=[[""a10"",""a19""]]; evidence_spans=[[311,505]]; char_start=311; char_end=505; evidence_text=weight was 44 kg. She had Tanner stage 1 breasts, pubic hair, and no axillary hair. Her external genitalia were female type, but with infantilism. She had three younger siblings, all with female; confianca=0.8754"
 PMC9532611_01,e38,F4,A1,LOCATED_IN,"mention_pairs=[[""a15"",""a16""]]; evidence_spans=[[380,417]]; char_start=380; char_end=417; evidence_text=axillary hair. Her external genitalia; confianca=0.9664"
 PMC9532611_01,e39,T1,A2,LOCATED_IN,"mention_pairs=[[""a28"",""a30""]]; evidence_spans=[[866,935]]; char_start=866; char_end=935; evidence_text=surgery at the local hospital for an inguinal hernia on the left side; confianca=0.6338"
+PMC9532611_01,e40,F1,C1,SAME_AS,
+PMC9532611_01,e41,S1,C2,SAME_AS,
+PMC9532611_01,e42,D1,C3,SAME_AS,
+PMC9532611_01,e43,E1,C4,SAME_AS,
+PMC9532611_01,e44,E2,C5,SAME_AS,
+PMC9532611_01,e45,F2,C6,SAME_AS,
+PMC9532611_01,e46,F3,C7,SAME_AS,
+PMC9532611_01,e47,F4,C8,SAME_AS,
+PMC9532611_01,e48,D2,C9,SAME_AS,
+PMC9532611_01,e49,S3,C10,SAME_AS,
+PMC9532611_01,e50,H1,C3,SAME_AS,
+PMC9532611_01,e51,H2,C11,SAME_AS,
+PMC9532611_01,e52,H3,C12,SAME_AS,
+PMC9532611_01,e53,R6,C13,SAME_AS,
+PMC9532611_01,e54,R7,C14,SAME_AS,
+PMC9532611_01,e55,T1,C15,SAME_AS,
+PMC9532611_01,e56,D3,C16,SAME_AS,

@@ -1,11 +1,11 @@
 case_id,node_id,type,label,attributes
 PMC6083636_03,P1,Patient,case PMC6083636_03,
-PMC6083636_03,E1,Exam,best corrected visual acuity,"polarity=present; mentions=a1; mention_texts=[""Best corrected visual acuity""]; spans=[[0,28]]; char_start=0; char_end=28; evidence_text=Best corrected visual acuity; confianca=0.9989"
+PMC6083636_03,E1,Exam,best corrected visual acuity,"polarity=present; mentions=a1; mention_texts=[""Best corrected visual acuity""]; spans=[[0,28]]; char_start=0; char_end=28; evidence_text=Best corrected visual acuity; mesh=D014792; confianca=0.9989"
 PMC6083636_03,R1,ExamResult,0.50 logmar,"polarity=present; mentions=a2; mention_texts=[""0.50 logMAR""]; spans=[[33,44]]; char_start=33; char_end=44; evidence_text=0.50 logMAR; confianca=0.999"
 PMC6083636_03,A1,AnatomicalSite,re,"polarity=present; mentions=a3|a12; mention_texts=[""RE"",""RE""]; spans=[[52,54],[367,369]]; char_start=52; char_end=54; evidence_text=RE; confianca=0.9961"
 PMC6083636_03,R2,ExamResult,0.40 logmar,"polarity=present; mentions=a4; mention_texts=[""0.40 logMAR""]; spans=[[59,70]]; char_start=59; char_end=70; evidence_text=0.40 logMAR; confianca=0.9988"
-PMC6083636_03,A2,AnatomicalSite,le,"polarity=present; mentions=a5|a14; mention_texts=[""LE"",""LE""]; spans=[[78,80],[386,388]]; char_start=78; char_end=80; evidence_text=LE; confianca=0.997"
-PMC6083636_03,E2,Exam,colour vision,"polarity=present; mentions=a6; mention_texts=[""Colour vision""]; spans=[[82,95]]; char_start=82; char_end=95; evidence_text=Colour vision; confianca=0.9972"
+PMC6083636_03,A2,AnatomicalSite,le,"polarity=present; mentions=a5|a14; mention_texts=[""LE"",""LE""]; spans=[[78,80],[386,388]]; char_start=78; char_end=80; evidence_text=LE; mesh=D007983; confianca=0.997"
+PMC6083636_03,E2,Exam,colour vision,"polarity=present; mentions=a6; mention_texts=[""Colour vision""]; spans=[[82,95]]; char_start=82; char_end=95; evidence_text=Colour vision; mesh=D003117; confianca=0.9972"
 PMC6083636_03,E3,Exam,ishihara isochromatic plates,"polarity=present; mentions=a7; mention_texts=[""Ishihara isochromatic plates""]; spans=[[114,142]]; char_start=114; char_end=142; evidence_text=Ishihara isochromatic plates; confianca=0.9965"
 PMC6083636_03,E4,Exam,farnsworth munsell 100-hue tests,"polarity=present; mentions=a8; mention_texts=[""Farnsworth Munsell 100-Hue tests""]; spans=[[156,188]]; char_start=156; char_end=188; evidence_text=Farnsworth Munsell 100-Hue tests; confianca=0.9971"
 PMC6083636_03,E5,Exam,farnsworth munsell 100-hue,"polarity=present; mentions=a9; mention_texts=[""Farnsworth Munsell 100-Hue""]; spans=[[298,324]]; char_start=298; char_end=324; evidence_text=Farnsworth Munsell 100-Hue; confianca=0.994"
@@ -16,11 +16,17 @@ PMC6083636_03,R5,ExamResult,probably normal,"polarity=present; mentions=a15; men
 PMC6083636_03,E7,Exam,colour discrimination,"polarity=present; mentions=a16; mention_texts=[""colour discrimination""]; spans=[[422,443]]; char_start=422; char_end=443; evidence_text=colour discrimination; confianca=0.888"
 PMC6083636_03,A3,AnatomicalSite,both eyes,"polarity=present; mentions=a17; mention_texts=[""both eyes""]; spans=[[448,457]]; char_start=448; char_end=457; evidence_text=both eyes; confianca=0.8602"
 PMC6083636_03,E8,Exam,cover-test at near,"polarity=present; mentions=a18; mention_texts=[""Cover-test at near""]; spans=[[536,554]]; char_start=536; char_end=554; evidence_text=Cover-test at near; confianca=0.9924"
-PMC6083636_03,F1,Finding,intermittent exotropia,"polarity=present; mentions=a19; mention_texts=[""intermittent exotropia""]; spans=[[565,587]]; char_start=565; char_end=587; evidence_text=intermittent exotropia; confianca=0.9988"
-PMC6083636_03,F2,Finding,horizontal nystagmus,"polarity=present; mentions=a20; mention_texts=[""horizontal nystagmus""]; spans=[[615,635]]; char_start=615; char_end=635; evidence_text=horizontal nystagmus; confianca=0.9949"
+PMC6083636_03,F1,Finding,intermittent exotropia,"polarity=present; mentions=a19; mention_texts=[""intermittent exotropia""]; spans=[[565,587]]; char_start=565; char_end=587; evidence_text=intermittent exotropia; mesh=D005099; confianca=0.9988"
+PMC6083636_03,F2,Finding,horizontal nystagmus,"polarity=present; mentions=a20; mention_texts=[""horizontal nystagmus""]; spans=[[615,635]]; char_start=615; char_end=635; evidence_text=horizontal nystagmus; mesh=D009759; confianca=0.9949"
 PMC6083636_03,F3,Finding,end-gaze,"polarity=present; mentions=a21; mention_texts=[""end-gaze""]; spans=[[704,712]]; char_start=704; char_end=712; evidence_text=end-gaze; confianca=0.9544"
 PMC6083636_03,D1,Diagnosis,physiologic saccades,"polarity=present; mentions=a22; mention_texts=[""physiologic saccades""]; spans=[[713,733]]; char_start=713; char_end=733; evidence_text=physiologic saccades; confianca=0.774"
-PMC6083636_03,F4,Finding,nystagmus,"polarity=absent; mentions=a23; mention_texts=[""nystagmus""]; spans=[[756,765]]; char_start=756; char_end=765; evidence_text=nystagmus; confianca=0.9815"
+PMC6083636_03,F4,Finding,nystagmus,"polarity=absent; mentions=a23; mention_texts=[""nystagmus""]; spans=[[756,765]]; char_start=756; char_end=765; evidence_text=nystagmus; mesh=D009759; confianca=0.9815"
 PMC6083636_03,A4,AnatomicalSite,primary,"polarity=present; mentions=a24; mention_texts=[""primary""]; spans=[[785,792]]; char_start=785; char_end=792; evidence_text=primary; confianca=0.8572"
-PMC6083636_03,E9,Exam,oct,"polarity=present; mentions=a25; mention_texts=[""OCT""]; spans=[[832,835]]; char_start=832; char_end=835; evidence_text=OCT; confianca=0.9976"
+PMC6083636_03,E9,Exam,oct,"polarity=present; mentions=a25; mention_texts=[""OCT""]; spans=[[832,835]]; char_start=832; char_end=835; evidence_text=OCT; mesh=D041623; confianca=0.9976"
 PMC6083636_03,E10,Exam,fundus images,"polarity=present; mentions=a26; mention_texts=[""fundus images""]; spans=[[840,853]]; char_start=840; char_end=853; evidence_text=fundus images; confianca=0.9296"
+PMC6083636_03,C1,Concept,D014792,code=D014792; vocabulary=MeSH
+PMC6083636_03,C2,Concept,D007983,code=D007983; vocabulary=MeSH
+PMC6083636_03,C3,Concept,D003117,code=D003117; vocabulary=MeSH
+PMC6083636_03,C4,Concept,D005099,code=D005099; vocabulary=MeSH
+PMC6083636_03,C5,Concept,D009759,code=D009759; vocabulary=MeSH
+PMC6083636_03,C6,Concept,D041623,code=D041623; vocabulary=MeSH

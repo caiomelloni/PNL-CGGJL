@@ -1,94 +1,142 @@
 case_id,node_id,type,label,attributes
 PMC4782471_01,P1,Patient,case PMC4782471_01,
 PMC4782471_01,D1,Diagnosis,perimembranous vsd,"polarity=present; mentions=m1; mention_texts=[""perimembranous VSD""]; spans=[[44,62]]; char_start=44; char_end=62; evidence_text=perimembranous VSD"
-PMC4782471_01,D2,Diagnosis,aortic regurgitation,"polarity=absent; mentions=m2; mention_texts=[""aortic regurgitation""]; spans=[[82,102]]; char_start=82; char_end=102; evidence_text=aortic regurgitation"
+PMC4782471_01,D2,Diagnosis,aortic regurgitation,"polarity=absent; mentions=m2; mention_texts=[""aortic regurgitation""]; spans=[[82,102]]; char_start=82; char_end=102; evidence_text=aortic regurgitation; mesh=D001022"
 PMC4782471_01,F1,Finding,mild left ventricular dilatation,"polarity=present; mentions=m3; mention_texts=[""mild left ventricular dilatation""]; spans=[[104,136]]; char_start=104; char_end=136; evidence_text=mild left ventricular dilatation"
-PMC4782471_01,D3,Diagnosis,pulmonary hypertension,"polarity=absent; mentions=m4|m54; mention_texts=[""pulmonary hypertension"",""pulmonary hypertension""]; spans=[[145,167],[1886,1908]]; char_start=145; char_end=167; evidence_text=pulmonary hypertension"
+PMC4782471_01,D3,Diagnosis,pulmonary hypertension,"polarity=absent; mentions=m4|m54; mention_texts=[""pulmonary hypertension"",""pulmonary hypertension""]; spans=[[145,167],[1886,1908]]; char_start=145; char_end=167; evidence_text=pulmonary hypertension; mesh=D006976"
 PMC4782471_01,T1,Treatment,device closure,"polarity=present; mentions=m5|m10; mention_texts=[""device closure"",""device closure""]; spans=[[191,205],[463,477]]; char_start=191; char_end=205; evidence_text=device closure"
-PMC4782471_01,S1,Symptom,breathlessness on exertion,"polarity=present; mentions=m6; mention_texts=[""breathlessness on exertion""]; spans=[[233,259]]; char_start=233; char_end=259; evidence_text=breathlessness on exertion"
-PMC4782471_01,F2,Finding,defect,"polarity=present; mentions=m7; mention_texts=[""defect""]; spans=[[286,292]]; char_start=286; char_end=292; evidence_text=defect"
-PMC4782471_01,D4,Diagnosis,small patent ductus arteriosus,"polarity=present; mentions=m8; mention_texts=[""small patent ductus arteriosus""]; spans=[[356,386]]; char_start=356; char_end=386; evidence_text=small patent ductus arteriosus"
+PMC4782471_01,S1,Symptom,breathlessness on exertion,"polarity=present; mentions=m6; mention_texts=[""breathlessness on exertion""]; spans=[[233,259]]; char_start=233; char_end=259; evidence_text=breathlessness on exertion; mesh=D004417"
+PMC4782471_01,F2,Finding,defect,"polarity=present; mentions=m7; mention_texts=[""defect""]; spans=[[286,292]]; char_start=286; char_end=292; evidence_text=defect; mesh=D000013"
+PMC4782471_01,D4,Diagnosis,small patent ductus arteriosus,"polarity=present; mentions=m8; mention_texts=[""small patent ductus arteriosus""]; spans=[[356,386]]; char_start=356; char_end=386; evidence_text=small patent ductus arteriosus; mesh=D004374"
 PMC4782471_01,T2,Treatment,intervention,"polarity=present; mentions=m9; mention_texts=[""intervention""]; spans=[[411,423]]; char_start=411; char_end=423; evidence_text=intervention"
-PMC4782471_01,T3,Treatment,general anesthesia,"polarity=present; mentions=m11; mention_texts=[""general anesthesia""]; spans=[[523,541]]; char_start=523; char_end=541; evidence_text=general anesthesia"
-PMC4782471_01,M1,Medication,cefatoxime,"polarity=present; mentions=m12; mention_texts=[""cefatoxime""]; spans=[[683,693]]; char_start=683; char_end=693; evidence_text=cefatoxime"
+PMC4782471_01,T3,Treatment,general anesthesia,"polarity=present; mentions=m11; mention_texts=[""general anesthesia""]; spans=[[523,541]]; char_start=523; char_end=541; evidence_text=general anesthesia; mesh=D018681"
+PMC4782471_01,M1,Medication,cefatoxime,"polarity=present; mentions=m12; mention_texts=[""cefatoxime""]; spans=[[683,693]]; char_start=683; char_end=693; evidence_text=cefatoxime; mesh=D002439"
 PMC4782471_01,O1,Outcome,successful,"polarity=present; mentions=m13; mention_texts=[""successful""]; spans=[[764,774]]; char_start=764; char_end=774; evidence_text=successful"
 PMC4782471_01,F3,Finding,residual shunt,"polarity=absent; mentions=m14|m57; mention_texts=[""residual shunt"",""residual shunt""]; spans=[[783,797],[1960,1974]]; char_start=783; char_end=797; evidence_text=residual shunt"
-PMC4782471_01,D5,Diagnosis,intraoperative or postoperative complications,"polarity=absent; mentions=m15; mention_texts=[""intraoperative or postoperative complications""]; spans=[[799,844]]; char_start=799; char_end=844; evidence_text=intraoperative or postoperative complications"
-PMC4782471_01,S2,Symptom,persistent fever,"polarity=present; mentions=m16; mention_texts=[""persistent fever""]; spans=[[886,902]]; char_start=886; char_end=902; evidence_text=persistent fever"
-PMC4782471_01,M2,Medication,co-amoxyclav,"polarity=present; mentions=m17; mention_texts=[""co-amoxyclav""]; spans=[[963,975]]; char_start=963; char_end=975; evidence_text=co-amoxyclav"
+PMC4782471_01,D5,Diagnosis,intraoperative or postoperative complications,"polarity=absent; mentions=m15; mention_texts=[""intraoperative or postoperative complications""]; spans=[[799,844]]; char_start=799; char_end=844; evidence_text=intraoperative or postoperative complications; mesh=D011183"
+PMC4782471_01,S2,Symptom,persistent fever,"polarity=present; mentions=m16|m67; mention_texts=[""persistent fever"",""intermittent fever""]; spans=[[886,902],[2320,2338]]; char_start=886; char_end=902; evidence_text=persistent fever; mesh=D005334"
+PMC4782471_01,M2,Medication,co-amoxyclav,"polarity=present; mentions=m17; mention_texts=[""co-amoxyclav""]; spans=[[963,975]]; char_start=963; char_end=975; evidence_text=co-amoxyclav; mesh=D019980"
 PMC4782471_01,O2,Outcome,admitted to the pediatric ward,"polarity=present; mentions=m18; mention_texts=[""admitted to the pediatric ward""]; spans=[[993,1023]]; char_start=993; char_end=1023; evidence_text=admitted to the pediatric ward"
-PMC4782471_01,E1,Exam,temperature,"polarity=present; mentions=m19; mention_texts=[""temperature""]; spans=[[1058,1069]]; char_start=1058; char_end=1069; evidence_text=temperature"
+PMC4782471_01,E1,Exam,temperature,"polarity=present; mentions=m19; mention_texts=[""temperature""]; spans=[[1058,1069]]; char_start=1058; char_end=1069; evidence_text=temperature; mesh=D001831"
 PMC4782471_01,R1,ExamResult,39 c,"polarity=present; mentions=m20; mention_texts=[""39 C""]; spans=[[1074,1078]]; char_start=1074; char_end=1078; evidence_text=39 C"
-PMC4782471_01,E2,Exam,heart rate,"polarity=present; mentions=m21; mention_texts=[""heart rate""]; spans=[[1080,1090]]; char_start=1080; char_end=1090; evidence_text=heart rate"
+PMC4782471_01,E2,Exam,heart rate,"polarity=present; mentions=m21; mention_texts=[""heart rate""]; spans=[[1080,1090]]; char_start=1080; char_end=1090; evidence_text=heart rate; mesh=D006339"
 PMC4782471_01,R2,ExamResult,140/m,"polarity=present; mentions=m22; mention_texts=[""140/m""]; spans=[[1095,1100]]; char_start=1095; char_end=1100; evidence_text=140/m"
-PMC4782471_01,E3,Exam,respiratory rate,"polarity=present; mentions=m23; mention_texts=[""respiratory rate""]; spans=[[1102,1118]]; char_start=1102; char_end=1118; evidence_text=respiratory rate"
+PMC4782471_01,E3,Exam,respiratory rate,"polarity=present; mentions=m23; mention_texts=[""respiratory rate""]; spans=[[1102,1118]]; char_start=1102; char_end=1118; evidence_text=respiratory rate; mesh=D056152"
 PMC4782471_01,R3,ExamResult,30/min,"polarity=present; mentions=m24; mention_texts=[""30/min""]; spans=[[1123,1129]]; char_start=1123; char_end=1129; evidence_text=30/min"
-PMC4782471_01,E4,Exam,blood pressure,"polarity=present; mentions=m25; mention_texts=[""blood pressure""]; spans=[[1135,1149]]; char_start=1135; char_end=1149; evidence_text=blood pressure"
+PMC4782471_01,E4,Exam,blood pressure,"polarity=present; mentions=m25; mention_texts=[""blood pressure""]; spans=[[1135,1149]]; char_start=1135; char_end=1149; evidence_text=blood pressure; mesh=D001794"
 PMC4782471_01,R4,ExamResult,100/60 mm hg,"polarity=present; mentions=m26; mention_texts=[""100/60 mm Hg""]; spans=[[1154,1166]]; char_start=1154; char_end=1166; evidence_text=100/60 mm Hg"
-PMC4782471_01,F4,Finding,systolic murmur,"polarity=present; mentions=m27; mention_texts=[""systolic murmur""]; spans=[[1187,1202]]; char_start=1187; char_end=1202; evidence_text=systolic murmur"
+PMC4782471_01,F4,Finding,systolic murmur,"polarity=present; mentions=m27; mention_texts=[""systolic murmur""]; spans=[[1187,1202]]; char_start=1187; char_end=1202; evidence_text=systolic murmur; mesh=D054160"
 PMC4782471_01,A1,AnatomicalSite,lower left sternal border,"polarity=present; mentions=m28; mention_texts=[""lower left sternal border""]; spans=[[1229,1254]]; char_start=1229; char_end=1254; evidence_text=lower left sternal border"
 PMC4782471_01,F5,Finding,organomegaly,"polarity=absent; mentions=m29; mention_texts=[""organomegaly""]; spans=[[1263,1275]]; char_start=1263; char_end=1275; evidence_text=organomegaly"
-PMC4782471_01,F6,Finding,splinter hemorrhages,"polarity=absent; mentions=m30; mention_texts=[""splinter hemorrhages""]; spans=[[1280,1300]]; char_start=1280; char_end=1300; evidence_text=splinter hemorrhages"
+PMC4782471_01,F6,Finding,splinter hemorrhages,"polarity=absent; mentions=m30; mention_texts=[""splinter hemorrhages""]; spans=[[1280,1300]]; char_start=1280; char_end=1300; evidence_text=splinter hemorrhages; mesh=D006470"
 PMC4782471_01,F7,Finding,roth's spots,"polarity=absent; mentions=m31; mention_texts=[""Roth's spots""]; spans=[[1304,1316]]; char_start=1304; char_end=1316; evidence_text=Roth's spots"
-PMC4782471_01,E5,Exam,laboratory investigations,"polarity=present; mentions=m32; mention_texts=[""Laboratory investigations""]; spans=[[1327,1352]]; char_start=1327; char_end=1352; evidence_text=Laboratory investigations"
+PMC4782471_01,E5,Exam,laboratory investigations,"polarity=present; mentions=m32; mention_texts=[""Laboratory investigations""]; spans=[[1327,1352]]; char_start=1327; char_end=1352; evidence_text=Laboratory investigations; mesh=D019411"
 PMC4782471_01,R5,ExamResult,elevated,"polarity=present; mentions=m33; mention_texts=[""elevated""]; spans=[[1363,1371]]; char_start=1363; char_end=1371; evidence_text=elevated"
-PMC4782471_01,E6,Exam,erythrocyte sedimentation rate,"polarity=present; mentions=m34; mention_texts=[""erythrocyte sedimentation rate""]; spans=[[1372,1402]]; char_start=1372; char_end=1402; evidence_text=erythrocyte sedimentation rate"
+PMC4782471_01,E6,Exam,erythrocyte sedimentation rate,"polarity=present; mentions=m34|m71; mention_texts=[""erythrocyte sedimentation rate"",""sedimentation rate""]; spans=[[1372,1402],[2391,2409]]; char_start=1372; char_end=1402; evidence_text=erythrocyte sedimentation rate; mesh=D001799"
 PMC4782471_01,R6,ExamResult,/h,"polarity=present; mentions=m35; mention_texts=[""120 mm/h""]; spans=[[1406,1414]]; char_start=1406; char_end=1414; evidence_text=120 mm/h; size=120 mm"
-PMC4782471_01,E7,Exam,c-reactive protein,"polarity=present; mentions=m36|m73; mention_texts=[""C-reactive protein"",""C-reactive protein""]; spans=[[1416,1434],[2420,2438]]; char_start=1416; char_end=1434; evidence_text=C-reactive protein"
+PMC4782471_01,E7,Exam,c-reactive protein,"polarity=present; mentions=m36|m73; mention_texts=[""C-reactive protein"",""C-reactive protein""]; spans=[[1416,1434],[2420,2438]]; char_start=1416; char_end=1434; evidence_text=C-reactive protein; mesh=D002097"
 PMC4782471_01,R7,ExamResult,91 mg/dl,"polarity=present; mentions=m37; mention_texts=[""91 mg/dl""]; spans=[[1438,1446]]; char_start=1438; char_end=1446; evidence_text=91 mg/dl"
-PMC4782471_01,E8,Exam,white blood cell count,"polarity=present; mentions=m38; mention_texts=[""white blood cell count""]; spans=[[1450,1472]]; char_start=1450; char_end=1472; evidence_text=white blood cell count"
+PMC4782471_01,E8,Exam,white blood cell count,"polarity=present; mentions=m38; mention_texts=[""white blood cell count""]; spans=[[1450,1472]]; char_start=1450; char_end=1472; evidence_text=white blood cell count; mesh=D007958"
 PMC4782471_01,R8,ExamResult,"28,000/mm3","polarity=present; mentions=m39; mention_texts=[""28,000/mm3""]; spans=[[1476,1486]]; char_start=1476; char_end=1486; evidence_text=28,000/mm3"
 PMC4782471_01,R9,ExamResult,normal,"polarity=present; mentions=m40; mention_texts=[""normal""]; spans=[[1491,1497]]; char_start=1491; char_end=1497; evidence_text=normal"
-PMC4782471_01,E9,Exam,platelet count,"polarity=present; mentions=m41; mention_texts=[""platelet count""]; spans=[[1498,1512]]; char_start=1498; char_end=1512; evidence_text=platelet count"
-PMC4782471_01,E10,Exam,hemoglobin,"polarity=present; mentions=m42; mention_texts=[""hemoglobin""]; spans=[[1524,1534]]; char_start=1524; char_end=1534; evidence_text=hemoglobin"
+PMC4782471_01,E9,Exam,platelet count,"polarity=present; mentions=m41; mention_texts=[""platelet count""]; spans=[[1498,1512]]; char_start=1498; char_end=1512; evidence_text=platelet count; mesh=D010976"
+PMC4782471_01,E10,Exam,hemoglobin,"polarity=present; mentions=m42; mention_texts=[""hemoglobin""]; spans=[[1524,1534]]; char_start=1524; char_end=1534; evidence_text=hemoglobin; mesh=D006454"
 PMC4782471_01,R10,ExamResult,6 g%,"polarity=present; mentions=m43; mention_texts=[""6 g%""]; spans=[[1538,1542]]; char_start=1538; char_end=1542; evidence_text=6 g%"
-PMC4782471_01,T4,Treatment,blood transfusion,"polarity=present; mentions=m44; mention_texts=[""blood transfusion""]; spans=[[1566,1583]]; char_start=1566; char_end=1583; evidence_text=blood transfusion"
-PMC4782471_01,E11,Exam,blood cultures,"polarity=present; mentions=m45; mention_texts=[""blood cultures""]; spans=[[1599,1613]]; char_start=1599; char_end=1613; evidence_text=blood cultures"
+PMC4782471_01,T4,Treatment,blood transfusion,"polarity=present; mentions=m44; mention_texts=[""blood transfusion""]; spans=[[1566,1583]]; char_start=1566; char_end=1583; evidence_text=blood transfusion; mesh=D001803"
+PMC4782471_01,E11,Exam,blood cultures,"polarity=present; mentions=m45; mention_texts=[""blood cultures""]; spans=[[1599,1613]]; char_start=1599; char_end=1613; evidence_text=blood cultures; mesh=D000071997"
 PMC4782471_01,R11,ExamResult,pseudomonas aeuroginosa,"polarity=present; mentions=m46; mention_texts=[""Pseudomonas aeuroginosa""]; spans=[[1639,1662]]; char_start=1639; char_end=1662; evidence_text=Pseudomonas aeuroginosa"
-PMC4782471_01,E12,Exam,echocardiography,"polarity=present; mentions=m47; mention_texts=[""Echocardiography""]; spans=[[1664,1680]]; char_start=1664; char_end=1680; evidence_text=Echocardiography"
+PMC4782471_01,E12,Exam,echocardiography,"polarity=present; mentions=m47; mention_texts=[""Echocardiography""]; spans=[[1664,1680]]; char_start=1664; char_end=1680; evidence_text=Echocardiography; mesh=D004452"
 PMC4782471_01,F8,Finding,vegetation,"polarity=present; mentions=m48; mention_texts=[""vegetation""]; spans=[[1690,1700]]; char_start=1690; char_end=1700; evidence_text=vegetation"
 PMC4782471_01,A2,AnatomicalSite,tricuspid valve,"polarity=present; mentions=m49|m78|m84; mention_texts=[""tricuspid valve"",""tricuspid valve"",""tricuspid valve""]; spans=[[1732,1747],[2562,2577],[2774,2789]]; char_start=1732; char_end=1747; evidence_text=tricuspid valve"
-PMC4782471_01,F9,Finding,flail tricuspid valve,"polarity=present; mentions=m50; mention_texts=[""flail tricuspid valve""]; spans=[[1751,1772]]; char_start=1751; char_end=1772; evidence_text=flail tricuspid valve"
-PMC4782471_01,F10,Finding,severe tricuspid regurgitation,"polarity=present; mentions=m51; mention_texts=[""severe tricuspid regurgitation""]; spans=[[1778,1808]]; char_start=1778; char_end=1808; evidence_text=severe tricuspid regurgitation"
+PMC4782471_01,F9,Finding,flail tricuspid valve,"polarity=present; mentions=m50; mention_texts=[""flail tricuspid valve""]; spans=[[1751,1772]]; char_start=1751; char_end=1772; evidence_text=flail tricuspid valve; mesh=D014263"
+PMC4782471_01,F10,Finding,severe tricuspid regurgitation,"polarity=present; mentions=m51; mention_texts=[""severe tricuspid regurgitation""]; spans=[[1778,1808]]; char_start=1778; char_end=1808; evidence_text=severe tricuspid regurgitation; mesh=D014262"
 PMC4782471_01,F11,Finding,moderate to severe dilatation,"polarity=present; mentions=m52; mention_texts=[""moderate to severe dilatation""]; spans=[[1825,1854]]; char_start=1825; char_end=1854; evidence_text=moderate to severe dilatation"
 PMC4782471_01,A3,AnatomicalSite,right ventricle,"polarity=present; mentions=m53; mention_texts=[""right ventricle""]; spans=[[1862,1877]]; char_start=1862; char_end=1877; evidence_text=right ventricle"
-PMC4782471_01,D6,Diagnosis,vsd,"polarity=present; mentions=m55|m81; mention_texts=[""VSD"",""VSD""]; spans=[[1914,1917],[2674,2677]]; char_start=1914; char_end=1917; evidence_text=VSD"
+PMC4782471_01,D6,Diagnosis,vsd,"polarity=present; mentions=m55|m81; mention_texts=[""VSD"",""VSD""]; spans=[[1914,1917],[2674,2677]]; char_start=1914; char_end=1917; evidence_text=VSD; mesh=D006345"
 PMC4782471_01,T5,Treatment,coil,"polarity=present; mentions=m56; mention_texts=[""coil""]; spans=[[1947,1951]]; char_start=1947; char_end=1951; evidence_text=coil"
-PMC4782471_01,D7,Diagnosis,infective endocarditis,"polarity=present; mentions=m58; mention_texts=[""infective endocarditis""]; spans=[[2007,2029]]; char_start=2007; char_end=2029; evidence_text=infective endocarditis"
+PMC4782471_01,D7,Diagnosis,infective endocarditis,"polarity=present; mentions=m58; mention_texts=[""infective endocarditis""]; spans=[[2007,2029]]; char_start=2007; char_end=2029; evidence_text=infective endocarditis; mesh=D004696"
 PMC4782471_01,E13,Exam,sensitivity results,"polarity=present; mentions=m59; mention_texts=[""sensitivity results""]; spans=[[2061,2080]]; char_start=2061; char_end=2080; evidence_text=sensitivity results"
-PMC4782471_01,R12,ExamResult,resistance,"polarity=present; mentions=m60; mention_texts=[""resistance""]; spans=[[2088,2098]]; char_start=2088; char_end=2098; evidence_text=resistance"
-PMC4782471_01,M3,Medication,ceftazidime,"polarity=present; mentions=m61; mention_texts=[""ceftazidime""]; spans=[[2102,2113]]; char_start=2102; char_end=2113; evidence_text=ceftazidime"
+PMC4782471_01,R12,ExamResult,resistance,"polarity=present; mentions=m60; mention_texts=[""resistance""]; spans=[[2088,2098]]; char_start=2088; char_end=2098; evidence_text=resistance; mesh=D060467"
+PMC4782471_01,M3,Medication,ceftazidime,"polarity=present; mentions=m61; mention_texts=[""ceftazidime""]; spans=[[2102,2113]]; char_start=2102; char_end=2113; evidence_text=ceftazidime; mesh=D002442"
 PMC4782471_01,R13,ExamResult,sensitive,"polarity=present; mentions=m62; mention_texts=[""sensitive""]; spans=[[2118,2127]]; char_start=2118; char_end=2127; evidence_text=sensitive"
-PMC4782471_01,M4,Medication,ciprofloxacin,"polarity=present; mentions=m63; mention_texts=[""ciprofloxacin""]; spans=[[2131,2144]]; char_start=2131; char_end=2144; evidence_text=ciprofloxacin"
-PMC4782471_01,M5,Medication,vancomycin,"polarity=present; mentions=m64; mention_texts=[""Vancomycin""]; spans=[[2146,2156]]; char_start=2146; char_end=2156; evidence_text=Vancomycin"
+PMC4782471_01,M4,Medication,ciprofloxacin,"polarity=present; mentions=m63; mention_texts=[""ciprofloxacin""]; spans=[[2131,2144]]; char_start=2131; char_end=2144; evidence_text=ciprofloxacin; mesh=D002939"
+PMC4782471_01,M5,Medication,vancomycin,"polarity=present; mentions=m64; mention_texts=[""Vancomycin""]; spans=[[2146,2156]]; char_start=2146; char_end=2156; evidence_text=Vancomycin; mesh=D014640"
 PMC4782471_01,D8,Diagnosis,methicillin-resistant staphylococcus aureus,"polarity=present; mentions=m65; mention_texts=[""methicillin-resistant Staphylococcus aureus""]; spans=[[2200,2243]]; char_start=2200; char_end=2243; evidence_text=methicillin-resistant Staphylococcus aureus"
 PMC4782471_01,O3,Outcome,improvement,"polarity=absent; mentions=m66; mention_texts=[""improvement""]; spans=[[2271,2282]]; char_start=2271; char_end=2282; evidence_text=improvement"
-PMC4782471_01,S3,Symptom,intermittent fever,"polarity=present; mentions=m67; mention_texts=[""intermittent fever""]; spans=[[2320,2338]]; char_start=2320; char_end=2338; evidence_text=intermittent fever"
-PMC4782471_01,E14,Exam,blood tests,"polarity=present; mentions=m68; mention_texts=[""blood tests""]; spans=[[2340,2351]]; char_start=2340; char_end=2351; evidence_text=blood tests"
+PMC4782471_01,E14,Exam,blood tests,"polarity=present; mentions=m68; mention_texts=[""blood tests""]; spans=[[2340,2351]]; char_start=2340; char_end=2351; evidence_text=blood tests; mesh=D006403"
 PMC4782471_01,F12,Finding,persistent leucocytosis,"polarity=present; mentions=m69; mention_texts=[""persistent leucocytosis""]; spans=[[2359,2382]]; char_start=2359; char_end=2382; evidence_text=persistent leucocytosis"
 PMC4782471_01,R14,ExamResult,high,"polarity=present; mentions=m70|m72; mention_texts=[""high"",""high""]; spans=[[2386,2390],[2415,2419]]; char_start=2386; char_end=2390; evidence_text=high"
-PMC4782471_01,E15,Exam,sedimentation rate,"polarity=present; mentions=m71; mention_texts=[""sedimentation rate""]; spans=[[2391,2409]]; char_start=2391; char_end=2409; evidence_text=sedimentation rate"
-PMC4782471_01,T6,Treatment,surgical intervention,"polarity=present; mentions=m74; mention_texts=[""surgical intervention""]; spans=[[2467,2488]]; char_start=2467; char_end=2488; evidence_text=surgical intervention"
-PMC4782471_01,T7,Treatment,cardiopulmonary bypass,"polarity=present; mentions=m75; mention_texts=[""cardiopulmonary bypass""]; spans=[[2492,2514]]; char_start=2492; char_end=2514; evidence_text=cardiopulmonary bypass"
+PMC4782471_01,T6,Treatment,surgical intervention,"polarity=present; mentions=m74; mention_texts=[""surgical intervention""]; spans=[[2467,2488]]; char_start=2467; char_end=2488; evidence_text=surgical intervention; mesh=D013514"
+PMC4782471_01,T7,Treatment,cardiopulmonary bypass,"polarity=present; mentions=m75; mention_texts=[""cardiopulmonary bypass""]; spans=[[2492,2514]]; char_start=2492; char_end=2514; evidence_text=cardiopulmonary bypass; mesh=D002315"
 PMC4782471_01,A4,AnatomicalSite,right atrium,"polarity=present; mentions=m76; mention_texts=[""right atrium""]; spans=[[2528,2540]]; char_start=2528; char_end=2540; evidence_text=right atrium"
 PMC4782471_01,F13,Finding,destroyed,"polarity=present; mentions=m77; mention_texts=[""destroyed""]; spans=[[2552,2561]]; char_start=2552; char_end=2561; evidence_text=destroyed"
 PMC4782471_01,F14,Finding,vegetations,"polarity=present; mentions=m79; mention_texts=[""vegetations""]; spans=[[2583,2594]]; char_start=2583; char_end=2594; evidence_text=vegetations"
-PMC4782471_01,F15,Finding,necrotic tissues,"polarity=present; mentions=m80; mention_texts=[""necrotic tissues""]; spans=[[2599,2615]]; char_start=2599; char_end=2615; evidence_text=necrotic tissues"
+PMC4782471_01,F15,Finding,necrotic tissues,"polarity=present; mentions=m80; mention_texts=[""necrotic tissues""]; spans=[[2599,2615]]; char_start=2599; char_end=2615; evidence_text=necrotic tissues; mesh=D009336"
 PMC4782471_01,T8,Treatment,autologous pericardial patch,"polarity=present; mentions=m82; mention_texts=[""autologous pericardial patch""]; spans=[[2695,2723]]; char_start=2695; char_end=2723; evidence_text=autologous pericardial patch"
-PMC4782471_01,T9,Treatment,continuous prolene suture,"polarity=present; mentions=m83; mention_texts=[""continuous prolene suture""]; spans=[[2732,2757]]; char_start=2732; char_end=2757; evidence_text=continuous prolene suture"
+PMC4782471_01,T9,Treatment,continuous prolene suture,"polarity=present; mentions=m83; mention_texts=[""continuous prolene suture""]; spans=[[2732,2757]]; char_start=2732; char_end=2757; evidence_text=continuous prolene suture; mesh=D011126"
 PMC4782471_01,T10,Treatment,repaired,"polarity=absent; mentions=m85; mention_texts=[""repaired""]; spans=[[2803,2811]]; char_start=2803; char_end=2811; evidence_text=repaired"
 PMC4782471_01,T11,Treatment,replaced,"polarity=present; mentions=m86; mention_texts=[""replaced""]; spans=[[2820,2828]]; char_start=2820; char_end=2828; evidence_text=replaced"
 PMC4782471_01,T12,Treatment,tissue valve,"polarity=present; mentions=m87; mention_texts=[""tissue valve""]; spans=[[2844,2856]]; char_start=2844; char_end=2856; evidence_text=tissue valve"
-PMC4782471_01,D9,Diagnosis,heart block,"polarity=present; mentions=m88; mention_texts=[""heart block""]; spans=[[2957,2968]]; char_start=2957; char_end=2968; evidence_text=heart block"
+PMC4782471_01,D9,Diagnosis,heart block,"polarity=present; mentions=m88; mention_texts=[""heart block""]; spans=[[2957,2968]]; char_start=2957; char_end=2968; evidence_text=heart block; mesh=D006327"
 PMC4782471_01,T13,Treatment,paced,"polarity=present; mentions=m89; mention_texts=[""paced""]; spans=[[2989,2994]]; char_start=2989; char_end=2994; evidence_text=paced"
-PMC4782471_01,O4,Outcome,deteriorate,"polarity=present; mentions=m90; mention_texts=[""deteriorate""]; spans=[[3022,3033]]; char_start=3022; char_end=3033; evidence_text=deteriorate"
-PMC4782471_01,D10,Diagnosis,heart failure,"polarity=present; mentions=m91; mention_texts=[""heart failure""]; spans=[[3039,3052]]; char_start=3039; char_end=3052; evidence_text=heart failure"
-PMC4782471_01,D11,Diagnosis,sepsis,"polarity=present; mentions=m92; mention_texts=[""sepsis""]; spans=[[3065,3071]]; char_start=3065; char_end=3071; evidence_text=sepsis"
-PMC4782471_01,M6,Medication,inotropes,"polarity=present; mentions=m93; mention_texts=[""inotropes""]; spans=[[3100,3109]]; char_start=3100; char_end=3109; evidence_text=inotropes"
-PMC4782471_01,M7,Medication,adrenaline,"polarity=present; mentions=m94; mention_texts=[""adrenaline""]; spans=[[3111,3121]]; char_start=3111; char_end=3121; evidence_text=adrenaline"
-PMC4782471_01,M8,Medication,dopamine,"polarity=present; mentions=m95; mention_texts=[""dopamine""]; spans=[[3123,3131]]; char_start=3123; char_end=3131; evidence_text=dopamine"
-PMC4782471_01,M9,Medication,dobutamine,"polarity=present; mentions=m96; mention_texts=[""dobutamine""]; spans=[[3137,3147]]; char_start=3137; char_end=3147; evidence_text=dobutamine"
-PMC4782471_01,M10,Medication,antibiotics,"polarity=present; mentions=m97; mention_texts=[""antibiotics""]; spans=[[3170,3181]]; char_start=3170; char_end=3181; evidence_text=antibiotics"
-PMC4782471_01,E16,Exam,cultures,"polarity=present; mentions=m98; mention_texts=[""Cultures""]; spans=[[3183,3191]]; char_start=3183; char_end=3191; evidence_text=Cultures"
-PMC4782471_01,R15,ExamResult,negative,"polarity=present; mentions=m99; mention_texts=[""negative""]; spans=[[3230,3238]]; char_start=3230; char_end=3238; evidence_text=negative"
-PMC4782471_01,O5,Outcome,died,"polarity=present; mentions=m100; mention_texts=[""died""]; spans=[[3244,3248]]; char_start=3244; char_end=3248; evidence_text=died"
+PMC4782471_01,O4,Outcome,deteriorate,"polarity=present; mentions=m90; mention_texts=[""deteriorate""]; spans=[[3022,3033]]; char_start=3022; char_end=3033; evidence_text=deteriorate; mesh=D000075902"
+PMC4782471_01,D10,Diagnosis,heart failure,"polarity=present; mentions=m91; mention_texts=[""heart failure""]; spans=[[3039,3052]]; char_start=3039; char_end=3052; evidence_text=heart failure; mesh=D006333"
+PMC4782471_01,D11,Diagnosis,sepsis,"polarity=present; mentions=m92; mention_texts=[""sepsis""]; spans=[[3065,3071]]; char_start=3065; char_end=3071; evidence_text=sepsis; mesh=D018805"
+PMC4782471_01,M6,Medication,inotropes,"polarity=present; mentions=m93; mention_texts=[""inotropes""]; spans=[[3100,3109]]; char_start=3100; char_end=3109; evidence_text=inotropes; mesh=D002316"
+PMC4782471_01,M7,Medication,adrenaline,"polarity=present; mentions=m94; mention_texts=[""adrenaline""]; spans=[[3111,3121]]; char_start=3111; char_end=3121; evidence_text=adrenaline; mesh=D004837"
+PMC4782471_01,M8,Medication,dopamine,"polarity=present; mentions=m95; mention_texts=[""dopamine""]; spans=[[3123,3131]]; char_start=3123; char_end=3131; evidence_text=dopamine; mesh=D004298"
+PMC4782471_01,M9,Medication,dobutamine,"polarity=present; mentions=m96; mention_texts=[""dobutamine""]; spans=[[3137,3147]]; char_start=3137; char_end=3147; evidence_text=dobutamine; mesh=D004280"
+PMC4782471_01,M10,Medication,antibiotics,"polarity=present; mentions=m97; mention_texts=[""antibiotics""]; spans=[[3170,3181]]; char_start=3170; char_end=3181; evidence_text=antibiotics; mesh=D000900"
+PMC4782471_01,E15,Exam,cultures,"polarity=present; mentions=m98; mention_texts=[""Cultures""]; spans=[[3183,3191]]; char_start=3183; char_end=3191; evidence_text=Cultures; mesh=D018929"
+PMC4782471_01,R15,ExamResult,negative,"polarity=present; mentions=m99; mention_texts=[""negative""]; spans=[[3230,3238]]; char_start=3230; char_end=3238; evidence_text=negative; mesh=D016624"
+PMC4782471_01,O5,Outcome,died,"polarity=present; mentions=m100; mention_texts=[""died""]; spans=[[3244,3248]]; char_start=3244; char_end=3248; evidence_text=died; mesh=D003643"
+PMC4782471_01,C1,Concept,D001022,code=D001022; vocabulary=MeSH
+PMC4782471_01,C2,Concept,D006976,code=D006976; vocabulary=MeSH
+PMC4782471_01,C3,Concept,D004417,code=D004417; vocabulary=MeSH
+PMC4782471_01,C4,Concept,D000013,code=D000013; vocabulary=MeSH
+PMC4782471_01,C5,Concept,D004374,code=D004374; vocabulary=MeSH
+PMC4782471_01,C6,Concept,D018681,code=D018681; vocabulary=MeSH
+PMC4782471_01,C7,Concept,D002439,code=D002439; vocabulary=MeSH
+PMC4782471_01,C8,Concept,D011183,code=D011183; vocabulary=MeSH
+PMC4782471_01,C9,Concept,D005334,code=D005334; vocabulary=MeSH
+PMC4782471_01,C10,Concept,D019980,code=D019980; vocabulary=MeSH
+PMC4782471_01,C11,Concept,D001831,code=D001831; vocabulary=MeSH
+PMC4782471_01,C12,Concept,D006339,code=D006339; vocabulary=MeSH
+PMC4782471_01,C13,Concept,D056152,code=D056152; vocabulary=MeSH
+PMC4782471_01,C14,Concept,D001794,code=D001794; vocabulary=MeSH
+PMC4782471_01,C15,Concept,D054160,code=D054160; vocabulary=MeSH
+PMC4782471_01,C16,Concept,D006470,code=D006470; vocabulary=MeSH
+PMC4782471_01,C17,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC4782471_01,C18,Concept,D001799,code=D001799; vocabulary=MeSH
+PMC4782471_01,C19,Concept,D002097,code=D002097; vocabulary=MeSH
+PMC4782471_01,C20,Concept,D007958,code=D007958; vocabulary=MeSH
+PMC4782471_01,C21,Concept,D010976,code=D010976; vocabulary=MeSH
+PMC4782471_01,C22,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC4782471_01,C23,Concept,D001803,code=D001803; vocabulary=MeSH
+PMC4782471_01,C24,Concept,D000071997,code=D000071997; vocabulary=MeSH
+PMC4782471_01,C25,Concept,D004452,code=D004452; vocabulary=MeSH
+PMC4782471_01,C26,Concept,D014263,code=D014263; vocabulary=MeSH
+PMC4782471_01,C27,Concept,D014262,code=D014262; vocabulary=MeSH
+PMC4782471_01,C28,Concept,D006345,code=D006345; vocabulary=MeSH
+PMC4782471_01,C29,Concept,D004696,code=D004696; vocabulary=MeSH
+PMC4782471_01,C30,Concept,D060467,code=D060467; vocabulary=MeSH
+PMC4782471_01,C31,Concept,D002442,code=D002442; vocabulary=MeSH
+PMC4782471_01,C32,Concept,D002939,code=D002939; vocabulary=MeSH
+PMC4782471_01,C33,Concept,D014640,code=D014640; vocabulary=MeSH
+PMC4782471_01,C34,Concept,D006403,code=D006403; vocabulary=MeSH
+PMC4782471_01,C35,Concept,D013514,code=D013514; vocabulary=MeSH
+PMC4782471_01,C36,Concept,D002315,code=D002315; vocabulary=MeSH
+PMC4782471_01,C37,Concept,D009336,code=D009336; vocabulary=MeSH
+PMC4782471_01,C38,Concept,D011126,code=D011126; vocabulary=MeSH
+PMC4782471_01,C39,Concept,D006327,code=D006327; vocabulary=MeSH
+PMC4782471_01,C40,Concept,D000075902,code=D000075902; vocabulary=MeSH
+PMC4782471_01,C41,Concept,D006333,code=D006333; vocabulary=MeSH
+PMC4782471_01,C42,Concept,D018805,code=D018805; vocabulary=MeSH
+PMC4782471_01,C43,Concept,D002316,code=D002316; vocabulary=MeSH
+PMC4782471_01,C44,Concept,D004837,code=D004837; vocabulary=MeSH
+PMC4782471_01,C45,Concept,D004298,code=D004298; vocabulary=MeSH
+PMC4782471_01,C46,Concept,D004280,code=D004280; vocabulary=MeSH
+PMC4782471_01,C47,Concept,D000900,code=D000900; vocabulary=MeSH
+PMC4782471_01,C48,Concept,D018929,code=D018929; vocabulary=MeSH
+PMC4782471_01,C49,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC4782471_01,C50,Concept,D003643,code=D003643; vocabulary=MeSH

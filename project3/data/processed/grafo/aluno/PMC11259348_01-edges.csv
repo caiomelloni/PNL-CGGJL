@@ -9,14 +9,20 @@ PMC11259348_01,e7,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a9""]]; evidenc
 PMC11259348_01,e8,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a10""]]; evidence_spans=[[204,215]]; char_start=204; char_end=215; evidence_text=blood group; confianca=1.0"
 PMC11259348_01,e9,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a11""]]; evidence_spans=[[222,235]]; char_start=222; char_end=235; evidence_text=Rh D-positive; confianca=1.0"
 PMC11259348_01,e10,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a12""]]; evidence_spans=[[240,258]]; char_start=240; char_end=258; evidence_text=antibody screening; confianca=1.0"
-PMC11259348_01,e11,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""a14""]]; evidence_spans=[[289,299]]; char_start=289; char_end=299; evidence_text=transfused; confianca=1.0"
+PMC11259348_01,e11,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""a14""],[""P1"",""a17""]]; evidence_spans=[[289,299],[405,422]]; char_start=289; char_end=299; evidence_text=transfused; confianca=1.0"
 PMC11259348_01,e12,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""a15""]]; evidence_spans=[[305,348]]; char_start=305; char_end=348; evidence_text=group-specific cross-match-compatible blood; confianca=1.0"
 PMC11259348_01,e13,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a16""]]; evidence_spans=[[376,388]]; char_start=376; char_end=388; evidence_text=blood warmer; confianca=1.0"
-PMC11259348_01,e14,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a17""]]; evidence_spans=[[405,422]]; char_start=405; char_end=422; evidence_text=blood transfusion; confianca=1.0"
-PMC11259348_01,e15,S1,D1,SUPPORTS,"mention_pairs=[[""a1"",""a4""]]; evidence_spans=[[22,86]]; char_start=22; char_end=86; evidence_text=fever, loose stools, and dark color urine was diagnosed with PCH; confianca=0.9545"
-PMC11259348_01,e16,S2,D1,SUPPORTS,"mention_pairs=[[""a2"",""a4""]]; evidence_spans=[[29,86]]; char_start=29; char_end=86; evidence_text=loose stools, and dark color urine was diagnosed with PCH; confianca=0.9556"
-PMC11259348_01,e17,S3,D1,SUPPORTS,"mention_pairs=[[""a3"",""a4""]]; evidence_spans=[[47,86]]; char_start=47; char_end=86; evidence_text=dark color urine was diagnosed with PCH; confianca=0.9619"
-PMC11259348_01,e18,E1,R1,HAS_RESULT,"mention_pairs=[[""a6"",""a5""]]; evidence_spans=[[100,132]]; char_start=100; char_end=132; evidence_text=positive Donath-Landsteiner test; confianca=0.9788"
-PMC11259348_01,e19,E3,R2,HAS_RESULT,"mention_pairs=[[""a9"",""a8""]]; evidence_spans=[[161,186]]; char_start=161; char_end=186; evidence_text=4 g/dL, three blood units; confianca=0.9737"
-PMC11259348_01,e20,E6,R3,HAS_RESULT,"mention_pairs=[[""a12"",""a13""]]; evidence_spans=[[240,271]]; char_start=240; char_end=271; evidence_text=antibody screening was negative; confianca=0.9437"
-PMC11259348_01,e21,T4,F1,REVEALS,"mention_pairs=[[""a17"",""a18""]]; evidence_spans=[[405,464]]; char_start=405; char_end=464; evidence_text=blood transfusion, she developed episodes of hemoglobinuria; confianca=0.5142"
+PMC11259348_01,e14,S1,D1,SUPPORTS,"mention_pairs=[[""a1"",""a4""]]; evidence_spans=[[22,86]]; char_start=22; char_end=86; evidence_text=fever, loose stools, and dark color urine was diagnosed with PCH; confianca=0.9545"
+PMC11259348_01,e15,S2,D1,SUPPORTS,"mention_pairs=[[""a2"",""a4""]]; evidence_spans=[[29,86]]; char_start=29; char_end=86; evidence_text=loose stools, and dark color urine was diagnosed with PCH; confianca=0.9556"
+PMC11259348_01,e16,S3,D1,SUPPORTS,"mention_pairs=[[""a3"",""a4""]]; evidence_spans=[[47,86]]; char_start=47; char_end=86; evidence_text=dark color urine was diagnosed with PCH; confianca=0.9619"
+PMC11259348_01,e17,E1,R1,HAS_RESULT,"mention_pairs=[[""a6"",""a5""]]; evidence_spans=[[100,132]]; char_start=100; char_end=132; evidence_text=positive Donath-Landsteiner test; confianca=0.9788"
+PMC11259348_01,e18,E3,R2,HAS_RESULT,"mention_pairs=[[""a9"",""a8""]]; evidence_spans=[[161,186]]; char_start=161; char_end=186; evidence_text=4 g/dL, three blood units; confianca=0.9737"
+PMC11259348_01,e19,E6,R3,HAS_RESULT,"mention_pairs=[[""a12"",""a13""]]; evidence_spans=[[240,271]]; char_start=240; char_end=271; evidence_text=antibody screening was negative; confianca=0.9437"
+PMC11259348_01,e20,T1,F1,REVEALS,"mention_pairs=[[""a17"",""a18""]]; evidence_spans=[[405,464]]; char_start=405; char_end=464; evidence_text=blood transfusion, she developed episodes of hemoglobinuria; confianca=0.5142"
+PMC11259348_01,e21,S1,C1,SAME_AS,
+PMC11259348_01,e22,E2,C2,SAME_AS,
+PMC11259348_01,e23,E4,C3,SAME_AS,
+PMC11259348_01,e24,E6,C4,SAME_AS,
+PMC11259348_01,e25,R3,C5,SAME_AS,
+PMC11259348_01,e26,T1,C6,SAME_AS,
+PMC11259348_01,e27,F1,C7,SAME_AS,

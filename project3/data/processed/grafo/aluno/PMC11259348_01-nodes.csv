@@ -1,20 +1,26 @@
 case_id,node_id,type,label,attributes
 PMC11259348_01,P1,Patient,case PMC11259348_01,
-PMC11259348_01,S1,Symptom,fever,"polarity=present; mentions=a1; mention_texts=[""fever""]; spans=[[22,27]]; char_start=22; char_end=27; evidence_text=fever; confianca=0.9974"
+PMC11259348_01,S1,Symptom,fever,"polarity=present; mentions=a1; mention_texts=[""fever""]; spans=[[22,27]]; char_start=22; char_end=27; evidence_text=fever; mesh=D005334; confianca=0.9974"
 PMC11259348_01,S2,Symptom,loose stools,"polarity=present; mentions=a2; mention_texts=[""loose stools""]; spans=[[29,41]]; char_start=29; char_end=41; evidence_text=loose stools; confianca=0.9957"
 PMC11259348_01,S3,Symptom,dark color urine,"polarity=present; mentions=a3; mention_texts=[""dark color urine""]; spans=[[47,63]]; char_start=47; char_end=63; evidence_text=dark color urine; confianca=0.9573"
 PMC11259348_01,D1,Diagnosis,pch,"polarity=present; mentions=a4; mention_texts=[""PCH""]; spans=[[83,86]]; char_start=83; char_end=86; evidence_text=PCH; confianca=0.9986"
 PMC11259348_01,R1,ExamResult,positive,"polarity=present; mentions=a5; mention_texts=[""positive""]; spans=[[100,108]]; char_start=100; char_end=108; evidence_text=positive; confianca=0.9983"
 PMC11259348_01,E1,Exam,donath-landsteiner test,"polarity=present; mentions=a6; mention_texts=[""Donath-Landsteiner test""]; spans=[[109,132]]; char_start=109; char_end=132; evidence_text=Donath-Landsteiner test; confianca=0.9989"
-PMC11259348_01,E2,Exam,hemoglobin level,"polarity=present; mentions=a7; mention_texts=[""hemoglobin level""]; spans=[[140,156]]; char_start=140; char_end=156; evidence_text=hemoglobin level; confianca=0.9909"
+PMC11259348_01,E2,Exam,hemoglobin level,"polarity=present; mentions=a7; mention_texts=[""hemoglobin level""]; spans=[[140,156]]; char_start=140; char_end=156; evidence_text=hemoglobin level; mesh=D006454; confianca=0.9909"
 PMC11259348_01,R2,ExamResult,4 g/dl,"polarity=present; mentions=a8; mention_texts=[""4 g/dL""]; spans=[[161,167]]; char_start=161; char_end=167; evidence_text=4 g/dL; confianca=0.999"
 PMC11259348_01,E3,Exam,blood units,"polarity=present; mentions=a9; mention_texts=[""blood units""]; spans=[[175,186]]; char_start=175; char_end=186; evidence_text=blood units; confianca=0.9966"
-PMC11259348_01,E4,Exam,blood group,"polarity=present; mentions=a10; mention_texts=[""blood group""]; spans=[[204,215]]; char_start=204; char_end=215; evidence_text=blood group; confianca=0.9988"
+PMC11259348_01,E4,Exam,blood group,"polarity=present; mentions=a10; mention_texts=[""blood group""]; spans=[[204,215]]; char_start=204; char_end=215; evidence_text=blood group; mesh=D001789; confianca=0.9988"
 PMC11259348_01,E5,Exam,rh d-positive,"polarity=present; mentions=a11; mention_texts=[""Rh D-positive""]; spans=[[222,235]]; char_start=222; char_end=235; evidence_text=Rh D-positive; confianca=0.955"
-PMC11259348_01,E6,Exam,antibody screening,"polarity=present; mentions=a12; mention_texts=[""antibody screening""]; spans=[[240,258]]; char_start=240; char_end=258; evidence_text=antibody screening; confianca=0.999"
-PMC11259348_01,R3,ExamResult,negative,"polarity=present; mentions=a13; mention_texts=[""negative""]; spans=[[263,271]]; char_start=263; char_end=271; evidence_text=negative; confianca=0.996"
-PMC11259348_01,T1,Treatment,transfused,"polarity=present; mentions=a14; mention_texts=[""transfused""]; spans=[[289,299]]; char_start=289; char_end=299; evidence_text=transfused; confianca=0.9707"
+PMC11259348_01,E6,Exam,antibody screening,"polarity=present; mentions=a12; mention_texts=[""antibody screening""]; spans=[[240,258]]; char_start=240; char_end=258; evidence_text=antibody screening; mesh=D008403; confianca=0.999"
+PMC11259348_01,R3,ExamResult,negative,"polarity=present; mentions=a13; mention_texts=[""negative""]; spans=[[263,271]]; char_start=263; char_end=271; evidence_text=negative; mesh=D016624; confianca=0.996"
+PMC11259348_01,T1,Treatment,transfused,"polarity=present; mentions=a14|a17; mention_texts=[""transfused"",""blood transfusion""]; spans=[[289,299],[405,422]]; char_start=289; char_end=299; evidence_text=transfused; mesh=D001803; confianca=0.9962"
 PMC11259348_01,T2,Treatment,group-specific cross-match-compatible blood,"polarity=present; mentions=a15; mention_texts=[""group-specific cross-match-compatible blood""]; spans=[[305,348]]; char_start=305; char_end=348; evidence_text=group-specific cross-match-compatible blood; confianca=0.8761"
 PMC11259348_01,T3,Treatment,blood warmer,"polarity=present; mentions=a16; mention_texts=[""blood warmer""]; spans=[[376,388]]; char_start=376; char_end=388; evidence_text=blood warmer; confianca=0.983"
-PMC11259348_01,T4,Treatment,blood transfusion,"polarity=present; mentions=a17; mention_texts=[""blood transfusion""]; spans=[[405,422]]; char_start=405; char_end=422; evidence_text=blood transfusion; confianca=0.9962"
-PMC11259348_01,F1,Finding,hemoglobinuria,"polarity=present; mentions=a18; mention_texts=[""hemoglobinuria""]; spans=[[450,464]]; char_start=450; char_end=464; evidence_text=hemoglobinuria; confianca=0.7699"
+PMC11259348_01,F1,Finding,hemoglobinuria,"polarity=present; mentions=a18; mention_texts=[""hemoglobinuria""]; spans=[[450,464]]; char_start=450; char_end=464; evidence_text=hemoglobinuria; mesh=D006456; confianca=0.7699"
+PMC11259348_01,C1,Concept,D005334,code=D005334; vocabulary=MeSH
+PMC11259348_01,C2,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC11259348_01,C3,Concept,D001789,code=D001789; vocabulary=MeSH
+PMC11259348_01,C4,Concept,D008403,code=D008403; vocabulary=MeSH
+PMC11259348_01,C5,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC11259348_01,C6,Concept,D001803,code=D001803; vocabulary=MeSH
+PMC11259348_01,C7,Concept,D006456,code=D006456; vocabulary=MeSH

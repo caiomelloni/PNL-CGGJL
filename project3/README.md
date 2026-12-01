@@ -77,7 +77,7 @@ Também testamos a quebra de frases em proposições antes da extração, confor
 
 **Etapa 4 — grafos.** [`grafo_corpus.py`](src/dados/grafo_corpus.py) encadeia o classificador de relações e a montagem do P2 em lotes de 500 casos, com retomada. O código do P2 é importado, não copiado.
 
-**Etapa 5 — normalização.** O léxico do P2 responde primeiro (casamento exato e siglas definidas no caso). O que ele não conhece vai para o vizinho mais próximo no espaço de embeddings do SapBERT, sobre os ~171 mil termos dos gazetteers MeSH e anatômico do P1. Abaixo do limiar de similaridade (0,78), a menção fica sem código. O limiar foi calibrado sem o gabarito: escondemos 5.000 sinônimos do MeSH do índice e pegamos o ponto em que o vizinho mais próximo passa a errar mais do que acertar.
+**Etapa 5 — normalização.** O léxico do P2 responde primeiro (casamento exato e siglas definidas no caso). O que ele não conhece vai para o vizinho mais próximo no espaço de embeddings do SapBERT, sobre os ~171 mil termos dos gazetteers MeSH e anatômico do P1. Abaixo do limiar de similaridade (0,78), a menção fica sem código. O limiar foi calibrado sem o gabarito: escondemos 5.000 sinônimos do MeSH do índice e pegamos o ponto em que o vizinho mais próximo passa a errar mais do que acertar. Nos grafos da amostra, a normalização roda antes da montagem, e 54,5% dos nós clínicos ficam com código.
 
 **Etapa 6 — avaliação da extração.** [`extracao.py`](src/avaliacao/extracao.py) reusa as métricas do P2 e compara P1, P2, professor e aluno no gabarito do P2 e no teste do MACCROBAT, com colunas extras de alucinações, segundos e custo por caso.
 
@@ -206,7 +206,36 @@ A combinação foi escolhida depois de ver essa tabela, ou seja, no conjunto de 
 
 **Etapa 8 — diagnóstico.**
 
-> TODO: tabela top-1/top-3/top-5/MRR por sistema (`data/resultados/diagnostico.csv`). Ainda não existe: falta rodar o lote da Frente D (`predicoes.csv`) e a avaliação da Frente C. Antes disso, os grafos do P3 precisam passar pela normalização: hoje nenhum nó deles tem código MeSH (`grafo_pct_mesh = 0` em `extracao.csv`), e sem código nenhum caso de teste tem resposta certa.
+Medida nos grafos da amostra. Dos 15 casos de `teste`, 10 têm um `Diagnosis` presente com código MeSH e entram na avaliação. A base de busca são os outros 41 casos da amostra, iguais para os grafos do P2 e do P3. Os sistemas com LLM usaram `claude-sonnet-5-5`, e a busca semântica usou `all-MiniLM-L6-v2` ([`diagnostico.csv`](data/resultados/diagnostico.csv)):
+
+| Sistema | Top-1 | Top-5 | MRR | Top-5 hierárquico | Casos sem sugestão |
+|---|---:|---:|---:|---:|---:|
+| `grafo` (votação, sem LLM) | 0,0 | 0,1 | 0,03 | 0,3 | 0 |
+| `llm` (só memória) | **0,2** | 0,2 | **0,20** | 0,2 | 0 |
+| `rag_texto` | **0,2** | **0,2** | **0,20** | **0,4** | 1 |
+| `rag_grafo` (grafo do P3) | 0,1 | 0,1 | 0,10 | 0,3 | 2 |
+| `rag_grafo_p2` (grafo do P2) | 0,1 | 0,1 | 0,10 | 0,1 | 6 |
+
+Com 10 casos, cada 0,1 é um caso, então a tabela não separa os sistemas com segurança. Ela mostra três coisas:
+
+* **O grafo do P3 alimenta o RAG melhor que o do P2.** Com o grafo do P2, o LLM não encontrou apoio nos vizinhos e não sugeriu nada em 6 dos 10 casos. Com o do P3, isso aconteceu em 2. No acerto hierárquico, o `rag_grafo` acerta 3 casos, contra 1 do `rag_grafo_p2`.
+* **A base é pequena demais para o RAG superar a memória do LLM.** O prompt manda citar um caso recuperado para cada sugestão. Com só 41 casos na base, raramente existe um caso parecido, e o RAG devolve menos sugestões. O próximo passo é montar a base com o aluno sobre o corpus de treino (~79 mil casos, a ~0,13 s por caso).
+* **A memorização não pôde ser medida.** Nenhum dos casos de teste da amostra foi publicado depois de 2025, então o recorte por data de corte do LLM ficou vazio.
+
+Os dois testes de vazamento passaram nos dados reais: nenhuma consulta contém o nome ou o código do diagnóstico, e nenhuma fonte citada é do mesmo artigo do caso testado. A resposta certa vem do grafo extraído, e não de anotação manual, então erros de extração e de normalização viram erros do gabarito. Por exemplo, "gastric duplication cyst" recebeu o código anatômico do estômago, pela convenção do léxico.
+
+Para reproduzir (com o índice SapBERT e o cliente LLM configurados):
+
+~~~bash
+python -m project3.src.normalizacao.normalizacao csv --entrada <menções da amostra> \
+    --saida <menções normalizadas> --corpus project1/data/case_texts.csv
+python -m project3.src.dados.grafo_corpus gerar --mencoes <menções normalizadas> \
+    --corpus project1/data/case_texts.csv --sobrescrever
+python -m project3.src.diagnostico.lote --aceitar-amostra --modelo-embeddings sentence-transformers/all-MiniLM-L6-v2
+python -m project3.src.avaliacao_diagnostico.avaliar
+~~~
+
+As menções da amostra são as do professor nos 39 casos de `treino` e as do aluno nos 17 de `teste` e `validacao`. As respostas do LLM estão no cache versionado, então o lote roda de novo sem chamar o LLM.
 
 **Exemplo de grafo** (trecho de `PMC5137649_01`, [nós](data/processed/grafo/aluno/PMC5137649_01-nodes.csv) e [arestas](data/processed/grafo/aluno/PMC5137649_01-edges.csv)).
 

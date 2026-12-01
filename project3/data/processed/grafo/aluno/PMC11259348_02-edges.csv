@@ -6,63 +6,77 @@ PMC11259348_02,e4,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""a8""]]; evidenc
 PMC11259348_02,e5,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a9""]]; evidence_spans=[[443,460]]; char_start=443; char_end=460; evidence_text=specific antisera; confianca=1.0"
 PMC11259348_02,e6,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a10""]]; evidence_spans=[[465,489]]; char_start=465; char_end=489; evidence_text=molecular typing methods; confianca=1.0"
 PMC11259348_02,e7,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a11""]]; evidence_spans=[[545,568]]; char_start=545; char_end=568; evidence_text=Donath-Landsteiner test; confianca=1.0"
-PMC11259348_02,e8,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a12""]]; evidence_spans=[[570,596]]; char_start=570; char_end=596; evidence_text=Donath-Landsteiner antigen; confianca=1.0"
+PMC11259348_02,e8,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a12""],[""P1"",""a18""],[""P1"",""a65""]]; evidence_spans=[[570,596],[849,865],[3464,3473]]; char_start=570; char_end=596; evidence_text=Donath-Landsteiner antigen; confianca=1.0"
 PMC11259348_02,e9,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a15""],[""P1"",""a21""]]; evidence_spans=[[658,685],[1007,1034]]; char_start=658; char_end=685; evidence_text=Donath-Landsteiner antibody; confianca=1.0"
-PMC11259348_02,e10,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a18""]]; evidence_spans=[[849,865]]; char_start=849; char_end=865; evidence_text=P antigen status; confianca=1.0"
-PMC11259348_02,e11,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a19""]]; evidence_spans=[[875,889]]; char_start=875; char_end=889; evidence_text=red cell packs; confianca=1.0"
-PMC11259348_02,e12,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a20""]]; evidence_spans=[[905,946]]; char_start=905; char_end=946; evidence_text=group-specific donor red cell suspensions; confianca=1.0"
-PMC11259348_02,e13,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a28""]]; evidence_spans=[[1413,1422]]; char_start=1413; char_end=1422; evidence_text=red cells; confianca=1.0"
-PMC11259348_02,e14,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a29""]]; evidence_spans=[[1435,1477]]; char_start=1435; char_end=1477; evidence_text=Donath-Landsteiner antibody-positive serum; confianca=1.0"
-PMC11259348_02,e15,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a30""]]; evidence_spans=[[1485,1505]]; char_start=1485; char_end=1505; evidence_text=P-negative red cells; confianca=1.0"
-PMC11259348_02,e16,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a31""]]; evidence_spans=[[1531,1543]]; char_start=1531; char_end=1543; evidence_text=test control; confianca=1.0"
-PMC11259348_02,e17,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a39""]]; evidence_spans=[[1728,1753]]; char_start=1728; char_end=1753; evidence_text=antigen-antibody reaction; confianca=1.0"
-PMC11259348_02,e18,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a41""]]; evidence_spans=[[1821,1826]]; char_start=1821; char_end=1826; evidence_text=serum; confianca=1.0"
-PMC11259348_02,e19,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a42""]]; evidence_spans=[[1861,1872]]; char_start=1861; char_end=1872; evidence_text=blood group; confianca=1.0"
-PMC11259348_02,e20,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a43""],[""P1"",""a59""]]; evidence_spans=[[1878,1895],[3120,3137]]; char_start=1878; char_end=1895; evidence_text=supernatant color; confianca=1.0"
-PMC11259348_02,e21,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""a45""]]; evidence_spans=[[1949,1958]]; char_start=1949; char_end=1958; evidence_text=red cells; confianca=1.0"
-PMC11259348_02,e22,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a46""]]; evidence_spans=[[2130,2150]]; char_start=2130; char_end=2150; evidence_text=red cell suspensions; confianca=1.0"
-PMC11259348_02,e23,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a47""]]; evidence_spans=[[2198,2208]]; char_start=2198; char_end=2208; evidence_text=test tubes; confianca=1.0"
-PMC11259348_02,e24,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""a48""]]; evidence_spans=[[2255,2273]]; char_start=2255; char_end=2273; evidence_text=P1 cell suspension; confianca=1.0"
-PMC11259348_02,e25,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""a49""]]; evidence_spans=[[2287,2294]]; char_start=2287; char_end=2294; evidence_text=T1 test; confianca=1.0"
-PMC11259348_02,e26,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""a52""]]; evidence_spans=[[2472,2478]]; char_start=2472; char_end=2478; evidence_text=T1-T10; confianca=1.0"
-PMC11259348_02,e27,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""a53""],[""P1"",""a54""]]; evidence_spans=[[2582,2597],[2767,2782]]; char_start=2582; char_end=2597; evidence_text=cell suspension; confianca=1.0"
-PMC11259348_02,e28,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a55""]]; evidence_spans=[[2831,2837]]; char_start=2831; char_end=2837; evidence_text=T1-T10; confianca=1.0"
-PMC11259348_02,e29,P1,T10,TREATED_WITH,"mention_pairs=[[""P1"",""a56""]]; evidence_spans=[[2881,2892]]; char_start=2881; char_end=2892; evidence_text=crushed ice; confianca=1.0"
-PMC11259348_02,e30,P1,T11,TREATED_WITH,"mention_pairs=[[""P1"",""a57""]]; evidence_spans=[[3004,3015]]; char_start=3004; char_end=3015; evidence_text=centrifuged; confianca=1.0"
-PMC11259348_02,e31,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a58""]]; evidence_spans=[[3103,3114]]; char_start=3103; char_end=3114; evidence_text=serum color; confianca=1.0"
-PMC11259348_02,e32,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a65""]]; evidence_spans=[[3464,3473]]; char_start=3464; char_end=3473; evidence_text=P antigen; confianca=1.0"
-PMC11259348_02,e33,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a67""]]; evidence_spans=[[3514,3524]]; char_start=3514; char_end=3524; evidence_text=Whole test; confianca=1.0"
-PMC11259348_02,e34,F4,D1,SUPPORTS,"mention_pairs=[[""a6"",""a8""]]; evidence_spans=[[253,412]]; char_start=253; char_end=412; evidence_text=Donath-Landsteiner antibody present in the patient's serum. P antigen-negative red cell transfusion is an option for such situations to avoid further hemolysis; confianca=0.9064"
-PMC11259348_02,e35,E1,F1,REVEALS,"mention_pairs=[[""a1"",""a2""]]; evidence_spans=[[0,87]]; char_start=0; char_end=87; evidence_text=Transfusion reaction investigations excluded the presence of erythrocyte alloantibodies; confianca=0.9568"
-PMC11259348_02,e36,E1,F2,REVEALS,"mention_pairs=[[""a1"",""a3""]]; evidence_spans=[[0,111]]; char_start=0; char_end=111; evidence_text=Transfusion reaction investigations excluded the presence of erythrocyte alloantibodies and ABO incompatibility; confianca=0.9451"
-PMC11259348_02,e37,T1,F3,REVEALS,"mention_pairs=[[""a5"",""a4""]]; evidence_spans=[[165,220]]; char_start=165; char_end=220; evidence_text=exacerbations of hemolysis following blood transfusions; confianca=0.7941"
-PMC11259348_02,e38,T2,F4,REVEALS,"mention_pairs=[[""a7"",""a6""]]; evidence_spans=[[253,352]]; char_start=253; char_end=352; evidence_text=Donath-Landsteiner antibody present in the patient's serum. P antigen-negative red cell transfusion; confianca=0.7701"
-PMC11259348_02,e39,E5,R1,HAS_RESULT,"mention_pairs=[[""a12"",""a13""]]; evidence_spans=[[570,620]]; char_start=570; char_end=620; evidence_text=Donath-Landsteiner antigen (probably P specificity; confianca=0.8522"
-PMC11259348_02,e40,E6,R2,HAS_RESULT,"mention_pairs=[[""a15"",""a14""]]; evidence_spans=[[622,685]]; char_start=622; char_end=685; evidence_text=positive red cells are hemolyzed by Donath-Landsteiner antibody; confianca=0.9712"
-PMC11259348_02,e41,E6,F5,REVEALS,"mention_pairs=[[""a15"",""a16""],[""a21"",""a23""]]; evidence_spans=[[658,723],[1007,1198]]; char_start=658; char_end=723; evidence_text=Donath-Landsteiner antibody in the patient's serum. The hemolysis; confianca=0.9361"
-PMC11259348_02,e42,F5,A1,LOCATED_IN,"mention_pairs=[[""a16"",""a17""],[""a37"",""a36""]]; evidence_spans=[[714,799],[1654,1679]]; char_start=714; char_end=799; evidence_text=hemolysis is detected in the supernatant compared to the color of the patient's serum; confianca=0.9956"
-PMC11259348_02,e43,E6,F6,REVEALS,"mention_pairs=[[""a21"",""a22""]]; evidence_spans=[[1007,1131]]; char_start=1007; char_end=1131; evidence_text=Donath-Landsteiner antibody) and incubated at 0 C followed by 37 C, supernatant of the tubes containing P-positive red cells; confianca=0.9288"
-PMC11259348_02,e44,E8,F7,REVEALS,"mention_pairs=[[""a28"",""a24""]]; evidence_spans=[[1233,1422]]; char_start=1233; char_end=1422; evidence_text=color change following incubation need to carry P-negative red cells.
+PMC11259348_02,e10,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""a19""]]; evidence_spans=[[875,889]]; char_start=875; char_end=889; evidence_text=red cell packs; confianca=1.0"
+PMC11259348_02,e11,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""a20""],[""P1"",""a48""],[""P1"",""a53""],[""P1"",""a54""]]; evidence_spans=[[905,946],[2255,2273],[2582,2597],[2767,2782]]; char_start=905; char_end=946; evidence_text=group-specific donor red cell suspensions; confianca=1.0"
+PMC11259348_02,e12,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a28""]]; evidence_spans=[[1413,1422]]; char_start=1413; char_end=1422; evidence_text=red cells; confianca=1.0"
+PMC11259348_02,e13,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a29""]]; evidence_spans=[[1435,1477]]; char_start=1435; char_end=1477; evidence_text=Donath-Landsteiner antibody-positive serum; confianca=1.0"
+PMC11259348_02,e14,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a30""]]; evidence_spans=[[1485,1505]]; char_start=1485; char_end=1505; evidence_text=P-negative red cells; confianca=1.0"
+PMC11259348_02,e15,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a31""]]; evidence_spans=[[1531,1543]]; char_start=1531; char_end=1543; evidence_text=test control; confianca=1.0"
+PMC11259348_02,e16,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a39""]]; evidence_spans=[[1728,1753]]; char_start=1728; char_end=1753; evidence_text=antigen-antibody reaction; confianca=1.0"
+PMC11259348_02,e17,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a41""]]; evidence_spans=[[1821,1826]]; char_start=1821; char_end=1826; evidence_text=serum; confianca=1.0"
+PMC11259348_02,e18,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a42""]]; evidence_spans=[[1861,1872]]; char_start=1861; char_end=1872; evidence_text=blood group; confianca=1.0"
+PMC11259348_02,e19,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a43""],[""P1"",""a59""]]; evidence_spans=[[1878,1895],[3120,3137]]; char_start=1878; char_end=1895; evidence_text=supernatant color; confianca=1.0"
+PMC11259348_02,e20,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""a45""]]; evidence_spans=[[1949,1958]]; char_start=1949; char_end=1958; evidence_text=red cells; confianca=1.0"
+PMC11259348_02,e21,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a46""]]; evidence_spans=[[2130,2150]]; char_start=2130; char_end=2150; evidence_text=red cell suspensions; confianca=1.0"
+PMC11259348_02,e22,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a47""]]; evidence_spans=[[2198,2208]]; char_start=2198; char_end=2208; evidence_text=test tubes; confianca=1.0"
+PMC11259348_02,e23,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""a49""]]; evidence_spans=[[2287,2294]]; char_start=2287; char_end=2294; evidence_text=T1 test; confianca=1.0"
+PMC11259348_02,e24,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""a52""]]; evidence_spans=[[2472,2478]]; char_start=2472; char_end=2478; evidence_text=T1-T10; confianca=1.0"
+PMC11259348_02,e25,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a55""]]; evidence_spans=[[2831,2837]]; char_start=2831; char_end=2837; evidence_text=T1-T10; confianca=1.0"
+PMC11259348_02,e26,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""a56""]]; evidence_spans=[[2881,2892]]; char_start=2881; char_end=2892; evidence_text=crushed ice; confianca=1.0"
+PMC11259348_02,e27,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""a57""]]; evidence_spans=[[3004,3015]]; char_start=3004; char_end=3015; evidence_text=centrifuged; confianca=1.0"
+PMC11259348_02,e28,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a58""]]; evidence_spans=[[3103,3114]]; char_start=3103; char_end=3114; evidence_text=serum color; confianca=1.0"
+PMC11259348_02,e29,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""a67""]]; evidence_spans=[[3514,3524]]; char_start=3514; char_end=3524; evidence_text=Whole test; confianca=1.0"
+PMC11259348_02,e30,F4,D1,SUPPORTS,"mention_pairs=[[""a6"",""a8""]]; evidence_spans=[[253,412]]; char_start=253; char_end=412; evidence_text=Donath-Landsteiner antibody present in the patient's serum. P antigen-negative red cell transfusion is an option for such situations to avoid further hemolysis; confianca=0.9064"
+PMC11259348_02,e31,E1,F1,REVEALS,"mention_pairs=[[""a1"",""a2""]]; evidence_spans=[[0,87]]; char_start=0; char_end=87; evidence_text=Transfusion reaction investigations excluded the presence of erythrocyte alloantibodies; confianca=0.9568"
+PMC11259348_02,e32,E1,F2,REVEALS,"mention_pairs=[[""a1"",""a3""]]; evidence_spans=[[0,111]]; char_start=0; char_end=111; evidence_text=Transfusion reaction investigations excluded the presence of erythrocyte alloantibodies and ABO incompatibility; confianca=0.9451"
+PMC11259348_02,e33,T1,F3,REVEALS,"mention_pairs=[[""a5"",""a4""]]; evidence_spans=[[165,220]]; char_start=165; char_end=220; evidence_text=exacerbations of hemolysis following blood transfusions; confianca=0.7941"
+PMC11259348_02,e34,T2,F4,REVEALS,"mention_pairs=[[""a7"",""a6""]]; evidence_spans=[[253,352]]; char_start=253; char_end=352; evidence_text=Donath-Landsteiner antibody present in the patient's serum. P antigen-negative red cell transfusion; confianca=0.7701"
+PMC11259348_02,e35,E5,R1,HAS_RESULT,"mention_pairs=[[""a12"",""a13""]]; evidence_spans=[[570,620]]; char_start=570; char_end=620; evidence_text=Donath-Landsteiner antigen (probably P specificity; confianca=0.8522"
+PMC11259348_02,e36,E6,R2,HAS_RESULT,"mention_pairs=[[""a15"",""a14""]]; evidence_spans=[[622,685]]; char_start=622; char_end=685; evidence_text=positive red cells are hemolyzed by Donath-Landsteiner antibody; confianca=0.9712"
+PMC11259348_02,e37,E6,F3,REVEALS,"mention_pairs=[[""a15"",""a16""],[""a21"",""a23""]]; evidence_spans=[[658,723],[1007,1198]]; char_start=658; char_end=723; evidence_text=Donath-Landsteiner antibody in the patient's serum. The hemolysis; confianca=0.9361"
+PMC11259348_02,e38,F3,A1,LOCATED_IN,"mention_pairs=[[""a16"",""a17""],[""a37"",""a36""]]; evidence_spans=[[714,799],[1654,1679]]; char_start=714; char_end=799; evidence_text=hemolysis is detected in the supernatant compared to the color of the patient's serum; confianca=0.9956"
+PMC11259348_02,e39,E6,F5,REVEALS,"mention_pairs=[[""a21"",""a22""]]; evidence_spans=[[1007,1131]]; char_start=1007; char_end=1131; evidence_text=Donath-Landsteiner antibody) and incubated at 0 C followed by 37 C, supernatant of the tubes containing P-positive red cells; confianca=0.9288"
+PMC11259348_02,e40,E7,F6,REVEALS,"mention_pairs=[[""a28"",""a24""]]; evidence_spans=[[1233,1422]]; char_start=1233; char_end=1422; evidence_text=color change following incubation need to carry P-negative red cells.
 Ideally, positive and negative controls should be run in parallel to the test using P-positive and P-negative red cells; confianca=0.9765"
-PMC11259348_02,e45,E8,F8,REVEALS,"mention_pairs=[[""a28"",""a25""]]; evidence_spans=[[1281,1422]]; char_start=1281; char_end=1422; evidence_text=P-negative red cells.
+PMC11259348_02,e41,E7,F7,REVEALS,"mention_pairs=[[""a28"",""a25""]]; evidence_spans=[[1281,1422]]; char_start=1281; char_end=1422; evidence_text=P-negative red cells.
 Ideally, positive and negative controls should be run in parallel to the test using P-positive and P-negative red cells; confianca=0.98"
-PMC11259348_02,e46,E8,R2,HAS_RESULT,"mention_pairs=[[""a28"",""a26""]]; evidence_spans=[[1312,1422]]; char_start=1312; char_end=1422; evidence_text=positive and negative controls should be run in parallel to the test using P-positive and P-negative red cells; confianca=0.9132"
-PMC11259348_02,e47,E8,R3,HAS_RESULT,"mention_pairs=[[""a28"",""a27""]]; evidence_spans=[[1387,1422]]; char_start=1387; char_end=1422; evidence_text=P-positive and P-negative red cells; confianca=0.9674"
-PMC11259348_02,e48,E11,R2,HAS_RESULT,"mention_pairs=[[""a31"",""a32""]]; evidence_spans=[[1531,1581]]; char_start=1531; char_end=1581; evidence_text=test control was performed as follows. In positive; confianca=0.8662"
-PMC11259348_02,e49,E11,F6,REVEALS,"mention_pairs=[[""a31"",""a33""]]; evidence_spans=[[1531,1611]]; char_start=1531; char_end=1611; evidence_text=test control was performed as follows. In positive control, P-positive red cells; confianca=0.9574"
-PMC11259348_02,e50,E11,F9,REVEALS,"mention_pairs=[[""a31"",""a34""]]; evidence_spans=[[1531,1624]]; char_start=1531; char_end=1624; evidence_text=test control was performed as follows. In positive control, P-positive red cells are mixed in; confianca=0.9483"
-PMC11259348_02,e51,E11,R4,HAS_RESULT,"mention_pairs=[[""a31"",""a35""]]; evidence_spans=[[1531,1634]]; char_start=1531; char_end=1634; evidence_text=test control was performed as follows. In positive control, P-positive red cells are mixed in 1:9 ratio; confianca=0.7698"
-PMC11259348_02,e52,E12,F5,REVEALS,"mention_pairs=[[""a39"",""a37""]]; evidence_spans=[[1670,1753]]; char_start=1670; char_end=1753; evidence_text=hemolysis and a color change of the supernatant following antigen-antibody reaction; confianca=0.9892"
-PMC11259348_02,e53,E12,F10,REVEALS,"mention_pairs=[[""a39"",""a38""]]; evidence_spans=[[1686,1753]]; char_start=1686; char_end=1753; evidence_text=color change of the supernatant following antigen-antibody reaction; confianca=0.989"
-PMC11259348_02,e54,E13,R5,HAS_RESULT,"mention_pairs=[[""a41"",""a40""]]; evidence_spans=[[1781,1826]]; char_start=1781; char_end=1826; evidence_text=P-positive cells are reacted with fresh serum; confianca=0.9732"
-PMC11259348_02,e55,T5,F11,REVEALS,"mention_pairs=[[""a45"",""a44""]]; evidence_spans=[[1938,1958]]; char_start=1938; char_end=1958; evidence_text=P-positive red cells; confianca=0.81"
-PMC11259348_02,e56,T7,A2,LOCATED_IN,"mention_pairs=[[""a49"",""a50""]]; evidence_spans=[[2287,2379]]; char_start=2287; char_end=2379; evidence_text=T1 test tube and followed the same procedure for the rest of cell suspensions (e.g., from P2; confianca=0.5733"
-PMC11259348_02,e57,T8,A3,LOCATED_IN,"mention_pairs=[[""a52"",""a51""]]; evidence_spans=[[2383,2478]]; char_start=2383; char_end=2478; evidence_text=T2, P3 to T3,...)
+PMC11259348_02,e42,E7,R2,HAS_RESULT,"mention_pairs=[[""a28"",""a26""]]; evidence_spans=[[1312,1422]]; char_start=1312; char_end=1422; evidence_text=positive and negative controls should be run in parallel to the test using P-positive and P-negative red cells; confianca=0.9132"
+PMC11259348_02,e43,E7,R3,HAS_RESULT,"mention_pairs=[[""a28"",""a27""]]; evidence_spans=[[1387,1422]]; char_start=1387; char_end=1422; evidence_text=P-positive and P-negative red cells; confianca=0.9674"
+PMC11259348_02,e44,E10,R2,HAS_RESULT,"mention_pairs=[[""a31"",""a32""]]; evidence_spans=[[1531,1581]]; char_start=1531; char_end=1581; evidence_text=test control was performed as follows. In positive; confianca=0.8662"
+PMC11259348_02,e45,E10,F5,REVEALS,"mention_pairs=[[""a31"",""a33""]]; evidence_spans=[[1531,1611]]; char_start=1531; char_end=1611; evidence_text=test control was performed as follows. In positive control, P-positive red cells; confianca=0.9574"
+PMC11259348_02,e46,E10,F8,REVEALS,"mention_pairs=[[""a31"",""a34""]]; evidence_spans=[[1531,1624]]; char_start=1531; char_end=1624; evidence_text=test control was performed as follows. In positive control, P-positive red cells are mixed in; confianca=0.9483"
+PMC11259348_02,e47,E10,R4,HAS_RESULT,"mention_pairs=[[""a31"",""a35""]]; evidence_spans=[[1531,1634]]; char_start=1531; char_end=1634; evidence_text=test control was performed as follows. In positive control, P-positive red cells are mixed in 1:9 ratio; confianca=0.7698"
+PMC11259348_02,e48,E11,F3,REVEALS,"mention_pairs=[[""a39"",""a37""]]; evidence_spans=[[1670,1753]]; char_start=1670; char_end=1753; evidence_text=hemolysis and a color change of the supernatant following antigen-antibody reaction; confianca=0.9892"
+PMC11259348_02,e49,E11,F9,REVEALS,"mention_pairs=[[""a39"",""a38""]]; evidence_spans=[[1686,1753]]; char_start=1686; char_end=1753; evidence_text=color change of the supernatant following antigen-antibody reaction; confianca=0.989"
+PMC11259348_02,e50,E12,R5,HAS_RESULT,"mention_pairs=[[""a41"",""a40""]]; evidence_spans=[[1781,1826]]; char_start=1781; char_end=1826; evidence_text=P-positive cells are reacted with fresh serum; confianca=0.9732"
+PMC11259348_02,e51,T5,F10,REVEALS,"mention_pairs=[[""a45"",""a44""]]; evidence_spans=[[1938,1958]]; char_start=1938; char_end=1958; evidence_text=P-positive red cells; confianca=0.81"
+PMC11259348_02,e52,T6,A2,LOCATED_IN,"mention_pairs=[[""a49"",""a50""]]; evidence_spans=[[2287,2379]]; char_start=2287; char_end=2379; evidence_text=T1 test tube and followed the same procedure for the rest of cell suspensions (e.g., from P2; confianca=0.5733"
+PMC11259348_02,e53,T7,A3,LOCATED_IN,"mention_pairs=[[""a52"",""a51""]]; evidence_spans=[[2383,2478]]; char_start=2383; char_end=2478; evidence_text=T2, P3 to T3,...)
 Then, nine volumes of 37 C separated patient's serum was added to each T1-T10; confianca=0.9484"
-PMC11259348_02,e58,E15,R6,HAS_RESULT,"mention_pairs=[[""a59"",""a60""]]; evidence_spans=[[3120,3172]]; char_start=3120; char_end=3172; evidence_text=supernatant color of the positive control was darker; confianca=0.8442"
-PMC11259348_02,e59,E15,F12,REVEALS,"mention_pairs=[[""a59"",""a61""]]; evidence_spans=[[3120,3296]]; char_start=3120; char_end=3296; evidence_text=supernatant color of the positive control was darker compared to the patient's serum, while in the negative control, color was similar to the patient's serum
+PMC11259348_02,e54,E14,R6,HAS_RESULT,"mention_pairs=[[""a59"",""a60""]]; evidence_spans=[[3120,3172]]; char_start=3120; char_end=3172; evidence_text=supernatant color of the positive control was darker; confianca=0.8442"
+PMC11259348_02,e55,E14,F3,REVEALS,"mention_pairs=[[""a59"",""a61""]]; evidence_spans=[[3120,3296]]; char_start=3120; char_end=3296; evidence_text=supernatant color of the positive control was darker compared to the patient's serum, while in the negative control, color was similar to the patient's serum
 Enhanced hemolysis; confianca=0.8969"
-PMC11259348_02,e60,F13,A4,LOCATED_IN,"mention_pairs=[[""a64"",""a66""]]; evidence_spans=[[3460,3490]]; char_start=3460; char_end=3490; evidence_text=for P antigen in the red cells; confianca=0.9673"
-PMC11259348_02,e61,E20,F7,REVEALS,"mention_pairs=[[""a65"",""a62""]]; evidence_spans=[[3388,3473]]; char_start=3388; char_end=3473; evidence_text=color change compared to the patient's serum, indicating the negativity for P antigen; confianca=0.9847"
-PMC11259348_02,e62,E20,R7,HAS_RESULT,"mention_pairs=[[""a65"",""a63""]]; evidence_spans=[[3449,3473]]; char_start=3449; char_end=3473; evidence_text=negativity for P antigen; confianca=0.9702"
-PMC11259348_02,e63,E20,F13,REVEALS,"mention_pairs=[[""a65"",""a64""]]; evidence_spans=[[3460,3473]]; char_start=3460; char_end=3473; evidence_text=for P antigen; confianca=0.9852"
+PMC11259348_02,e56,F11,A4,LOCATED_IN,"mention_pairs=[[""a64"",""a66""]]; evidence_spans=[[3460,3490]]; char_start=3460; char_end=3490; evidence_text=for P antigen in the red cells; confianca=0.9673"
+PMC11259348_02,e57,E5,F6,REVEALS,"mention_pairs=[[""a65"",""a62""]]; evidence_spans=[[3388,3473]]; char_start=3388; char_end=3473; evidence_text=color change compared to the patient's serum, indicating the negativity for P antigen; confianca=0.9847"
+PMC11259348_02,e58,E5,R7,HAS_RESULT,"mention_pairs=[[""a65"",""a63""]]; evidence_spans=[[3449,3473]]; char_start=3449; char_end=3473; evidence_text=negativity for P antigen; confianca=0.9702"
+PMC11259348_02,e59,E5,F11,REVEALS,"mention_pairs=[[""a65"",""a64""]]; evidence_spans=[[3460,3473]]; char_start=3460; char_end=3473; evidence_text=for P antigen; confianca=0.9852"
+PMC11259348_02,e60,E1,C1,SAME_AS,
+PMC11259348_02,e61,F1,C2,SAME_AS,
+PMC11259348_02,e62,F3,C3,SAME_AS,
+PMC11259348_02,e63,T1,C4,SAME_AS,
+PMC11259348_02,e64,D1,C3,SAME_AS,
+PMC11259348_02,e65,E2,C5,SAME_AS,
+PMC11259348_02,e66,E3,C6,SAME_AS,
+PMC11259348_02,e67,E5,C7,SAME_AS,
+PMC11259348_02,e68,A1,C8,SAME_AS,
+PMC11259348_02,e69,T4,C9,SAME_AS,
+PMC11259348_02,e70,E7,C10,SAME_AS,
+PMC11259348_02,e71,E12,C8,SAME_AS,
+PMC11259348_02,e72,E13,C11,SAME_AS,
+PMC11259348_02,e73,T5,C10,SAME_AS,
+PMC11259348_02,e74,E15,C9,SAME_AS,
+PMC11259348_02,e75,T8,C12,SAME_AS,
+PMC11259348_02,e76,R7,C13,SAME_AS,
+PMC11259348_02,e77,A4,C10,SAME_AS,

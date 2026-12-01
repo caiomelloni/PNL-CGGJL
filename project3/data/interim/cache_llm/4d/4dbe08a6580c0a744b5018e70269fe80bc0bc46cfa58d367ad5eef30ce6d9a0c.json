@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"thrombotic microangiopathy (TMA)\", \"score\": 0.25, \"casos_fonte\": [\"fonte_3\"]}, {\"rotulo\": \"SLE\", \"score\": 0.15, \"casos_fonte\": [\"fonte_3\"]}]}", "tokens_entrada": 3376, "tokens_saida": 524, "segundos": 5.408121958025731, "custo_usd": 0.01874}

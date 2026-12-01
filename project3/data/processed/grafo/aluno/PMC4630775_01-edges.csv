@@ -22,3 +22,12 @@ PMC4630775_01,e17,F3,A2,LOCATED_IN,"mention_pairs=[[""a7"",""a8""]]; evidence_sp
 PMC4630775_01,e18,F3,A3,LOCATED_IN,"mention_pairs=[[""a7"",""a9""]]; evidence_spans=[[184,240]]; char_start=184; char_end=240; evidence_text=leathery appearance of the skin to the right dorsal hand; confianca=0.9542"
 PMC4630775_01,e19,F4,A4,LOCATED_IN,"mention_pairs=[[""a11"",""a10""]]; evidence_spans=[[245,288]]; char_start=245; char_end=288; evidence_text=circumferential forearm with frank ischemia; confianca=0.9955"
 PMC4630775_01,e20,F4,A5,LOCATED_IN,"mention_pairs=[[""a11"",""a12""]]; evidence_spans=[[274,301]]; char_start=274; char_end=301; evidence_text=frank ischemia to the thumb; confianca=0.9468"
+PMC4630775_01,e21,T1,C1,SAME_AS,
+PMC4630775_01,e22,D1,C2,SAME_AS,
+PMC4630775_01,e23,F1,C3,SAME_AS,
+PMC4630775_01,e24,A1,C4,SAME_AS,
+PMC4630775_01,e25,A2,C5,SAME_AS,
+PMC4630775_01,e26,A3,C6,SAME_AS,
+PMC4630775_01,e27,A4,C7,SAME_AS,
+PMC4630775_01,e28,F4,C8,SAME_AS,
+PMC4630775_01,e29,D2,C9,SAME_AS,

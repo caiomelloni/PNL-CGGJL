@@ -32,133 +32,207 @@ PMC4835621_01,e30,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m50""]]; eviden
 PMC4835621_01,e31,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m51""]]; evidence_spans=[[1616,1638]]; char_start=1616; char_end=1638; evidence_text=white blood cell count; confianca=1.0"
 PMC4835621_01,e32,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m54""]]; evidence_spans=[[1671,1682]]; char_start=1671; char_end=1682; evidence_text=neutrophils; confianca=1.0"
 PMC4835621_01,e33,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m55""]]; evidence_spans=[[1684,1694]]; char_start=1684; char_end=1694; evidence_text=hemoglobin; confianca=1.0"
-PMC4835621_01,e34,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m57""]]; evidence_spans=[[1715,1738]]; char_start=1715; char_end=1738; evidence_text=mean corpuscular volume; confianca=1.0"
-PMC4835621_01,e35,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m58""]]; evidence_spans=[[1740,1743]]; char_start=1740; char_end=1743; evidence_text=MVC; confianca=1.0"
-PMC4835621_01,e36,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m60""]]; evidence_spans=[[1767,1785]]; char_start=1767; char_end=1785; evidence_text=reticulocyte count; confianca=1.0"
-PMC4835621_01,e37,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m62""]]; evidence_spans=[[1795,1814]]; char_start=1795; char_end=1814; evidence_text=Thrombocytes levels; confianca=1.0"
-PMC4835621_01,e38,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m66""]]; evidence_spans=[[1892,1914]]; char_start=1892; char_end=1914; evidence_text=peripheral blood smear; confianca=1.0"
-PMC4835621_01,e39,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m67""]]; evidence_spans=[[1916,1937]]; char_start=1916; char_end=1937; evidence_text=Coagulation functions; confianca=1.0"
-PMC4835621_01,e40,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m68""]]; evidence_spans=[[1942,1952]]; char_start=1942; char_end=1952; evidence_text=fibrinogen; confianca=1.0"
-PMC4835621_01,e41,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m70""]]; evidence_spans=[[1984,1999]]; char_start=1984; char_end=1999; evidence_text=Blood chemistry; confianca=1.0"
-PMC4835621_01,e42,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m71""]]; evidence_spans=[[2016,2026]]; char_start=2016; char_end=2026; evidence_text=creatinine; confianca=1.0"
-PMC4835621_01,e43,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m72""]]; evidence_spans=[[2031,2051]]; char_start=2031; char_end=2051; evidence_text=liver function tests; confianca=1.0"
-PMC4835621_01,e44,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m73""]]; evidence_spans=[[2053,2074]]; char_start=2053; char_end=2074; evidence_text=Lactate dehydrogenase; confianca=1.0"
-PMC4835621_01,e45,P1,E22,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m74""]]; evidence_spans=[[2076,2079]]; char_start=2076; char_end=2079; evidence_text=LDH; confianca=1.0"
-PMC4835621_01,e46,P1,E23,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m77""]]; evidence_spans=[[2115,2132]]; char_start=2115; char_end=2132; evidence_text=Serum haptoglobin; confianca=1.0"
-PMC4835621_01,e47,P1,E24,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m80""]]; evidence_spans=[[2173,2187]]; char_start=2173; char_end=2187; evidence_text=autoantibodies; confianca=1.0"
-PMC4835621_01,e48,P1,E25,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m81""]]; evidence_spans=[[2196,2207]]; char_start=2196; char_end=2207; evidence_text=Coombs test; confianca=1.0"
-PMC4835621_01,e49,P1,E26,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m82""]]; evidence_spans=[[2223,2245]]; char_start=2223; char_end=2245; evidence_text=ADAMTS13 activity test; confianca=1.0"
-PMC4835621_01,e50,P1,E27,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m85""]]; evidence_spans=[[2278,2297]]; char_start=2278; char_end=2297; evidence_text=ADAMTS13 antibodies; confianca=1.0"
-PMC4835621_01,e51,P1,E28,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m86""]]; evidence_spans=[[2299,2317]]; char_start=2299; char_end=2317; evidence_text=Bone marrow biopsy; confianca=1.0"
-PMC4835621_01,e52,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m89""],[""P1"",""m131""]]; evidence_spans=[[2452,2455],[3741,3744]]; char_start=2452; char_end=2455; evidence_text=TTP; confianca=1.0"
-PMC4835621_01,e53,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m90""]]; evidence_spans=[[2496,2510]]; char_start=2496; char_end=2510; evidence_text=plasmapheresis; confianca=1.0"
-PMC4835621_01,e54,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m91""]]; evidence_spans=[[2517,2533]]; char_start=2517; char_end=2533; evidence_text=femoral catheter; confianca=1.0"
-PMC4835621_01,e55,P1,M6,TREATED_WITH,"mention_pairs=[[""P1"",""m92""]]; evidence_spans=[[2535,2542]]; char_start=2535; char_end=2542; evidence_text=Steroid; confianca=1.0"
-PMC4835621_01,e56,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m93""]]; evidence_spans=[[2599,2609]]; char_start=2599; char_end=2609; evidence_text=malignancy; confianca=1.0"
-PMC4835621_01,e57,P1,E29,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m94""]]; evidence_spans=[[2612,2631]]; char_start=2612; char_end=2631; evidence_text=computed tomography; confianca=1.0"
-PMC4835621_01,e58,P1,E30,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m95""]]; evidence_spans=[[2633,2635]]; char_start=2633; char_end=2635; evidence_text=CT; confianca=1.0"
-PMC4835621_01,e59,P1,E31,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m100""]]; evidence_spans=[[2769,2775]]; char_start=2769; char_end=2775; evidence_text=PET CT; confianca=1.0"
-PMC4835621_01,e60,P1,M7,TREATED_WITH,"mention_pairs=[[""P1"",""m107""]]; evidence_spans=[[2997,3006]]; char_start=2997; char_end=3006; evidence_text=rituximab; confianca=1.0"
-PMC4835621_01,e61,P1,E32,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m109""],[""P1"",""m134""]]; evidence_spans=[[3059,3074],[3759,3774]]; char_start=3059; char_end=3074; evidence_text=platelets count; confianca=1.0"
-PMC4835621_01,e62,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m110""]]; evidence_spans=[[3082,3114]]; char_start=3082; char_end=3114; evidence_text=clinical significant improvement; confianca=1.0"
-PMC4835621_01,e63,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m111""]]; evidence_spans=[[3163,3183]]; char_start=3163; char_end=3183; evidence_text=deep vein thrombosis; confianca=1.0"
-PMC4835621_01,e64,P1,M8,TREATED_WITH,"mention_pairs=[[""P1"",""m112""]]; evidence_spans=[[3203,3231]]; char_start=3203; char_end=3231; evidence_text=low molecular weight heparin; confianca=1.0"
-PMC4835621_01,e65,P1,M9,TREATED_WITH,"mention_pairs=[[""P1"",""m113""]]; evidence_spans=[[3233,3237]]; char_start=3233; char_end=3237; evidence_text=LMWH; confianca=1.0"
-PMC4835621_01,e66,P1,E33,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m114""]]; evidence_spans=[[3281,3299]]; char_start=3281; char_end=3299; evidence_text=gastroduodenoscopy; confianca=1.0"
-PMC4835621_01,e67,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m118""]]; evidence_spans=[[3403,3412]]; char_start=3403; char_end=3412; evidence_text=gastritis; confianca=1.0"
-PMC4835621_01,e68,P1,E34,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m119""]]; evidence_spans=[[3414,3428]]; char_start=3414; char_end=3428; evidence_text=Gastric biopsy; confianca=1.0"
-PMC4835621_01,e69,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m120""]]; evidence_spans=[[3435,3468]]; char_start=3435; char_end=3468; evidence_text=moderate active chronic gastritis; confianca=1.0"
-PMC4835621_01,e70,P1,E35,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m123""]]; evidence_spans=[[3528,3539]]; char_start=3528; char_end=3539; evidence_text=Colonoscopy; confianca=1.0"
-PMC4835621_01,e71,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m125""]]; evidence_spans=[[3615,3629]]; char_start=3615; char_end=3629; evidence_text=triple-therapy; confianca=1.0"
-PMC4835621_01,e72,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m126""]]; evidence_spans=[[3615,3636]]; char_start=3615; char_end=3636; evidence_text=triple-therapy regime; confianca=1.0"
-PMC4835621_01,e73,P1,M10,TREATED_WITH,"mention_pairs=[[""P1"",""m127""]]; evidence_spans=[[3651,3661]]; char_start=3651; char_end=3661; evidence_text=omeprazole; confianca=1.0"
-PMC4835621_01,e74,P1,M11,TREATED_WITH,"mention_pairs=[[""P1"",""m128""]]; evidence_spans=[[3663,3674]]; char_start=3663; char_end=3674; evidence_text=amoxicillin; confianca=1.0"
-PMC4835621_01,e75,P1,M12,TREATED_WITH,"mention_pairs=[[""P1"",""m129""]]; evidence_spans=[[3680,3694]]; char_start=3680; char_end=3694; evidence_text=clarithromycin; confianca=1.0"
-PMC4835621_01,e76,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m130""]]; evidence_spans=[[3721,3740]]; char_start=3721; char_end=3740; evidence_text=antibiotics therapy; confianca=1.0"
-PMC4835621_01,e77,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m132""]]; evidence_spans=[[3745,3754]]; char_start=3745; char_end=3754; evidence_text=regressed; confianca=1.0"
-PMC4835621_01,e78,P1,E36,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m133""]]; evidence_spans=[[3759,3768]]; char_start=3759; char_end=3768; evidence_text=platelets; confianca=1.0"
-PMC4835621_01,e79,P1,E37,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m136""]]; evidence_spans=[[3822,3841]]; char_start=3822; char_end=3841; evidence_text=reticulocytes count; confianca=1.0"
-PMC4835621_01,e80,P1,E38,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m137""]]; evidence_spans=[[3846,3856]]; char_start=3846; char_end=3856; evidence_text=LDH levels; confianca=1.0"
-PMC4835621_01,e81,P1,E39,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m143""]]; evidence_spans=[[4023,4041]]; char_start=4023; char_end=4041; evidence_text=haptoglobin levels; confianca=1.0"
-PMC4835621_01,e82,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m145""]]; evidence_spans=[[4053,4072]]; char_start=4053; char_end=4072; evidence_text=eradication therapy; confianca=1.0"
-PMC4835621_01,e83,P1,O3,HAS_OUTCOME,"mention_pairs=[[""P1"",""m148""]]; evidence_spans=[[4158,4162]]; char_start=4158; char_end=4162; evidence_text=well; confianca=1.0"
-PMC4835621_01,e84,P1,S14,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m149""]]; evidence_spans=[[4176,4186]]; char_start=4176; char_end=4186; evidence_text=complaints; confianca=1.0"
-PMC4835621_01,e85,P1,E40,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m150""]]; evidence_spans=[[4188,4199]]; char_start=4188; char_end=4199; evidence_text=Blood count; confianca=1.0"
-PMC4835621_01,e86,P1,S15,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m152""]]; evidence_spans=[[4272,4280]]; char_start=4272; char_end=4280; evidence_text=symptoms; confianca=1.0"
-PMC4835621_01,e87,F12,D1,SUPPORTS,"mention_pairs=[[""m87"",""m89""]]; evidence_spans=[[2331,2455]]; char_start=2331; char_end=2455; evidence_text=slightly hypercellular marrow for the patient's age, with no other significant changes.
+PMC4835621_01,e34,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m57""],[""P1"",""m58""]]; evidence_spans=[[1715,1738],[1740,1743]]; char_start=1715; char_end=1738; evidence_text=mean corpuscular volume; confianca=1.0"
+PMC4835621_01,e35,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m60""],[""P1"",""m136""]]; evidence_spans=[[1767,1785],[3822,3841]]; char_start=1767; char_end=1785; evidence_text=reticulocyte count; confianca=1.0"
+PMC4835621_01,e36,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m62""],[""P1"",""m109""],[""P1"",""m133""],[""P1"",""m134""]]; evidence_spans=[[1795,1814],[3059,3074],[3759,3768],[3759,3774]]; char_start=1795; char_end=1814; evidence_text=Thrombocytes levels; confianca=1.0"
+PMC4835621_01,e37,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m66""]]; evidence_spans=[[1892,1914]]; char_start=1892; char_end=1914; evidence_text=peripheral blood smear; confianca=1.0"
+PMC4835621_01,e38,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m67""]]; evidence_spans=[[1916,1937]]; char_start=1916; char_end=1937; evidence_text=Coagulation functions; confianca=1.0"
+PMC4835621_01,e39,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m68""]]; evidence_spans=[[1942,1952]]; char_start=1942; char_end=1952; evidence_text=fibrinogen; confianca=1.0"
+PMC4835621_01,e40,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m70""]]; evidence_spans=[[1984,1999]]; char_start=1984; char_end=1999; evidence_text=Blood chemistry; confianca=1.0"
+PMC4835621_01,e41,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m71""]]; evidence_spans=[[2016,2026]]; char_start=2016; char_end=2026; evidence_text=creatinine; confianca=1.0"
+PMC4835621_01,e42,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m72""]]; evidence_spans=[[2031,2051]]; char_start=2031; char_end=2051; evidence_text=liver function tests; confianca=1.0"
+PMC4835621_01,e43,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m73""],[""P1"",""m74""]]; evidence_spans=[[2053,2074],[2076,2079]]; char_start=2053; char_end=2074; evidence_text=Lactate dehydrogenase; confianca=1.0"
+PMC4835621_01,e44,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m77""],[""P1"",""m143""]]; evidence_spans=[[2115,2132],[4023,4041]]; char_start=2115; char_end=2132; evidence_text=Serum haptoglobin; confianca=1.0"
+PMC4835621_01,e45,P1,E22,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m80""]]; evidence_spans=[[2173,2187]]; char_start=2173; char_end=2187; evidence_text=autoantibodies; confianca=1.0"
+PMC4835621_01,e46,P1,E23,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m81""]]; evidence_spans=[[2196,2207]]; char_start=2196; char_end=2207; evidence_text=Coombs test; confianca=1.0"
+PMC4835621_01,e47,P1,E24,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m82""]]; evidence_spans=[[2223,2245]]; char_start=2223; char_end=2245; evidence_text=ADAMTS13 activity test; confianca=1.0"
+PMC4835621_01,e48,P1,E25,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m85""]]; evidence_spans=[[2278,2297]]; char_start=2278; char_end=2297; evidence_text=ADAMTS13 antibodies; confianca=1.0"
+PMC4835621_01,e49,P1,E26,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m86""]]; evidence_spans=[[2299,2317]]; char_start=2299; char_end=2317; evidence_text=Bone marrow biopsy; confianca=1.0"
+PMC4835621_01,e50,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m89""],[""P1"",""m131""]]; evidence_spans=[[2452,2455],[3741,3744]]; char_start=2452; char_end=2455; evidence_text=TTP; confianca=1.0"
+PMC4835621_01,e51,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m90""]]; evidence_spans=[[2496,2510]]; char_start=2496; char_end=2510; evidence_text=plasmapheresis; confianca=1.0"
+PMC4835621_01,e52,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m91""]]; evidence_spans=[[2517,2533]]; char_start=2517; char_end=2533; evidence_text=femoral catheter; confianca=1.0"
+PMC4835621_01,e53,P1,M6,TREATED_WITH,"mention_pairs=[[""P1"",""m92""]]; evidence_spans=[[2535,2542]]; char_start=2535; char_end=2542; evidence_text=Steroid; confianca=1.0"
+PMC4835621_01,e54,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m93""]]; evidence_spans=[[2599,2609]]; char_start=2599; char_end=2609; evidence_text=malignancy; confianca=1.0"
+PMC4835621_01,e55,P1,E27,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m94""],[""P1"",""m95""]]; evidence_spans=[[2612,2631],[2633,2635]]; char_start=2612; char_end=2631; evidence_text=computed tomography; confianca=1.0"
+PMC4835621_01,e56,P1,E28,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m100""]]; evidence_spans=[[2769,2775]]; char_start=2769; char_end=2775; evidence_text=PET CT; confianca=1.0"
+PMC4835621_01,e57,P1,M7,TREATED_WITH,"mention_pairs=[[""P1"",""m107""]]; evidence_spans=[[2997,3006]]; char_start=2997; char_end=3006; evidence_text=rituximab; confianca=1.0"
+PMC4835621_01,e58,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m110""]]; evidence_spans=[[3082,3114]]; char_start=3082; char_end=3114; evidence_text=clinical significant improvement; confianca=1.0"
+PMC4835621_01,e59,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m111""]]; evidence_spans=[[3163,3183]]; char_start=3163; char_end=3183; evidence_text=deep vein thrombosis; confianca=1.0"
+PMC4835621_01,e60,P1,M8,TREATED_WITH,"mention_pairs=[[""P1"",""m112""],[""P1"",""m113""]]; evidence_spans=[[3203,3231],[3233,3237]]; char_start=3203; char_end=3231; evidence_text=low molecular weight heparin; confianca=1.0"
+PMC4835621_01,e61,P1,E29,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m114""]]; evidence_spans=[[3281,3299]]; char_start=3281; char_end=3299; evidence_text=gastroduodenoscopy; confianca=1.0"
+PMC4835621_01,e62,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m118""],[""P1"",""m120""]]; evidence_spans=[[3403,3412],[3435,3468]]; char_start=3403; char_end=3412; evidence_text=gastritis; confianca=1.0"
+PMC4835621_01,e63,P1,E30,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m119""]]; evidence_spans=[[3414,3428]]; char_start=3414; char_end=3428; evidence_text=Gastric biopsy; confianca=1.0"
+PMC4835621_01,e64,P1,E31,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m123""]]; evidence_spans=[[3528,3539]]; char_start=3528; char_end=3539; evidence_text=Colonoscopy; confianca=1.0"
+PMC4835621_01,e65,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m125""]]; evidence_spans=[[3615,3629]]; char_start=3615; char_end=3629; evidence_text=triple-therapy; confianca=1.0"
+PMC4835621_01,e66,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m126""]]; evidence_spans=[[3615,3636]]; char_start=3615; char_end=3636; evidence_text=triple-therapy regime; confianca=1.0"
+PMC4835621_01,e67,P1,M9,TREATED_WITH,"mention_pairs=[[""P1"",""m127""]]; evidence_spans=[[3651,3661]]; char_start=3651; char_end=3661; evidence_text=omeprazole; confianca=1.0"
+PMC4835621_01,e68,P1,M10,TREATED_WITH,"mention_pairs=[[""P1"",""m128""]]; evidence_spans=[[3663,3674]]; char_start=3663; char_end=3674; evidence_text=amoxicillin; confianca=1.0"
+PMC4835621_01,e69,P1,M11,TREATED_WITH,"mention_pairs=[[""P1"",""m129""]]; evidence_spans=[[3680,3694]]; char_start=3680; char_end=3694; evidence_text=clarithromycin; confianca=1.0"
+PMC4835621_01,e70,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m130""]]; evidence_spans=[[3721,3740]]; char_start=3721; char_end=3740; evidence_text=antibiotics therapy; confianca=1.0"
+PMC4835621_01,e71,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m132""]]; evidence_spans=[[3745,3754]]; char_start=3745; char_end=3754; evidence_text=regressed; confianca=1.0"
+PMC4835621_01,e72,P1,E32,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m137""]]; evidence_spans=[[3846,3856]]; char_start=3846; char_end=3856; evidence_text=LDH levels; confianca=1.0"
+PMC4835621_01,e73,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m145""]]; evidence_spans=[[4053,4072]]; char_start=4053; char_end=4072; evidence_text=eradication therapy; confianca=1.0"
+PMC4835621_01,e74,P1,O3,HAS_OUTCOME,"mention_pairs=[[""P1"",""m148""]]; evidence_spans=[[4158,4162]]; char_start=4158; char_end=4162; evidence_text=well; confianca=1.0"
+PMC4835621_01,e75,P1,S14,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m149""]]; evidence_spans=[[4176,4186]]; char_start=4176; char_end=4186; evidence_text=complaints; confianca=1.0"
+PMC4835621_01,e76,P1,E33,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m150""]]; evidence_spans=[[4188,4199]]; char_start=4188; char_end=4199; evidence_text=Blood count; confianca=1.0"
+PMC4835621_01,e77,P1,S15,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m152""]]; evidence_spans=[[4272,4280]]; char_start=4272; char_end=4280; evidence_text=symptoms; confianca=1.0"
+PMC4835621_01,e78,F12,D1,SUPPORTS,"mention_pairs=[[""m87"",""m89""]]; evidence_spans=[[2331,2455]]; char_start=2331; char_end=2455; evidence_text=slightly hypercellular marrow for the patient's age, with no other significant changes.
  Clinical Course. A diagnosis of TTP; confianca=0.8971"
-PMC4835621_01,e88,F13,D1,SUPPORTS,"mention_pairs=[[""m88"",""m89""]]; evidence_spans=[[2398,2455]]; char_start=2398; char_end=2455; evidence_text=significant changes.
+PMC4835621_01,e79,F13,D1,SUPPORTS,"mention_pairs=[[""m88"",""m89""]]; evidence_spans=[[2398,2455]]; char_start=2398; char_end=2455; evidence_text=significant changes.
  Clinical Course. A diagnosis of TTP; confianca=0.9395"
-PMC4835621_01,e89,F14,D2,SUPPORTS,"mention_pairs=[[""m98"",""m93""]]; evidence_spans=[[2599,2718]]; char_start=2599; char_end=2718; evidence_text=malignancy a computed tomography (CT) scan of the chest and abdomen was performed and showed an intraluminal thickening; confianca=0.9235"
-PMC4835621_01,e90,F18,D3,SUPPORTS,"mention_pairs=[[""m116"",""m111""]]; evidence_spans=[[3163,3349]]; char_start=3163; char_end=3349; evidence_text=deep vein thrombosis and treatment with low molecular weight heparin (LMWH) was initiated. Further investigation with gastroduodenoscopy demonstrated normal esophagus with a few erosions; confianca=0.9297"
-PMC4835621_01,e91,F18,D4,SUPPORTS,"mention_pairs=[[""m116"",""m118""]]; evidence_spans=[[3341,3412]]; char_start=3341; char_end=3412; evidence_text=erosions in the antrum of the stomach and was consistent with gastritis; confianca=0.9601"
-PMC4835621_01,e92,F18,D5,SUPPORTS,"mention_pairs=[[""m116"",""m120""]]; evidence_spans=[[3341,3468]]; char_start=3341; char_end=3468; evidence_text=erosions in the antrum of the stomach and was consistent with gastritis. Gastric biopsy found moderate active chronic gastritis; confianca=0.9455"
-PMC4835621_01,e93,F19,D4,SUPPORTS,"mention_pairs=[[""m122"",""m118""]]; evidence_spans=[[3403,3526]]; char_start=3403; char_end=3526; evidence_text=gastritis. Gastric biopsy found moderate active chronic gastritis and was positive for H. pylori and negative for dysplasia; confianca=0.9286"
-PMC4835621_01,e94,F19,D5,SUPPORTS,"mention_pairs=[[""m122"",""m120""]]; evidence_spans=[[3435,3526]]; char_start=3435; char_end=3526; evidence_text=moderate active chronic gastritis and was positive for H. pylori and negative for dysplasia; confianca=0.9232"
-PMC4835621_01,e95,F20,D4,SUPPORTS,"mention_pairs=[[""m124"",""m118""]]; evidence_spans=[[3403,3570]]; char_start=3403; char_end=3570; evidence_text=gastritis. Gastric biopsy found moderate active chronic gastritis and was positive for H. pylori and negative for dysplasia. Colonoscopy showed no significant findings; confianca=0.9236"
-PMC4835621_01,e96,F20,D5,SUPPORTS,"mention_pairs=[[""m124"",""m120""]]; evidence_spans=[[3435,3570]]; char_start=3435; char_end=3570; evidence_text=moderate active chronic gastritis and was positive for H. pylori and negative for dysplasia. Colonoscopy showed no significant findings; confianca=0.918"
-PMC4835621_01,e97,F20,D1,SUPPORTS,"mention_pairs=[[""m124"",""m131""]]; evidence_spans=[[3550,3744]]; char_start=3550; char_end=3744; evidence_text=significant findings. The patient was treated for 10 days with a triple-therapy regime consisting of omeprazole, amoxicillin, and clarithromycin. Soon after completion of antibiotics therapy TTP; confianca=0.884"
-PMC4835621_01,e98,S1,A1,LOCATED_IN,"mention_pairs=[[""m1"",""m2""]]; evidence_spans=[[102,153]]; char_start=102; char_end=153; evidence_text=petechial rash over her upper and lower extremities; confianca=0.9592"
-PMC4835621_01,e99,E3,R1,HAS_RESULT,"mention_pairs=[[""m27"",""m28""]]; evidence_spans=[[952,975]]; char_start=952; char_end=975; evidence_text=vital signs were normal; confianca=0.7428"
-PMC4835621_01,e100,E1,F2,REVEALS,"mention_pairs=[[""m31"",""m29""]]; evidence_spans=[[1015,1076]]; char_start=1015; char_end=1076; evidence_text=distress and did not have jaundice. Upon physical examination; confianca=0.986"
-PMC4835621_01,e101,E1,F3,REVEALS,"mention_pairs=[[""m31"",""m30""]]; evidence_spans=[[1041,1076]]; char_start=1041; char_end=1076; evidence_text=jaundice. Upon physical examination; confianca=0.9853"
-PMC4835621_01,e102,E1,F4,REVEALS,"mention_pairs=[[""m31"",""m32""]]; evidence_spans=[[1056,1096]]; char_start=1056; char_end=1096; evidence_text=physical examination scattered petechiae; confianca=0.9535"
-PMC4835621_01,e103,F4,A2,LOCATED_IN,"mention_pairs=[[""m32"",""m33""]]; evidence_spans=[[1087,1137]]; char_start=1087; char_end=1137; evidence_text=petechiae were observed over the upper extremities; confianca=0.9626"
-PMC4835621_01,e104,F5,A3,LOCATED_IN,"mention_pairs=[[""m40"",""m37""]]; evidence_spans=[[1221,1274]]; char_start=1221; char_end=1274; evidence_text=heart, lungs, and abdomen. No hepato- or splenomegaly; confianca=0.9958"
-PMC4835621_01,e105,F5,A4,LOCATED_IN,"mention_pairs=[[""m40"",""m38""]]; evidence_spans=[[1228,1274]]; char_start=1228; char_end=1274; evidence_text=lungs, and abdomen. No hepato- or splenomegaly; confianca=0.9958"
-PMC4835621_01,e106,F5,A5,LOCATED_IN,"mention_pairs=[[""m40"",""m39""]]; evidence_spans=[[1239,1274]]; char_start=1239; char_end=1274; evidence_text=abdomen. No hepato- or splenomegaly; confianca=0.9953"
-PMC4835621_01,e107,E1,R2,HAS_RESULT,"mention_pairs=[[""m34"",""m35""]]; evidence_spans=[[1165,1210]]; char_start=1165; char_end=1210; evidence_text=physical examination was within normal limits; confianca=0.9426"
-PMC4835621_01,e108,E1,R1,HAS_RESULT,"mention_pairs=[[""m34"",""m36""]]; evidence_spans=[[1165,1203]]; char_start=1165; char_end=1203; evidence_text=physical examination was within normal; confianca=0.8923"
-PMC4835621_01,e109,E4,F5,REVEALS,"mention_pairs=[[""m43"",""m40""]]; evidence_spans=[[1251,1339]]; char_start=1251; char_end=1339; evidence_text=hepato- or splenomegaly was noted and no melena or hematochezia was found in rectal exam; confianca=0.9836"
-PMC4835621_01,e110,E4,F6,REVEALS,"mention_pairs=[[""m43"",""m41""]]; evidence_spans=[[1292,1339]]; char_start=1292; char_end=1339; evidence_text=melena or hematochezia was found in rectal exam; confianca=0.9807"
-PMC4835621_01,e111,E4,F7,REVEALS,"mention_pairs=[[""m43"",""m42""]]; evidence_spans=[[1302,1339]]; char_start=1302; char_end=1339; evidence_text=hematochezia was found in rectal exam; confianca=0.9845"
-PMC4835621_01,e112,E5,R2,HAS_RESULT,"mention_pairs=[[""m44"",""m45""]]; evidence_spans=[[1349,1397]]; char_start=1349; char_end=1397; evidence_text=neurological evaluation was within normal limits; confianca=0.9409"
-PMC4835621_01,e113,E6,F8,REVEALS,"mention_pairs=[[""m47"",""m46""]]; evidence_spans=[[1461,1536]]; char_start=1461; char_end=1536; evidence_text=transient central facial nerve palsy appeared. Noncontrast enhanced head CT; confianca=0.9852"
-PMC4835621_01,e114,E6,R3,HAS_RESULT,"mention_pairs=[[""m47"",""m48""]]; evidence_spans=[[1508,1549]]; char_start=1508; char_end=1549; evidence_text=Noncontrast enhanced head CT was negative; confianca=0.9379"
-PMC4835621_01,e115,E7,F9,REVEALS,"mention_pairs=[[""m50"",""m49""]]; evidence_spans=[[1554,1604]]; char_start=1554; char_end=1604; evidence_text=intracranial bleeding. Laboratory diagnostic tests; confianca=0.9853"
-PMC4835621_01,e116,E8,R4,HAS_RESULT,"mention_pairs=[[""m51"",""m52""]]; evidence_spans=[[1616,1661]]; char_start=1616; char_end=1661; evidence_text=white blood cell count of 6100 per microliter; confianca=0.9038"
-PMC4835621_01,e117,E9,R5,HAS_RESULT,"mention_pairs=[[""m54"",""m53""]]; evidence_spans=[[1667,1682]]; char_start=1667; char_end=1682; evidence_text=73% neutrophils; confianca=0.9797"
-PMC4835621_01,e118,E10,R6,HAS_RESULT,"mention_pairs=[[""m55"",""m56""]]; evidence_spans=[[1684,1707]]; char_start=1684; char_end=1707; evidence_text=hemoglobin of 11.3 g/dL; confianca=0.914"
-PMC4835621_01,e119,E12,R7,HAS_RESULT,"mention_pairs=[[""m58"",""m59""]]; evidence_spans=[[1740,1759]]; char_start=1740; char_end=1759; evidence_text=MVC) 94 femtoliters; confianca=0.8895"
-PMC4835621_01,e120,E14,R8,HAS_RESULT,"mention_pairs=[[""m62"",""m61""]]; evidence_spans=[[1789,1814]]; char_start=1789; char_end=1814; evidence_text=2.4%. Thrombocytes levels; confianca=0.9794"
-PMC4835621_01,e121,E14,F10,REVEALS,"mention_pairs=[[""m62"",""m64""]]; evidence_spans=[[1795,1852]]; char_start=1795; char_end=1852; evidence_text=Thrombocytes levels were 30,000 x 109/liter. Schistocytes; confianca=0.9297"
-PMC4835621_01,e122,E15,F11,REVEALS,"mention_pairs=[[""m66"",""m65""]]; evidence_spans=[[1857,1914]]; char_start=1857; char_end=1914; evidence_text=spherocytes were identified in the peripheral blood smear; confianca=0.9851"
-PMC4835621_01,e123,E14,R9,HAS_RESULT,"mention_pairs=[[""m62"",""m63""]]; evidence_spans=[[1795,1838]]; char_start=1795; char_end=1838; evidence_text=Thrombocytes levels were 30,000 x 109/liter; confianca=0.7263"
-PMC4835621_01,e124,E17,R2,HAS_RESULT,"mention_pairs=[[""m68"",""m69""]]; evidence_spans=[[1942,1982]]; char_start=1942; char_end=1982; evidence_text=fibrinogen were all within normal limits; confianca=0.7367"
-PMC4835621_01,e125,E22,R10,HAS_RESULT,"mention_pairs=[[""m74"",""m75""]]; evidence_spans=[[2076,2101]]; char_start=2076; char_end=2101; evidence_text=LDH) levels were elevated; confianca=0.7867"
-PMC4835621_01,e126,E23,R11,HAS_RESULT,"mention_pairs=[[""m77"",""m76""]]; evidence_spans=[[2105,2132]]; char_start=2105; char_end=2132; evidence_text=405 IU/L. Serum haptoglobin; confianca=0.9786"
-PMC4835621_01,e127,E23,R12,HAS_RESULT,"mention_pairs=[[""m77"",""m78""]]; evidence_spans=[[2115,2146]]; char_start=2115; char_end=2146; evidence_text=Serum haptoglobin was decreased; confianca=0.9442"
-PMC4835621_01,e128,E24,R13,HAS_RESULT,"mention_pairs=[[""m80"",""m79""]]; evidence_spans=[[2148,2187]]; char_start=2148; char_end=2187; evidence_text=15.30 mg/dL). Workup for autoantibodies; confianca=0.9707"
-PMC4835621_01,e129,E26,R14,HAS_RESULT,"mention_pairs=[[""m82"",""m83""]]; evidence_spans=[[2223,2263]]; char_start=2223; char_end=2263; evidence_text=ADAMTS13 activity test was less than 10%; confianca=0.9414"
-PMC4835621_01,e130,E27,R15,HAS_RESULT,"mention_pairs=[[""m85"",""m84""]]; evidence_spans=[[2269,2297]]; char_start=2269; char_end=2297; evidence_text=positive ADAMTS13 antibodies; confianca=0.9788"
-PMC4835621_01,e131,E28,F12,REVEALS,"mention_pairs=[[""m86"",""m87""]]; evidence_spans=[[2299,2360]]; char_start=2299; char_end=2360; evidence_text=Bone marrow biopsy demonstrated slightly hypercellular marrow; confianca=0.9514"
-PMC4835621_01,e132,T1,F13,REVEALS,"mention_pairs=[[""m90"",""m88""]]; evidence_spans=[[2398,2510]]; char_start=2398; char_end=2510; evidence_text=significant changes.
+PMC4835621_01,e80,F14,D2,SUPPORTS,"mention_pairs=[[""m98"",""m93""]]; evidence_spans=[[2599,2718]]; char_start=2599; char_end=2718; evidence_text=malignancy a computed tomography (CT) scan of the chest and abdomen was performed and showed an intraluminal thickening; confianca=0.9235"
+PMC4835621_01,e81,F18,D3,SUPPORTS,"mention_pairs=[[""m116"",""m111""]]; evidence_spans=[[3163,3349]]; char_start=3163; char_end=3349; evidence_text=deep vein thrombosis and treatment with low molecular weight heparin (LMWH) was initiated. Further investigation with gastroduodenoscopy demonstrated normal esophagus with a few erosions; confianca=0.9297"
+PMC4835621_01,e82,F18,D4,SUPPORTS,"mention_pairs=[[""m116"",""m118""],[""m116"",""m120""]]; evidence_spans=[[3341,3412],[3341,3468]]; char_start=3341; char_end=3412; evidence_text=erosions in the antrum of the stomach and was consistent with gastritis; confianca=0.9601"
+PMC4835621_01,e83,F19,D4,SUPPORTS,"mention_pairs=[[""m122"",""m118""],[""m122"",""m120""]]; evidence_spans=[[3403,3526],[3435,3526]]; char_start=3403; char_end=3526; evidence_text=gastritis. Gastric biopsy found moderate active chronic gastritis and was positive for H. pylori and negative for dysplasia; confianca=0.9286"
+PMC4835621_01,e84,F20,D4,SUPPORTS,"mention_pairs=[[""m124"",""m118""],[""m124"",""m120""]]; evidence_spans=[[3403,3570],[3435,3570]]; char_start=3403; char_end=3570; evidence_text=gastritis. Gastric biopsy found moderate active chronic gastritis and was positive for H. pylori and negative for dysplasia. Colonoscopy showed no significant findings; confianca=0.9236"
+PMC4835621_01,e85,F20,D1,SUPPORTS,"mention_pairs=[[""m124"",""m131""]]; evidence_spans=[[3550,3744]]; char_start=3550; char_end=3744; evidence_text=significant findings. The patient was treated for 10 days with a triple-therapy regime consisting of omeprazole, amoxicillin, and clarithromycin. Soon after completion of antibiotics therapy TTP; confianca=0.884"
+PMC4835621_01,e86,S1,A1,LOCATED_IN,"mention_pairs=[[""m1"",""m2""]]; evidence_spans=[[102,153]]; char_start=102; char_end=153; evidence_text=petechial rash over her upper and lower extremities; confianca=0.9592"
+PMC4835621_01,e87,E3,R1,HAS_RESULT,"mention_pairs=[[""m27"",""m28""]]; evidence_spans=[[952,975]]; char_start=952; char_end=975; evidence_text=vital signs were normal; confianca=0.7428"
+PMC4835621_01,e88,E1,F2,REVEALS,"mention_pairs=[[""m31"",""m29""]]; evidence_spans=[[1015,1076]]; char_start=1015; char_end=1076; evidence_text=distress and did not have jaundice. Upon physical examination; confianca=0.986"
+PMC4835621_01,e89,E1,F3,REVEALS,"mention_pairs=[[""m31"",""m30""]]; evidence_spans=[[1041,1076]]; char_start=1041; char_end=1076; evidence_text=jaundice. Upon physical examination; confianca=0.9853"
+PMC4835621_01,e90,E1,F4,REVEALS,"mention_pairs=[[""m31"",""m32""]]; evidence_spans=[[1056,1096]]; char_start=1056; char_end=1096; evidence_text=physical examination scattered petechiae; confianca=0.9535"
+PMC4835621_01,e91,F4,A2,LOCATED_IN,"mention_pairs=[[""m32"",""m33""]]; evidence_spans=[[1087,1137]]; char_start=1087; char_end=1137; evidence_text=petechiae were observed over the upper extremities; confianca=0.9626"
+PMC4835621_01,e92,F5,A3,LOCATED_IN,"mention_pairs=[[""m40"",""m37""]]; evidence_spans=[[1221,1274]]; char_start=1221; char_end=1274; evidence_text=heart, lungs, and abdomen. No hepato- or splenomegaly; confianca=0.9958"
+PMC4835621_01,e93,F5,A4,LOCATED_IN,"mention_pairs=[[""m40"",""m38""]]; evidence_spans=[[1228,1274]]; char_start=1228; char_end=1274; evidence_text=lungs, and abdomen. No hepato- or splenomegaly; confianca=0.9958"
+PMC4835621_01,e94,F5,A5,LOCATED_IN,"mention_pairs=[[""m40"",""m39""]]; evidence_spans=[[1239,1274]]; char_start=1239; char_end=1274; evidence_text=abdomen. No hepato- or splenomegaly; confianca=0.9953"
+PMC4835621_01,e95,E1,R2,HAS_RESULT,"mention_pairs=[[""m34"",""m35""]]; evidence_spans=[[1165,1210]]; char_start=1165; char_end=1210; evidence_text=physical examination was within normal limits; confianca=0.9426"
+PMC4835621_01,e96,E1,R1,HAS_RESULT,"mention_pairs=[[""m34"",""m36""]]; evidence_spans=[[1165,1203]]; char_start=1165; char_end=1203; evidence_text=physical examination was within normal; confianca=0.8923"
+PMC4835621_01,e97,E4,F5,REVEALS,"mention_pairs=[[""m43"",""m40""]]; evidence_spans=[[1251,1339]]; char_start=1251; char_end=1339; evidence_text=hepato- or splenomegaly was noted and no melena or hematochezia was found in rectal exam; confianca=0.9836"
+PMC4835621_01,e98,E4,F6,REVEALS,"mention_pairs=[[""m43"",""m41""]]; evidence_spans=[[1292,1339]]; char_start=1292; char_end=1339; evidence_text=melena or hematochezia was found in rectal exam; confianca=0.9807"
+PMC4835621_01,e99,E4,F7,REVEALS,"mention_pairs=[[""m43"",""m42""]]; evidence_spans=[[1302,1339]]; char_start=1302; char_end=1339; evidence_text=hematochezia was found in rectal exam; confianca=0.9845"
+PMC4835621_01,e100,E5,R2,HAS_RESULT,"mention_pairs=[[""m44"",""m45""]]; evidence_spans=[[1349,1397]]; char_start=1349; char_end=1397; evidence_text=neurological evaluation was within normal limits; confianca=0.9409"
+PMC4835621_01,e101,E6,F8,REVEALS,"mention_pairs=[[""m47"",""m46""]]; evidence_spans=[[1461,1536]]; char_start=1461; char_end=1536; evidence_text=transient central facial nerve palsy appeared. Noncontrast enhanced head CT; confianca=0.9852"
+PMC4835621_01,e102,E6,R3,HAS_RESULT,"mention_pairs=[[""m47"",""m48""]]; evidence_spans=[[1508,1549]]; char_start=1508; char_end=1549; evidence_text=Noncontrast enhanced head CT was negative; confianca=0.9379"
+PMC4835621_01,e103,E7,F9,REVEALS,"mention_pairs=[[""m50"",""m49""]]; evidence_spans=[[1554,1604]]; char_start=1554; char_end=1604; evidence_text=intracranial bleeding. Laboratory diagnostic tests; confianca=0.9853"
+PMC4835621_01,e104,E8,R4,HAS_RESULT,"mention_pairs=[[""m51"",""m52""]]; evidence_spans=[[1616,1661]]; char_start=1616; char_end=1661; evidence_text=white blood cell count of 6100 per microliter; confianca=0.9038"
+PMC4835621_01,e105,E9,R5,HAS_RESULT,"mention_pairs=[[""m54"",""m53""]]; evidence_spans=[[1667,1682]]; char_start=1667; char_end=1682; evidence_text=73% neutrophils; confianca=0.9797"
+PMC4835621_01,e106,E10,R6,HAS_RESULT,"mention_pairs=[[""m55"",""m56""]]; evidence_spans=[[1684,1707]]; char_start=1684; char_end=1707; evidence_text=hemoglobin of 11.3 g/dL; confianca=0.914"
+PMC4835621_01,e107,E11,R7,HAS_RESULT,"mention_pairs=[[""m58"",""m59""]]; evidence_spans=[[1740,1759]]; char_start=1740; char_end=1759; evidence_text=MVC) 94 femtoliters; confianca=0.8895"
+PMC4835621_01,e108,E13,R8,HAS_RESULT,"mention_pairs=[[""m62"",""m61""]]; evidence_spans=[[1789,1814]]; char_start=1789; char_end=1814; evidence_text=2.4%. Thrombocytes levels; confianca=0.9794"
+PMC4835621_01,e109,E13,F10,REVEALS,"mention_pairs=[[""m62"",""m64""]]; evidence_spans=[[1795,1852]]; char_start=1795; char_end=1852; evidence_text=Thrombocytes levels were 30,000 x 109/liter. Schistocytes; confianca=0.9297"
+PMC4835621_01,e110,E14,F11,REVEALS,"mention_pairs=[[""m66"",""m65""]]; evidence_spans=[[1857,1914]]; char_start=1857; char_end=1914; evidence_text=spherocytes were identified in the peripheral blood smear; confianca=0.9851"
+PMC4835621_01,e111,E13,R9,HAS_RESULT,"mention_pairs=[[""m62"",""m63""]]; evidence_spans=[[1795,1838]]; char_start=1795; char_end=1838; evidence_text=Thrombocytes levels were 30,000 x 109/liter; confianca=0.7263"
+PMC4835621_01,e112,E16,R2,HAS_RESULT,"mention_pairs=[[""m68"",""m69""]]; evidence_spans=[[1942,1982]]; char_start=1942; char_end=1982; evidence_text=fibrinogen were all within normal limits; confianca=0.7367"
+PMC4835621_01,e113,E20,R10,HAS_RESULT,"mention_pairs=[[""m74"",""m75""]]; evidence_spans=[[2076,2101]]; char_start=2076; char_end=2101; evidence_text=LDH) levels were elevated; confianca=0.7867"
+PMC4835621_01,e114,E21,R11,HAS_RESULT,"mention_pairs=[[""m77"",""m76""]]; evidence_spans=[[2105,2132]]; char_start=2105; char_end=2132; evidence_text=405 IU/L. Serum haptoglobin; confianca=0.9786"
+PMC4835621_01,e115,E21,R12,HAS_RESULT,"mention_pairs=[[""m77"",""m78""]]; evidence_spans=[[2115,2146]]; char_start=2115; char_end=2146; evidence_text=Serum haptoglobin was decreased; confianca=0.9442"
+PMC4835621_01,e116,E22,R13,HAS_RESULT,"mention_pairs=[[""m80"",""m79""]]; evidence_spans=[[2148,2187]]; char_start=2148; char_end=2187; evidence_text=15.30 mg/dL). Workup for autoantibodies; confianca=0.9707"
+PMC4835621_01,e117,E24,R14,HAS_RESULT,"mention_pairs=[[""m82"",""m83""]]; evidence_spans=[[2223,2263]]; char_start=2223; char_end=2263; evidence_text=ADAMTS13 activity test was less than 10%; confianca=0.9414"
+PMC4835621_01,e118,E25,R15,HAS_RESULT,"mention_pairs=[[""m85"",""m84""]]; evidence_spans=[[2269,2297]]; char_start=2269; char_end=2297; evidence_text=positive ADAMTS13 antibodies; confianca=0.9788"
+PMC4835621_01,e119,E26,F12,REVEALS,"mention_pairs=[[""m86"",""m87""]]; evidence_spans=[[2299,2360]]; char_start=2299; char_end=2360; evidence_text=Bone marrow biopsy demonstrated slightly hypercellular marrow; confianca=0.9514"
+PMC4835621_01,e120,T1,F13,REVEALS,"mention_pairs=[[""m90"",""m88""]]; evidence_spans=[[2398,2510]]; char_start=2398; char_end=2510; evidence_text=significant changes.
  Clinical Course. A diagnosis of TTP was made and the patient was started on plasmapheresis; confianca=0.786"
-PMC4835621_01,e133,F14,A6,LOCATED_IN,"mention_pairs=[[""m98"",""m96""]]; evidence_spans=[[2649,2718]]; char_start=2649; char_end=2718; evidence_text=chest and abdomen was performed and showed an intraluminal thickening; confianca=0.9957"
-PMC4835621_01,e134,F14,A5,LOCATED_IN,"mention_pairs=[[""m98"",""m97""]]; evidence_spans=[[2659,2718]]; char_start=2659; char_end=2718; evidence_text=abdomen was performed and showed an intraluminal thickening; confianca=0.9955"
-PMC4835621_01,e135,E30,F14,REVEALS,"mention_pairs=[[""m95"",""m98""]]; evidence_spans=[[2633,2718]]; char_start=2633; char_end=2718; evidence_text=CT) scan of the chest and abdomen was performed and showed an intraluminal thickening; confianca=0.9822"
-PMC4835621_01,e136,E31,F15,REVEALS,"mention_pairs=[[""m100"",""m101""]]; evidence_spans=[[2769,2834]]; char_start=2769; char_end=2834; evidence_text=PET CT supported the findings demonstrating an unusual thickening; confianca=0.9519"
-PMC4835621_01,e137,F14,A7,LOCATED_IN,"mention_pairs=[[""m98"",""m99""]]; evidence_spans=[[2695,2748]]; char_start=2695; char_end=2748; evidence_text=intraluminal thickening of 3.5 cm size in the stomach; confianca=0.9677"
-PMC4835621_01,e138,F16,A8,LOCATED_IN,"mention_pairs=[[""m103"",""m102""]]; evidence_spans=[[2842,2885]]; char_start=2842; char_end=2885; evidence_text=gastric cardia with hypermetabolic activity; confianca=0.9955"
-PMC4835621_01,e139,F16,A9,LOCATED_IN,"mention_pairs=[[""m103"",""m104""]]; evidence_spans=[[2862,2922]]; char_start=2862; char_end=2922; evidence_text=hypermetabolic activity in the distal third of the esophagus; confianca=0.9593"
-PMC4835621_01,e140,E31,F16,REVEALS,"mention_pairs=[[""m100"",""m103""]]; evidence_spans=[[2769,2885]]; char_start=2769; char_end=2885; evidence_text=PET CT supported the findings demonstrating an unusual thickening of the gastric cardia with hypermetabolic activity; confianca=0.9423"
-PMC4835621_01,e141,E32,F17,REVEALS,"mention_pairs=[[""m109"",""m106""]]; evidence_spans=[[2953,3074]]; char_start=2953; char_end=3074; evidence_text=increased metabolic activity.
+PMC4835621_01,e121,F14,A6,LOCATED_IN,"mention_pairs=[[""m98"",""m96""]]; evidence_spans=[[2649,2718]]; char_start=2649; char_end=2718; evidence_text=chest and abdomen was performed and showed an intraluminal thickening; confianca=0.9957"
+PMC4835621_01,e122,F14,A5,LOCATED_IN,"mention_pairs=[[""m98"",""m97""]]; evidence_spans=[[2659,2718]]; char_start=2659; char_end=2718; evidence_text=abdomen was performed and showed an intraluminal thickening; confianca=0.9955"
+PMC4835621_01,e123,E27,F14,REVEALS,"mention_pairs=[[""m95"",""m98""]]; evidence_spans=[[2633,2718]]; char_start=2633; char_end=2718; evidence_text=CT) scan of the chest and abdomen was performed and showed an intraluminal thickening; confianca=0.9822"
+PMC4835621_01,e124,E28,F15,REVEALS,"mention_pairs=[[""m100"",""m101""]]; evidence_spans=[[2769,2834]]; char_start=2769; char_end=2834; evidence_text=PET CT supported the findings demonstrating an unusual thickening; confianca=0.9519"
+PMC4835621_01,e125,F14,A7,LOCATED_IN,"mention_pairs=[[""m98"",""m99""]]; evidence_spans=[[2695,2748]]; char_start=2695; char_end=2748; evidence_text=intraluminal thickening of 3.5 cm size in the stomach; confianca=0.9677"
+PMC4835621_01,e126,F16,A7,LOCATED_IN,"mention_pairs=[[""m103"",""m102""]]; evidence_spans=[[2842,2885]]; char_start=2842; char_end=2885; evidence_text=gastric cardia with hypermetabolic activity; confianca=0.9955"
+PMC4835621_01,e127,F16,A8,LOCATED_IN,"mention_pairs=[[""m103"",""m104""]]; evidence_spans=[[2862,2922]]; char_start=2862; char_end=2922; evidence_text=hypermetabolic activity in the distal third of the esophagus; confianca=0.9593"
+PMC4835621_01,e128,E28,F16,REVEALS,"mention_pairs=[[""m100"",""m103""]]; evidence_spans=[[2769,2885]]; char_start=2769; char_end=2885; evidence_text=PET CT supported the findings demonstrating an unusual thickening of the gastric cardia with hypermetabolic activity; confianca=0.9423"
+PMC4835621_01,e129,E13,F17,REVEALS,"mention_pairs=[[""m109"",""m106""]]; evidence_spans=[[2953,3074]]; char_start=2953; char_end=3074; evidence_text=increased metabolic activity.
 At this stage rituximab treatment was initiated with only mild elevation in platelets count; confianca=0.9828"
-PMC4835621_01,e142,F17,A10,LOCATED_IN,"mention_pairs=[[""m106"",""m105""]]; evidence_spans=[[2913,2981]]; char_start=2913; char_end=2981; evidence_text=esophagus, suggesting a process with an increased metabolic activity; confianca=0.9945"
-PMC4835621_01,e143,E32,R16,HAS_RESULT,"mention_pairs=[[""m109"",""m108""]]; evidence_spans=[[3041,3074]]; char_start=3041; char_end=3074; evidence_text=mild elevation in platelets count; confianca=0.9727"
-PMC4835621_01,e144,E33,R1,HAS_RESULT,"mention_pairs=[[""m114"",""m115""]]; evidence_spans=[[3281,3319]]; char_start=3281; char_end=3319; evidence_text=gastroduodenoscopy demonstrated normal; confianca=0.828"
-PMC4835621_01,e145,E33,F18,REVEALS,"mention_pairs=[[""m114"",""m116""]]; evidence_spans=[[3281,3349]]; char_start=3281; char_end=3349; evidence_text=gastroduodenoscopy demonstrated normal esophagus with a few erosions; confianca=0.94"
-PMC4835621_01,e146,F18,A11,LOCATED_IN,"mention_pairs=[[""m116"",""m117""]]; evidence_spans=[[3341,3378]]; char_start=3341; char_end=3378; evidence_text=erosions in the antrum of the stomach; confianca=0.9622"
-PMC4835621_01,e147,E35,R15,HAS_RESULT,"mention_pairs=[[""m123"",""m121""]]; evidence_spans=[[3477,3539]]; char_start=3477; char_end=3539; evidence_text=positive for H. pylori and negative for dysplasia. Colonoscopy; confianca=0.9536"
-PMC4835621_01,e148,E35,F19,REVEALS,"mention_pairs=[[""m123"",""m122""]]; evidence_spans=[[3517,3539]]; char_start=3517; char_end=3539; evidence_text=dysplasia. Colonoscopy; confianca=0.9853"
-PMC4835621_01,e149,E35,F20,REVEALS,"mention_pairs=[[""m123"",""m124""]]; evidence_spans=[[3528,3570]]; char_start=3528; char_end=3570; evidence_text=Colonoscopy showed no significant findings; confianca=0.975"
-PMC4835621_01,e150,E32,R17,HAS_RESULT,"mention_pairs=[[""m134"",""m135""]]; evidence_spans=[[3759,3793]]; char_start=3759; char_end=3793; evidence_text=platelets count returned to normal; confianca=0.8777"
-PMC4835621_01,e151,E38,R12,HAS_RESULT,"mention_pairs=[[""m137"",""m138""]]; evidence_spans=[[3846,3871]]; char_start=3846; char_end=3871; evidence_text=LDH levels were decreased; confianca=0.7448"
-PMC4835621_01,e152,E38,R18,HAS_RESULT,"mention_pairs=[[""m137"",""m139""]]; evidence_spans=[[3846,3908]]; char_start=3846; char_end=3908; evidence_text=LDH levels were decreased after triple-therapy completion 2.5%; confianca=0.7377"
-PMC4835621_01,e153,E38,R19,HAS_RESULT,"mention_pairs=[[""m137"",""m140""]]; evidence_spans=[[3846,3920]]; char_start=3846; char_end=3920; evidence_text=LDH levels were decreased after triple-therapy completion 2.5% versus 0.7%; confianca=0.6414"
-PMC4835621_01,e154,E38,R20,HAS_RESULT,"mention_pairs=[[""m137"",""m141""]]; evidence_spans=[[3846,3933]]; char_start=3846; char_end=3933; evidence_text=LDH levels were decreased after triple-therapy completion 2.5% versus 0.7% and 302 IU/L; confianca=0.6048"
-PMC4835621_01,e155,E39,R21,HAS_RESULT,"mention_pairs=[[""m143"",""m142""]]; evidence_spans=[[3941,4041]]; char_start=3941; char_end=4041; evidence_text=182 IU/L for pretreatment versus posttreatment analysis accordingly. In addition, haptoglobin levels; confianca=0.9234"
-PMC4835621_01,e156,E39,R22,HAS_RESULT,"mention_pairs=[[""m143"",""m144""]]; evidence_spans=[[4023,4046]]; char_start=4023; char_end=4046; evidence_text=haptoglobin levels rose; confianca=0.8743"
-PMC4835621_01,e157,E39,R23,HAS_RESULT,"mention_pairs=[[""m143"",""m146""]]; evidence_spans=[[4023,4088]]; char_start=4023; char_end=4088; evidence_text=haptoglobin levels rose after eradication therapy from 31.2 mg/dL; confianca=0.7624"
-PMC4835621_01,e158,E39,R24,HAS_RESULT,"mention_pairs=[[""m143"",""m147""]]; evidence_spans=[[4023,4102]]; char_start=4023; char_end=4102; evidence_text=haptoglobin levels rose after eradication therapy from 31.2 mg/dL to 99.3 mg/dL; confianca=0.4968"
-PMC4835621_01,e159,E40,R2,HAS_RESULT,"mention_pairs=[[""m150"",""m151""]]; evidence_spans=[[4188,4243]]; char_start=4188; char_end=4243; evidence_text=Blood count and platelets remained within normal limits; confianca=0.8248"
+PMC4835621_01,e130,F17,A8,LOCATED_IN,"mention_pairs=[[""m106"",""m105""]]; evidence_spans=[[2913,2981]]; char_start=2913; char_end=2981; evidence_text=esophagus, suggesting a process with an increased metabolic activity; confianca=0.9945"
+PMC4835621_01,e131,E13,R16,HAS_RESULT,"mention_pairs=[[""m109"",""m108""]]; evidence_spans=[[3041,3074]]; char_start=3041; char_end=3074; evidence_text=mild elevation in platelets count; confianca=0.9727"
+PMC4835621_01,e132,E29,R1,HAS_RESULT,"mention_pairs=[[""m114"",""m115""]]; evidence_spans=[[3281,3319]]; char_start=3281; char_end=3319; evidence_text=gastroduodenoscopy demonstrated normal; confianca=0.828"
+PMC4835621_01,e133,E29,F18,REVEALS,"mention_pairs=[[""m114"",""m116""]]; evidence_spans=[[3281,3349]]; char_start=3281; char_end=3349; evidence_text=gastroduodenoscopy demonstrated normal esophagus with a few erosions; confianca=0.94"
+PMC4835621_01,e134,F18,A7,LOCATED_IN,"mention_pairs=[[""m116"",""m117""]]; evidence_spans=[[3341,3378]]; char_start=3341; char_end=3378; evidence_text=erosions in the antrum of the stomach; confianca=0.9622"
+PMC4835621_01,e135,E31,R15,HAS_RESULT,"mention_pairs=[[""m123"",""m121""]]; evidence_spans=[[3477,3539]]; char_start=3477; char_end=3539; evidence_text=positive for H. pylori and negative for dysplasia. Colonoscopy; confianca=0.9536"
+PMC4835621_01,e136,E31,F19,REVEALS,"mention_pairs=[[""m123"",""m122""]]; evidence_spans=[[3517,3539]]; char_start=3517; char_end=3539; evidence_text=dysplasia. Colonoscopy; confianca=0.9853"
+PMC4835621_01,e137,E31,F20,REVEALS,"mention_pairs=[[""m123"",""m124""]]; evidence_spans=[[3528,3570]]; char_start=3528; char_end=3570; evidence_text=Colonoscopy showed no significant findings; confianca=0.975"
+PMC4835621_01,e138,E13,R17,HAS_RESULT,"mention_pairs=[[""m134"",""m135""]]; evidence_spans=[[3759,3793]]; char_start=3759; char_end=3793; evidence_text=platelets count returned to normal; confianca=0.8777"
+PMC4835621_01,e139,E32,R12,HAS_RESULT,"mention_pairs=[[""m137"",""m138""]]; evidence_spans=[[3846,3871]]; char_start=3846; char_end=3871; evidence_text=LDH levels were decreased; confianca=0.7448"
+PMC4835621_01,e140,E32,R18,HAS_RESULT,"mention_pairs=[[""m137"",""m139""]]; evidence_spans=[[3846,3908]]; char_start=3846; char_end=3908; evidence_text=LDH levels were decreased after triple-therapy completion 2.5%; confianca=0.7377"
+PMC4835621_01,e141,E32,R19,HAS_RESULT,"mention_pairs=[[""m137"",""m140""]]; evidence_spans=[[3846,3920]]; char_start=3846; char_end=3920; evidence_text=LDH levels were decreased after triple-therapy completion 2.5% versus 0.7%; confianca=0.6414"
+PMC4835621_01,e142,E32,R20,HAS_RESULT,"mention_pairs=[[""m137"",""m141""]]; evidence_spans=[[3846,3933]]; char_start=3846; char_end=3933; evidence_text=LDH levels were decreased after triple-therapy completion 2.5% versus 0.7% and 302 IU/L; confianca=0.6048"
+PMC4835621_01,e143,E21,R21,HAS_RESULT,"mention_pairs=[[""m143"",""m142""]]; evidence_spans=[[3941,4041]]; char_start=3941; char_end=4041; evidence_text=182 IU/L for pretreatment versus posttreatment analysis accordingly. In addition, haptoglobin levels; confianca=0.9234"
+PMC4835621_01,e144,E21,R22,HAS_RESULT,"mention_pairs=[[""m143"",""m144""]]; evidence_spans=[[4023,4046]]; char_start=4023; char_end=4046; evidence_text=haptoglobin levels rose; confianca=0.8743"
+PMC4835621_01,e145,E21,R23,HAS_RESULT,"mention_pairs=[[""m143"",""m146""]]; evidence_spans=[[4023,4088]]; char_start=4023; char_end=4088; evidence_text=haptoglobin levels rose after eradication therapy from 31.2 mg/dL; confianca=0.7624"
+PMC4835621_01,e146,E21,R24,HAS_RESULT,"mention_pairs=[[""m143"",""m147""]]; evidence_spans=[[4023,4102]]; char_start=4023; char_end=4102; evidence_text=haptoglobin levels rose after eradication therapy from 31.2 mg/dL to 99.3 mg/dL; confianca=0.4968"
+PMC4835621_01,e147,E33,R2,HAS_RESULT,"mention_pairs=[[""m150"",""m151""]]; evidence_spans=[[4188,4243]]; char_start=4188; char_end=4243; evidence_text=Blood count and platelets remained within normal limits; confianca=0.8248"
+PMC4835621_01,e148,S1,C1,SAME_AS,
+PMC4835621_01,e149,S2,C2,SAME_AS,
+PMC4835621_01,e150,S3,C3,SAME_AS,
+PMC4835621_01,e151,F1,C4,SAME_AS,
+PMC4835621_01,e152,S5,C4,SAME_AS,
+PMC4835621_01,e153,M1,C5,SAME_AS,
+PMC4835621_01,e154,H1,C6,SAME_AS,
+PMC4835621_01,e155,S6,C7,SAME_AS,
+PMC4835621_01,e156,S8,C8,SAME_AS,
+PMC4835621_01,e157,S9,C9,SAME_AS,
+PMC4835621_01,e158,S10,C10,SAME_AS,
+PMC4835621_01,e159,S11,C11,SAME_AS,
+PMC4835621_01,e160,S13,C12,SAME_AS,
+PMC4835621_01,e161,H3,C13,SAME_AS,
+PMC4835621_01,e162,H4,C14,SAME_AS,
+PMC4835621_01,e163,M2,C15,SAME_AS,
+PMC4835621_01,e164,M3,C16,SAME_AS,
+PMC4835621_01,e165,M4,C17,SAME_AS,
+PMC4835621_01,e166,M5,C18,SAME_AS,
+PMC4835621_01,e167,E1,C19,SAME_AS,
+PMC4835621_01,e168,E2,C20,SAME_AS,
+PMC4835621_01,e169,E3,C21,SAME_AS,
+PMC4835621_01,e170,F2,C22,SAME_AS,
+PMC4835621_01,e171,F3,C23,SAME_AS,
+PMC4835621_01,e172,F4,C24,SAME_AS,
+PMC4835621_01,e173,A2,C25,SAME_AS,
+PMC4835621_01,e174,A3,C26,SAME_AS,
+PMC4835621_01,e175,A4,C27,SAME_AS,
+PMC4835621_01,e176,A5,C28,SAME_AS,
+PMC4835621_01,e177,F5,C29,SAME_AS,
+PMC4835621_01,e178,F6,C30,SAME_AS,
+PMC4835621_01,e179,F7,C31,SAME_AS,
+PMC4835621_01,e180,E4,C32,SAME_AS,
+PMC4835621_01,e181,E5,C33,SAME_AS,
+PMC4835621_01,e182,F8,C34,SAME_AS,
+PMC4835621_01,e183,E6,C35,SAME_AS,
+PMC4835621_01,e184,R3,C36,SAME_AS,
+PMC4835621_01,e185,F9,C37,SAME_AS,
+PMC4835621_01,e186,E7,C38,SAME_AS,
+PMC4835621_01,e187,E8,C39,SAME_AS,
+PMC4835621_01,e188,E10,C40,SAME_AS,
+PMC4835621_01,e189,E11,C41,SAME_AS,
+PMC4835621_01,e190,E12,C42,SAME_AS,
+PMC4835621_01,e191,E13,C43,SAME_AS,
+PMC4835621_01,e192,F11,C44,SAME_AS,
+PMC4835621_01,e193,E15,C45,SAME_AS,
+PMC4835621_01,e194,E16,C46,SAME_AS,
+PMC4835621_01,e195,E17,C47,SAME_AS,
+PMC4835621_01,e196,E18,C48,SAME_AS,
+PMC4835621_01,e197,E19,C49,SAME_AS,
+PMC4835621_01,e198,E20,C50,SAME_AS,
+PMC4835621_01,e199,E21,C51,SAME_AS,
+PMC4835621_01,e200,E22,C52,SAME_AS,
+PMC4835621_01,e201,E23,C53,SAME_AS,
+PMC4835621_01,e202,E25,C54,SAME_AS,
+PMC4835621_01,e203,E26,C55,SAME_AS,
+PMC4835621_01,e204,D1,C56,SAME_AS,
+PMC4835621_01,e205,T1,C57,SAME_AS,
+PMC4835621_01,e206,T2,C58,SAME_AS,
+PMC4835621_01,e207,M6,C59,SAME_AS,
+PMC4835621_01,e208,D2,C60,SAME_AS,
+PMC4835621_01,e209,E27,C61,SAME_AS,
+PMC4835621_01,e210,A6,C62,SAME_AS,
+PMC4835621_01,e211,A7,C63,SAME_AS,
+PMC4835621_01,e212,E28,C64,SAME_AS,
+PMC4835621_01,e213,A8,C65,SAME_AS,
+PMC4835621_01,e214,M7,C66,SAME_AS,
+PMC4835621_01,e215,D3,C67,SAME_AS,
+PMC4835621_01,e216,M8,C68,SAME_AS,
+PMC4835621_01,e217,E29,C69,SAME_AS,
+PMC4835621_01,e218,F18,C70,SAME_AS,
+PMC4835621_01,e219,D4,C71,SAME_AS,
+PMC4835621_01,e220,E30,C63,SAME_AS,
+PMC4835621_01,e221,F19,C72,SAME_AS,
+PMC4835621_01,e222,E31,C73,SAME_AS,
+PMC4835621_01,e223,T3,C74,SAME_AS,
+PMC4835621_01,e224,M9,C75,SAME_AS,
+PMC4835621_01,e225,M10,C76,SAME_AS,
+PMC4835621_01,e226,M11,C77,SAME_AS,
+PMC4835621_01,e227,T5,C78,SAME_AS,
+PMC4835621_01,e228,O2,C79,SAME_AS,
+PMC4835621_01,e229,E32,C80,SAME_AS,
+PMC4835621_01,e230,T6,C81,SAME_AS,
+PMC4835621_01,e231,S14,C82,SAME_AS,
+PMC4835621_01,e232,E33,C83,SAME_AS,
+PMC4835621_01,e233,S15,C84,SAME_AS,

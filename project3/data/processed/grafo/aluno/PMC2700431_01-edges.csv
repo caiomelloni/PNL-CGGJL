@@ -15,7 +15,7 @@ PMC2700431_01,e13,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m22""]]; evidence
 PMC2700431_01,e14,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m23""]]; evidence_spans=[[566,580]]; char_start=566; char_end=580; evidence_text=hepatic repair; confianca=1.0"
 PMC2700431_01,e15,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m24""]]; evidence_spans=[[681,711]]; char_start=681; char_end=711; evidence_text=elective surgical tracheostomy; confianca=1.0"
 PMC2700431_01,e16,P1,T6,TREATED_WITH,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[783,793]]; char_start=783; char_end=793; evidence_text=ventilator; confianca=1.0"
-PMC2700431_01,e17,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m26""]]; evidence_spans=[[813,824]]; char_start=813; char_end=824; evidence_text=antibiotics; confianca=1.0"
+PMC2700431_01,e17,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m26""],[""P1"",""m54""]]; evidence_spans=[[813,824],[1588,1598]]; char_start=813; char_end=824; evidence_text=antibiotics; confianca=1.0"
 PMC2700431_01,e18,P1,T7,TREATED_WITH,"mention_pairs=[[""P1"",""m27""]]; evidence_spans=[[830,845]]; char_start=830; char_end=845; evidence_text=supportive care; confianca=1.0"
 PMC2700431_01,e19,P1,T8,TREATED_WITH,"mention_pairs=[[""P1"",""m28""]]; evidence_spans=[[864,871]]; char_start=864; char_end=871; evidence_text=feeding; confianca=1.0"
 PMC2700431_01,e20,P1,T9,TREATED_WITH,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[887,903]]; char_start=887; char_end=903; evidence_text=nasogastric tube; confianca=1.0"
@@ -29,31 +29,69 @@ PMC2700431_01,e27,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m45""]]; eviden
 PMC2700431_01,e28,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m48""]]; evidence_spans=[[1390,1408]]; char_start=1390; char_end=1408; evidence_text=Intracuff pressure; confianca=1.0"
 PMC2700431_01,e29,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m50""]]; evidence_spans=[[1452,1461]]; char_start=1452; char_end=1461; evidence_text=Water dye; confianca=1.0"
 PMC2700431_01,e30,P1,D8,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m53""]]; evidence_spans=[[1549,1574]]; char_start=1549; char_end=1574; evidence_text=tracheoesophageal fistula; confianca=1.0"
-PMC2700431_01,e31,P1,M2,TREATED_WITH,"mention_pairs=[[""P1"",""m54""]]; evidence_spans=[[1588,1598]]; char_start=1588; char_end=1598; evidence_text=antibiotic; confianca=1.0"
-PMC2700431_01,e32,P1,D9,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m55""]]; evidence_spans=[[1615,1635]]; char_start=1615; char_end=1635; evidence_text=aspiration pneumonia; confianca=1.0"
-PMC2700431_01,e33,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m56""]]; evidence_spans=[[1653,1661]]; char_start=1653; char_end=1661; evidence_text=improved; confianca=1.0"
-PMC2700431_01,e34,P1,D10,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m57""]]; evidence_spans=[[1681,1690]]; char_start=1681; char_end=1690; evidence_text=infection; confianca=1.0"
-PMC2700431_01,e35,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m58""]]; evidence_spans=[[1701,1708]]; char_start=1701; char_end=1708; evidence_text=expired; confianca=1.0"
-PMC2700431_01,e36,F8,D8,SUPPORTS,"mention_pairs=[[""m47"",""m53""]]; evidence_spans=[[1359,1574]]; char_start=1359; char_end=1574; evidence_text=passage of secretions and air. Intracuff pressure was measured and was found to be 40 cmH2O. Water dye was given through mouth, which was traced into the trachea. He was diagnosed as having tracheoesophageal fistula; confianca=0.8887"
-PMC2700431_01,e37,T1,A1,LOCATED_IN,"mention_pairs=[[""m7"",""m8""]]; evidence_spans=[[220,240]]; char_start=220; char_end=240; evidence_text=intubated for airway; confianca=0.733"
-PMC2700431_01,e38,T1,A2,LOCATED_IN,"mention_pairs=[[""m7"",""m10""]]; evidence_spans=[[220,317]]; char_start=220; char_end=317; evidence_text=intubated for airway protection and transferred to ICU. He had fracture 3 and 4 cervical vertebra; confianca=0.6446"
-PMC2700431_01,e39,T2,A3,LOCATED_IN,"mention_pairs=[[""m18"",""m12""]]; evidence_spans=[[342,472]]; char_start=342; char_end=472; evidence_text=spinal cord at C4 level (quadriplegic); fracture 4, 5, 6 ribs on the right side; and bilateral pneumothorax (bilateral chest tubes; confianca=0.9309"
-PMC2700431_01,e40,T2,A4,LOCATED_IN,"mention_pairs=[[""m18"",""m13""]]; evidence_spans=[[357,472]]; char_start=357; char_end=472; evidence_text=C4 level (quadriplegic); fracture 4, 5, 6 ribs on the right side; and bilateral pneumothorax (bilateral chest tubes; confianca=0.9402"
-PMC2700431_01,e41,T2,A5,LOCATED_IN,"mention_pairs=[[""m18"",""m16""]]; evidence_spans=[[391,472]]; char_start=391; char_end=472; evidence_text=4, 5, 6 ribs on the right side; and bilateral pneumothorax (bilateral chest tubes; confianca=0.9576"
-PMC2700431_01,e42,T2,A6,LOCATED_IN,"mention_pairs=[[""m18"",""m20""]]; evidence_spans=[[451,498]]; char_start=451; char_end=498; evidence_text=bilateral chest tubes inserted); rupture spleen; confianca=0.7393"
-PMC2700431_01,e43,T3,A7,LOCATED_IN,"mention_pairs=[[""m22"",""m21""]]; evidence_spans=[[503,561]]; char_start=503; char_end=561; evidence_text=liver.
+PMC2700431_01,e31,P1,D9,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m55""]]; evidence_spans=[[1615,1635]]; char_start=1615; char_end=1635; evidence_text=aspiration pneumonia; confianca=1.0"
+PMC2700431_01,e32,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m56""]]; evidence_spans=[[1653,1661]]; char_start=1653; char_end=1661; evidence_text=improved; confianca=1.0"
+PMC2700431_01,e33,P1,D10,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m57""]]; evidence_spans=[[1681,1690]]; char_start=1681; char_end=1690; evidence_text=infection; confianca=1.0"
+PMC2700431_01,e34,P1,O2,HAS_OUTCOME,"mention_pairs=[[""P1"",""m58""]]; evidence_spans=[[1701,1708]]; char_start=1701; char_end=1708; evidence_text=expired; confianca=1.0"
+PMC2700431_01,e35,F8,D8,SUPPORTS,"mention_pairs=[[""m47"",""m53""]]; evidence_spans=[[1359,1574]]; char_start=1359; char_end=1574; evidence_text=passage of secretions and air. Intracuff pressure was measured and was found to be 40 cmH2O. Water dye was given through mouth, which was traced into the trachea. He was diagnosed as having tracheoesophageal fistula; confianca=0.8887"
+PMC2700431_01,e36,T1,A1,LOCATED_IN,"mention_pairs=[[""m7"",""m8""]]; evidence_spans=[[220,240]]; char_start=220; char_end=240; evidence_text=intubated for airway; confianca=0.733"
+PMC2700431_01,e37,T1,A2,LOCATED_IN,"mention_pairs=[[""m7"",""m10""]]; evidence_spans=[[220,317]]; char_start=220; char_end=317; evidence_text=intubated for airway protection and transferred to ICU. He had fracture 3 and 4 cervical vertebra; confianca=0.6446"
+PMC2700431_01,e38,T2,A3,LOCATED_IN,"mention_pairs=[[""m18"",""m12""]]; evidence_spans=[[342,472]]; char_start=342; char_end=472; evidence_text=spinal cord at C4 level (quadriplegic); fracture 4, 5, 6 ribs on the right side; and bilateral pneumothorax (bilateral chest tubes; confianca=0.9309"
+PMC2700431_01,e39,T2,A4,LOCATED_IN,"mention_pairs=[[""m18"",""m13""]]; evidence_spans=[[357,472]]; char_start=357; char_end=472; evidence_text=C4 level (quadriplegic); fracture 4, 5, 6 ribs on the right side; and bilateral pneumothorax (bilateral chest tubes; confianca=0.9402"
+PMC2700431_01,e40,T2,A5,LOCATED_IN,"mention_pairs=[[""m18"",""m16""]]; evidence_spans=[[391,472]]; char_start=391; char_end=472; evidence_text=4, 5, 6 ribs on the right side; and bilateral pneumothorax (bilateral chest tubes; confianca=0.9576"
+PMC2700431_01,e41,T2,A6,LOCATED_IN,"mention_pairs=[[""m18"",""m20""]]; evidence_spans=[[451,498]]; char_start=451; char_end=498; evidence_text=bilateral chest tubes inserted); rupture spleen; confianca=0.7393"
+PMC2700431_01,e42,T3,A7,LOCATED_IN,"mention_pairs=[[""m22"",""m21""]]; evidence_spans=[[503,561]]; char_start=503; char_end=561; evidence_text=liver.
 He was taken to the operating room and spleenectomy; confianca=0.9567"
-PMC2700431_01,e44,F2,A8,LOCATED_IN,"mention_pairs=[[""m32"",""m33""]]; evidence_spans=[[1006,1029]]; char_start=1006; char_end=1029; evidence_text=air leak from the mouth; confianca=0.961"
-PMC2700431_01,e45,F5,A9,LOCATED_IN,"mention_pairs=[[""m42"",""m43""]]; evidence_spans=[[1216,1256]]; char_start=1216; char_end=1256; evidence_text=opacities in the right lower lung region; confianca=0.962"
-PMC2700431_01,e46,E1,F1,REVEALS,"mention_pairs=[[""m36"",""m31""]]; evidence_spans=[[993,1111]]; char_start=993; char_end=1111; evidence_text=bubbling and air leak from the mouth and the patient started desaturating. He was febrile, with white blood cell level; confianca=0.9844"
-PMC2700431_01,e47,E1,F2,REVEALS,"mention_pairs=[[""m36"",""m32""]]; evidence_spans=[[1006,1111]]; char_start=1006; char_end=1111; evidence_text=air leak from the mouth and the patient started desaturating. He was febrile, with white blood cell level; confianca=0.9856"
-PMC2700431_01,e48,E1,F3,REVEALS,"mention_pairs=[[""m36"",""m34""]]; evidence_spans=[[1054,1111]]; char_start=1054; char_end=1111; evidence_text=desaturating. He was febrile, with white blood cell level; confianca=0.9841"
-PMC2700431_01,e49,E1,R2,HAS_RESULT,"mention_pairs=[[""m36"",""m37""]]; evidence_spans=[[1089,1122]]; char_start=1089; char_end=1122; evidence_text=white blood cell level increasing; confianca=0.8697"
-PMC2700431_01,e50,T12,F4,REVEALS,"mention_pairs=[[""m39"",""m40""]]; evidence_spans=[[1146,1178]]; char_start=1146; char_end=1178; evidence_text=endotracheal tube, food material; confianca=0.5227"
-PMC2700431_01,e51,E2,F5,REVEALS,"mention_pairs=[[""m41"",""m42""]]; evidence_spans=[[1192,1225]]; char_start=1192; char_end=1225; evidence_text=Chest radiograph showed opacities; confianca=0.9747"
-PMC2700431_01,e52,E3,F6,REVEALS,"mention_pairs=[[""m45"",""m44""]]; evidence_spans=[[1261,1316]]; char_start=1261; char_end=1316; evidence_text=large endotracheal cuff shadow [Figure 1]. Bronchoscopy; confianca=0.9868"
-PMC2700431_01,e53,E3,F7,REVEALS,"mention_pairs=[[""m45"",""m46""]]; evidence_spans=[[1304,1337]]; char_start=1304; char_end=1337; evidence_text=Bronchoscopy revealed the fistula; confianca=0.964"
-PMC2700431_01,e54,E4,F8,REVEALS,"mention_pairs=[[""m48"",""m47""]]; evidence_spans=[[1359,1408]]; char_start=1359; char_end=1408; evidence_text=passage of secretions and air. Intracuff pressure; confianca=0.9853"
-PMC2700431_01,e55,E5,R3,HAS_RESULT,"mention_pairs=[[""m50"",""m49""]]; evidence_spans=[[1442,1461]]; char_start=1442; char_end=1461; evidence_text=40 cmH2O. Water dye; confianca=0.9786"
-PMC2700431_01,e56,F8,A8,LOCATED_IN,"mention_pairs=[[""m47"",""m51""]]; evidence_spans=[[1359,1485]]; char_start=1359; char_end=1485; evidence_text=passage of secretions and air. Intracuff pressure was measured and was found to be 40 cmH2O. Water dye was given through mouth; confianca=0.9543"
-PMC2700431_01,e57,F8,A10,LOCATED_IN,"mention_pairs=[[""m47"",""m52""]]; evidence_spans=[[1359,1520]]; char_start=1359; char_end=1520; evidence_text=passage of secretions and air. Intracuff pressure was measured and was found to be 40 cmH2O. Water dye was given through mouth, which was traced into the trachea; confianca=0.9423"
+PMC2700431_01,e43,F2,A8,LOCATED_IN,"mention_pairs=[[""m32"",""m33""]]; evidence_spans=[[1006,1029]]; char_start=1006; char_end=1029; evidence_text=air leak from the mouth; confianca=0.961"
+PMC2700431_01,e44,F5,A9,LOCATED_IN,"mention_pairs=[[""m42"",""m43""]]; evidence_spans=[[1216,1256]]; char_start=1216; char_end=1256; evidence_text=opacities in the right lower lung region; confianca=0.962"
+PMC2700431_01,e45,E1,F1,REVEALS,"mention_pairs=[[""m36"",""m31""]]; evidence_spans=[[993,1111]]; char_start=993; char_end=1111; evidence_text=bubbling and air leak from the mouth and the patient started desaturating. He was febrile, with white blood cell level; confianca=0.9844"
+PMC2700431_01,e46,E1,F2,REVEALS,"mention_pairs=[[""m36"",""m32""]]; evidence_spans=[[1006,1111]]; char_start=1006; char_end=1111; evidence_text=air leak from the mouth and the patient started desaturating. He was febrile, with white blood cell level; confianca=0.9856"
+PMC2700431_01,e47,E1,F3,REVEALS,"mention_pairs=[[""m36"",""m34""]]; evidence_spans=[[1054,1111]]; char_start=1054; char_end=1111; evidence_text=desaturating. He was febrile, with white blood cell level; confianca=0.9841"
+PMC2700431_01,e48,E1,R2,HAS_RESULT,"mention_pairs=[[""m36"",""m37""]]; evidence_spans=[[1089,1122]]; char_start=1089; char_end=1122; evidence_text=white blood cell level increasing; confianca=0.8697"
+PMC2700431_01,e49,T12,F4,REVEALS,"mention_pairs=[[""m39"",""m40""]]; evidence_spans=[[1146,1178]]; char_start=1146; char_end=1178; evidence_text=endotracheal tube, food material; confianca=0.5227"
+PMC2700431_01,e50,E2,F5,REVEALS,"mention_pairs=[[""m41"",""m42""]]; evidence_spans=[[1192,1225]]; char_start=1192; char_end=1225; evidence_text=Chest radiograph showed opacities; confianca=0.9747"
+PMC2700431_01,e51,E3,F6,REVEALS,"mention_pairs=[[""m45"",""m44""]]; evidence_spans=[[1261,1316]]; char_start=1261; char_end=1316; evidence_text=large endotracheal cuff shadow [Figure 1]. Bronchoscopy; confianca=0.9868"
+PMC2700431_01,e52,E3,F7,REVEALS,"mention_pairs=[[""m45"",""m46""]]; evidence_spans=[[1304,1337]]; char_start=1304; char_end=1337; evidence_text=Bronchoscopy revealed the fistula; confianca=0.964"
+PMC2700431_01,e53,E4,F8,REVEALS,"mention_pairs=[[""m48"",""m47""]]; evidence_spans=[[1359,1408]]; char_start=1359; char_end=1408; evidence_text=passage of secretions and air. Intracuff pressure; confianca=0.9853"
+PMC2700431_01,e54,E5,R3,HAS_RESULT,"mention_pairs=[[""m50"",""m49""]]; evidence_spans=[[1442,1461]]; char_start=1442; char_end=1461; evidence_text=40 cmH2O. Water dye; confianca=0.9786"
+PMC2700431_01,e55,F8,A8,LOCATED_IN,"mention_pairs=[[""m47"",""m51""]]; evidence_spans=[[1359,1485]]; char_start=1359; char_end=1485; evidence_text=passage of secretions and air. Intracuff pressure was measured and was found to be 40 cmH2O. Water dye was given through mouth; confianca=0.9543"
+PMC2700431_01,e56,F8,A10,LOCATED_IN,"mention_pairs=[[""m47"",""m52""]]; evidence_spans=[[1359,1520]]; char_start=1359; char_end=1520; evidence_text=passage of secretions and air. Intracuff pressure was measured and was found to be 40 cmH2O. Water dye was given through mouth, which was traced into the trachea; confianca=0.9423"
+PMC2700431_01,e57,D1,C1,SAME_AS,
+PMC2700431_01,e58,H2,C2,SAME_AS,
+PMC2700431_01,e59,H3,C3,SAME_AS,
+PMC2700431_01,e60,D2,C4,SAME_AS,
+PMC2700431_01,e61,T1,C5,SAME_AS,
+PMC2700431_01,e62,D3,C6,SAME_AS,
+PMC2700431_01,e63,A2,C7,SAME_AS,
+PMC2700431_01,e64,A3,C8,SAME_AS,
+PMC2700431_01,e65,A4,C9,SAME_AS,
+PMC2700431_01,e66,D5,C10,SAME_AS,
+PMC2700431_01,e67,D6,C11,SAME_AS,
+PMC2700431_01,e68,T2,C12,SAME_AS,
+PMC2700431_01,e69,D7,C13,SAME_AS,
+PMC2700431_01,e70,A6,C14,SAME_AS,
+PMC2700431_01,e71,A7,C15,SAME_AS,
+PMC2700431_01,e72,T3,C16,SAME_AS,
+PMC2700431_01,e73,T4,C15,SAME_AS,
+PMC2700431_01,e74,T5,C17,SAME_AS,
+PMC2700431_01,e75,T6,C18,SAME_AS,
+PMC2700431_01,e76,M1,C19,SAME_AS,
+PMC2700431_01,e77,T7,C20,SAME_AS,
+PMC2700431_01,e78,T8,C21,SAME_AS,
+PMC2700431_01,e79,T9,C22,SAME_AS,
+PMC2700431_01,e80,T10,C23,SAME_AS,
+PMC2700431_01,e81,S1,C24,SAME_AS,
+PMC2700431_01,e82,E1,C25,SAME_AS,
+PMC2700431_01,e83,T11,C26,SAME_AS,
+PMC2700431_01,e84,T12,C27,SAME_AS,
+PMC2700431_01,e85,F4,C28,SAME_AS,
+PMC2700431_01,e86,E2,C12,SAME_AS,
+PMC2700431_01,e87,F5,C29,SAME_AS,
+PMC2700431_01,e88,A9,C30,SAME_AS,
+PMC2700431_01,e89,E3,C31,SAME_AS,
+PMC2700431_01,e90,F7,C32,SAME_AS,
+PMC2700431_01,e91,E5,C33,SAME_AS,
+PMC2700431_01,e92,D8,C34,SAME_AS,
+PMC2700431_01,e93,D9,C35,SAME_AS,
+PMC2700431_01,e94,D10,C36,SAME_AS,
+PMC2700431_01,e95,O2,C37,SAME_AS,

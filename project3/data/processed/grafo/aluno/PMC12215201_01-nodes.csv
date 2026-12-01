@@ -1,103 +1,146 @@
 case_id,node_id,type,label,attributes
 PMC12215201_01,P1,Patient,case PMC12215201_01,
-PMC12215201_01,H1,History,past medical history,"polarity=absent; mentions=m1; mention_texts=[""past medical history""]; spans=[[40,60]]; char_start=40; char_end=60; evidence_text=past medical history"
-PMC12215201_01,S1,Symptom,fatigue,"polarity=present; mentions=m2; mention_texts=[""fatigue""]; spans=[[141,148]]; char_start=141; char_end=148; evidence_text=fatigue"
-PMC12215201_01,S2,Symptom,swollen abdomen,"polarity=present; mentions=m3; mention_texts=[""swollen abdomen""]; spans=[[150,165]]; char_start=150; char_end=165; evidence_text=swollen abdomen"
-PMC12215201_01,A1,AnatomicalSite,abdomen,"polarity=present; mentions=m4|m8|m45; mention_texts=[""abdomen"",""abdomen"",""abdomen""]; spans=[[158,165],[233,240],[1308,1315]]; char_start=158; char_end=165; evidence_text=abdomen"
-PMC12215201_01,S3,Symptom,decreased appetite,"polarity=present; mentions=m5; mention_texts=[""decreased appetite""]; spans=[[167,185]]; char_start=167; char_end=185; evidence_text=decreased appetite"
-PMC12215201_01,S4,Symptom,weight loss,"polarity=present; mentions=m6; mention_texts=[""weight loss""]; spans=[[191,202]]; char_start=191; char_end=202; evidence_text=weight loss"
-PMC12215201_01,S5,Symptom,pain,"polarity=present; mentions=m7; mention_texts=[""pain""]; spans=[[221,225]]; char_start=221; char_end=225; evidence_text=pain"
+PMC12215201_01,H1,History,past medical history,"polarity=absent; mentions=m1|m13; mention_texts=[""past medical history"",""family history""]; spans=[[40,60],[560,574]]; char_start=40; char_end=60; evidence_text=past medical history; mesh=D008487"
+PMC12215201_01,S1,Symptom,fatigue,"polarity=present; mentions=m2; mention_texts=[""fatigue""]; spans=[[141,148]]; char_start=141; char_end=148; evidence_text=fatigue; mesh=D005221"
+PMC12215201_01,S2,Symptom,swollen abdomen,"polarity=present; mentions=m3; mention_texts=[""swollen abdomen""]; spans=[[150,165]]; char_start=150; char_end=165; evidence_text=swollen abdomen; mesh=ANAT033"
+PMC12215201_01,A1,AnatomicalSite,abdomen,"polarity=present; mentions=m4|m8|m45; mention_texts=[""abdomen"",""abdomen"",""abdomen""]; spans=[[158,165],[233,240],[1308,1315]]; char_start=158; char_end=165; evidence_text=abdomen; mesh=ANAT033"
+PMC12215201_01,S3,Symptom,decreased appetite,"polarity=present; mentions=m5; mention_texts=[""decreased appetite""]; spans=[[167,185]]; char_start=167; char_end=185; evidence_text=decreased appetite; mesh=D000855"
+PMC12215201_01,S4,Symptom,weight loss,"polarity=present; mentions=m6; mention_texts=[""weight loss""]; spans=[[191,202]]; char_start=191; char_end=202; evidence_text=weight loss; mesh=D015431"
+PMC12215201_01,S5,Symptom,pain,"polarity=present; mentions=m7; mention_texts=[""pain""]; spans=[[221,225]]; char_start=221; char_end=225; evidence_text=pain; mesh=D010146"
 PMC12215201_01,H2,History,similar episodes,"polarity=absent; mentions=m9; mention_texts=[""similar episodes""]; spans=[[359,375]]; char_start=359; char_end=375; evidence_text=similar episodes"
-PMC12215201_01,H3,History,alcohol consumption,"polarity=absent; mentions=m10; mention_texts=[""alcohol consumption""]; spans=[[413,432]]; char_start=413; char_end=432; evidence_text=alcohol consumption"
-PMC12215201_01,H4,History,smoking tobacco,"polarity=absent; mentions=m11; mention_texts=[""smoking tobacco""]; spans=[[434,449]]; char_start=434; char_end=449; evidence_text=smoking tobacco"
-PMC12215201_01,H5,History,use of any intravenous recreational drugs,"polarity=absent; mentions=m12; mention_texts=[""use of any intravenous recreational drugs""]; spans=[[454,495]]; char_start=454; char_end=495; evidence_text=use of any intravenous recreational drugs"
-PMC12215201_01,H6,History,family history,"polarity=absent; mentions=m13; mention_texts=[""family history""]; spans=[[560,574]]; char_start=560; char_end=574; evidence_text=family history"
+PMC12215201_01,H3,History,alcohol consumption,"polarity=absent; mentions=m10; mention_texts=[""alcohol consumption""]; spans=[[413,432]]; char_start=413; char_end=432; evidence_text=alcohol consumption; mesh=D000437"
+PMC12215201_01,H4,History,smoking tobacco,"polarity=absent; mentions=m11; mention_texts=[""smoking tobacco""]; spans=[[434,449]]; char_start=434; char_end=449; evidence_text=smoking tobacco; mesh=D012906"
+PMC12215201_01,H5,History,use of any intravenous recreational drugs,"polarity=absent; mentions=m12; mention_texts=[""use of any intravenous recreational drugs""]; spans=[[454,495]]; char_start=454; char_end=495; evidence_text=use of any intravenous recreational drugs; mesh=D013287"
 PMC12215201_01,F1,Finding,afebrile,"polarity=present; mentions=m14; mention_texts=[""afebrile""]; spans=[[635,643]]; char_start=635; char_end=643; evidence_text=afebrile"
 PMC12215201_01,F2,Finding,hemodynamically stable,"polarity=present; mentions=m15; mention_texts=[""hemodynamically stable""]; spans=[[645,667]]; char_start=645; char_end=667; evidence_text=hemodynamically stable"
 PMC12215201_01,F3,Finding,acute distress,"polarity=absent; mentions=m16; mention_texts=[""acute distress""]; spans=[[679,693]]; char_start=679; char_end=693; evidence_text=acute distress"
-PMC12215201_01,E1,Exam,physical examination,"polarity=present; mentions=m17; mention_texts=[""Physical examination""]; spans=[[695,715]]; char_start=695; char_end=715; evidence_text=Physical examination"
+PMC12215201_01,E1,Exam,physical examination,"polarity=present; mentions=m17; mention_texts=[""Physical examination""]; spans=[[695,715]]; char_start=695; char_end=715; evidence_text=Physical examination; mesh=D010808"
 PMC12215201_01,F4,Finding,diffusely tender,"polarity=present; mentions=m18; mention_texts=[""diffusely tender""]; spans=[[727,743]]; char_start=727; char_end=743; evidence_text=diffusely tender"
-PMC12215201_01,F5,Finding,distended,"polarity=present; mentions=m19; mention_texts=[""distended""]; spans=[[748,757]]; char_start=748; char_end=757; evidence_text=distended"
+PMC12215201_01,F5,Finding,distended,"polarity=present; mentions=m19; mention_texts=[""distended""]; spans=[[748,757]]; char_start=748; char_end=757; evidence_text=distended; mesh=D004108"
 PMC12215201_01,F6,Finding,shifting dullness,"polarity=present; mentions=m20; mention_texts=[""shifting dullness""]; spans=[[771,788]]; char_start=771; char_end=788; evidence_text=shifting dullness"
-PMC12215201_01,F7,Finding,ascites,"polarity=present; mentions=m21; mention_texts=[""ascites""]; spans=[[803,810]]; char_start=803; char_end=810; evidence_text=ascites"
+PMC12215201_01,F7,Finding,ascites,"polarity=present; mentions=m21|m57; mention_texts=[""ascites"",""massive abdominopelvic ascites""]; spans=[[803,810],[1597,1627]]; char_start=803; char_end=810; evidence_text=ascites; mesh=D001201"
 PMC12215201_01,E2,Exam,laboratory results,"polarity=present; mentions=m22; mention_texts=[""Laboratory results""]; spans=[[812,830]]; char_start=812; char_end=830; evidence_text=Laboratory results"
-PMC12215201_01,E3,Exam,hemoglobin,"polarity=present; mentions=m23; mention_texts=[""hemoglobin""]; spans=[[838,848]]; char_start=838; char_end=848; evidence_text=hemoglobin"
+PMC12215201_01,E3,Exam,hemoglobin,"polarity=present; mentions=m23; mention_texts=[""hemoglobin""]; spans=[[838,848]]; char_start=838; char_end=848; evidence_text=hemoglobin; mesh=D006454"
 PMC12215201_01,R1,ExamResult,6.1 g/dl,"polarity=present; mentions=m24; mention_texts=[""6.1 g/dL""]; spans=[[849,857]]; char_start=849; char_end=857; evidence_text=6.1 g/dL"
-PMC12215201_01,E4,Exam,platelet count,"polarity=present; mentions=m25; mention_texts=[""platelet count""]; spans=[[859,873]]; char_start=859; char_end=873; evidence_text=platelet count"
+PMC12215201_01,E4,Exam,platelet count,"polarity=present; mentions=m25; mention_texts=[""platelet count""]; spans=[[859,873]]; char_start=859; char_end=873; evidence_text=platelet count; mesh=D010976"
 PMC12215201_01,R2,ExamResult,63 x 103/mm3,"polarity=present; mentions=m26; mention_texts=[""63 x 103/mm3""]; spans=[[874,886]]; char_start=874; char_end=886; evidence_text=63 x 103/mm3"
-PMC12215201_01,E5,Exam,total bilirubin,"polarity=present; mentions=m27; mention_texts=[""total bilirubin""]; spans=[[888,903]]; char_start=888; char_end=903; evidence_text=total bilirubin"
+PMC12215201_01,E5,Exam,total bilirubin,"polarity=present; mentions=m27; mention_texts=[""total bilirubin""]; spans=[[888,903]]; char_start=888; char_end=903; evidence_text=total bilirubin; mesh=D001663"
 PMC12215201_01,R3,ExamResult,3.2 mg/dl,"polarity=present; mentions=m28; mention_texts=[""3.2 mg/dL""]; spans=[[904,913]]; char_start=904; char_end=913; evidence_text=3.2 mg/dL"
-PMC12215201_01,E6,Exam,alkaline phosphatase,"polarity=present; mentions=m29; mention_texts=[""alkaline phosphatase""]; spans=[[915,935]]; char_start=915; char_end=935; evidence_text=alkaline phosphatase"
+PMC12215201_01,E6,Exam,alkaline phosphatase,"polarity=present; mentions=m29; mention_texts=[""alkaline phosphatase""]; spans=[[915,935]]; char_start=915; char_end=935; evidence_text=alkaline phosphatase; mesh=D000469"
 PMC12215201_01,R4,ExamResult,315 iu/l,"polarity=present; mentions=m30; mention_texts=[""315 IU/L""]; spans=[[936,944]]; char_start=936; char_end=944; evidence_text=315 IU/L"
-PMC12215201_01,E7,Exam,ast,"polarity=present; mentions=m31; mention_texts=[""AST""]; spans=[[946,949]]; char_start=946; char_end=949; evidence_text=AST"
+PMC12215201_01,E7,Exam,ast,"polarity=present; mentions=m31; mention_texts=[""AST""]; spans=[[946,949]]; char_start=946; char_end=949; evidence_text=AST; mesh=D001219"
 PMC12215201_01,R5,ExamResult,305 iu/l,"polarity=present; mentions=m32; mention_texts=[""305 IU/L""]; spans=[[950,958]]; char_start=950; char_end=958; evidence_text=305 IU/L"
-PMC12215201_01,E8,Exam,alt,"polarity=present; mentions=m33; mention_texts=[""ALT""]; spans=[[960,963]]; char_start=960; char_end=963; evidence_text=ALT"
+PMC12215201_01,E8,Exam,alt,"polarity=present; mentions=m33; mention_texts=[""ALT""]; spans=[[960,963]]; char_start=960; char_end=963; evidence_text=ALT; mesh=D000410"
 PMC12215201_01,R6,ExamResult,209 iu/l,"polarity=present; mentions=m34; mention_texts=[""209 IU/L""]; spans=[[964,972]]; char_start=964; char_end=972; evidence_text=209 IU/L"
-PMC12215201_01,E9,Exam,albumin,"polarity=present; mentions=m35; mention_texts=[""albumin""]; spans=[[978,985]]; char_start=978; char_end=985; evidence_text=albumin"
+PMC12215201_01,E9,Exam,albumin,"polarity=present; mentions=m35|m69|m70; mention_texts=[""albumin"",""serum ascitic albumin gradient"",""SAAG""]; spans=[[978,985],[1986,2016],[2018,2022]]; char_start=978; char_end=985; evidence_text=albumin; mesh=D000418"
 PMC12215201_01,R7,ExamResult,2.6 g/dl,"polarity=present; mentions=m36; mention_texts=[""2.6 g/dL""]; spans=[[986,994]]; char_start=986; char_end=994; evidence_text=2.6 g/dL"
-PMC12215201_01,E10,Exam,abdominal ultrasound,"polarity=present; mentions=m37; mention_texts=[""abdominal ultrasound""]; spans=[[999,1019]]; char_start=999; char_end=1019; evidence_text=abdominal ultrasound"
+PMC12215201_01,E10,Exam,abdominal ultrasound,"polarity=present; mentions=m37; mention_texts=[""abdominal ultrasound""]; spans=[[999,1019]]; char_start=999; char_end=1019; evidence_text=abdominal ultrasound; mesh=ANAT033"
 PMC12215201_01,F8,Finding,solid masses,"polarity=present; mentions=m38; mention_texts=[""solid masses""]; spans=[[1046,1058]]; char_start=1046; char_end=1058; evidence_text=solid masses"
-PMC12215201_01,A2,AnatomicalSite,liver,"polarity=present; mentions=m39|m49; mention_texts=[""liver"",""liver""]; spans=[[1066,1071],[1404,1409]]; char_start=1066; char_end=1071; evidence_text=liver"
-PMC12215201_01,A3,AnatomicalSite,spleen,"polarity=present; mentions=m40|m50; mention_texts=[""spleen"",""spleen""]; spans=[[1130,1136],[1414,1420]]; char_start=1130; char_end=1136; evidence_text=spleen"
-PMC12215201_01,F9,Finding,enlarged,"polarity=present; mentions=m41; mention_texts=[""enlarged""]; spans=[[1141,1149]]; char_start=1141; char_end=1149; evidence_text=enlarged"
+PMC12215201_01,A2,AnatomicalSite,liver,"polarity=present; mentions=m39|m49; mention_texts=[""liver"",""liver""]; spans=[[1066,1071],[1404,1409]]; char_start=1066; char_end=1071; evidence_text=liver; mesh=ANAT003"
+PMC12215201_01,A3,AnatomicalSite,spleen,"polarity=present; mentions=m40|m50; mention_texts=[""spleen"",""spleen""]; spans=[[1130,1136],[1414,1420]]; char_start=1130; char_end=1136; evidence_text=spleen; mesh=ANAT005"
+PMC12215201_01,F9,Finding,enlarged,"polarity=present; mentions=m41; mention_texts=[""enlarged""]; spans=[[1141,1149]]; char_start=1141; char_end=1149; evidence_text=enlarged; mesh=D006984"
 PMC12215201_01,F10,Finding,masses,"polarity=present; mentions=m42; mention_texts=[""masses""]; spans=[[1179,1185]]; char_start=1179; char_end=1185; evidence_text=masses"
 PMC12215201_01,F11,Finding,mass,"polarity=present; mentions=m43; mention_texts=[""mass""]; spans=[[1245,1249]]; char_start=1245; char_end=1249; evidence_text=mass"
-PMC12215201_01,E11,Exam,ct,"polarity=present; mentions=m44; mention_texts=[""CT""]; spans=[[1298,1300]]; char_start=1298; char_end=1300; evidence_text=CT"
-PMC12215201_01,A4,AnatomicalSite,pelvis,"polarity=present; mentions=m46; mention_texts=[""pelvis""]; spans=[[1320,1326]]; char_start=1320; char_end=1326; evidence_text=pelvis"
-PMC12215201_01,M1,Medication,intravenous contrast,"polarity=present; mentions=m47; mention_texts=[""intravenous contrast""]; spans=[[1332,1352]]; char_start=1332; char_end=1352; evidence_text=intravenous contrast"
+PMC12215201_01,E11,Exam,ct,"polarity=present; mentions=m44; mention_texts=[""CT""]; spans=[[1298,1300]]; char_start=1298; char_end=1300; evidence_text=CT; mesh=D014057"
+PMC12215201_01,A4,AnatomicalSite,pelvis,"polarity=present; mentions=m46; mention_texts=[""pelvis""]; spans=[[1320,1326]]; char_start=1320; char_end=1326; evidence_text=pelvis; mesh=ANAT051"
+PMC12215201_01,M1,Medication,intravenous contrast,"polarity=present; mentions=m47; mention_texts=[""intravenous contrast""]; spans=[[1332,1352]]; char_start=1332; char_end=1352; evidence_text=intravenous contrast; mesh=D003287"
 PMC12215201_01,F12,Finding,hypodense lesions,"polarity=present; mentions=m48; mention_texts=[""hypodense lesions""]; spans=[[1379,1396]]; char_start=1379; char_end=1396; evidence_text=hypodense lesions"
 PMC12215201_01,F13,Finding,peripheral enhancement,"polarity=present; mentions=m51; mention_texts=[""peripheral enhancement""]; spans=[[1430,1452]]; char_start=1430; char_end=1452; evidence_text=peripheral enhancement"
-PMC12215201_01,F14,Finding,metastatic lesions,"polarity=present; mentions=m52|m90; mention_texts=[""metastatic lesions"",""metastatic lesions""]; spans=[[1492,1510],[2480,2498]]; char_start=1492; char_end=1510; evidence_text=metastatic lesions"
+PMC12215201_01,F14,Finding,metastatic lesions,"polarity=present; mentions=m52|m90; mention_texts=[""metastatic lesions"",""metastatic lesions""]; spans=[[1492,1510],[2480,2498]]; char_start=1492; char_end=1510; evidence_text=metastatic lesions; mesh=D009362"
 PMC12215201_01,F15,Finding,involvement,"polarity=present; mentions=m53; mention_texts=[""involvement""]; spans=[[1539,1550]]; char_start=1539; char_end=1550; evidence_text=involvement"
-PMC12215201_01,A5,AnatomicalSite,lung,"polarity=present; mentions=m54; mention_texts=[""lung""]; spans=[[1558,1562]]; char_start=1558; char_end=1562; evidence_text=lung"
-PMC12215201_01,A6,AnatomicalSite,bilateral kidney,"polarity=present; mentions=m55; mention_texts=[""bilateral kidney""]; spans=[[1564,1580]]; char_start=1564; char_end=1580; evidence_text=bilateral kidney"
-PMC12215201_01,A7,AnatomicalSite,bones,"polarity=present; mentions=m56; mention_texts=[""bones""]; spans=[[1586,1591]]; char_start=1586; char_end=1591; evidence_text=bones"
-PMC12215201_01,F16,Finding,massive abdominopelvic ascites,"polarity=present; mentions=m57; mention_texts=[""massive abdominopelvic ascites""]; spans=[[1597,1627]]; char_start=1597; char_end=1627; evidence_text=massive abdominopelvic ascites"
+PMC12215201_01,A5,AnatomicalSite,lung,"polarity=present; mentions=m54; mention_texts=[""lung""]; spans=[[1558,1562]]; char_start=1558; char_end=1562; evidence_text=lung; mesh=ANAT007"
+PMC12215201_01,A6,AnatomicalSite,bilateral kidney,"polarity=present; mentions=m55; mention_texts=[""bilateral kidney""]; spans=[[1564,1580]]; char_start=1564; char_end=1580; evidence_text=bilateral kidney; mesh=ANAT004"
+PMC12215201_01,A7,AnatomicalSite,bones,"polarity=present; mentions=m56; mention_texts=[""bones""]; spans=[[1586,1591]]; char_start=1586; char_end=1591; evidence_text=bones; mesh=ANAT019"
 PMC12215201_01,A8,AnatomicalSite,presacral region,"polarity=present; mentions=m58; mention_texts=[""presacral region""]; spans=[[1647,1663]]; char_start=1647; char_end=1663; evidence_text=presacral region"
-PMC12215201_01,F17,Finding,bilateral pleural effusions,"polarity=present; mentions=m59; mention_texts=[""bilateral pleural effusions""]; spans=[[1668,1695]]; char_start=1668; char_end=1695; evidence_text=bilateral pleural effusions"
-PMC12215201_01,T1,Treatment,packed red blood cells,"polarity=present; mentions=m60; mention_texts=[""packed red blood cells""]; spans=[[1718,1740]]; char_start=1718; char_end=1740; evidence_text=packed red blood cells"
-PMC12215201_01,T2,Treatment,platelets,"polarity=present; mentions=m61; mention_texts=[""platelets""]; spans=[[1745,1754]]; char_start=1745; char_end=1754; evidence_text=platelets"
-PMC12215201_01,D1,Diagnosis,anemia,"polarity=present; mentions=m62; mention_texts=[""anemia""]; spans=[[1769,1775]]; char_start=1769; char_end=1775; evidence_text=anemia"
-PMC12215201_01,D2,Diagnosis,thrombocytopenia,"polarity=present; mentions=m63; mention_texts=[""thrombocytopenia""]; spans=[[1780,1796]]; char_start=1780; char_end=1796; evidence_text=thrombocytopenia"
-PMC12215201_01,T3,Treatment,paracentesis,"polarity=present; mentions=m64; mention_texts=[""paracentesis""]; spans=[[1860,1872]]; char_start=1860; char_end=1872; evidence_text=paracentesis"
-PMC12215201_01,F18,Finding,bloody ascitic fluid,"polarity=present; mentions=m65; mention_texts=[""bloody ascitic fluid""]; spans=[[1911,1931]]; char_start=1911; char_end=1931; evidence_text=bloody ascitic fluid"
-PMC12215201_01,E12,Exam,ascitic fluid protein,"polarity=present; mentions=m66; mention_texts=[""ascitic fluid protein""]; spans=[[1937,1958]]; char_start=1937; char_end=1958; evidence_text=ascitic fluid protein"
+PMC12215201_01,F16,Finding,bilateral pleural effusions,"polarity=present; mentions=m59; mention_texts=[""bilateral pleural effusions""]; spans=[[1668,1695]]; char_start=1668; char_end=1695; evidence_text=bilateral pleural effusions; mesh=D010996"
+PMC12215201_01,T1,Treatment,packed red blood cells,"polarity=present; mentions=m60; mention_texts=[""packed red blood cells""]; spans=[[1718,1740]]; char_start=1718; char_end=1740; evidence_text=packed red blood cells; mesh=D006400"
+PMC12215201_01,T2,Treatment,platelets,"polarity=present; mentions=m61; mention_texts=[""platelets""]; spans=[[1745,1754]]; char_start=1745; char_end=1754; evidence_text=platelets; mesh=D010976"
+PMC12215201_01,D1,Diagnosis,anemia,"polarity=present; mentions=m62; mention_texts=[""anemia""]; spans=[[1769,1775]]; char_start=1769; char_end=1775; evidence_text=anemia; mesh=D000740"
+PMC12215201_01,D2,Diagnosis,thrombocytopenia,"polarity=present; mentions=m63|m94; mention_texts=[""thrombocytopenia"",""worsening thrombocytopenia""]; spans=[[1780,1796],[2596,2622]]; char_start=1780; char_end=1796; evidence_text=thrombocytopenia; mesh=D013921"
+PMC12215201_01,T3,Treatment,paracentesis,"polarity=present; mentions=m64; mention_texts=[""paracentesis""]; spans=[[1860,1872]]; char_start=1860; char_end=1872; evidence_text=paracentesis; mesh=D019152"
+PMC12215201_01,F17,Finding,bloody ascitic fluid,"polarity=present; mentions=m65; mention_texts=[""bloody ascitic fluid""]; spans=[[1911,1931]]; char_start=1911; char_end=1931; evidence_text=bloody ascitic fluid"
+PMC12215201_01,E12,Exam,ascitic fluid protein,"polarity=present; mentions=m66; mention_texts=[""ascitic fluid protein""]; spans=[[1937,1958]]; char_start=1937; char_end=1958; evidence_text=ascitic fluid protein; mesh=D011506"
 PMC12215201_01,R8,ExamResult,1 g/dl,"polarity=present; mentions=m67|m71; mention_texts=[""1 g/dL"",""1 g/dL""]; spans=[[1963,1969],[2027,2033]]; char_start=1963; char_end=1969; evidence_text=1 g/dL"
 PMC12215201_01,R9,ExamResult,2 g/dl,"polarity=present; mentions=m68; mention_texts=[""2 g/dL""]; spans=[[1974,1980]]; char_start=1974; char_end=1980; evidence_text=2 g/dL"
-PMC12215201_01,E13,Exam,serum ascitic albumin gradient,"polarity=present; mentions=m69; mention_texts=[""serum ascitic albumin gradient""]; spans=[[1986,2016]]; char_start=1986; char_end=2016; evidence_text=serum ascitic albumin gradient"
-PMC12215201_01,E14,Exam,saag,"polarity=present; mentions=m70; mention_texts=[""SAAG""]; spans=[[2018,2022]]; char_start=2018; char_end=2022; evidence_text=SAAG"
 PMC12215201_01,R10,ExamResult,1.1 g/dl,"polarity=present; mentions=m72; mention_texts=[""1.1 g/dL""]; spans=[[2038,2046]]; char_start=2038; char_end=2046; evidence_text=1.1 g/dL"
-PMC12215201_01,D3,Diagnosis,exudative ascites,"polarity=present; mentions=m73; mention_texts=[""exudative ascites""]; spans=[[2073,2090]]; char_start=2073; char_end=2090; evidence_text=exudative ascites"
-PMC12215201_01,E15,Exam,fluid analysis,"polarity=present; mentions=m74; mention_texts=[""fluid analysis""]; spans=[[2096,2110]]; char_start=2096; char_end=2110; evidence_text=fluid analysis"
-PMC12215201_01,E16,Exam,pmn count,"polarity=present; mentions=m75; mention_texts=[""PMN count""]; spans=[[2120,2129]]; char_start=2120; char_end=2129; evidence_text=PMN count"
+PMC12215201_01,D3,Diagnosis,exudative ascites,"polarity=present; mentions=m73; mention_texts=[""exudative ascites""]; spans=[[2073,2090]]; char_start=2073; char_end=2090; evidence_text=exudative ascites; mesh=D001201"
+PMC12215201_01,E13,Exam,fluid analysis,"polarity=present; mentions=m74; mention_texts=[""fluid analysis""]; spans=[[2096,2110]]; char_start=2096; char_end=2110; evidence_text=fluid analysis"
+PMC12215201_01,E14,Exam,pmn count,"polarity=present; mentions=m75; mention_texts=[""PMN count""]; spans=[[2120,2129]]; char_start=2120; char_end=2129; evidence_text=PMN count"
 PMC12215201_01,R11,ExamResult,>250,"polarity=present; mentions=m76; mention_texts=["">250""]; spans=[[2130,2134]]; char_start=2130; char_end=2134; evidence_text=>250"
-PMC12215201_01,E17,Exam,cytology,"polarity=present; mentions=m77; mention_texts=[""cytology""]; spans=[[2140,2148]]; char_start=2140; char_end=2148; evidence_text=cytology"
-PMC12215201_01,R12,ExamResult,negative,"polarity=present; mentions=m78; mention_texts=[""negative""]; spans=[[2149,2157]]; char_start=2149; char_end=2157; evidence_text=negative"
-PMC12215201_01,F19,Finding,malignant cells,"polarity=absent; mentions=m79; mention_texts=[""malignant cells""]; spans=[[2162,2177]]; char_start=2162; char_end=2177; evidence_text=malignant cells"
-PMC12215201_01,E18,Exam,colonoscopy,"polarity=present; mentions=m80; mention_texts=[""colonoscopy""]; spans=[[2211,2222]]; char_start=2211; char_end=2222; evidence_text=colonoscopy"
+PMC12215201_01,E15,Exam,cytology,"polarity=present; mentions=m77; mention_texts=[""cytology""]; spans=[[2140,2148]]; char_start=2140; char_end=2148; evidence_text=cytology; mesh=D003584"
+PMC12215201_01,R12,ExamResult,negative,"polarity=present; mentions=m78; mention_texts=[""negative""]; spans=[[2149,2157]]; char_start=2149; char_end=2157; evidence_text=negative; mesh=D016624"
+PMC12215201_01,F18,Finding,malignant cells,"polarity=absent; mentions=m79; mention_texts=[""malignant cells""]; spans=[[2162,2177]]; char_start=2162; char_end=2177; evidence_text=malignant cells; mesh=D009369"
+PMC12215201_01,E16,Exam,colonoscopy,"polarity=present; mentions=m80; mention_texts=[""colonoscopy""]; spans=[[2211,2222]]; char_start=2211; char_end=2222; evidence_text=colonoscopy; mesh=D003113"
 PMC12215201_01,R13,ExamResult,normal,"polarity=present; mentions=m81; mention_texts=[""normal""]; spans=[[2248,2254]]; char_start=2248; char_end=2254; evidence_text=normal"
-PMC12215201_01,E19,Exam,esophagogastroduodenoscopy,"polarity=present; mentions=m82; mention_texts=[""Esophagogastroduodenoscopy""]; spans=[[2256,2282]]; char_start=2256; char_end=2282; evidence_text=Esophagogastroduodenoscopy"
-PMC12215201_01,F20,Finding,erythematous nodular lesions,"polarity=present; mentions=m83; mention_texts=[""erythematous nodular lesions""]; spans=[[2305,2333]]; char_start=2305; char_end=2333; evidence_text=erythematous nodular lesions"
-PMC12215201_01,F21,Finding,lesions,"polarity=present; mentions=m84; mention_texts=[""lesions""]; spans=[[2326,2333]]; char_start=2326; char_end=2333; evidence_text=lesions"
-PMC12215201_01,A9,AnatomicalSite,gastric body,"polarity=present; mentions=m85; mention_texts=[""gastric body""]; spans=[[2341,2353]]; char_start=2341; char_end=2353; evidence_text=gastric body"
+PMC12215201_01,E17,Exam,esophagogastroduodenoscopy,"polarity=present; mentions=m82; mention_texts=[""Esophagogastroduodenoscopy""]; spans=[[2256,2282]]; char_start=2256; char_end=2282; evidence_text=Esophagogastroduodenoscopy; mesh=D016145"
+PMC12215201_01,F19,Finding,erythematous nodular lesions,"polarity=present; mentions=m83; mention_texts=[""erythematous nodular lesions""]; spans=[[2305,2333]]; char_start=2305; char_end=2333; evidence_text=erythematous nodular lesions"
+PMC12215201_01,F20,Finding,lesions,"polarity=present; mentions=m84; mention_texts=[""lesions""]; spans=[[2326,2333]]; char_start=2326; char_end=2333; evidence_text=lesions"
+PMC12215201_01,A9,AnatomicalSite,gastric body,"polarity=present; mentions=m85|m91; mention_texts=[""gastric body"",""stomach""]; spans=[[2341,2353],[2519,2526]]; char_start=2341; char_end=2353; evidence_text=gastric body; mesh=ANAT001"
 PMC12215201_01,A10,AnatomicalSite,duodenum,"polarity=present; mentions=m86; mention_texts=[""duodenum""]; spans=[[2367,2375]]; char_start=2367; char_end=2375; evidence_text=duodenum"
-PMC12215201_01,E20,Exam,biopsies,"polarity=present; mentions=m87; mention_texts=[""biopsies""]; spans=[[2395,2403]]; char_start=2395; char_end=2403; evidence_text=biopsies"
+PMC12215201_01,E18,Exam,biopsies,"polarity=present; mentions=m87|m95; mention_texts=[""biopsies"",""liver biopsy""]; spans=[[2395,2403],[2646,2658]]; char_start=2395; char_end=2403; evidence_text=biopsies; mesh=D001706"
 PMC12215201_01,R14,ExamResult,inconclusive,"polarity=present; mentions=m88; mention_texts=[""inconclusive""]; spans=[[2426,2438]]; char_start=2426; char_end=2438; evidence_text=inconclusive"
-PMC12215201_01,E21,Exam,video capsule endoscopy,"polarity=present; mentions=m89; mention_texts=[""Video capsule endoscopy""]; spans=[[2440,2463]]; char_start=2440; char_end=2463; evidence_text=Video capsule endoscopy"
-PMC12215201_01,A11,AnatomicalSite,stomach,"polarity=present; mentions=m91; mention_texts=[""stomach""]; spans=[[2519,2526]]; char_start=2519; char_end=2526; evidence_text=stomach"
-PMC12215201_01,A12,AnatomicalSite,small bowel,"polarity=present; mentions=m92; mention_texts=[""small bowel""]; spans=[[2531,2542]]; char_start=2531; char_end=2542; evidence_text=small bowel"
-PMC12215201_01,T4,Treatment,platelet transfusions,"polarity=present; mentions=m93; mention_texts=[""platelet transfusions""]; spans=[[2570,2591]]; char_start=2570; char_end=2591; evidence_text=platelet transfusions"
-PMC12215201_01,D4,Diagnosis,worsening thrombocytopenia,"polarity=present; mentions=m94; mention_texts=[""worsening thrombocytopenia""]; spans=[[2596,2622]]; char_start=2596; char_end=2622; evidence_text=worsening thrombocytopenia"
-PMC12215201_01,E22,Exam,liver biopsy,"polarity=present; mentions=m95; mention_texts=[""liver biopsy""]; spans=[[2646,2658]]; char_start=2646; char_end=2658; evidence_text=liver biopsy"
-PMC12215201_01,F22,Finding,small aggregates of anastomosing vascular channels,"polarity=present; mentions=m96; mention_texts=[""small aggregates of anastomosing vascular channels""]; spans=[[2673,2723]]; char_start=2673; char_end=2723; evidence_text=small aggregates of anastomosing vascular channels"
-PMC12215201_01,F23,Finding,highly atypical cells,"polarity=present; mentions=m97; mention_texts=[""highly atypical cells""]; spans=[[2729,2750]]; char_start=2729; char_end=2750; evidence_text=highly atypical cells"
-PMC12215201_01,D5,Diagnosis,angiosarcoma,"polarity=present; mentions=m98; mention_texts=[""angiosarcoma""]; spans=[[2765,2777]]; char_start=2765; char_end=2777; evidence_text=angiosarcoma"
+PMC12215201_01,E19,Exam,video capsule endoscopy,"polarity=present; mentions=m89; mention_texts=[""Video capsule endoscopy""]; spans=[[2440,2463]]; char_start=2440; char_end=2463; evidence_text=Video capsule endoscopy; mesh=D053704"
+PMC12215201_01,A11,AnatomicalSite,small bowel,"polarity=present; mentions=m92; mention_texts=[""small bowel""]; spans=[[2531,2542]]; char_start=2531; char_end=2542; evidence_text=small bowel; mesh=ANAT021"
+PMC12215201_01,T4,Treatment,platelet transfusions,"polarity=present; mentions=m93; mention_texts=[""platelet transfusions""]; spans=[[2570,2591]]; char_start=2570; char_end=2591; evidence_text=platelet transfusions; mesh=D017713"
+PMC12215201_01,F21,Finding,small aggregates of anastomosing vascular channels,"polarity=present; mentions=m96; mention_texts=[""small aggregates of anastomosing vascular channels""]; spans=[[2673,2723]]; char_start=2673; char_end=2723; evidence_text=small aggregates of anastomosing vascular channels"
+PMC12215201_01,F22,Finding,highly atypical cells,"polarity=present; mentions=m97; mention_texts=[""highly atypical cells""]; spans=[[2729,2750]]; char_start=2729; char_end=2750; evidence_text=highly atypical cells"
+PMC12215201_01,D4,Diagnosis,angiosarcoma,"polarity=present; mentions=m98; mention_texts=[""angiosarcoma""]; spans=[[2765,2777]]; char_start=2765; char_end=2777; evidence_text=angiosarcoma; mesh=D006394"
 PMC12215201_01,R15,ExamResult,positive,"polarity=present; mentions=m99; mention_texts=[""positive""]; spans=[[2805,2813]]; char_start=2805; char_end=2813; evidence_text=positive"
-PMC12215201_01,E23,Exam,cd-34,"polarity=present; mentions=m100; mention_texts=[""CD-34""]; spans=[[2818,2823]]; char_start=2818; char_end=2823; evidence_text=CD-34"
+PMC12215201_01,E20,Exam,cd-34,"polarity=present; mentions=m100; mention_texts=[""CD-34""]; spans=[[2818,2823]]; char_start=2818; char_end=2823; evidence_text=CD-34"
 PMC12215201_01,R16,ExamResult,focally positive,"polarity=present; mentions=m101; mention_texts=[""focally positive""]; spans=[[2837,2853]]; char_start=2837; char_end=2853; evidence_text=focally positive"
-PMC12215201_01,E24,Exam,factor viii,"polarity=present; mentions=m102; mention_texts=[""factor VIII""]; spans=[[2858,2869]]; char_start=2858; char_end=2869; evidence_text=factor VIII"
+PMC12215201_01,E21,Exam,factor viii,"polarity=present; mentions=m102; mention_texts=[""factor VIII""]; spans=[[2858,2869]]; char_start=2858; char_end=2869; evidence_text=factor VIII; mesh=D005169"
 PMC12215201_01,T5,Treatment,pleurx catheter placement,"polarity=present; mentions=m103; mention_texts=[""Pleurx catheter placement""]; spans=[[2902,2927]]; char_start=2902; char_end=2927; evidence_text=Pleurx catheter placement"
-PMC12215201_01,F24,Finding,worsening sanguineous drainage,"polarity=present; mentions=m104; mention_texts=[""worsening sanguineous drainage""]; spans=[[2973,3003]]; char_start=2973; char_end=3003; evidence_text=worsening sanguineous drainage"
-PMC12215201_01,D6,Diagnosis,disseminated intravascular coagulation,"polarity=present; mentions=m105; mention_texts=[""disseminated intravascular coagulation""]; spans=[[3060,3098]]; char_start=3060; char_end=3098; evidence_text=disseminated intravascular coagulation"
-PMC12215201_01,D7,Diagnosis,cardiac arrest,"polarity=present; mentions=m106; mention_texts=[""cardiac arrest""]; spans=[[3132,3146]]; char_start=3132; char_end=3146; evidence_text=cardiac arrest"
+PMC12215201_01,F23,Finding,worsening sanguineous drainage,"polarity=present; mentions=m104; mention_texts=[""worsening sanguineous drainage""]; spans=[[2973,3003]]; char_start=2973; char_end=3003; evidence_text=worsening sanguineous drainage; mesh=D004322"
+PMC12215201_01,D5,Diagnosis,disseminated intravascular coagulation,"polarity=present; mentions=m105; mention_texts=[""disseminated intravascular coagulation""]; spans=[[3060,3098]]; char_start=3060; char_end=3098; evidence_text=disseminated intravascular coagulation; mesh=D004211"
+PMC12215201_01,D6,Diagnosis,cardiac arrest,"polarity=present; mentions=m106; mention_texts=[""cardiac arrest""]; spans=[[3132,3146]]; char_start=3132; char_end=3146; evidence_text=cardiac arrest; mesh=D006323"
 PMC12215201_01,O1,Outcome,could not be revived,"polarity=present; mentions=m107; mention_texts=[""could not be revived""]; spans=[[3180,3200]]; char_start=3180; char_end=3200; evidence_text=could not be revived"
+PMC12215201_01,C1,Concept,D008487,code=D008487; vocabulary=MeSH
+PMC12215201_01,C2,Concept,D005221,code=D005221; vocabulary=MeSH
+PMC12215201_01,C3,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC12215201_01,C4,Concept,D000855,code=D000855; vocabulary=MeSH
+PMC12215201_01,C5,Concept,D015431,code=D015431; vocabulary=MeSH
+PMC12215201_01,C6,Concept,D010146,code=D010146; vocabulary=MeSH
+PMC12215201_01,C7,Concept,D000437,code=D000437; vocabulary=MeSH
+PMC12215201_01,C8,Concept,D012906,code=D012906; vocabulary=MeSH
+PMC12215201_01,C9,Concept,D013287,code=D013287; vocabulary=MeSH
+PMC12215201_01,C10,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC12215201_01,C11,Concept,D004108,code=D004108; vocabulary=MeSH
+PMC12215201_01,C12,Concept,D001201,code=D001201; vocabulary=MeSH
+PMC12215201_01,C13,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC12215201_01,C14,Concept,D010976,code=D010976; vocabulary=MeSH
+PMC12215201_01,C15,Concept,D001663,code=D001663; vocabulary=MeSH
+PMC12215201_01,C16,Concept,D000469,code=D000469; vocabulary=MeSH
+PMC12215201_01,C17,Concept,D001219,code=D001219; vocabulary=MeSH
+PMC12215201_01,C18,Concept,D000410,code=D000410; vocabulary=MeSH
+PMC12215201_01,C19,Concept,D000418,code=D000418; vocabulary=MeSH
+PMC12215201_01,C20,Concept,ANAT003,code=ANAT003; vocabulary=AnatomicalSite
+PMC12215201_01,C21,Concept,ANAT005,code=ANAT005; vocabulary=AnatomicalSite
+PMC12215201_01,C22,Concept,D006984,code=D006984; vocabulary=MeSH
+PMC12215201_01,C23,Concept,D014057,code=D014057; vocabulary=MeSH
+PMC12215201_01,C24,Concept,ANAT051,code=ANAT051; vocabulary=AnatomicalSite
+PMC12215201_01,C25,Concept,D003287,code=D003287; vocabulary=MeSH
+PMC12215201_01,C26,Concept,D009362,code=D009362; vocabulary=MeSH
+PMC12215201_01,C27,Concept,ANAT007,code=ANAT007; vocabulary=AnatomicalSite
+PMC12215201_01,C28,Concept,ANAT004,code=ANAT004; vocabulary=AnatomicalSite
+PMC12215201_01,C29,Concept,ANAT019,code=ANAT019; vocabulary=AnatomicalSite
+PMC12215201_01,C30,Concept,D010996,code=D010996; vocabulary=MeSH
+PMC12215201_01,C31,Concept,D006400,code=D006400; vocabulary=MeSH
+PMC12215201_01,C32,Concept,D000740,code=D000740; vocabulary=MeSH
+PMC12215201_01,C33,Concept,D013921,code=D013921; vocabulary=MeSH
+PMC12215201_01,C34,Concept,D019152,code=D019152; vocabulary=MeSH
+PMC12215201_01,C35,Concept,D011506,code=D011506; vocabulary=MeSH
+PMC12215201_01,C36,Concept,D003584,code=D003584; vocabulary=MeSH
+PMC12215201_01,C37,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC12215201_01,C38,Concept,D009369,code=D009369; vocabulary=MeSH
+PMC12215201_01,C39,Concept,D003113,code=D003113; vocabulary=MeSH
+PMC12215201_01,C40,Concept,D016145,code=D016145; vocabulary=MeSH
+PMC12215201_01,C41,Concept,ANAT001,code=ANAT001; vocabulary=AnatomicalSite
+PMC12215201_01,C42,Concept,D001706,code=D001706; vocabulary=MeSH
+PMC12215201_01,C43,Concept,D053704,code=D053704; vocabulary=MeSH
+PMC12215201_01,C44,Concept,ANAT021,code=ANAT021; vocabulary=AnatomicalSite
+PMC12215201_01,C45,Concept,D017713,code=D017713; vocabulary=MeSH
+PMC12215201_01,C46,Concept,D006394,code=D006394; vocabulary=MeSH
+PMC12215201_01,C47,Concept,D005169,code=D005169; vocabulary=MeSH
+PMC12215201_01,C48,Concept,D004322,code=D004322; vocabulary=MeSH
+PMC12215201_01,C49,Concept,D004211,code=D004211; vocabulary=MeSH
+PMC12215201_01,C50,Concept,D006323,code=D006323; vocabulary=MeSH

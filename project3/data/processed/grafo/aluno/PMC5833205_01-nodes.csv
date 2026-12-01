@@ -3,67 +3,96 @@ PMC5833205_01,P1,Patient,case PMC5833205_01,
 PMC5833205_01,H1,History,previously healthy,"polarity=present; mentions=a1; mention_texts=[""previously healthy""]; spans=[[2,20]]; char_start=2; char_end=20; evidence_text=previously healthy; confianca=0.9581"
 PMC5833205_01,S1,Symptom,progressive generalized swelling,"polarity=present; mentions=a2; mention_texts=[""progressive generalized swelling""]; spans=[[66,98]]; char_start=66; char_end=98; evidence_text=progressive generalized swelling; confianca=0.9967"
 PMC5833205_01,S2,Symptom,mild,"polarity=present; mentions=a3; mention_texts=[""mild""]; spans=[[132,136]]; char_start=132; char_end=136; evidence_text=mild; confianca=0.7575"
-PMC5833205_01,S3,Symptom,periorbital edema,"polarity=present; mentions=a4; mention_texts=[""periorbital edema""]; spans=[[137,154]]; char_start=137; char_end=154; evidence_text=periorbital edema; confianca=0.9592"
-PMC5833205_01,S4,Symptom,worsening abdominal distension,"polarity=present; mentions=a5; mention_texts=[""worsening abdominal distension""]; spans=[[265,295]]; char_start=265; char_end=295; evidence_text=worsening abdominal distension; confianca=0.9208"
-PMC5833205_01,S5,Symptom,bilateral lower extremity edema,"polarity=present; mentions=a6; mention_texts=[""bilateral lower extremity edema""]; spans=[[300,331]]; char_start=300; char_end=331; evidence_text=bilateral lower extremity edema; confianca=0.7337"
-PMC5833205_01,S6,Symptom,up,"polarity=present; mentions=a7; mention_texts=[""up""]; spans=[[448,450]]; char_start=448; char_end=450; evidence_text=up; confianca=0.9528"
-PMC5833205_01,S7,Symptom,loose,"polarity=present; mentions=a8; mention_texts=[""loose""]; spans=[[461,466]]; char_start=461; char_end=466; evidence_text=loose; confianca=0.6286"
-PMC5833205_01,S8,Symptom,watery,"polarity=present; mentions=a9; mention_texts=[""watery,""]; spans=[[470,477]]; char_start=470; char_end=477; evidence_text=watery,; confianca=0.9447"
-PMC5833205_01,S9,Symptom,grossly nonbloody stools,"polarity=present; mentions=a10; mention_texts=[""grossly nonbloody stools""]; spans=[[478,502]]; char_start=478; char_end=502; evidence_text=grossly nonbloody stools; confianca=0.8791"
+PMC5833205_01,S3,Symptom,periorbital edema,"polarity=present; mentions=a4|a6; mention_texts=[""periorbital edema"",""bilateral lower extremity edema""]; spans=[[137,154],[300,331]]; char_start=137; char_end=154; evidence_text=periorbital edema; mesh=D004487; confianca=0.9592"
+PMC5833205_01,S4,Symptom,worsening abdominal distension,"polarity=present; mentions=a5; mention_texts=[""worsening abdominal distension""]; spans=[[265,295]]; char_start=265; char_end=295; evidence_text=worsening abdominal distension; mesh=ANAT033; confianca=0.9208"
+PMC5833205_01,S5,Symptom,up,"polarity=present; mentions=a7; mention_texts=[""up""]; spans=[[448,450]]; char_start=448; char_end=450; evidence_text=up; confianca=0.9528"
+PMC5833205_01,S6,Symptom,loose,"polarity=present; mentions=a8; mention_texts=[""loose""]; spans=[[461,466]]; char_start=461; char_end=466; evidence_text=loose; confianca=0.6286"
+PMC5833205_01,S7,Symptom,watery,"polarity=present; mentions=a9; mention_texts=[""watery,""]; spans=[[470,477]]; char_start=470; char_end=477; evidence_text=watery,; mesh=D017666; confianca=0.9447"
+PMC5833205_01,S8,Symptom,grossly nonbloody stools,"polarity=present; mentions=a10; mention_texts=[""grossly nonbloody stools""]; spans=[[478,502]]; char_start=478; char_end=502; evidence_text=grossly nonbloody stools; confianca=0.8791"
 PMC5833205_01,H2,History,drank more than 28 ounces,"polarity=present; mentions=a11; mention_texts=[""drank more than 28 ounces""]; spans=[[563,588]]; char_start=563; char_end=588; evidence_text=drank more than 28 ounces; confianca=0.7456"
 PMC5833205_01,H3,History,cow milk,"polarity=present; mentions=a12; mention_texts=[""cow milk""]; spans=[[592,600]]; char_start=592; char_end=600; evidence_text=cow milk; confianca=0.7323"
-PMC5833205_01,E1,Exam,laboratory studies,"polarity=present; mentions=a13|a19; mention_texts=[""Laboratory studies"",""Laboratory studies""]; spans=[[610,628],[797,815]]; char_start=610; char_end=628; evidence_text=Laboratory studies; confianca=0.999"
-PMC5833205_01,E2,Exam,albumin,"polarity=present; mentions=a14|a29|a65; mention_texts=[""albumin"",""albumin"",""albumin""]; spans=[[679,686],[1020,1027],[2177,2184]]; char_start=679; char_end=686; evidence_text=albumin; confianca=0.9968"
+PMC5833205_01,E1,Exam,laboratory studies,"polarity=present; mentions=a13|a19; mention_texts=[""Laboratory studies"",""Laboratory studies""]; spans=[[610,628],[797,815]]; char_start=610; char_end=628; evidence_text=Laboratory studies; mesh=D019411; confianca=0.999"
+PMC5833205_01,E2,Exam,albumin,"polarity=present; mentions=a14|a29|a65; mention_texts=[""albumin"",""albumin"",""albumin""]; spans=[[679,686],[1020,1027],[2177,2184]]; char_start=679; char_end=686; evidence_text=albumin; mesh=D000418; confianca=0.9968"
 PMC5833205_01,R1,ExamResult,1.8 g/dl,"polarity=present; mentions=a15; mention_texts=[""1.8 g/dL""]; spans=[[690,698]]; char_start=690; char_end=698; evidence_text=1.8 g/dL; confianca=0.9991"
-PMC5833205_01,E3,Exam,urinalysis,"polarity=present; mentions=a16; mention_texts=[""urinalysis""]; spans=[[706,716]]; char_start=706; char_end=716; evidence_text=urinalysis; confianca=0.9989"
-PMC5833205_01,R2,ExamResult,negative,"polarity=present; mentions=a17; mention_texts=[""negative""]; spans=[[726,734]]; char_start=726; char_end=734; evidence_text=negative; confianca=0.9981"
-PMC5833205_01,E4,Exam,protein,"polarity=absent; mentions=a18; mention_texts=[""protein""]; spans=[[739,746]]; char_start=739; char_end=746; evidence_text=protein; confianca=0.2347"
-PMC5833205_01,D1,Diagnosis,microcytic anemia,"polarity=present; mentions=a20; mention_texts=[""microcytic anemia""]; spans=[[876,893]]; char_start=876; char_end=893; evidence_text=microcytic anemia; confianca=0.9857"
-PMC5833205_01,E5,Exam,hemoglobin,"polarity=present; mentions=a21; mention_texts=[""hemoglobin""]; spans=[[895,905]]; char_start=895; char_end=905; evidence_text=hemoglobin; confianca=0.9762"
+PMC5833205_01,E3,Exam,urinalysis,"polarity=present; mentions=a16; mention_texts=[""urinalysis""]; spans=[[706,716]]; char_start=706; char_end=716; evidence_text=urinalysis; mesh=D016482; confianca=0.9989"
+PMC5833205_01,R2,ExamResult,negative,"polarity=present; mentions=a17; mention_texts=[""negative""]; spans=[[726,734]]; char_start=726; char_end=734; evidence_text=negative; mesh=D016624; confianca=0.9981"
+PMC5833205_01,E4,Exam,protein,"polarity=absent; mentions=a18; mention_texts=[""protein""]; spans=[[739,746]]; char_start=739; char_end=746; evidence_text=protein; mesh=D011506; confianca=0.2347"
+PMC5833205_01,D1,Diagnosis,microcytic anemia,"polarity=present; mentions=a20; mention_texts=[""microcytic anemia""]; spans=[[876,893]]; char_start=876; char_end=893; evidence_text=microcytic anemia; mesh=D000740; confianca=0.9857"
+PMC5833205_01,E5,Exam,hemoglobin,"polarity=present; mentions=a21; mention_texts=[""hemoglobin""]; spans=[[895,905]]; char_start=895; char_end=905; evidence_text=hemoglobin; mesh=D006454; confianca=0.9762"
 PMC5833205_01,R3,ExamResult,6.4 mg/dl,"polarity=present; mentions=a22; mention_texts=[""6.4 mg/dL""]; spans=[[909,918]]; char_start=909; char_end=918; evidence_text=6.4 mg/dL; confianca=0.9991"
-PMC5833205_01,E6,Exam,mean corpuscular volume,"polarity=present; mentions=a23; mention_texts=[""mean corpuscular volume""]; spans=[[924,947]]; char_start=924; char_end=947; evidence_text=mean corpuscular volume; confianca=0.9985"
+PMC5833205_01,E6,Exam,mean corpuscular volume,"polarity=present; mentions=a23; mention_texts=[""mean corpuscular volume""]; spans=[[924,947]]; char_start=924; char_end=947; evidence_text=mean corpuscular volume; mesh=D004909; confianca=0.9985"
 PMC5833205_01,R4,ExamResult,69 fl,"polarity=present; mentions=a24; mention_texts=[""69 fL""]; spans=[[951,956]]; char_start=951; char_end=956; evidence_text=69 fL; confianca=0.9991"
-PMC5833205_01,D2,Diagnosis,iron deficiency,"polarity=present; mentions=a25; mention_texts=[""iron deficiency""]; spans=[[959,974]]; char_start=959; char_end=974; evidence_text=iron deficiency; confianca=0.6847"
-PMC5833205_01,E7,Exam,ferritin,"polarity=present; mentions=a26|a70; mention_texts=[""ferritin"",""ferritin""]; spans=[[976,984],[2328,2336]]; char_start=976; char_end=984; evidence_text=ferritin; confianca=0.998"
+PMC5833205_01,D2,Diagnosis,iron deficiency,"polarity=present; mentions=a25; mention_texts=[""iron deficiency""]; spans=[[959,974]]; char_start=959; char_end=974; evidence_text=iron deficiency; mesh=D000090463; confianca=0.6847"
+PMC5833205_01,E7,Exam,ferritin,"polarity=present; mentions=a26|a70; mention_texts=[""ferritin"",""ferritin""]; spans=[[976,984],[2328,2336]]; char_start=976; char_end=984; evidence_text=ferritin; mesh=D005293; confianca=0.998"
 PMC5833205_01,R5,ExamResult,4.9 ng/l,"polarity=present; mentions=a27; mention_texts=[""4.9 ng/L""]; spans=[[988,996]]; char_start=988; char_end=996; evidence_text=4.9 ng/L; confianca=0.9991"
-PMC5833205_01,F1,Finding,hypoproteinemia,"polarity=present; mentions=a28; mention_texts=[""hypoproteinemia""]; spans=[[1003,1018]]; char_start=1003; char_end=1018; evidence_text=hypoproteinemia; confianca=0.9772"
+PMC5833205_01,F1,Finding,hypoproteinemia,"polarity=present; mentions=a28; mention_texts=[""hypoproteinemia""]; spans=[[1003,1018]]; char_start=1003; char_end=1018; evidence_text=hypoproteinemia; mesh=D007019; confianca=0.9772"
 PMC5833205_01,R6,ExamResult,1.6 g/dl,"polarity=present; mentions=a30; mention_texts=[""1.6 g/dL""]; spans=[[1031,1039]]; char_start=1031; char_end=1039; evidence_text=1.6 g/dL; confianca=0.9991"
-PMC5833205_01,E8,Exam,total protein,"polarity=present; mentions=a31; mention_texts=[""total protein""]; spans=[[1041,1054]]; char_start=1041; char_end=1054; evidence_text=total protein; confianca=0.9978"
+PMC5833205_01,E8,Exam,total protein,"polarity=present; mentions=a31; mention_texts=[""total protein""]; spans=[[1041,1054]]; char_start=1041; char_end=1054; evidence_text=total protein; mesh=D011506; confianca=0.9978"
 PMC5833205_01,R7,ExamResult,3.0 g/dl,"polarity=present; mentions=a32; mention_texts=[""3.0 g/dL""]; spans=[[1058,1066]]; char_start=1058; char_end=1066; evidence_text=3.0 g/dL; confianca=0.9991"
 PMC5833205_01,E9,Exam,fecal alpha-1-antitrypsin level,"polarity=present; mentions=a33; mention_texts=[""fecal alpha-1-antitrypsin level""]; spans=[[1073,1104]]; char_start=1073; char_end=1104; evidence_text=fecal alpha-1-antitrypsin level; confianca=0.9983"
 PMC5833205_01,R8,ExamResult,markedly elevated beyond the quantifiable upper limit of,"polarity=present; mentions=a34; mention_texts=[""markedly elevated beyond the quantifiable upper limit of""]; spans=[[1109,1165]]; char_start=1109; char_end=1165; evidence_text=markedly elevated beyond the quantifiable upper limit of; confianca=0.9513"
 PMC5833205_01,R9,ExamResult,>1.13 mg/g,"polarity=present; mentions=a35; mention_texts=["">1.13 mg/g""]; spans=[[1179,1189]]; char_start=1179; char_end=1189; evidence_text=>1.13 mg/g; confianca=0.9985"
 PMC5833205_01,R10,ExamResult,positive,"polarity=present; mentions=a36; mention_texts=[""positive""]; spans=[[1213,1221]]; char_start=1213; char_end=1221; evidence_text=positive; confianca=0.9981"
-PMC5833205_01,E10,Exam,occult blood,"polarity=present; mentions=a37; mention_texts=[""occult blood""]; spans=[[1226,1238]]; char_start=1226; char_end=1238; evidence_text=occult blood; confianca=0.8731"
-PMC5833205_01,E11,Exam,upper endoscopy,"polarity=present; mentions=a38; mention_texts=[""upper endoscopy""]; spans=[[1271,1286]]; char_start=1271; char_end=1286; evidence_text=upper endoscopy; confianca=0.9981"
-PMC5833205_01,E12,Exam,colonoscopy,"polarity=present; mentions=a39; mention_texts=[""colonoscopy""]; spans=[[1291,1302]]; char_start=1291; char_end=1302; evidence_text=colonoscopy; confianca=0.9988"
+PMC5833205_01,E10,Exam,occult blood,"polarity=present; mentions=a37; mention_texts=[""occult blood""]; spans=[[1226,1238]]; char_start=1226; char_end=1238; evidence_text=occult blood; mesh=D009780; confianca=0.8731"
+PMC5833205_01,E11,Exam,upper endoscopy,"polarity=present; mentions=a38; mention_texts=[""upper endoscopy""]; spans=[[1271,1286]]; char_start=1271; char_end=1286; evidence_text=upper endoscopy; mesh=D004724; confianca=0.9981"
+PMC5833205_01,E12,Exam,colonoscopy,"polarity=present; mentions=a39; mention_texts=[""colonoscopy""]; spans=[[1291,1302]]; char_start=1291; char_end=1302; evidence_text=colonoscopy; mesh=D003113; confianca=0.9988"
 PMC5833205_01,F2,Finding,grossly normal appearing mucosa,"polarity=present; mentions=a40; mention_texts=[""grossly normal appearing mucosa""]; spans=[[1331,1362]]; char_start=1331; char_end=1362; evidence_text=grossly normal appearing mucosa; confianca=0.882"
 PMC5833205_01,A1,AnatomicalSite,upper and lower gastrointestinal tract,"polarity=present; mentions=a41; mention_texts=[""upper and lower gastrointestinal tract""]; spans=[[1374,1412]]; char_start=1374; char_end=1412; evidence_text=upper and lower gastrointestinal tract; confianca=0.9989"
-PMC5833205_01,E13,Exam,histologic examination,"polarity=present; mentions=a42; mention_texts=[""histologic examination""]; spans=[[1425,1447]]; char_start=1425; char_end=1447; evidence_text=histologic examination; confianca=0.999"
+PMC5833205_01,E13,Exam,histologic examination,"polarity=present; mentions=a42; mention_texts=[""histologic examination""]; spans=[[1425,1447]]; char_start=1425; char_end=1447; evidence_text=histologic examination; mesh=D006652; confianca=0.999"
 PMC5833205_01,R11,ExamResult,mild increase,"polarity=present; mentions=a43; mention_texts=[""mild increase""]; spans=[[1464,1477]]; char_start=1464; char_end=1477; evidence_text=mild increase; confianca=0.7807"
-PMC5833205_01,F3,Finding,eosinophils,"polarity=present; mentions=a44; mention_texts=[""eosinophils""]; spans=[[1495,1506]]; char_start=1495; char_end=1506; evidence_text=eosinophils; confianca=0.4689"
-PMC5833205_01,A2,AnatomicalSite,gastric antrum,"polarity=present; mentions=a45; mention_texts=[""gastric antrum""]; spans=[[1514,1528]]; char_start=1514; char_end=1528; evidence_text=gastric antrum; confianca=0.9986"
+PMC5833205_01,F3,Finding,eosinophils,"polarity=present; mentions=a44; mention_texts=[""eosinophils""]; spans=[[1495,1506]]; char_start=1495; char_end=1506; evidence_text=eosinophils; mesh=D004802; confianca=0.4689"
+PMC5833205_01,A2,AnatomicalSite,gastric antrum,"polarity=present; mentions=a45; mention_texts=[""gastric antrum""]; spans=[[1514,1528]]; char_start=1514; char_end=1528; evidence_text=gastric antrum; mesh=ANAT001; confianca=0.9986"
 PMC5833205_01,R12,ExamResult,normal-appearing,"polarity=present; mentions=a46; mention_texts=[""normal-appearing""]; spans=[[1543,1559]]; char_start=1543; char_end=1559; evidence_text=normal-appearing; confianca=0.4138"
 PMC5833205_01,A3,AnatomicalSite,mucosa,"polarity=present; mentions=a47; mention_texts=[""mucosa""]; spans=[[1560,1566]]; char_start=1560; char_end=1566; evidence_text=mucosa; confianca=0.742"
-PMC5833205_01,F4,Finding,acute or chronic inflammation,"polarity=absent; mentions=a48; mention_texts=[""acute or chronic inflammation""]; spans=[[1591,1620]]; char_start=1591; char_end=1620; evidence_text=acute or chronic inflammation; confianca=0.9852"
-PMC5833205_01,A4,AnatomicalSite,esophagus,"polarity=present; mentions=a49; mention_texts=[""esophagus""]; spans=[[1628,1637]]; char_start=1628; char_end=1637; evidence_text=esophagus; confianca=0.9782"
+PMC5833205_01,F4,Finding,acute or chronic inflammation,"polarity=absent; mentions=a48; mention_texts=[""acute or chronic inflammation""]; spans=[[1591,1620]]; char_start=1591; char_end=1620; evidence_text=acute or chronic inflammation; mesh=D007249; confianca=0.9852"
+PMC5833205_01,A4,AnatomicalSite,esophagus,"polarity=present; mentions=a49; mention_texts=[""esophagus""]; spans=[[1628,1637]]; char_start=1628; char_end=1637; evidence_text=esophagus; mesh=ANAT010; confianca=0.9782"
 PMC5833205_01,A5,AnatomicalSite,duodenum,"polarity=present; mentions=a50; mention_texts=[""duodenum""]; spans=[[1639,1647]]; char_start=1639; char_end=1647; evidence_text=duodenum; confianca=0.856"
-PMC5833205_01,A6,AnatomicalSite,colon,"polarity=present; mentions=a51; mention_texts=[""colon""]; spans=[[1649,1654]]; char_start=1649; char_end=1654; evidence_text=colon; confianca=0.822"
-PMC5833205_01,A7,AnatomicalSite,rectum,"polarity=present; mentions=a52; mention_texts=[""rectum""]; spans=[[1660,1666]]; char_start=1660; char_end=1666; evidence_text=rectum; confianca=0.8388"
-PMC5833205_01,T1,Treatment,transfusion,"polarity=present; mentions=a53; mention_texts=[""transfusion""]; spans=[[1691,1702]]; char_start=1691; char_end=1702; evidence_text=transfusion; confianca=0.9211"
-PMC5833205_01,T2,Treatment,packed red blood cells,"polarity=present; mentions=a54; mention_texts=[""packed red blood cells""]; spans=[[1717,1739]]; char_start=1717; char_end=1739; evidence_text=packed red blood cells; confianca=0.9983"
-PMC5833205_01,T3,Treatment,oral iron replacement,"polarity=present; mentions=a55; mention_texts=[""oral iron replacement""]; spans=[[1761,1782]]; char_start=1761; char_end=1782; evidence_text=oral iron replacement; confianca=0.8833"
+PMC5833205_01,A6,AnatomicalSite,colon,"polarity=present; mentions=a51; mention_texts=[""colon""]; spans=[[1649,1654]]; char_start=1649; char_end=1654; evidence_text=colon; mesh=ANAT009; confianca=0.822"
+PMC5833205_01,A7,AnatomicalSite,rectum,"polarity=present; mentions=a52; mention_texts=[""rectum""]; spans=[[1660,1666]]; char_start=1660; char_end=1666; evidence_text=rectum; mesh=D012004; confianca=0.8388"
+PMC5833205_01,T1,Treatment,transfusion,"polarity=present; mentions=a53; mention_texts=[""transfusion""]; spans=[[1691,1702]]; char_start=1691; char_end=1702; evidence_text=transfusion; mesh=D001803; confianca=0.9211"
+PMC5833205_01,T2,Treatment,packed red blood cells,"polarity=present; mentions=a54; mention_texts=[""packed red blood cells""]; spans=[[1717,1739]]; char_start=1717; char_end=1739; evidence_text=packed red blood cells; mesh=D006400; confianca=0.9983"
+PMC5833205_01,T3,Treatment,oral iron replacement,"polarity=present; mentions=a55; mention_texts=[""oral iron replacement""]; spans=[[1761,1782]]; char_start=1761; char_end=1782; evidence_text=oral iron replacement; mesh=D007501; confianca=0.8833"
 PMC5833205_01,M1,Medication,elemental iron/day,"polarity=present; mentions=a56; mention_texts=[""elemental iron/day""]; spans=[[1807,1825]]; char_start=1807; char_end=1825; evidence_text=elemental iron/day; confianca=0.9134"
-PMC5833205_01,M2,Medication,amino acid-based,"polarity=present; mentions=a57; mention_texts=[""amino acid-based""]; spans=[[1910,1926]]; char_start=1910; char_end=1926; evidence_text=amino acid-based; confianca=0.6799"
+PMC5833205_01,M2,Medication,amino acid-based,"polarity=present; mentions=a57; mention_texts=[""amino acid-based""]; spans=[[1910,1926]]; char_start=1910; char_end=1926; evidence_text=amino acid-based; mesh=D000596; confianca=0.6799"
 PMC5833205_01,T4,Treatment,formula,"polarity=present; mentions=a58; mention_texts=[""formula""]; spans=[[1927,1934]]; char_start=1927; char_end=1934; evidence_text=formula; confianca=0.8003"
-PMC5833205_01,D3,Diagnosis,cow milk protein intolerance,"polarity=present; mentions=a59; mention_texts=[""cow milk protein intolerance""]; spans=[[2018,2046]]; char_start=2018; char_end=2046; evidence_text=cow milk protein intolerance; confianca=0.9877"
+PMC5833205_01,D3,Diagnosis,cow milk protein intolerance,"polarity=present; mentions=a59; mention_texts=[""cow milk protein intolerance""]; spans=[[2018,2046]]; char_start=2018; char_end=2046; evidence_text=cow milk protein intolerance; mesh=D008894; confianca=0.9877"
 PMC5833205_01,O1,Outcome,responded favorably,"polarity=present; mentions=a60; mention_texts=[""responded favorably""]; spans=[[2051,2070]]; char_start=2051; char_end=2070; evidence_text=responded favorably; confianca=0.9031"
-PMC5833205_01,T5,Treatment,combination of therapy,"polarity=present; mentions=a61; mention_texts=[""combination of therapy""]; spans=[[2079,2101]]; char_start=2079; char_end=2101; evidence_text=combination of therapy; confianca=0.9685"
-PMC5833205_01,S10,Symptom,edema,"polarity=absent; mentions=a62; mention_texts=[""edema""]; spans=[[2140,2145]]; char_start=2140; char_end=2145; evidence_text=edema; confianca=0.9816"
-PMC5833205_01,S11,Symptom,diarrhea,"polarity=present; mentions=a63; mention_texts=[""diarrhea""]; spans=[[2154,2162]]; char_start=2154; char_end=2162; evidence_text=diarrhea; confianca=0.9945"
+PMC5833205_01,T5,Treatment,combination of therapy,"polarity=present; mentions=a61|a68; mention_texts=[""combination of therapy"",""oral iron therapy""]; spans=[[2079,2101],[2263,2280]]; char_start=2079; char_end=2101; evidence_text=combination of therapy; mesh=D013812; confianca=0.9685"
+PMC5833205_01,S9,Symptom,edema,"polarity=absent; mentions=a62; mention_texts=[""edema""]; spans=[[2140,2145]]; char_start=2140; char_end=2145; evidence_text=edema; mesh=D004487; confianca=0.9816"
+PMC5833205_01,S10,Symptom,diarrhea,"polarity=present; mentions=a63; mention_texts=[""diarrhea""]; spans=[[2154,2162]]; char_start=2154; char_end=2162; evidence_text=diarrhea; mesh=D003967; confianca=0.9945"
 PMC5833205_01,O2,Outcome,resolved,"polarity=present; mentions=a64; mention_texts=[""resolved""]; spans=[[2163,2171]]; char_start=2163; char_end=2171; evidence_text=resolved; confianca=0.9872"
 PMC5833205_01,R13,ExamResult,normalized,"polarity=present; mentions=a66; mention_texts=[""normalized""]; spans=[[2185,2195]]; char_start=2185; char_end=2195; evidence_text=normalized; confianca=0.9758"
 PMC5833205_01,O3,Outcome,resolved completely,"polarity=present; mentions=a67; mention_texts=[""resolved completely""]; spans=[[2224,2243]]; char_start=2224; char_end=2243; evidence_text=resolved completely; confianca=0.8485"
-PMC5833205_01,T6,Treatment,oral iron therapy,"polarity=present; mentions=a68; mention_texts=[""oral iron therapy""]; spans=[[2263,2280]]; char_start=2263; char_end=2280; evidence_text=oral iron therapy; confianca=0.8622"
 PMC5833205_01,R14,ExamResult,11.8 g/dl,"polarity=present; mentions=a69; mention_texts=[""11.8 g/dL""]; spans=[[2310,2319]]; char_start=2310; char_end=2319; evidence_text=11.8 g/dL; confianca=0.9991"
 PMC5833205_01,R15,ExamResult,29.4 ng/l,"polarity=present; mentions=a71; mention_texts=[""29.4 ng/L""]; spans=[[2341,2350]]; char_start=2341; char_end=2350; evidence_text=29.4 ng/L; confianca=0.9991"
+PMC5833205_01,C1,Concept,D004487,code=D004487; vocabulary=MeSH
+PMC5833205_01,C2,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC5833205_01,C3,Concept,D017666,code=D017666; vocabulary=MeSH
+PMC5833205_01,C4,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC5833205_01,C5,Concept,D000418,code=D000418; vocabulary=MeSH
+PMC5833205_01,C6,Concept,D016482,code=D016482; vocabulary=MeSH
+PMC5833205_01,C7,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC5833205_01,C8,Concept,D011506,code=D011506; vocabulary=MeSH
+PMC5833205_01,C9,Concept,D000740,code=D000740; vocabulary=MeSH
+PMC5833205_01,C10,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC5833205_01,C11,Concept,D004909,code=D004909; vocabulary=MeSH
+PMC5833205_01,C12,Concept,D000090463,code=D000090463; vocabulary=MeSH
+PMC5833205_01,C13,Concept,D005293,code=D005293; vocabulary=MeSH
+PMC5833205_01,C14,Concept,D007019,code=D007019; vocabulary=MeSH
+PMC5833205_01,C15,Concept,D009780,code=D009780; vocabulary=MeSH
+PMC5833205_01,C16,Concept,D004724,code=D004724; vocabulary=MeSH
+PMC5833205_01,C17,Concept,D003113,code=D003113; vocabulary=MeSH
+PMC5833205_01,C18,Concept,D006652,code=D006652; vocabulary=MeSH
+PMC5833205_01,C19,Concept,D004802,code=D004802; vocabulary=MeSH
+PMC5833205_01,C20,Concept,ANAT001,code=ANAT001; vocabulary=AnatomicalSite
+PMC5833205_01,C21,Concept,D007249,code=D007249; vocabulary=MeSH
+PMC5833205_01,C22,Concept,ANAT010,code=ANAT010; vocabulary=AnatomicalSite
+PMC5833205_01,C23,Concept,ANAT009,code=ANAT009; vocabulary=AnatomicalSite
+PMC5833205_01,C24,Concept,D012004,code=D012004; vocabulary=MeSH
+PMC5833205_01,C25,Concept,D001803,code=D001803; vocabulary=MeSH
+PMC5833205_01,C26,Concept,D006400,code=D006400; vocabulary=MeSH
+PMC5833205_01,C27,Concept,D007501,code=D007501; vocabulary=MeSH
+PMC5833205_01,C28,Concept,D000596,code=D000596; vocabulary=MeSH
+PMC5833205_01,C29,Concept,D008894,code=D008894; vocabulary=MeSH
+PMC5833205_01,C30,Concept,D013812,code=D013812; vocabulary=MeSH
+PMC5833205_01,C31,Concept,D003967,code=D003967; vocabulary=MeSH

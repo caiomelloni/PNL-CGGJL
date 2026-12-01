@@ -1,5 +1,5 @@
 case_id,edge_id,source_id,target_id,relation,attributes
-PMC12215201_01,e1,P1,H1,HAS_HISTORY,"mention_pairs=[[""P1"",""m1""]]; evidence_spans=[[40,60]]; char_start=40; char_end=60; evidence_text=past medical history; confianca=1.0"
+PMC12215201_01,e1,P1,H1,HAS_HISTORY,"mention_pairs=[[""P1"",""m1""],[""P1"",""m13""]]; evidence_spans=[[40,60],[560,574]]; char_start=40; char_end=60; evidence_text=past medical history; confianca=1.0"
 PMC12215201_01,e2,P1,S1,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m2""]]; evidence_spans=[[141,148]]; char_start=141; char_end=148; evidence_text=fatigue; confianca=1.0"
 PMC12215201_01,e3,P1,S2,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m3""]]; evidence_spans=[[150,165]]; char_start=150; char_end=165; evidence_text=swollen abdomen; confianca=1.0"
 PMC12215201_01,e4,P1,S3,HAS_SYMPTOM,"mention_pairs=[[""P1"",""m5""]]; evidence_spans=[[167,185]]; char_start=167; char_end=185; evidence_text=decreased appetite; confianca=1.0"
@@ -9,122 +9,170 @@ PMC12215201_01,e7,P1,H2,HAS_HISTORY,"mention_pairs=[[""P1"",""m9""]]; evidence_s
 PMC12215201_01,e8,P1,H3,HAS_HISTORY,"mention_pairs=[[""P1"",""m10""]]; evidence_spans=[[413,432]]; char_start=413; char_end=432; evidence_text=alcohol consumption; confianca=1.0"
 PMC12215201_01,e9,P1,H4,HAS_HISTORY,"mention_pairs=[[""P1"",""m11""]]; evidence_spans=[[434,449]]; char_start=434; char_end=449; evidence_text=smoking tobacco; confianca=1.0"
 PMC12215201_01,e10,P1,H5,HAS_HISTORY,"mention_pairs=[[""P1"",""m12""]]; evidence_spans=[[454,495]]; char_start=454; char_end=495; evidence_text=use of any intravenous recreational drugs; confianca=1.0"
-PMC12215201_01,e11,P1,H6,HAS_HISTORY,"mention_pairs=[[""P1"",""m13""]]; evidence_spans=[[560,574]]; char_start=560; char_end=574; evidence_text=family history; confianca=1.0"
-PMC12215201_01,e12,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m17""]]; evidence_spans=[[695,715]]; char_start=695; char_end=715; evidence_text=Physical examination; confianca=1.0"
-PMC12215201_01,e13,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m22""]]; evidence_spans=[[812,830]]; char_start=812; char_end=830; evidence_text=Laboratory results; confianca=1.0"
-PMC12215201_01,e14,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m23""]]; evidence_spans=[[838,848]]; char_start=838; char_end=848; evidence_text=hemoglobin; confianca=1.0"
-PMC12215201_01,e15,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[859,873]]; char_start=859; char_end=873; evidence_text=platelet count; confianca=1.0"
-PMC12215201_01,e16,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m27""]]; evidence_spans=[[888,903]]; char_start=888; char_end=903; evidence_text=total bilirubin; confianca=1.0"
-PMC12215201_01,e17,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[915,935]]; char_start=915; char_end=935; evidence_text=alkaline phosphatase; confianca=1.0"
-PMC12215201_01,e18,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m31""]]; evidence_spans=[[946,949]]; char_start=946; char_end=949; evidence_text=AST; confianca=1.0"
-PMC12215201_01,e19,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m33""]]; evidence_spans=[[960,963]]; char_start=960; char_end=963; evidence_text=ALT; confianca=1.0"
-PMC12215201_01,e20,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m35""]]; evidence_spans=[[978,985]]; char_start=978; char_end=985; evidence_text=albumin; confianca=1.0"
-PMC12215201_01,e21,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m37""]]; evidence_spans=[[999,1019]]; char_start=999; char_end=1019; evidence_text=abdominal ultrasound; confianca=1.0"
-PMC12215201_01,e22,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m44""]]; evidence_spans=[[1298,1300]]; char_start=1298; char_end=1300; evidence_text=CT; confianca=1.0"
-PMC12215201_01,e23,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m47""]]; evidence_spans=[[1332,1352]]; char_start=1332; char_end=1352; evidence_text=intravenous contrast; confianca=1.0"
-PMC12215201_01,e24,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m60""]]; evidence_spans=[[1718,1740]]; char_start=1718; char_end=1740; evidence_text=packed red blood cells; confianca=1.0"
-PMC12215201_01,e25,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m61""]]; evidence_spans=[[1745,1754]]; char_start=1745; char_end=1754; evidence_text=platelets; confianca=1.0"
-PMC12215201_01,e26,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m62""]]; evidence_spans=[[1769,1775]]; char_start=1769; char_end=1775; evidence_text=anemia; confianca=1.0"
-PMC12215201_01,e27,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m63""]]; evidence_spans=[[1780,1796]]; char_start=1780; char_end=1796; evidence_text=thrombocytopenia; confianca=1.0"
-PMC12215201_01,e28,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m64""]]; evidence_spans=[[1860,1872]]; char_start=1860; char_end=1872; evidence_text=paracentesis; confianca=1.0"
-PMC12215201_01,e29,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m66""]]; evidence_spans=[[1937,1958]]; char_start=1937; char_end=1958; evidence_text=ascitic fluid protein; confianca=1.0"
-PMC12215201_01,e30,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m69""]]; evidence_spans=[[1986,2016]]; char_start=1986; char_end=2016; evidence_text=serum ascitic albumin gradient; confianca=1.0"
-PMC12215201_01,e31,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m70""]]; evidence_spans=[[2018,2022]]; char_start=2018; char_end=2022; evidence_text=SAAG; confianca=1.0"
-PMC12215201_01,e32,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m73""]]; evidence_spans=[[2073,2090]]; char_start=2073; char_end=2090; evidence_text=exudative ascites; confianca=1.0"
-PMC12215201_01,e33,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m74""]]; evidence_spans=[[2096,2110]]; char_start=2096; char_end=2110; evidence_text=fluid analysis; confianca=1.0"
-PMC12215201_01,e34,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m75""]]; evidence_spans=[[2120,2129]]; char_start=2120; char_end=2129; evidence_text=PMN count; confianca=1.0"
-PMC12215201_01,e35,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m77""]]; evidence_spans=[[2140,2148]]; char_start=2140; char_end=2148; evidence_text=cytology; confianca=1.0"
-PMC12215201_01,e36,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m80""]]; evidence_spans=[[2211,2222]]; char_start=2211; char_end=2222; evidence_text=colonoscopy; confianca=1.0"
-PMC12215201_01,e37,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m82""]]; evidence_spans=[[2256,2282]]; char_start=2256; char_end=2282; evidence_text=Esophagogastroduodenoscopy; confianca=1.0"
-PMC12215201_01,e38,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m87""]]; evidence_spans=[[2395,2403]]; char_start=2395; char_end=2403; evidence_text=biopsies; confianca=1.0"
-PMC12215201_01,e39,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m89""]]; evidence_spans=[[2440,2463]]; char_start=2440; char_end=2463; evidence_text=Video capsule endoscopy; confianca=1.0"
-PMC12215201_01,e40,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m93""]]; evidence_spans=[[2570,2591]]; char_start=2570; char_end=2591; evidence_text=platelet transfusions; confianca=1.0"
-PMC12215201_01,e41,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m94""]]; evidence_spans=[[2596,2622]]; char_start=2596; char_end=2622; evidence_text=worsening thrombocytopenia; confianca=1.0"
-PMC12215201_01,e42,P1,E22,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m95""]]; evidence_spans=[[2646,2658]]; char_start=2646; char_end=2658; evidence_text=liver biopsy; confianca=1.0"
-PMC12215201_01,e43,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m98""]]; evidence_spans=[[2765,2777]]; char_start=2765; char_end=2777; evidence_text=angiosarcoma; confianca=1.0"
-PMC12215201_01,e44,P1,E23,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m100""]]; evidence_spans=[[2818,2823]]; char_start=2818; char_end=2823; evidence_text=CD-34; confianca=1.0"
-PMC12215201_01,e45,P1,E24,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m102""]]; evidence_spans=[[2858,2869]]; char_start=2858; char_end=2869; evidence_text=factor VIII; confianca=1.0"
-PMC12215201_01,e46,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m103""]]; evidence_spans=[[2902,2927]]; char_start=2902; char_end=2927; evidence_text=Pleurx catheter placement; confianca=1.0"
-PMC12215201_01,e47,P1,D6,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m105""]]; evidence_spans=[[3060,3098]]; char_start=3060; char_end=3098; evidence_text=disseminated intravascular coagulation; confianca=1.0"
-PMC12215201_01,e48,P1,D7,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m106""]]; evidence_spans=[[3132,3146]]; char_start=3132; char_end=3146; evidence_text=cardiac arrest; confianca=1.0"
-PMC12215201_01,e49,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m107""]]; evidence_spans=[[3180,3200]]; char_start=3180; char_end=3200; evidence_text=could not be revived; confianca=1.0"
-PMC12215201_01,e50,F16,D1,SUPPORTS,"mention_pairs=[[""m57"",""m62""]]; evidence_spans=[[1597,1775]]; char_start=1597; char_end=1775; evidence_text=massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
+PMC12215201_01,e11,P1,E1,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m17""]]; evidence_spans=[[695,715]]; char_start=695; char_end=715; evidence_text=Physical examination; confianca=1.0"
+PMC12215201_01,e12,P1,E2,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m22""]]; evidence_spans=[[812,830]]; char_start=812; char_end=830; evidence_text=Laboratory results; confianca=1.0"
+PMC12215201_01,e13,P1,E3,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m23""]]; evidence_spans=[[838,848]]; char_start=838; char_end=848; evidence_text=hemoglobin; confianca=1.0"
+PMC12215201_01,e14,P1,E4,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m25""]]; evidence_spans=[[859,873]]; char_start=859; char_end=873; evidence_text=platelet count; confianca=1.0"
+PMC12215201_01,e15,P1,E5,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m27""]]; evidence_spans=[[888,903]]; char_start=888; char_end=903; evidence_text=total bilirubin; confianca=1.0"
+PMC12215201_01,e16,P1,E6,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m29""]]; evidence_spans=[[915,935]]; char_start=915; char_end=935; evidence_text=alkaline phosphatase; confianca=1.0"
+PMC12215201_01,e17,P1,E7,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m31""]]; evidence_spans=[[946,949]]; char_start=946; char_end=949; evidence_text=AST; confianca=1.0"
+PMC12215201_01,e18,P1,E8,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m33""]]; evidence_spans=[[960,963]]; char_start=960; char_end=963; evidence_text=ALT; confianca=1.0"
+PMC12215201_01,e19,P1,E9,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m35""],[""P1"",""m69""],[""P1"",""m70""]]; evidence_spans=[[978,985],[1986,2016],[2018,2022]]; char_start=978; char_end=985; evidence_text=albumin; confianca=1.0"
+PMC12215201_01,e20,P1,E10,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m37""]]; evidence_spans=[[999,1019]]; char_start=999; char_end=1019; evidence_text=abdominal ultrasound; confianca=1.0"
+PMC12215201_01,e21,P1,E11,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m44""]]; evidence_spans=[[1298,1300]]; char_start=1298; char_end=1300; evidence_text=CT; confianca=1.0"
+PMC12215201_01,e22,P1,M1,TREATED_WITH,"mention_pairs=[[""P1"",""m47""]]; evidence_spans=[[1332,1352]]; char_start=1332; char_end=1352; evidence_text=intravenous contrast; confianca=1.0"
+PMC12215201_01,e23,P1,T1,TREATED_WITH,"mention_pairs=[[""P1"",""m60""]]; evidence_spans=[[1718,1740]]; char_start=1718; char_end=1740; evidence_text=packed red blood cells; confianca=1.0"
+PMC12215201_01,e24,P1,T2,TREATED_WITH,"mention_pairs=[[""P1"",""m61""]]; evidence_spans=[[1745,1754]]; char_start=1745; char_end=1754; evidence_text=platelets; confianca=1.0"
+PMC12215201_01,e25,P1,D1,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m62""]]; evidence_spans=[[1769,1775]]; char_start=1769; char_end=1775; evidence_text=anemia; confianca=1.0"
+PMC12215201_01,e26,P1,D2,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m63""],[""P1"",""m94""]]; evidence_spans=[[1780,1796],[2596,2622]]; char_start=1780; char_end=1796; evidence_text=thrombocytopenia; confianca=1.0"
+PMC12215201_01,e27,P1,T3,TREATED_WITH,"mention_pairs=[[""P1"",""m64""]]; evidence_spans=[[1860,1872]]; char_start=1860; char_end=1872; evidence_text=paracentesis; confianca=1.0"
+PMC12215201_01,e28,P1,E12,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m66""]]; evidence_spans=[[1937,1958]]; char_start=1937; char_end=1958; evidence_text=ascitic fluid protein; confianca=1.0"
+PMC12215201_01,e29,P1,D3,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m73""]]; evidence_spans=[[2073,2090]]; char_start=2073; char_end=2090; evidence_text=exudative ascites; confianca=1.0"
+PMC12215201_01,e30,P1,E13,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m74""]]; evidence_spans=[[2096,2110]]; char_start=2096; char_end=2110; evidence_text=fluid analysis; confianca=1.0"
+PMC12215201_01,e31,P1,E14,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m75""]]; evidence_spans=[[2120,2129]]; char_start=2120; char_end=2129; evidence_text=PMN count; confianca=1.0"
+PMC12215201_01,e32,P1,E15,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m77""]]; evidence_spans=[[2140,2148]]; char_start=2140; char_end=2148; evidence_text=cytology; confianca=1.0"
+PMC12215201_01,e33,P1,E16,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m80""]]; evidence_spans=[[2211,2222]]; char_start=2211; char_end=2222; evidence_text=colonoscopy; confianca=1.0"
+PMC12215201_01,e34,P1,E17,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m82""]]; evidence_spans=[[2256,2282]]; char_start=2256; char_end=2282; evidence_text=Esophagogastroduodenoscopy; confianca=1.0"
+PMC12215201_01,e35,P1,E18,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m87""],[""P1"",""m95""]]; evidence_spans=[[2395,2403],[2646,2658]]; char_start=2395; char_end=2403; evidence_text=biopsies; confianca=1.0"
+PMC12215201_01,e36,P1,E19,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m89""]]; evidence_spans=[[2440,2463]]; char_start=2440; char_end=2463; evidence_text=Video capsule endoscopy; confianca=1.0"
+PMC12215201_01,e37,P1,T4,TREATED_WITH,"mention_pairs=[[""P1"",""m93""]]; evidence_spans=[[2570,2591]]; char_start=2570; char_end=2591; evidence_text=platelet transfusions; confianca=1.0"
+PMC12215201_01,e38,P1,D4,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m98""]]; evidence_spans=[[2765,2777]]; char_start=2765; char_end=2777; evidence_text=angiosarcoma; confianca=1.0"
+PMC12215201_01,e39,P1,E20,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m100""]]; evidence_spans=[[2818,2823]]; char_start=2818; char_end=2823; evidence_text=CD-34; confianca=1.0"
+PMC12215201_01,e40,P1,E21,UNDERWENT_EXAM,"mention_pairs=[[""P1"",""m102""]]; evidence_spans=[[2858,2869]]; char_start=2858; char_end=2869; evidence_text=factor VIII; confianca=1.0"
+PMC12215201_01,e41,P1,T5,TREATED_WITH,"mention_pairs=[[""P1"",""m103""]]; evidence_spans=[[2902,2927]]; char_start=2902; char_end=2927; evidence_text=Pleurx catheter placement; confianca=1.0"
+PMC12215201_01,e42,P1,D5,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m105""]]; evidence_spans=[[3060,3098]]; char_start=3060; char_end=3098; evidence_text=disseminated intravascular coagulation; confianca=1.0"
+PMC12215201_01,e43,P1,D6,DIAGNOSED_WITH,"mention_pairs=[[""P1"",""m106""]]; evidence_spans=[[3132,3146]]; char_start=3132; char_end=3146; evidence_text=cardiac arrest; confianca=1.0"
+PMC12215201_01,e44,P1,O1,HAS_OUTCOME,"mention_pairs=[[""P1"",""m107""]]; evidence_spans=[[3180,3200]]; char_start=3180; char_end=3200; evidence_text=could not be revived; confianca=1.0"
+PMC12215201_01,e45,F7,D1,SUPPORTS,"mention_pairs=[[""m57"",""m62""]]; evidence_spans=[[1597,1775]]; char_start=1597; char_end=1775; evidence_text=massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
 The patient received packed red blood cells and platelets for worsening anemia; confianca=0.8874"
-PMC12215201_01,e51,F16,D2,SUPPORTS,"mention_pairs=[[""m57"",""m63""]]; evidence_spans=[[1597,1796]]; char_start=1597; char_end=1796; evidence_text=massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
+PMC12215201_01,e46,F7,D2,SUPPORTS,"mention_pairs=[[""m57"",""m63""]]; evidence_spans=[[1597,1796]]; char_start=1597; char_end=1796; evidence_text=massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
 The patient received packed red blood cells and platelets for worsening anemia and thrombocytopenia; confianca=0.879"
-PMC12215201_01,e52,F17,D1,SUPPORTS,"mention_pairs=[[""m59"",""m62""]]; evidence_spans=[[1668,1775]]; char_start=1668; char_end=1775; evidence_text=bilateral pleural effusions.
+PMC12215201_01,e47,F16,D1,SUPPORTS,"mention_pairs=[[""m59"",""m62""]]; evidence_spans=[[1668,1775]]; char_start=1668; char_end=1775; evidence_text=bilateral pleural effusions.
 The patient received packed red blood cells and platelets for worsening anemia; confianca=0.9214"
-PMC12215201_01,e53,F17,D2,SUPPORTS,"mention_pairs=[[""m59"",""m63""]]; evidence_spans=[[1668,1796]]; char_start=1668; char_end=1796; evidence_text=bilateral pleural effusions.
+PMC12215201_01,e48,F16,D2,SUPPORTS,"mention_pairs=[[""m59"",""m63""]]; evidence_spans=[[1668,1796]]; char_start=1668; char_end=1796; evidence_text=bilateral pleural effusions.
 The patient received packed red blood cells and platelets for worsening anemia and thrombocytopenia; confianca=0.9145"
-PMC12215201_01,e54,F18,D1,SUPPORTS,"mention_pairs=[[""m65"",""m62""]]; evidence_spans=[[1769,1931]]; char_start=1769; char_end=1931; evidence_text=anemia and thrombocytopenia, respectively, during his hospital stay. The patient underwent paracentesis twice with removal of 5.2 L and 6.1 L bloody ascitic fluid; confianca=0.932"
-PMC12215201_01,e55,F18,D2,SUPPORTS,"mention_pairs=[[""m65"",""m63""]]; evidence_spans=[[1780,1931]]; char_start=1780; char_end=1931; evidence_text=thrombocytopenia, respectively, during his hospital stay. The patient underwent paracentesis twice with removal of 5.2 L and 6.1 L bloody ascitic fluid; confianca=0.9344"
-PMC12215201_01,e56,F18,D3,SUPPORTS,"mention_pairs=[[""m65"",""m73""]]; evidence_spans=[[1911,2090]]; char_start=1911; char_end=2090; evidence_text=bloody ascitic fluid. The ascitic fluid protein was 1 g/dL and 2 g/dL with serum ascitic albumin gradient (SAAG) of 1 g/dL and 1.1 g/dL, respectively, indicating exudative ascites; confianca=0.7978"
-PMC12215201_01,e57,F19,D3,SUPPORTS,"mention_pairs=[[""m79"",""m73""]]; evidence_spans=[[2073,2177]]; char_start=2073; char_end=2177; evidence_text=exudative ascites. The fluid analysis showed a PMN count >250 with cytology negative for malignant cells; confianca=0.9326"
-PMC12215201_01,e58,F14,D4,SUPPORTS,"mention_pairs=[[""m90"",""m94""]]; evidence_spans=[[2480,2622]]; char_start=2480; char_end=2622; evidence_text=metastatic lesions seen throughout the stomach and small bowel. The patient received more platelet transfusions for worsening thrombocytopenia; confianca=0.9151"
-PMC12215201_01,e59,F22,D4,SUPPORTS,"mention_pairs=[[""m96"",""m94""]]; evidence_spans=[[2596,2723]]; char_start=2596; char_end=2723; evidence_text=worsening thrombocytopenia. The patient underwent liver biopsy, which showed small aggregates of anastomosing vascular channels; confianca=0.9349"
-PMC12215201_01,e60,F22,D5,SUPPORTS,"mention_pairs=[[""m96"",""m98""]]; evidence_spans=[[2673,2777]]; char_start=2673; char_end=2777; evidence_text=small aggregates of anastomosing vascular channels with highly atypical cells suggestive of angiosarcoma; confianca=0.95"
-PMC12215201_01,e61,F23,D4,SUPPORTS,"mention_pairs=[[""m97"",""m94""]]; evidence_spans=[[2596,2750]]; char_start=2596; char_end=2750; evidence_text=worsening thrombocytopenia. The patient underwent liver biopsy, which showed small aggregates of anastomosing vascular channels with highly atypical cells; confianca=0.9458"
-PMC12215201_01,e62,F23,D5,SUPPORTS,"mention_pairs=[[""m97"",""m98""]]; evidence_spans=[[2729,2777]]; char_start=2729; char_end=2777; evidence_text=highly atypical cells suggestive of angiosarcoma; confianca=0.9485"
-PMC12215201_01,e63,F24,D6,SUPPORTS,"mention_pairs=[[""m104"",""m105""]]; evidence_spans=[[2973,3098]]; char_start=2973; char_end=3098; evidence_text=worsening sanguineous drainage from the catheter. Unfortunately, the patient developed disseminated intravascular coagulation; confianca=0.9125"
-PMC12215201_01,e64,F24,D7,SUPPORTS,"mention_pairs=[[""m104"",""m106""]]; evidence_spans=[[2973,3146]]; char_start=2973; char_end=3146; evidence_text=worsening sanguineous drainage from the catheter. Unfortunately, the patient developed disseminated intravascular coagulation as a complication and suffered a cardiac arrest; confianca=0.8992"
-PMC12215201_01,e65,S2,A1,LOCATED_IN,"mention_pairs=[[""m3"",""m4""]]; evidence_spans=[[150,165]]; char_start=150; char_end=165; evidence_text=swollen abdomen; confianca=0.9619"
-PMC12215201_01,e66,S5,A1,LOCATED_IN,"mention_pairs=[[""m7"",""m8""]]; evidence_spans=[[221,240]]; char_start=221; char_end=240; evidence_text=pain in his abdomen; confianca=0.9606"
-PMC12215201_01,e67,E1,F1,REVEALS,"mention_pairs=[[""m17"",""m14""]]; evidence_spans=[[635,715]]; char_start=635; char_end=715; evidence_text=afebrile, hemodynamically stable, and in no acute distress. Physical examination; confianca=0.9864"
-PMC12215201_01,e68,E1,F2,REVEALS,"mention_pairs=[[""m17"",""m15""]]; evidence_spans=[[645,715]]; char_start=645; char_end=715; evidence_text=hemodynamically stable, and in no acute distress. Physical examination; confianca=0.9869"
-PMC12215201_01,e69,E1,F3,REVEALS,"mention_pairs=[[""m17"",""m16""]]; evidence_spans=[[679,715]]; char_start=679; char_end=715; evidence_text=acute distress. Physical examination; confianca=0.9853"
-PMC12215201_01,e70,E1,F4,REVEALS,"mention_pairs=[[""m17"",""m18""]]; evidence_spans=[[695,743]]; char_start=695; char_end=743; evidence_text=Physical examination revealed a diffusely tender; confianca=0.9625"
-PMC12215201_01,e71,E1,F5,REVEALS,"mention_pairs=[[""m17"",""m19""]]; evidence_spans=[[695,757]]; char_start=695; char_end=757; evidence_text=Physical examination revealed a diffusely tender and distended; confianca=0.9566"
-PMC12215201_01,e72,E2,F6,REVEALS,"mention_pairs=[[""m22"",""m20""]]; evidence_spans=[[771,830]]; char_start=771; char_end=830; evidence_text=shifting dullness indicative of ascites. Laboratory results; confianca=0.9895"
-PMC12215201_01,e73,E2,F7,REVEALS,"mention_pairs=[[""m22"",""m21""]]; evidence_spans=[[803,830]]; char_start=803; char_end=830; evidence_text=ascites. Laboratory results; confianca=0.9853"
-PMC12215201_01,e74,E4,R1,HAS_RESULT,"mention_pairs=[[""m25"",""m24""]]; evidence_spans=[[849,873]]; char_start=849; char_end=873; evidence_text=6.1 g/dL, platelet count; confianca=0.9786"
-PMC12215201_01,e75,E5,R2,HAS_RESULT,"mention_pairs=[[""m27"",""m26""]]; evidence_spans=[[874,903]]; char_start=874; char_end=903; evidence_text=63 x 103/mm3, total bilirubin; confianca=0.9778"
-PMC12215201_01,e76,E6,R3,HAS_RESULT,"mention_pairs=[[""m29"",""m28""]]; evidence_spans=[[904,935]]; char_start=904; char_end=935; evidence_text=3.2 mg/dL, alkaline phosphatase; confianca=0.9784"
-PMC12215201_01,e77,E10,F8,REVEALS,"mention_pairs=[[""m37"",""m38""]]; evidence_spans=[[999,1058]]; char_start=999; char_end=1058; evidence_text=abdominal ultrasound performed showed multiple solid masses; confianca=0.9695"
-PMC12215201_01,e78,E7,R4,HAS_RESULT,"mention_pairs=[[""m31"",""m30""]]; evidence_spans=[[936,949]]; char_start=936; char_end=949; evidence_text=315 IU/L, AST; confianca=0.9786"
-PMC12215201_01,e79,E7,R5,HAS_RESULT,"mention_pairs=[[""m31"",""m32""]]; evidence_spans=[[946,958]]; char_start=946; char_end=958; evidence_text=AST 305 IU/L; confianca=0.8905"
-PMC12215201_01,e80,E8,R6,HAS_RESULT,"mention_pairs=[[""m33"",""m34""]]; evidence_spans=[[960,972]]; char_start=960; char_end=972; evidence_text=ALT 209 IU/L; confianca=0.8905"
-PMC12215201_01,e81,E10,F9,REVEALS,"mention_pairs=[[""m37"",""m41""]]; evidence_spans=[[999,1149]]; char_start=999; char_end=1149; evidence_text=abdominal ultrasound performed showed multiple solid masses in the liver, the most extensive one measuring 2.5 x 2.7 x 2.1 cm. The spleen was enlarged; confianca=0.9335"
-PMC12215201_01,e82,E9,R7,HAS_RESULT,"mention_pairs=[[""m35"",""m36""]]; evidence_spans=[[978,994]]; char_start=978; char_end=994; evidence_text=albumin 2.6 g/dL; confianca=0.8864"
-PMC12215201_01,e83,E11,F10,REVEALS,"mention_pairs=[[""m44"",""m42""]]; evidence_spans=[[1179,1300]]; char_start=1179; char_end=1300; evidence_text=masses, with very little healthy tissue and at least one discrete mass measuring 4.1 x 3.8 x 4.6 cm. He also underwent CT; confianca=0.982"
-PMC12215201_01,e84,F8,A2,LOCATED_IN,"mention_pairs=[[""m38"",""m39""]]; evidence_spans=[[1046,1071]]; char_start=1046; char_end=1071; evidence_text=solid masses in the liver; confianca=0.9614"
-PMC12215201_01,e85,F9,A3,LOCATED_IN,"mention_pairs=[[""m41"",""m40""]]; evidence_spans=[[1130,1149]]; char_start=1130; char_end=1149; evidence_text=spleen was enlarged; confianca=0.9961"
-PMC12215201_01,e86,F11,A1,LOCATED_IN,"mention_pairs=[[""m43"",""m45""]]; evidence_spans=[[1245,1315]]; char_start=1245; char_end=1315; evidence_text=mass measuring 4.1 x 3.8 x 4.6 cm. He also underwent CT of the abdomen; confianca=0.9674"
-PMC12215201_01,e87,F12,A4,LOCATED_IN,"mention_pairs=[[""m48"",""m46""]]; evidence_spans=[[1320,1396]]; char_start=1320; char_end=1396; evidence_text=pelvis with intravenous contrast, which exhibited multiple hypodense lesions; confianca=0.9944"
-PMC12215201_01,e88,F12,A2,LOCATED_IN,"mention_pairs=[[""m48"",""m49""]]; evidence_spans=[[1379,1409]]; char_start=1379; char_end=1409; evidence_text=hypodense lesions in the liver; confianca=0.9605"
-PMC12215201_01,e89,F13,A3,LOCATED_IN,"mention_pairs=[[""m51"",""m50""]]; evidence_spans=[[1414,1452]]; char_start=1414; char_end=1452; evidence_text=spleen with the peripheral enhancement; confianca=0.9947"
-PMC12215201_01,e90,E11,F11,REVEALS,"mention_pairs=[[""m44"",""m43""]]; evidence_spans=[[1245,1300]]; char_start=1245; char_end=1300; evidence_text=mass measuring 4.1 x 3.8 x 4.6 cm. He also underwent CT; confianca=0.9854"
-PMC12215201_01,e91,E11,F12,REVEALS,"mention_pairs=[[""m44"",""m48""]]; evidence_spans=[[1298,1396]]; char_start=1298; char_end=1396; evidence_text=CT of the abdomen and pelvis with intravenous contrast, which exhibited multiple hypodense lesions; confianca=0.9566"
-PMC12215201_01,e92,E11,F13,REVEALS,"mention_pairs=[[""m44"",""m51""]]; evidence_spans=[[1298,1452]]; char_start=1298; char_end=1452; evidence_text=CT of the abdomen and pelvis with intravenous contrast, which exhibited multiple hypodense lesions in the liver and spleen with the peripheral enhancement; confianca=0.9315"
-PMC12215201_01,e93,E11,F14,REVEALS,"mention_pairs=[[""m44"",""m52""]]; evidence_spans=[[1298,1510]]; char_start=1298; char_end=1510; evidence_text=CT of the abdomen and pelvis with intravenous contrast, which exhibited multiple hypodense lesions in the liver and spleen with the peripheral enhancement of the contrast (Fig. 1) suggestive of metastatic lesions; confianca=0.9034"
-PMC12215201_01,e94,F15,A5,LOCATED_IN,"mention_pairs=[[""m53"",""m54""]]; evidence_spans=[[1539,1562]]; char_start=1539; char_end=1562; evidence_text=involvement of the lung; confianca=0.962"
-PMC12215201_01,e95,F15,A6,LOCATED_IN,"mention_pairs=[[""m53"",""m55""]]; evidence_spans=[[1539,1580]]; char_start=1539; char_end=1580; evidence_text=involvement of the lung, bilateral kidney; confianca=0.9669"
-PMC12215201_01,e96,F16,A7,LOCATED_IN,"mention_pairs=[[""m57"",""m56""]]; evidence_spans=[[1586,1627]]; char_start=1586; char_end=1627; evidence_text=bones with massive abdominopelvic ascites; confianca=0.9956"
-PMC12215201_01,e97,F17,A8,LOCATED_IN,"mention_pairs=[[""m59"",""m58""]]; evidence_spans=[[1647,1695]]; char_start=1647; char_end=1695; evidence_text=presacral region and bilateral pleural effusions; confianca=0.9939"
-PMC12215201_01,e98,T1,F15,REVEALS,"mention_pairs=[[""m60"",""m53""]]; evidence_spans=[[1539,1740]]; char_start=1539; char_end=1740; evidence_text=involvement of the lung, bilateral kidney, and bones with massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
+PMC12215201_01,e49,F17,D1,SUPPORTS,"mention_pairs=[[""m65"",""m62""]]; evidence_spans=[[1769,1931]]; char_start=1769; char_end=1931; evidence_text=anemia and thrombocytopenia, respectively, during his hospital stay. The patient underwent paracentesis twice with removal of 5.2 L and 6.1 L bloody ascitic fluid; confianca=0.932"
+PMC12215201_01,e50,F17,D2,SUPPORTS,"mention_pairs=[[""m65"",""m63""]]; evidence_spans=[[1780,1931]]; char_start=1780; char_end=1931; evidence_text=thrombocytopenia, respectively, during his hospital stay. The patient underwent paracentesis twice with removal of 5.2 L and 6.1 L bloody ascitic fluid; confianca=0.9344"
+PMC12215201_01,e51,F17,D3,SUPPORTS,"mention_pairs=[[""m65"",""m73""]]; evidence_spans=[[1911,2090]]; char_start=1911; char_end=2090; evidence_text=bloody ascitic fluid. The ascitic fluid protein was 1 g/dL and 2 g/dL with serum ascitic albumin gradient (SAAG) of 1 g/dL and 1.1 g/dL, respectively, indicating exudative ascites; confianca=0.7978"
+PMC12215201_01,e52,F18,D3,SUPPORTS,"mention_pairs=[[""m79"",""m73""]]; evidence_spans=[[2073,2177]]; char_start=2073; char_end=2177; evidence_text=exudative ascites. The fluid analysis showed a PMN count >250 with cytology negative for malignant cells; confianca=0.9326"
+PMC12215201_01,e53,F14,D2,SUPPORTS,"mention_pairs=[[""m90"",""m94""]]; evidence_spans=[[2480,2622]]; char_start=2480; char_end=2622; evidence_text=metastatic lesions seen throughout the stomach and small bowel. The patient received more platelet transfusions for worsening thrombocytopenia; confianca=0.9151"
+PMC12215201_01,e54,F21,D2,SUPPORTS,"mention_pairs=[[""m96"",""m94""]]; evidence_spans=[[2596,2723]]; char_start=2596; char_end=2723; evidence_text=worsening thrombocytopenia. The patient underwent liver biopsy, which showed small aggregates of anastomosing vascular channels; confianca=0.9349"
+PMC12215201_01,e55,F21,D4,SUPPORTS,"mention_pairs=[[""m96"",""m98""]]; evidence_spans=[[2673,2777]]; char_start=2673; char_end=2777; evidence_text=small aggregates of anastomosing vascular channels with highly atypical cells suggestive of angiosarcoma; confianca=0.95"
+PMC12215201_01,e56,F22,D2,SUPPORTS,"mention_pairs=[[""m97"",""m94""]]; evidence_spans=[[2596,2750]]; char_start=2596; char_end=2750; evidence_text=worsening thrombocytopenia. The patient underwent liver biopsy, which showed small aggregates of anastomosing vascular channels with highly atypical cells; confianca=0.9458"
+PMC12215201_01,e57,F22,D4,SUPPORTS,"mention_pairs=[[""m97"",""m98""]]; evidence_spans=[[2729,2777]]; char_start=2729; char_end=2777; evidence_text=highly atypical cells suggestive of angiosarcoma; confianca=0.9485"
+PMC12215201_01,e58,F23,D5,SUPPORTS,"mention_pairs=[[""m104"",""m105""]]; evidence_spans=[[2973,3098]]; char_start=2973; char_end=3098; evidence_text=worsening sanguineous drainage from the catheter. Unfortunately, the patient developed disseminated intravascular coagulation; confianca=0.9125"
+PMC12215201_01,e59,F23,D6,SUPPORTS,"mention_pairs=[[""m104"",""m106""]]; evidence_spans=[[2973,3146]]; char_start=2973; char_end=3146; evidence_text=worsening sanguineous drainage from the catheter. Unfortunately, the patient developed disseminated intravascular coagulation as a complication and suffered a cardiac arrest; confianca=0.8992"
+PMC12215201_01,e60,S2,A1,LOCATED_IN,"mention_pairs=[[""m3"",""m4""]]; evidence_spans=[[150,165]]; char_start=150; char_end=165; evidence_text=swollen abdomen; confianca=0.9619"
+PMC12215201_01,e61,S5,A1,LOCATED_IN,"mention_pairs=[[""m7"",""m8""]]; evidence_spans=[[221,240]]; char_start=221; char_end=240; evidence_text=pain in his abdomen; confianca=0.9606"
+PMC12215201_01,e62,E1,F1,REVEALS,"mention_pairs=[[""m17"",""m14""]]; evidence_spans=[[635,715]]; char_start=635; char_end=715; evidence_text=afebrile, hemodynamically stable, and in no acute distress. Physical examination; confianca=0.9864"
+PMC12215201_01,e63,E1,F2,REVEALS,"mention_pairs=[[""m17"",""m15""]]; evidence_spans=[[645,715]]; char_start=645; char_end=715; evidence_text=hemodynamically stable, and in no acute distress. Physical examination; confianca=0.9869"
+PMC12215201_01,e64,E1,F3,REVEALS,"mention_pairs=[[""m17"",""m16""]]; evidence_spans=[[679,715]]; char_start=679; char_end=715; evidence_text=acute distress. Physical examination; confianca=0.9853"
+PMC12215201_01,e65,E1,F4,REVEALS,"mention_pairs=[[""m17"",""m18""]]; evidence_spans=[[695,743]]; char_start=695; char_end=743; evidence_text=Physical examination revealed a diffusely tender; confianca=0.9625"
+PMC12215201_01,e66,E1,F5,REVEALS,"mention_pairs=[[""m17"",""m19""]]; evidence_spans=[[695,757]]; char_start=695; char_end=757; evidence_text=Physical examination revealed a diffusely tender and distended; confianca=0.9566"
+PMC12215201_01,e67,E2,F6,REVEALS,"mention_pairs=[[""m22"",""m20""]]; evidence_spans=[[771,830]]; char_start=771; char_end=830; evidence_text=shifting dullness indicative of ascites. Laboratory results; confianca=0.9895"
+PMC12215201_01,e68,E2,F7,REVEALS,"mention_pairs=[[""m22"",""m21""]]; evidence_spans=[[803,830]]; char_start=803; char_end=830; evidence_text=ascites. Laboratory results; confianca=0.9853"
+PMC12215201_01,e69,E4,R1,HAS_RESULT,"mention_pairs=[[""m25"",""m24""]]; evidence_spans=[[849,873]]; char_start=849; char_end=873; evidence_text=6.1 g/dL, platelet count; confianca=0.9786"
+PMC12215201_01,e70,E5,R2,HAS_RESULT,"mention_pairs=[[""m27"",""m26""]]; evidence_spans=[[874,903]]; char_start=874; char_end=903; evidence_text=63 x 103/mm3, total bilirubin; confianca=0.9778"
+PMC12215201_01,e71,E6,R3,HAS_RESULT,"mention_pairs=[[""m29"",""m28""]]; evidence_spans=[[904,935]]; char_start=904; char_end=935; evidence_text=3.2 mg/dL, alkaline phosphatase; confianca=0.9784"
+PMC12215201_01,e72,E10,F8,REVEALS,"mention_pairs=[[""m37"",""m38""]]; evidence_spans=[[999,1058]]; char_start=999; char_end=1058; evidence_text=abdominal ultrasound performed showed multiple solid masses; confianca=0.9695"
+PMC12215201_01,e73,E7,R4,HAS_RESULT,"mention_pairs=[[""m31"",""m30""]]; evidence_spans=[[936,949]]; char_start=936; char_end=949; evidence_text=315 IU/L, AST; confianca=0.9786"
+PMC12215201_01,e74,E7,R5,HAS_RESULT,"mention_pairs=[[""m31"",""m32""]]; evidence_spans=[[946,958]]; char_start=946; char_end=958; evidence_text=AST 305 IU/L; confianca=0.8905"
+PMC12215201_01,e75,E8,R6,HAS_RESULT,"mention_pairs=[[""m33"",""m34""]]; evidence_spans=[[960,972]]; char_start=960; char_end=972; evidence_text=ALT 209 IU/L; confianca=0.8905"
+PMC12215201_01,e76,E10,F9,REVEALS,"mention_pairs=[[""m37"",""m41""]]; evidence_spans=[[999,1149]]; char_start=999; char_end=1149; evidence_text=abdominal ultrasound performed showed multiple solid masses in the liver, the most extensive one measuring 2.5 x 2.7 x 2.1 cm. The spleen was enlarged; confianca=0.9335"
+PMC12215201_01,e77,E9,R7,HAS_RESULT,"mention_pairs=[[""m35"",""m36""]]; evidence_spans=[[978,994]]; char_start=978; char_end=994; evidence_text=albumin 2.6 g/dL; confianca=0.8864"
+PMC12215201_01,e78,E11,F10,REVEALS,"mention_pairs=[[""m44"",""m42""]]; evidence_spans=[[1179,1300]]; char_start=1179; char_end=1300; evidence_text=masses, with very little healthy tissue and at least one discrete mass measuring 4.1 x 3.8 x 4.6 cm. He also underwent CT; confianca=0.982"
+PMC12215201_01,e79,F8,A2,LOCATED_IN,"mention_pairs=[[""m38"",""m39""]]; evidence_spans=[[1046,1071]]; char_start=1046; char_end=1071; evidence_text=solid masses in the liver; confianca=0.9614"
+PMC12215201_01,e80,F9,A3,LOCATED_IN,"mention_pairs=[[""m41"",""m40""]]; evidence_spans=[[1130,1149]]; char_start=1130; char_end=1149; evidence_text=spleen was enlarged; confianca=0.9961"
+PMC12215201_01,e81,F11,A1,LOCATED_IN,"mention_pairs=[[""m43"",""m45""]]; evidence_spans=[[1245,1315]]; char_start=1245; char_end=1315; evidence_text=mass measuring 4.1 x 3.8 x 4.6 cm. He also underwent CT of the abdomen; confianca=0.9674"
+PMC12215201_01,e82,F12,A4,LOCATED_IN,"mention_pairs=[[""m48"",""m46""]]; evidence_spans=[[1320,1396]]; char_start=1320; char_end=1396; evidence_text=pelvis with intravenous contrast, which exhibited multiple hypodense lesions; confianca=0.9944"
+PMC12215201_01,e83,F12,A2,LOCATED_IN,"mention_pairs=[[""m48"",""m49""]]; evidence_spans=[[1379,1409]]; char_start=1379; char_end=1409; evidence_text=hypodense lesions in the liver; confianca=0.9605"
+PMC12215201_01,e84,F13,A3,LOCATED_IN,"mention_pairs=[[""m51"",""m50""]]; evidence_spans=[[1414,1452]]; char_start=1414; char_end=1452; evidence_text=spleen with the peripheral enhancement; confianca=0.9947"
+PMC12215201_01,e85,E11,F11,REVEALS,"mention_pairs=[[""m44"",""m43""]]; evidence_spans=[[1245,1300]]; char_start=1245; char_end=1300; evidence_text=mass measuring 4.1 x 3.8 x 4.6 cm. He also underwent CT; confianca=0.9854"
+PMC12215201_01,e86,E11,F12,REVEALS,"mention_pairs=[[""m44"",""m48""]]; evidence_spans=[[1298,1396]]; char_start=1298; char_end=1396; evidence_text=CT of the abdomen and pelvis with intravenous contrast, which exhibited multiple hypodense lesions; confianca=0.9566"
+PMC12215201_01,e87,E11,F13,REVEALS,"mention_pairs=[[""m44"",""m51""]]; evidence_spans=[[1298,1452]]; char_start=1298; char_end=1452; evidence_text=CT of the abdomen and pelvis with intravenous contrast, which exhibited multiple hypodense lesions in the liver and spleen with the peripheral enhancement; confianca=0.9315"
+PMC12215201_01,e88,E11,F14,REVEALS,"mention_pairs=[[""m44"",""m52""]]; evidence_spans=[[1298,1510]]; char_start=1298; char_end=1510; evidence_text=CT of the abdomen and pelvis with intravenous contrast, which exhibited multiple hypodense lesions in the liver and spleen with the peripheral enhancement of the contrast (Fig. 1) suggestive of metastatic lesions; confianca=0.9034"
+PMC12215201_01,e89,F15,A5,LOCATED_IN,"mention_pairs=[[""m53"",""m54""]]; evidence_spans=[[1539,1562]]; char_start=1539; char_end=1562; evidence_text=involvement of the lung; confianca=0.962"
+PMC12215201_01,e90,F15,A6,LOCATED_IN,"mention_pairs=[[""m53"",""m55""]]; evidence_spans=[[1539,1580]]; char_start=1539; char_end=1580; evidence_text=involvement of the lung, bilateral kidney; confianca=0.9669"
+PMC12215201_01,e91,F7,A7,LOCATED_IN,"mention_pairs=[[""m57"",""m56""]]; evidence_spans=[[1586,1627]]; char_start=1586; char_end=1627; evidence_text=bones with massive abdominopelvic ascites; confianca=0.9956"
+PMC12215201_01,e92,F16,A8,LOCATED_IN,"mention_pairs=[[""m59"",""m58""]]; evidence_spans=[[1647,1695]]; char_start=1647; char_end=1695; evidence_text=presacral region and bilateral pleural effusions; confianca=0.9939"
+PMC12215201_01,e93,T1,F15,REVEALS,"mention_pairs=[[""m60"",""m53""]]; evidence_spans=[[1539,1740]]; char_start=1539; char_end=1740; evidence_text=involvement of the lung, bilateral kidney, and bones with massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
 The patient received packed red blood cells; confianca=0.6915"
-PMC12215201_01,e99,T1,F16,REVEALS,"mention_pairs=[[""m60"",""m57""]]; evidence_spans=[[1597,1740]]; char_start=1597; char_end=1740; evidence_text=massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
+PMC12215201_01,e94,T1,F7,REVEALS,"mention_pairs=[[""m60"",""m57""]]; evidence_spans=[[1597,1740]]; char_start=1597; char_end=1740; evidence_text=massive abdominopelvic ascites extending into the presacral region and bilateral pleural effusions.
 The patient received packed red blood cells; confianca=0.7415"
-PMC12215201_01,e100,T1,F17,REVEALS,"mention_pairs=[[""m60"",""m59""]]; evidence_spans=[[1668,1740]]; char_start=1668; char_end=1740; evidence_text=bilateral pleural effusions.
+PMC12215201_01,e95,T1,F16,REVEALS,"mention_pairs=[[""m60"",""m59""]]; evidence_spans=[[1668,1740]]; char_start=1668; char_end=1740; evidence_text=bilateral pleural effusions.
 The patient received packed red blood cells; confianca=0.7892"
-PMC12215201_01,e101,E12,F18,REVEALS,"mention_pairs=[[""m66"",""m65""]]; evidence_spans=[[1911,1958]]; char_start=1911; char_end=1958; evidence_text=bloody ascitic fluid. The ascitic fluid protein; confianca=0.9907"
-PMC12215201_01,e102,E13,R8,HAS_RESULT,"mention_pairs=[[""m69"",""m67""]]; evidence_spans=[[1963,2016]]; char_start=1963; char_end=2016; evidence_text=1 g/dL and 2 g/dL with serum ascitic albumin gradient; confianca=0.8892"
-PMC12215201_01,e103,E13,R9,HAS_RESULT,"mention_pairs=[[""m69"",""m68""]]; evidence_spans=[[1974,2016]]; char_start=1974; char_end=2016; evidence_text=2 g/dL with serum ascitic albumin gradient; confianca=0.9807"
-PMC12215201_01,e104,E14,R8,HAS_RESULT,"mention_pairs=[[""m70"",""m71""]]; evidence_spans=[[2018,2033]]; char_start=2018; char_end=2033; evidence_text=SAAG) of 1 g/dL; confianca=0.9179"
-PMC12215201_01,e105,E14,R10,HAS_RESULT,"mention_pairs=[[""m70"",""m72""]]; evidence_spans=[[2018,2046]]; char_start=2018; char_end=2046; evidence_text=SAAG) of 1 g/dL and 1.1 g/dL; confianca=0.5425"
-PMC12215201_01,e106,E17,F19,REVEALS,"mention_pairs=[[""m77"",""m79""]]; evidence_spans=[[2140,2177]]; char_start=2140; char_end=2177; evidence_text=cytology negative for malignant cells; confianca=0.9417"
-PMC12215201_01,e107,E17,R11,HAS_RESULT,"mention_pairs=[[""m77"",""m76""]]; evidence_spans=[[2130,2148]]; char_start=2130; char_end=2148; evidence_text=>250 with cytology; confianca=0.981"
-PMC12215201_01,e108,E17,R12,HAS_RESULT,"mention_pairs=[[""m77"",""m78""]]; evidence_spans=[[2140,2157]]; char_start=2140; char_end=2157; evidence_text=cytology negative; confianca=0.8853"
-PMC12215201_01,e109,E19,R13,HAS_RESULT,"mention_pairs=[[""m82"",""m81""]]; evidence_spans=[[2248,2282]]; char_start=2248; char_end=2282; evidence_text=normal. Esophagogastroduodenoscopy; confianca=0.979"
-PMC12215201_01,e110,E19,F20,REVEALS,"mention_pairs=[[""m82"",""m83""]]; evidence_spans=[[2256,2333]]; char_start=2256; char_end=2333; evidence_text=Esophagogastroduodenoscopy demonstrated multiple erythematous nodular lesions; confianca=0.9479"
-PMC12215201_01,e111,E20,F21,REVEALS,"mention_pairs=[[""m87"",""m84""]]; evidence_spans=[[2326,2403]]; char_start=2326; char_end=2403; evidence_text=lesions in the gastric body (Fig. 2) and duodenum (Fig. 3). However, biopsies; confianca=0.9842"
-PMC12215201_01,e112,F21,A9,LOCATED_IN,"mention_pairs=[[""m84"",""m85""]]; evidence_spans=[[2326,2353]]; char_start=2326; char_end=2353; evidence_text=lesions in the gastric body; confianca=0.9624"
-PMC12215201_01,e113,F21,A10,LOCATED_IN,"mention_pairs=[[""m84"",""m86""]]; evidence_spans=[[2326,2375]]; char_start=2326; char_end=2375; evidence_text=lesions in the gastric body (Fig. 2) and duodenum; confianca=0.9626"
-PMC12215201_01,e114,F14,A11,LOCATED_IN,"mention_pairs=[[""m90"",""m91""]]; evidence_spans=[[2480,2526]]; char_start=2480; char_end=2526; evidence_text=metastatic lesions seen throughout the stomach; confianca=0.9661"
-PMC12215201_01,e115,E21,R14,HAS_RESULT,"mention_pairs=[[""m89"",""m88""]]; evidence_spans=[[2426,2463]]; char_start=2426; char_end=2463; evidence_text=inconclusive. Video capsule endoscopy; confianca=0.9778"
-PMC12215201_01,e116,E21,F14,REVEALS,"mention_pairs=[[""m89"",""m90""]]; evidence_spans=[[2440,2498]]; char_start=2440; char_end=2498; evidence_text=Video capsule endoscopy showed numerous metastatic lesions; confianca=0.9625"
-PMC12215201_01,e117,T4,A12,LOCATED_IN,"mention_pairs=[[""m93"",""m92""]]; evidence_spans=[[2531,2591]]; char_start=2531; char_end=2591; evidence_text=small bowel. The patient received more platelet transfusions; confianca=0.957"
-PMC12215201_01,e118,E22,F22,REVEALS,"mention_pairs=[[""m95"",""m96""]]; evidence_spans=[[2646,2723]]; char_start=2646; char_end=2723; evidence_text=liver biopsy, which showed small aggregates of anastomosing vascular channels; confianca=0.9697"
-PMC12215201_01,e119,E22,F23,REVEALS,"mention_pairs=[[""m95"",""m97""]]; evidence_spans=[[2646,2750]]; char_start=2646; char_end=2750; evidence_text=liver biopsy, which showed small aggregates of anastomosing vascular channels with highly atypical cells; confianca=0.9579"
-PMC12215201_01,e120,E23,R15,HAS_RESULT,"mention_pairs=[[""m100"",""m99""]]; evidence_spans=[[2805,2823]]; char_start=2805; char_end=2823; evidence_text=positive for CD-34; confianca=0.9707"
-PMC12215201_01,e121,E23,R16,HAS_RESULT,"mention_pairs=[[""m100"",""m101""]]; evidence_spans=[[2818,2853]]; char_start=2818; char_end=2853; evidence_text=CD-34 (Fig. 5) and focally positive; confianca=0.8436"
-PMC12215201_01,e122,E24,F24,REVEALS,"mention_pairs=[[""m102"",""m104""]]; evidence_spans=[[2858,3003]]; char_start=2858; char_end=3003; evidence_text=factor VIII (Fig. 6). The patient underwent Pleurx catheter placement for palliative support. He continued to have worsening sanguineous drainage; confianca=0.9094"
+PMC12215201_01,e96,E12,F17,REVEALS,"mention_pairs=[[""m66"",""m65""]]; evidence_spans=[[1911,1958]]; char_start=1911; char_end=1958; evidence_text=bloody ascitic fluid. The ascitic fluid protein; confianca=0.9907"
+PMC12215201_01,e97,E9,R8,HAS_RESULT,"mention_pairs=[[""m69"",""m67""],[""m70"",""m71""]]; evidence_spans=[[1963,2016],[2018,2033]]; char_start=1963; char_end=2016; evidence_text=1 g/dL and 2 g/dL with serum ascitic albumin gradient; confianca=0.9179"
+PMC12215201_01,e98,E9,R9,HAS_RESULT,"mention_pairs=[[""m69"",""m68""]]; evidence_spans=[[1974,2016]]; char_start=1974; char_end=2016; evidence_text=2 g/dL with serum ascitic albumin gradient; confianca=0.9807"
+PMC12215201_01,e99,E9,R10,HAS_RESULT,"mention_pairs=[[""m70"",""m72""]]; evidence_spans=[[2018,2046]]; char_start=2018; char_end=2046; evidence_text=SAAG) of 1 g/dL and 1.1 g/dL; confianca=0.5425"
+PMC12215201_01,e100,E15,F18,REVEALS,"mention_pairs=[[""m77"",""m79""]]; evidence_spans=[[2140,2177]]; char_start=2140; char_end=2177; evidence_text=cytology negative for malignant cells; confianca=0.9417"
+PMC12215201_01,e101,E15,R11,HAS_RESULT,"mention_pairs=[[""m77"",""m76""]]; evidence_spans=[[2130,2148]]; char_start=2130; char_end=2148; evidence_text=>250 with cytology; confianca=0.981"
+PMC12215201_01,e102,E15,R12,HAS_RESULT,"mention_pairs=[[""m77"",""m78""]]; evidence_spans=[[2140,2157]]; char_start=2140; char_end=2157; evidence_text=cytology negative; confianca=0.8853"
+PMC12215201_01,e103,E17,R13,HAS_RESULT,"mention_pairs=[[""m82"",""m81""]]; evidence_spans=[[2248,2282]]; char_start=2248; char_end=2282; evidence_text=normal. Esophagogastroduodenoscopy; confianca=0.979"
+PMC12215201_01,e104,E17,F19,REVEALS,"mention_pairs=[[""m82"",""m83""]]; evidence_spans=[[2256,2333]]; char_start=2256; char_end=2333; evidence_text=Esophagogastroduodenoscopy demonstrated multiple erythematous nodular lesions; confianca=0.9479"
+PMC12215201_01,e105,E18,F20,REVEALS,"mention_pairs=[[""m87"",""m84""]]; evidence_spans=[[2326,2403]]; char_start=2326; char_end=2403; evidence_text=lesions in the gastric body (Fig. 2) and duodenum (Fig. 3). However, biopsies; confianca=0.9842"
+PMC12215201_01,e106,F20,A9,LOCATED_IN,"mention_pairs=[[""m84"",""m85""]]; evidence_spans=[[2326,2353]]; char_start=2326; char_end=2353; evidence_text=lesions in the gastric body; confianca=0.9624"
+PMC12215201_01,e107,F20,A10,LOCATED_IN,"mention_pairs=[[""m84"",""m86""]]; evidence_spans=[[2326,2375]]; char_start=2326; char_end=2375; evidence_text=lesions in the gastric body (Fig. 2) and duodenum; confianca=0.9626"
+PMC12215201_01,e108,F14,A9,LOCATED_IN,"mention_pairs=[[""m90"",""m91""]]; evidence_spans=[[2480,2526]]; char_start=2480; char_end=2526; evidence_text=metastatic lesions seen throughout the stomach; confianca=0.9661"
+PMC12215201_01,e109,E19,R14,HAS_RESULT,"mention_pairs=[[""m89"",""m88""]]; evidence_spans=[[2426,2463]]; char_start=2426; char_end=2463; evidence_text=inconclusive. Video capsule endoscopy; confianca=0.9778"
+PMC12215201_01,e110,E19,F14,REVEALS,"mention_pairs=[[""m89"",""m90""]]; evidence_spans=[[2440,2498]]; char_start=2440; char_end=2498; evidence_text=Video capsule endoscopy showed numerous metastatic lesions; confianca=0.9625"
+PMC12215201_01,e111,T4,A11,LOCATED_IN,"mention_pairs=[[""m93"",""m92""]]; evidence_spans=[[2531,2591]]; char_start=2531; char_end=2591; evidence_text=small bowel. The patient received more platelet transfusions; confianca=0.957"
+PMC12215201_01,e112,E18,F21,REVEALS,"mention_pairs=[[""m95"",""m96""]]; evidence_spans=[[2646,2723]]; char_start=2646; char_end=2723; evidence_text=liver biopsy, which showed small aggregates of anastomosing vascular channels; confianca=0.9697"
+PMC12215201_01,e113,E18,F22,REVEALS,"mention_pairs=[[""m95"",""m97""]]; evidence_spans=[[2646,2750]]; char_start=2646; char_end=2750; evidence_text=liver biopsy, which showed small aggregates of anastomosing vascular channels with highly atypical cells; confianca=0.9579"
+PMC12215201_01,e114,E20,R15,HAS_RESULT,"mention_pairs=[[""m100"",""m99""]]; evidence_spans=[[2805,2823]]; char_start=2805; char_end=2823; evidence_text=positive for CD-34; confianca=0.9707"
+PMC12215201_01,e115,E20,R16,HAS_RESULT,"mention_pairs=[[""m100"",""m101""]]; evidence_spans=[[2818,2853]]; char_start=2818; char_end=2853; evidence_text=CD-34 (Fig. 5) and focally positive; confianca=0.8436"
+PMC12215201_01,e116,E21,F23,REVEALS,"mention_pairs=[[""m102"",""m104""]]; evidence_spans=[[2858,3003]]; char_start=2858; char_end=3003; evidence_text=factor VIII (Fig. 6). The patient underwent Pleurx catheter placement for palliative support. He continued to have worsening sanguineous drainage; confianca=0.9094"
+PMC12215201_01,e117,H1,C1,SAME_AS,
+PMC12215201_01,e118,S1,C2,SAME_AS,
+PMC12215201_01,e119,S2,C3,SAME_AS,
+PMC12215201_01,e120,A1,C3,SAME_AS,
+PMC12215201_01,e121,S3,C4,SAME_AS,
+PMC12215201_01,e122,S4,C5,SAME_AS,
+PMC12215201_01,e123,S5,C6,SAME_AS,
+PMC12215201_01,e124,H3,C7,SAME_AS,
+PMC12215201_01,e125,H4,C8,SAME_AS,
+PMC12215201_01,e126,H5,C9,SAME_AS,
+PMC12215201_01,e127,E1,C10,SAME_AS,
+PMC12215201_01,e128,F5,C11,SAME_AS,
+PMC12215201_01,e129,F7,C12,SAME_AS,
+PMC12215201_01,e130,E3,C13,SAME_AS,
+PMC12215201_01,e131,E4,C14,SAME_AS,
+PMC12215201_01,e132,E5,C15,SAME_AS,
+PMC12215201_01,e133,E6,C16,SAME_AS,
+PMC12215201_01,e134,E7,C17,SAME_AS,
+PMC12215201_01,e135,E8,C18,SAME_AS,
+PMC12215201_01,e136,E9,C19,SAME_AS,
+PMC12215201_01,e137,E10,C3,SAME_AS,
+PMC12215201_01,e138,A2,C20,SAME_AS,
+PMC12215201_01,e139,A3,C21,SAME_AS,
+PMC12215201_01,e140,F9,C22,SAME_AS,
+PMC12215201_01,e141,E11,C23,SAME_AS,
+PMC12215201_01,e142,A4,C24,SAME_AS,
+PMC12215201_01,e143,M1,C25,SAME_AS,
+PMC12215201_01,e144,F14,C26,SAME_AS,
+PMC12215201_01,e145,A5,C27,SAME_AS,
+PMC12215201_01,e146,A6,C28,SAME_AS,
+PMC12215201_01,e147,A7,C29,SAME_AS,
+PMC12215201_01,e148,F16,C30,SAME_AS,
+PMC12215201_01,e149,T1,C31,SAME_AS,
+PMC12215201_01,e150,T2,C14,SAME_AS,
+PMC12215201_01,e151,D1,C32,SAME_AS,
+PMC12215201_01,e152,D2,C33,SAME_AS,
+PMC12215201_01,e153,T3,C34,SAME_AS,
+PMC12215201_01,e154,E12,C35,SAME_AS,
+PMC12215201_01,e155,D3,C12,SAME_AS,
+PMC12215201_01,e156,E15,C36,SAME_AS,
+PMC12215201_01,e157,R12,C37,SAME_AS,
+PMC12215201_01,e158,F18,C38,SAME_AS,
+PMC12215201_01,e159,E16,C39,SAME_AS,
+PMC12215201_01,e160,E17,C40,SAME_AS,
+PMC12215201_01,e161,A9,C41,SAME_AS,
+PMC12215201_01,e162,E18,C42,SAME_AS,
+PMC12215201_01,e163,E19,C43,SAME_AS,
+PMC12215201_01,e164,A11,C44,SAME_AS,
+PMC12215201_01,e165,T4,C45,SAME_AS,
+PMC12215201_01,e166,D4,C46,SAME_AS,
+PMC12215201_01,e167,E21,C47,SAME_AS,
+PMC12215201_01,e168,F23,C48,SAME_AS,
+PMC12215201_01,e169,D5,C49,SAME_AS,
+PMC12215201_01,e170,D6,C50,SAME_AS,

@@ -1,0 +1,1 @@
+{"provedor": "claude_cli", "modelo": "claude-sonnet-5-5", "texto": "{\"sugestoes\": [{\"rotulo\": \"paroxysmal cold hemoglobinuria\", \"score\": 0.95, \"casos_fonte\": [\"fonte_3\"]}, {\"rotulo\": \"cold agglutinin syndrome\", \"score\": 0.15, \"casos_fonte\": [\"fonte_3\"]}]}", "tokens_entrada": 10552, "tokens_saida": 400, "segundos": 4.692030541948043, "custo_usd": 0.046204}

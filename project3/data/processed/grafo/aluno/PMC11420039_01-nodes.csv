@@ -1,104 +1,146 @@
 case_id,node_id,type,label,attributes
 PMC11420039_01,P1,Patient,case PMC11420039_01,
 PMC11420039_01,S1,Symptom,widespread erythematous patches,"polarity=present; mentions=m1; mention_texts=[""widespread erythematous patches""]; spans=[[35,66]]; char_start=35; char_end=66; evidence_text=widespread erythematous patches"
-PMC11420039_01,S2,Symptom,vesicles,"polarity=present; mentions=m2; mention_texts=[""vesicles""]; spans=[[71,79]]; char_start=71; char_end=79; evidence_text=vesicles"
+PMC11420039_01,S2,Symptom,vesicles,"polarity=present; mentions=m2; mention_texts=[""vesicles""]; spans=[[71,79]]; char_start=71; char_end=79; evidence_text=vesicles; mesh=D053835"
 PMC11420039_01,A1,AnatomicalSite,limbs,"polarity=present; mentions=m3; mention_texts=[""limbs""]; spans=[[87,92]]; char_start=87; char_end=92; evidence_text=limbs"
-PMC11420039_01,D1,Diagnosis,eczema,"polarity=present; mentions=m4; mention_texts=[""eczema""]; spans=[[190,196]]; char_start=190; char_end=196; evidence_text=eczema"
-PMC11420039_01,M1,Medication,acyclovir cream,"polarity=present; mentions=m5; mention_texts=[""acyclovir cream""]; spans=[[234,249]]; char_start=234; char_end=249; evidence_text=acyclovir cream"
+PMC11420039_01,D1,Diagnosis,eczema,"polarity=present; mentions=m4; mention_texts=[""eczema""]; spans=[[190,196]]; char_start=190; char_end=196; evidence_text=eczema; mesh=D004485"
+PMC11420039_01,M1,Medication,acyclovir cream,"polarity=present; mentions=m5|m71|m104; mention_texts=[""acyclovir cream"",""acyclovir"",""acyclovir""]; spans=[[234,249],[3084,3093],[4463,4472]]; char_start=234; char_end=249; evidence_text=acyclovir cream; mesh=D000212"
 PMC11420039_01,O1,Outcome,ineffective,"polarity=present; mentions=m6; mention_texts=[""ineffective""]; spans=[[254,265]]; char_start=254; char_end=265; evidence_text=ineffective"
-PMC11420039_01,O2,Outcome,worsened,"polarity=present; mentions=m7; mention_texts=[""worsened""]; spans=[[318,326]]; char_start=318; char_end=326; evidence_text=worsened"
+PMC11420039_01,O2,Outcome,worsened,"polarity=present; mentions=m7; mention_texts=[""worsened""]; spans=[[318,326]]; char_start=318; char_end=326; evidence_text=worsened; mesh=D000067251"
 PMC11420039_01,F1,Finding,erythematous papules,"polarity=present; mentions=m8; mention_texts=[""erythematous papules""]; spans=[[413,433]]; char_start=413; char_end=433; evidence_text=erythematous papules"
 PMC11420039_01,F2,Finding,pustules,"polarity=present; mentions=m9; mention_texts=[""pustules""]; spans=[[435,443]]; char_start=435; char_end=443; evidence_text=pustules"
-PMC11420039_01,A2,AnatomicalSite,buttocks,"polarity=present; mentions=m10; mention_texts=[""buttocks""]; spans=[[485,493]]; char_start=485; char_end=493; evidence_text=buttocks"
-PMC11420039_01,A3,AnatomicalSite,both lower limbs,"polarity=present; mentions=m11; mention_texts=[""both lower limbs""]; spans=[[498,514]]; char_start=498; char_end=514; evidence_text=both lower limbs"
-PMC11420039_01,F3,Finding,ulcerated,"polarity=present; mentions=m12; mention_texts=[""ulcerated""]; spans=[[527,536]]; char_start=527; char_end=536; evidence_text=ulcerated"
+PMC11420039_01,A2,AnatomicalSite,buttocks,"polarity=present; mentions=m10; mention_texts=[""buttocks""]; spans=[[485,493]]; char_start=485; char_end=493; evidence_text=buttocks; mesh=ANAT050"
+PMC11420039_01,A3,AnatomicalSite,both lower limbs,"polarity=present; mentions=m11; mention_texts=[""both lower limbs""]; spans=[[498,514]]; char_start=498; char_end=514; evidence_text=both lower limbs; mesh=ANAT044"
+PMC11420039_01,F3,Finding,ulcerated,"polarity=present; mentions=m12; mention_texts=[""ulcerated""]; spans=[[527,536]]; char_start=527; char_end=536; evidence_text=ulcerated; mesh=D014456"
 PMC11420039_01,F4,Finding,yellowish crusts,"polarity=present; mentions=m13; mention_texts=[""yellowish crusts""]; spans=[[542,558]]; char_start=542; char_end=558; evidence_text=yellowish crusts"
-PMC11420039_01,F5,Finding,skin lesions,"polarity=present; mentions=m14|m24|m39|m43; mention_texts=[""skin lesions"",""skin lesions"",""skin lesions"",""skin lesions""]; spans=[[578,590],[985,997],[1704,1716],[2079,2091]]; char_start=578; char_end=590; evidence_text=skin lesions"
+PMC11420039_01,F5,Finding,skin lesions,"polarity=present; mentions=m14|m24|m39|m43; mention_texts=[""skin lesions"",""skin lesions"",""skin lesions"",""skin lesions""]; spans=[[578,590],[985,997],[1704,1716],[2079,2091]]; char_start=578; char_end=590; evidence_text=skin lesions; mesh=ANAT018"
 PMC11420039_01,F6,Finding,exudation,"polarity=present; mentions=m15; mention_texts=[""exudation""]; spans=[[627,636]]; char_start=627; char_end=636; evidence_text=exudation"
-PMC11420039_01,H1,History,past medical history,"polarity=absent; mentions=m16; mention_texts=[""past medical history""]; spans=[[705,725]]; char_start=705; char_end=725; evidence_text=past medical history"
-PMC11420039_01,H2,History,history of allergies,"polarity=absent; mentions=m17; mention_texts=[""history of allergies""]; spans=[[730,750]]; char_start=730; char_end=750; evidence_text=history of allergies"
+PMC11420039_01,H1,History,past medical history,"polarity=absent; mentions=m16; mention_texts=[""past medical history""]; spans=[[705,725]]; char_start=705; char_end=725; evidence_text=past medical history; mesh=D008487"
+PMC11420039_01,H2,History,history of allergies,"polarity=absent; mentions=m17; mention_texts=[""history of allergies""]; spans=[[730,750]]; char_start=730; char_end=750; evidence_text=history of allergies; mesh=D006967"
 PMC11420039_01,H3,History,history of medication use,"polarity=absent; mentions=m18; mention_texts=[""history of medication use""]; spans=[[755,780]]; char_start=755; char_end=780; evidence_text=history of medication use"
 PMC11420039_01,H4,History,history of exposure to harmful substances,"polarity=absent; mentions=m19; mention_texts=[""history of exposure to harmful substances""]; spans=[[789,830]]; char_start=789; char_end=830; evidence_text=history of exposure to harmful substances"
-PMC11420039_01,E1,Exam,laboratory investigations,"polarity=present; mentions=m20; mention_texts=[""Laboratory investigations""]; spans=[[832,857]]; char_start=832; char_end=857; evidence_text=Laboratory investigations"
+PMC11420039_01,E1,Exam,laboratory investigations,"polarity=present; mentions=m20; mention_texts=[""Laboratory investigations""]; spans=[[832,857]]; char_start=832; char_end=857; evidence_text=Laboratory investigations; mesh=D019411"
 PMC11420039_01,F7,Finding,significant abnormalities,"polarity=absent; mentions=m21|m56; mention_texts=[""significant abnormalities"",""significant abnormalities""]; spans=[[877,902],[2664,2689]]; char_start=877; char_end=902; evidence_text=significant abnormalities"
-PMC11420039_01,E2,Exam,direct immunofluorescence,"polarity=present; mentions=m22; mention_texts=[""direct immunofluorescence""]; spans=[[932,957]]; char_start=932; char_end=957; evidence_text=direct immunofluorescence"
-PMC11420039_01,E3,Exam,dif,"polarity=present; mentions=m23; mention_texts=[""DIF""]; spans=[[959,962]]; char_start=959; char_end=962; evidence_text=DIF"
-PMC11420039_01,F8,Finding,linear deposits of igg,"polarity=present; mentions=m25; mention_texts=[""linear deposits of IgG""]; spans=[[1007,1029]]; char_start=1007; char_end=1029; evidence_text=linear deposits of IgG"
+PMC11420039_01,E2,Exam,direct immunofluorescence,"polarity=present; mentions=m22|m23; mention_texts=[""direct immunofluorescence"",""DIF""]; spans=[[932,957],[959,962]]; char_start=932; char_end=957; evidence_text=direct immunofluorescence; mesh=D019085"
+PMC11420039_01,F8,Finding,linear deposits of igg,"polarity=present; mentions=m25; mention_texts=[""linear deposits of IgG""]; spans=[[1007,1029]]; char_start=1007; char_end=1029; evidence_text=linear deposits of IgG; mesh=D007074"
 PMC11420039_01,A4,AnatomicalSite,dermoepidermal junction,"polarity=present; mentions=m26; mention_texts=[""dermoepidermal junction""]; spans=[[1040,1063]]; char_start=1040; char_end=1063; evidence_text=dermoepidermal junction"
-PMC11420039_01,E4,Exam,he staining,"polarity=present; mentions=m27; mention_texts=[""HE staining""]; spans=[[1103,1114]]; char_start=1103; char_end=1114; evidence_text=HE staining"
-PMC11420039_01,F9,Finding,significant infiltration of eosinophils,"polarity=present; mentions=m28; mention_texts=[""significant infiltration of eosinophils""]; spans=[[1120,1159]]; char_start=1120; char_end=1159; evidence_text=significant infiltration of eosinophils"
-PMC11420039_01,E5,Exam,serum anti-bp180 antibody testing,"polarity=present; mentions=m29; mention_texts=[""Serum anti-bp180 antibody testing""]; spans=[[1179,1212]]; char_start=1179; char_end=1212; evidence_text=Serum anti-bp180 antibody testing"
+PMC11420039_01,E3,Exam,he staining,"polarity=present; mentions=m27; mention_texts=[""HE staining""]; spans=[[1103,1114]]; char_start=1103; char_end=1114; evidence_text=HE staining; mesh=D013194"
+PMC11420039_01,F9,Finding,significant infiltration of eosinophils,"polarity=present; mentions=m28; mention_texts=[""significant infiltration of eosinophils""]; spans=[[1120,1159]]; char_start=1120; char_end=1159; evidence_text=significant infiltration of eosinophils; mesh=D004802"
+PMC11420039_01,E4,Exam,serum anti-bp180 antibody testing,"polarity=present; mentions=m29; mention_texts=[""Serum anti-bp180 antibody testing""]; spans=[[1179,1212]]; char_start=1179; char_end=1212; evidence_text=Serum anti-bp180 antibody testing"
 PMC11420039_01,R1,ExamResult,positive,"polarity=present; mentions=m30|m79; mention_texts=[""positive"",""positive""]; spans=[[1217,1225],[3474,3482]]; char_start=1217; char_end=1225; evidence_text=positive"
-PMC11420039_01,D2,Diagnosis,bp,"polarity=present; mentions=m31; mention_texts=[""BP""]; spans=[[1253,1255]]; char_start=1253; char_end=1255; evidence_text=BP"
-PMC11420039_01,M2,Medication,methylprednisolone,"polarity=present; mentions=m32|m33|m76; mention_texts=[""methylprednisolone"",""methylprednisolone"",""methylprednisolone""]; spans=[[1286,1304],[1349,1367],[3254,3272]]; char_start=1286; char_end=1304; evidence_text=methylprednisolone"
-PMC11420039_01,M3,Medication,methylprednisolone tablets,"polarity=present; mentions=m34|m38|m46; mention_texts=[""methylprednisolone tablets"",""methylprednisolone tablets"",""methylprednisolone tablets""]; spans=[[1349,1375],[1576,1602],[2197,2223]]; char_start=1349; char_end=1375; evidence_text=methylprednisolone tablets"
-PMC11420039_01,A5,AnatomicalSite,skin,"polarity=present; mentions=m35; mention_texts=[""skin""]; spans=[[1483,1487]]; char_start=1483; char_end=1487; evidence_text=skin"
+PMC11420039_01,D2,Diagnosis,bp,"polarity=present; mentions=m31; mention_texts=[""BP""]; spans=[[1253,1255]]; char_start=1253; char_end=1255; evidence_text=BP; mesh=D001794"
+PMC11420039_01,M2,Medication,methylprednisolone,"polarity=present; mentions=m32|m33|m34|m38|m46|m76; mention_texts=[""methylprednisolone"",""methylprednisolone"",""methylprednisolone tablets"",""methylprednisolone tablets"",""methylprednisolone tablets"",""methylprednisolone""]; spans=[[1286,1304],[1349,1367],[1349,1375],[1576,1602],[2197,2223],[3254,3272]]; char_start=1286; char_end=1304; evidence_text=methylprednisolone; mesh=D008775"
+PMC11420039_01,A5,AnatomicalSite,skin,"polarity=present; mentions=m35; mention_texts=[""skin""]; spans=[[1483,1487]]; char_start=1483; char_end=1487; evidence_text=skin; mesh=ANAT018"
 PMC11420039_01,O3,Outcome,significantly improved,"polarity=present; mentions=m36; mention_texts=[""significantly improved""]; spans=[[1498,1520]]; char_start=1498; char_end=1520; evidence_text=significantly improved"
-PMC11420039_01,O4,Outcome,discharged,"polarity=present; mentions=m37|m45; mention_texts=[""discharged"",""discharged""]; spans=[[1534,1544],[2132,2142]]; char_start=1534; char_end=1544; evidence_text=discharged"
-PMC11420039_01,O5,Outcome,readmission,"polarity=present; mentions=m40; mention_texts=[""readmission""]; spans=[[1748,1759]]; char_start=1748; char_end=1759; evidence_text=readmission"
-PMC11420039_01,M4,Medication,dupilumab,"polarity=present; mentions=m41|m42|m47; mention_texts=[""dupilumab"",""Dupilumab"",""dupilumab""]; spans=[[1888,1897],[1919,1928],[2303,2312]]; char_start=1888; char_end=1897; evidence_text=dupilumab"
+PMC11420039_01,O4,Outcome,discharged,"polarity=present; mentions=m37|m45; mention_texts=[""discharged"",""discharged""]; spans=[[1534,1544],[2132,2142]]; char_start=1534; char_end=1544; evidence_text=discharged; mesh=D010351"
+PMC11420039_01,O5,Outcome,readmission,"polarity=present; mentions=m40; mention_texts=[""readmission""]; spans=[[1748,1759]]; char_start=1748; char_end=1759; evidence_text=readmission; mesh=D010359"
+PMC11420039_01,M3,Medication,dupilumab,"polarity=present; mentions=m41|m42|m47; mention_texts=[""dupilumab"",""Dupilumab"",""dupilumab""]; spans=[[1888,1897],[1919,1928],[2303,2312]]; char_start=1888; char_end=1897; evidence_text=dupilumab"
 PMC11420039_01,O6,Outcome,crusted over,"polarity=present; mentions=m44; mention_texts=[""crusted over""]; spans=[[2102,2114]]; char_start=2102; char_end=2114; evidence_text=crusted over"
-PMC11420039_01,S3,Symptom,fatigue,"polarity=present; mentions=m48; mention_texts=[""fatigue""]; spans=[[2374,2381]]; char_start=2374; char_end=2381; evidence_text=fatigue"
-PMC11420039_01,S4,Symptom,dyspnea,"polarity=present; mentions=m49; mention_texts=[""dyspnea""]; spans=[[2386,2393]]; char_start=2386; char_end=2393; evidence_text=dyspnea"
-PMC11420039_01,D3,Diagnosis,respiratory failure,"polarity=present; mentions=m50; mention_texts=[""respiratory failure""]; spans=[[2513,2532]]; char_start=2513; char_end=2532; evidence_text=respiratory failure"
-PMC11420039_01,O7,Outcome,transfer to the intensive care unit,"polarity=present; mentions=m51; mention_texts=[""transfer to the intensive care unit""]; spans=[[2548,2583]]; char_start=2548; char_end=2583; evidence_text=transfer to the intensive care unit"
-PMC11420039_01,E6,Exam,chest ct,"polarity=present; mentions=m52; mention_texts=[""Chest CT""]; spans=[[2585,2593]]; char_start=2585; char_end=2593; evidence_text=Chest CT"
+PMC11420039_01,S3,Symptom,fatigue,"polarity=present; mentions=m48; mention_texts=[""fatigue""]; spans=[[2374,2381]]; char_start=2374; char_end=2381; evidence_text=fatigue; mesh=D005221"
+PMC11420039_01,S4,Symptom,dyspnea,"polarity=present; mentions=m49; mention_texts=[""dyspnea""]; spans=[[2386,2393]]; char_start=2386; char_end=2393; evidence_text=dyspnea; mesh=D004417"
+PMC11420039_01,D3,Diagnosis,respiratory failure,"polarity=present; mentions=m50; mention_texts=[""respiratory failure""]; spans=[[2513,2532]]; char_start=2513; char_end=2532; evidence_text=respiratory failure; mesh=D012131"
+PMC11420039_01,O7,Outcome,transfer to the intensive care unit,"polarity=present; mentions=m51; mention_texts=[""transfer to the intensive care unit""]; spans=[[2548,2583]]; char_start=2548; char_end=2583; evidence_text=transfer to the intensive care unit; mesh=D003422"
+PMC11420039_01,E5,Exam,chest ct,"polarity=present; mentions=m52; mention_texts=[""Chest CT""]; spans=[[2585,2593]]; char_start=2585; char_end=2593; evidence_text=Chest CT; mesh=ANAT032"
 PMC11420039_01,F10,Finding,patchy changes,"polarity=present; mentions=m53; mention_texts=[""patchy changes""]; spans=[[2603,2617]]; char_start=2603; char_end=2617; evidence_text=patchy changes"
-PMC11420039_01,E7,Exam,head ct,"polarity=present; mentions=m54; mention_texts=[""head CT""]; spans=[[2638,2645]]; char_start=2638; char_end=2645; evidence_text=head CT"
-PMC11420039_01,E8,Exam,mri,"polarity=present; mentions=m55; mention_texts=[""MRI""]; spans=[[2650,2653]]; char_start=2650; char_end=2653; evidence_text=MRI"
-PMC11420039_01,E9,Exam,high-throughput pathogenic microorganism sequencing in peripheral blood,"polarity=present; mentions=m57; mention_texts=[""High-throughput pathogenic microorganism sequencing in peripheral blood""]; spans=[[2705,2776]]; char_start=2705; char_end=2776; evidence_text=High-throughput pathogenic microorganism sequencing in peripheral blood"
-PMC11420039_01,E10,Exam,next generation sequencing,"polarity=present; mentions=m58; mention_texts=[""Next Generation Sequencing""]; spans=[[2778,2804]]; char_start=2778; char_end=2804; evidence_text=Next Generation Sequencing"
-PMC11420039_01,E11,Exam,ngs,"polarity=present; mentions=m59; mention_texts=[""NGS""]; spans=[[2806,2809]]; char_start=2806; char_end=2809; evidence_text=NGS"
+PMC11420039_01,E6,Exam,head ct,"polarity=present; mentions=m54|m89; mention_texts=[""head CT"",""head MRI""]; spans=[[2638,2645],[4043,4051]]; char_start=2638; char_end=2645; evidence_text=head CT; mesh=ANAT024"
+PMC11420039_01,E7,Exam,mri,"polarity=present; mentions=m55; mention_texts=[""MRI""]; spans=[[2650,2653]]; char_start=2650; char_end=2653; evidence_text=MRI; mesh=D008279"
+PMC11420039_01,E8,Exam,high-throughput pathogenic microorganism sequencing in peripheral blood,"polarity=present; mentions=m57; mention_texts=[""High-throughput pathogenic microorganism sequencing in peripheral blood""]; spans=[[2705,2776]]; char_start=2705; char_end=2776; evidence_text=High-throughput pathogenic microorganism sequencing in peripheral blood"
+PMC11420039_01,E9,Exam,next generation sequencing,"polarity=present; mentions=m58; mention_texts=[""Next Generation Sequencing""]; spans=[[2778,2804]]; char_start=2778; char_end=2804; evidence_text=Next Generation Sequencing"
+PMC11420039_01,E10,Exam,ngs,"polarity=present; mentions=m59; mention_texts=[""NGS""]; spans=[[2806,2809]]; char_start=2806; char_end=2809; evidence_text=NGS"
 PMC11420039_01,F11,Finding,human herpesvirus 3,"polarity=present; mentions=m60; mention_texts=[""human herpesvirus 3""]; spans=[[2837,2856]]; char_start=2837; char_end=2856; evidence_text=human herpesvirus 3"
-PMC11420039_01,F12,Finding,vzv,"polarity=present; mentions=m61; mention_texts=[""VZV""]; spans=[[2858,2861]]; char_start=2858; char_end=2861; evidence_text=VZV"
+PMC11420039_01,F12,Finding,vzv,"polarity=present; mentions=m61; mention_texts=[""VZV""]; spans=[[2858,2861]]; char_start=2858; char_end=2861; evidence_text=VZV; mesh=D000073618"
 PMC11420039_01,F13,Finding,human herpesvirus 5,"polarity=present; mentions=m62; mention_texts=[""human herpesvirus 5""]; spans=[[2864,2883]]; char_start=2864; char_end=2883; evidence_text=human herpesvirus 5"
-PMC11420039_01,F14,Finding,cmv,"polarity=present; mentions=m63; mention_texts=[""CMV""]; spans=[[2885,2888]]; char_start=2885; char_end=2888; evidence_text=CMV"
+PMC11420039_01,F14,Finding,cmv,"polarity=present; mentions=m63; mention_texts=[""CMV""]; spans=[[2885,2888]]; char_start=2885; char_end=2888; evidence_text=CMV; mesh=D003586"
 PMC11420039_01,F15,Finding,human herpesvirus 1,"polarity=present; mentions=m64; mention_texts=[""human herpesvirus 1""]; spans=[[2891,2910]]; char_start=2891; char_end=2910; evidence_text=human herpesvirus 1"
-PMC11420039_01,F16,Finding,hsv1,"polarity=present; mentions=m65; mention_texts=[""HSV1""]; spans=[[2912,2916]]; char_start=2912; char_end=2916; evidence_text=HSV1"
-PMC11420039_01,F17,Finding,human herpesvirus 4,"polarity=present; mentions=m66; mention_texts=[""human herpesvirus 4""]; spans=[[2923,2942]]; char_start=2923; char_end=2942; evidence_text=human herpesvirus 4"
-PMC11420039_01,F18,Finding,ebv,"polarity=present; mentions=m67; mention_texts=[""EBV""]; spans=[[2944,2947]]; char_start=2944; char_end=2947; evidence_text=EBV"
-PMC11420039_01,E12,Exam,viral sequence counts,"polarity=present; mentions=m68; mention_texts=[""viral sequence counts""]; spans=[[2955,2976]]; char_start=2955; char_end=2976; evidence_text=viral sequence counts"
+PMC11420039_01,F16,Finding,hsv1,"polarity=present; mentions=m65; mention_texts=[""HSV1""]; spans=[[2912,2916]]; char_start=2912; char_end=2916; evidence_text=HSV1; mesh=D006561"
+PMC11420039_01,F17,Finding,human herpesvirus 4,"polarity=present; mentions=m66|m67; mention_texts=[""human herpesvirus 4"",""EBV""]; spans=[[2923,2942],[2944,2947]]; char_start=2923; char_end=2942; evidence_text=human herpesvirus 4; mesh=D020031"
+PMC11420039_01,E11,Exam,viral sequence counts,"polarity=present; mentions=m68; mention_texts=[""viral sequence counts""]; spans=[[2955,2976]]; char_start=2955; char_end=2976; evidence_text=viral sequence counts"
 PMC11420039_01,R2,ExamResult,"exceeding 100,000","polarity=present; mentions=m69; mention_texts=[""exceeding 100,000""]; spans=[[2977,2994]]; char_start=2977; char_end=2994; evidence_text=exceeding 100,000"
-PMC11420039_01,D4,Diagnosis,viral septicemia,"polarity=present; mentions=m70; mention_texts=[""viral septicemia""]; spans=[[3050,3066]]; char_start=3050; char_end=3066; evidence_text=viral septicemia"
-PMC11420039_01,M5,Medication,acyclovir,"polarity=present; mentions=m71|m104; mention_texts=[""acyclovir"",""acyclovir""]; spans=[[3084,3093],[4463,4472]]; char_start=3084; char_end=3093; evidence_text=acyclovir"
-PMC11420039_01,T1,Treatment,antiviral therapy,"polarity=present; mentions=m72; mention_texts=[""antiviral therapy""]; spans=[[3098,3115]]; char_start=3098; char_end=3115; evidence_text=antiviral therapy"
-PMC11420039_01,S5,Symptom,skin rash,"polarity=absent; mentions=m73; mention_texts=[""skin rash""]; spans=[[3130,3139]]; char_start=3130; char_end=3139; evidence_text=skin rash"
-PMC11420039_01,F19,Finding,severely compromised immune status,"polarity=present; mentions=m74; mention_texts=[""severely compromised immune status""]; spans=[[3190,3224]]; char_start=3190; char_end=3224; evidence_text=severely compromised immune status"
-PMC11420039_01,D5,Diagnosis,severe infection,"polarity=present; mentions=m75; mention_texts=[""severe infection""]; spans=[[3232,3248]]; char_start=3232; char_end=3248; evidence_text=severe infection"
-PMC11420039_01,M6,Medication,intravenous immunoglobulin,"polarity=present; mentions=m77; mention_texts=[""intravenous immunoglobulin""]; spans=[[3305,3331]]; char_start=3305; char_end=3331; evidence_text=intravenous immunoglobulin"
-PMC11420039_01,E13,Exam,autoimmune antibody spectrum,"polarity=present; mentions=m78; mention_texts=[""autoimmune antibody spectrum""]; spans=[[3435,3463]]; char_start=3435; char_end=3463; evidence_text=autoimmune antibody spectrum"
-PMC11420039_01,E14,Exam,anti-recombinant ro-52 antibodies,"polarity=present; mentions=m80; mention_texts=[""anti-recombinant RO-52 antibodies""]; spans=[[3483,3516]]; char_start=3483; char_end=3516; evidence_text=anti-recombinant RO-52 antibodies"
-PMC11420039_01,E15,Exam,anti-nuclear antibodies,"polarity=present; mentions=m81; mention_texts=[""anti-nuclear antibodies""]; spans=[[3518,3541]]; char_start=3518; char_end=3541; evidence_text=anti-nuclear antibodies"
-PMC11420039_01,E16,Exam,anti-ssa antibodies,"polarity=present; mentions=m82; mention_texts=[""anti-SSA antibodies""]; spans=[[3547,3566]]; char_start=3547; char_end=3566; evidence_text=anti-SSA antibodies"
-PMC11420039_01,S6,Symptom,dry eyes,"polarity=present; mentions=m83; mention_texts=[""dry eyes""]; spans=[[3653,3661]]; char_start=3653; char_end=3661; evidence_text=dry eyes"
-PMC11420039_01,S7,Symptom,dry mouth,"polarity=present; mentions=m84; mention_texts=[""dry mouth""]; spans=[[3666,3675]]; char_start=3666; char_end=3675; evidence_text=dry mouth"
-PMC11420039_01,E17,Exam,schirmer test,"polarity=present; mentions=m85; mention_texts=[""Schirmer test""]; spans=[[3763,3776]]; char_start=3763; char_end=3776; evidence_text=Schirmer test"
+PMC11420039_01,D4,Diagnosis,viral septicemia,"polarity=present; mentions=m70; mention_texts=[""viral septicemia""]; spans=[[3050,3066]]; char_start=3050; char_end=3066; evidence_text=viral septicemia; mesh=D018805"
+PMC11420039_01,T1,Treatment,antiviral therapy,"polarity=present; mentions=m72; mention_texts=[""antiviral therapy""]; spans=[[3098,3115]]; char_start=3098; char_end=3115; evidence_text=antiviral therapy; mesh=D000998"
+PMC11420039_01,S5,Symptom,skin rash,"polarity=absent; mentions=m73; mention_texts=[""skin rash""]; spans=[[3130,3139]]; char_start=3130; char_end=3139; evidence_text=skin rash; mesh=D005076"
+PMC11420039_01,F18,Finding,severely compromised immune status,"polarity=present; mentions=m74; mention_texts=[""severely compromised immune status""]; spans=[[3190,3224]]; char_start=3190; char_end=3224; evidence_text=severely compromised immune status"
+PMC11420039_01,D5,Diagnosis,severe infection,"polarity=present; mentions=m75|m100; mention_texts=[""severe infection"",""lung infection""]; spans=[[3232,3248],[4365,4379]]; char_start=3232; char_end=3248; evidence_text=severe infection; mesh=D007239"
+PMC11420039_01,M4,Medication,intravenous immunoglobulin,"polarity=present; mentions=m77; mention_texts=[""intravenous immunoglobulin""]; spans=[[3305,3331]]; char_start=3305; char_end=3331; evidence_text=intravenous immunoglobulin; mesh=D016756"
+PMC11420039_01,E12,Exam,autoimmune antibody spectrum,"polarity=present; mentions=m78; mention_texts=[""autoimmune antibody spectrum""]; spans=[[3435,3463]]; char_start=3435; char_end=3463; evidence_text=autoimmune antibody spectrum; mesh=D001327"
+PMC11420039_01,E13,Exam,anti-recombinant ro-52 antibodies,"polarity=present; mentions=m80|m81|m82; mention_texts=[""anti-recombinant RO-52 antibodies"",""anti-nuclear antibodies"",""anti-SSA antibodies""]; spans=[[3483,3516],[3518,3541],[3547,3566]]; char_start=3483; char_end=3516; evidence_text=anti-recombinant RO-52 antibodies; mesh=D000906"
+PMC11420039_01,S6,Symptom,dry eyes,"polarity=present; mentions=m83; mention_texts=[""dry eyes""]; spans=[[3653,3661]]; char_start=3653; char_end=3661; evidence_text=dry eyes; mesh=D015352"
+PMC11420039_01,S7,Symptom,dry mouth,"polarity=present; mentions=m84; mention_texts=[""dry mouth""]; spans=[[3666,3675]]; char_start=3666; char_end=3675; evidence_text=dry mouth; mesh=D014987"
+PMC11420039_01,E14,Exam,schirmer test,"polarity=present; mentions=m85; mention_texts=[""Schirmer test""]; spans=[[3763,3776]]; char_start=3763; char_end=3776; evidence_text=Schirmer test"
 PMC11420039_01,R3,ExamResult,positive result,"polarity=present; mentions=m86; mention_texts=[""positive result""]; spans=[[3786,3801]]; char_start=3786; char_end=3801; evidence_text=positive result"
-PMC11420039_01,D6,Diagnosis,secondary sjogren's syndrome,"polarity=present; mentions=m87; mention_texts=[""Secondary Sjogren's Syndrome""]; spans=[[3892,3920]]; char_start=3892; char_end=3920; evidence_text=Secondary Sjogren's Syndrome"
-PMC11420039_01,S8,Symptom,decreased level of consciousness,"polarity=present; mentions=m88; mention_texts=[""decreased level of consciousness""]; spans=[[4001,4033]]; char_start=4001; char_end=4033; evidence_text=decreased level of consciousness"
-PMC11420039_01,E18,Exam,head mri,"polarity=present; mentions=m89; mention_texts=[""head MRI""]; spans=[[4043,4051]]; char_start=4043; char_end=4051; evidence_text=head MRI"
-PMC11420039_01,F20,Finding,significant changes,"polarity=absent; mentions=m90; mention_texts=[""significant changes""]; spans=[[4062,4081]]; char_start=4062; char_end=4081; evidence_text=significant changes"
-PMC11420039_01,E19,Exam,lumbar puncture,"polarity=present; mentions=m91; mention_texts=[""lumbar puncture""]; spans=[[4094,4109]]; char_start=4094; char_end=4109; evidence_text=lumbar puncture"
-PMC11420039_01,F21,Finding,enterococcus,"polarity=present; mentions=m92; mention_texts=[""Enterococcus""]; spans=[[4119,4131]]; char_start=4119; char_end=4131; evidence_text=Enterococcus"
-PMC11420039_01,F22,Finding,human herpesvirus 7,"polarity=present; mentions=m93; mention_texts=[""human herpesvirus 7""]; spans=[[4136,4155]]; char_start=4136; char_end=4155; evidence_text=human herpesvirus 7"
+PMC11420039_01,D6,Diagnosis,secondary sjogren's syndrome,"polarity=present; mentions=m87; mention_texts=[""Secondary Sjogren's Syndrome""]; spans=[[3892,3920]]; char_start=3892; char_end=3920; evidence_text=Secondary Sjogren's Syndrome; mesh=D012859"
+PMC11420039_01,S8,Symptom,decreased level of consciousness,"polarity=present; mentions=m88; mention_texts=[""decreased level of consciousness""]; spans=[[4001,4033]]; char_start=4001; char_end=4033; evidence_text=decreased level of consciousness; mesh=D003244"
+PMC11420039_01,F19,Finding,significant changes,"polarity=absent; mentions=m90; mention_texts=[""significant changes""]; spans=[[4062,4081]]; char_start=4062; char_end=4081; evidence_text=significant changes"
+PMC11420039_01,E15,Exam,lumbar puncture,"polarity=present; mentions=m91; mention_texts=[""lumbar puncture""]; spans=[[4094,4109]]; char_start=4094; char_end=4109; evidence_text=lumbar puncture; mesh=D013129"
+PMC11420039_01,F20,Finding,enterococcus,"polarity=present; mentions=m92; mention_texts=[""Enterococcus""]; spans=[[4119,4131]]; char_start=4119; char_end=4131; evidence_text=Enterococcus"
+PMC11420039_01,F21,Finding,human herpesvirus 7,"polarity=present; mentions=m93; mention_texts=[""human herpesvirus 7""]; spans=[[4136,4155]]; char_start=4136; char_end=4155; evidence_text=human herpesvirus 7"
 PMC11420039_01,A6,AnatomicalSite,cerebrospinal fluid,"polarity=present; mentions=m94; mention_texts=[""cerebrospinal fluid""]; spans=[[4163,4182]]; char_start=4163; char_end=4182; evidence_text=cerebrospinal fluid"
-PMC11420039_01,D7,Diagnosis,severe immunosuppression,"polarity=present; mentions=m95; mention_texts=[""severe immunosuppression""]; spans=[[4227,4251]]; char_start=4227; char_end=4251; evidence_text=severe immunosuppression"
-PMC11420039_01,F23,Finding,reactivation of several herpesviruses,"polarity=present; mentions=m96; mention_texts=[""reactivation of several herpesviruses""]; spans=[[4258,4295]]; char_start=4258; char_end=4295; evidence_text=reactivation of several herpesviruses"
-PMC11420039_01,A7,AnatomicalSite,plasma,"polarity=present; mentions=m97; mention_texts=[""plasma""]; spans=[[4299,4305]]; char_start=4299; char_end=4305; evidence_text=plasma"
-PMC11420039_01,D8,Diagnosis,microbial cns infection,"polarity=present; mentions=m98; mention_texts=[""microbial CNS infection""]; spans=[[4323,4346]]; char_start=4323; char_end=4346; evidence_text=microbial CNS infection"
+PMC11420039_01,D7,Diagnosis,severe immunosuppression,"polarity=present; mentions=m95; mention_texts=[""severe immunosuppression""]; spans=[[4227,4251]]; char_start=4227; char_end=4251; evidence_text=severe immunosuppression; mesh=D007165"
+PMC11420039_01,F22,Finding,reactivation of several herpesviruses,"polarity=present; mentions=m96; mention_texts=[""reactivation of several herpesviruses""]; spans=[[4258,4295]]; char_start=4258; char_end=4295; evidence_text=reactivation of several herpesviruses"
+PMC11420039_01,A7,AnatomicalSite,plasma,"polarity=present; mentions=m97; mention_texts=[""plasma""]; spans=[[4299,4305]]; char_start=4299; char_end=4305; evidence_text=plasma; mesh=D001798"
+PMC11420039_01,D8,Diagnosis,microbial cns infection,"polarity=present; mentions=m98; mention_texts=[""microbial CNS infection""]; spans=[[4323,4346]]; char_start=4323; char_end=4346; evidence_text=microbial CNS infection; mesh=D002494"
 PMC11420039_01,O8,Outcome,succumbing,"polarity=present; mentions=m99; mention_texts=[""succumbing""]; spans=[[4351,4361]]; char_start=4351; char_end=4361; evidence_text=succumbing"
-PMC11420039_01,D9,Diagnosis,lung infection,"polarity=present; mentions=m100; mention_texts=[""lung infection""]; spans=[[4365,4379]]; char_start=4365; char_end=4379; evidence_text=lung infection"
-PMC11420039_01,T2,Treatment,broad-spectrum antimicrobial therapy,"polarity=present; mentions=m101; mention_texts=[""broad-spectrum antimicrobial therapy""]; spans=[[4395,4431]]; char_start=4395; char_end=4431; evidence_text=broad-spectrum antimicrobial therapy"
-PMC11420039_01,M7,Medication,meropenem,"polarity=present; mentions=m102; mention_texts=[""meropenem""]; spans=[[4437,4446]]; char_start=4437; char_end=4446; evidence_text=meropenem"
-PMC11420039_01,M8,Medication,linezolid,"polarity=present; mentions=m103; mention_texts=[""linezolid""]; spans=[[4448,4457]]; char_start=4448; char_end=4457; evidence_text=linezolid"
-PMC11420039_01,M9,Medication,human immunoglobulin,"polarity=present; mentions=m105; mention_texts=[""Human immunoglobulin""]; spans=[[4474,4494]]; char_start=4474; char_end=4494; evidence_text=Human immunoglobulin"
-PMC11420039_01,M10,Medication,thymosin alpha-1,"polarity=present; mentions=m106; mention_texts=[""thymosin alpha-1""]; spans=[[4593,4609]]; char_start=4593; char_end=4609; evidence_text=thymosin alpha-1"
+PMC11420039_01,T2,Treatment,broad-spectrum antimicrobial therapy,"polarity=present; mentions=m101|m108; mention_texts=[""broad-spectrum antimicrobial therapy"",""active treatment""]; spans=[[4395,4431],[4822,4838]]; char_start=4395; char_end=4431; evidence_text=broad-spectrum antimicrobial therapy; mesh=D013812"
+PMC11420039_01,M5,Medication,meropenem,"polarity=present; mentions=m102; mention_texts=[""meropenem""]; spans=[[4437,4446]]; char_start=4437; char_end=4446; evidence_text=meropenem; mesh=D000077731"
+PMC11420039_01,M6,Medication,linezolid,"polarity=present; mentions=m103; mention_texts=[""linezolid""]; spans=[[4448,4457]]; char_start=4448; char_end=4457; evidence_text=linezolid; mesh=D000069349"
+PMC11420039_01,M7,Medication,human immunoglobulin,"polarity=present; mentions=m105; mention_texts=[""Human immunoglobulin""]; spans=[[4474,4494]]; char_start=4474; char_end=4494; evidence_text=Human immunoglobulin; mesh=D007136"
+PMC11420039_01,M8,Medication,thymosin alpha-1,"polarity=present; mentions=m106; mention_texts=[""thymosin alpha-1""]; spans=[[4593,4609]]; char_start=4593; char_end=4609; evidence_text=thymosin alpha-1; mesh=D013947"
 PMC11420039_01,O9,Outcome,immune function improved,"polarity=present; mentions=m107; mention_texts=[""immune function improved""]; spans=[[4759,4783]]; char_start=4759; char_end=4783; evidence_text=immune function improved"
-PMC11420039_01,T3,Treatment,active treatment,"polarity=present; mentions=m108; mention_texts=[""active treatment""]; spans=[[4822,4838]]; char_start=4822; char_end=4838; evidence_text=active treatment"
 PMC11420039_01,O10,Outcome,condition improved,"polarity=present; mentions=m109; mention_texts=[""condition improved""]; spans=[[4854,4872]]; char_start=4854; char_end=4872; evidence_text=condition improved"
 PMC11420039_01,O11,Outcome,transferred out of the icu,"polarity=present; mentions=m110; mention_texts=[""transferred out of the ICU""]; spans=[[4886,4912]]; char_start=4886; char_end=4912; evidence_text=transferred out of the ICU"
-PMC11420039_01,F24,Finding,consciousness level remained incomplete,"polarity=present; mentions=m111; mention_texts=[""consciousness level remained incomplete""]; spans=[[4922,4961]]; char_start=4922; char_end=4961; evidence_text=consciousness level remained incomplete"
-PMC11420039_01,F25,Finding,ability to open eyes spontaneously,"polarity=present; mentions=m112; mention_texts=[""ability to open eyes spontaneously""]; spans=[[4984,5018]]; char_start=4984; char_end=5018; evidence_text=ability to open eyes spontaneously"
-PMC11420039_01,F26,Finding,inability to follow commands,"polarity=present; mentions=m113; mention_texts=[""inability to follow commands""]; spans=[[5023,5051]]; char_start=5023; char_end=5051; evidence_text=inability to follow commands"
+PMC11420039_01,F23,Finding,consciousness level remained incomplete,"polarity=present; mentions=m111; mention_texts=[""consciousness level remained incomplete""]; spans=[[4922,4961]]; char_start=4922; char_end=4961; evidence_text=consciousness level remained incomplete"
+PMC11420039_01,F24,Finding,ability to open eyes spontaneously,"polarity=present; mentions=m112; mention_texts=[""ability to open eyes spontaneously""]; spans=[[4984,5018]]; char_start=4984; char_end=5018; evidence_text=ability to open eyes spontaneously"
+PMC11420039_01,F25,Finding,inability to follow commands,"polarity=present; mentions=m113; mention_texts=[""inability to follow commands""]; spans=[[5023,5051]]; char_start=5023; char_end=5051; evidence_text=inability to follow commands"
 PMC11420039_01,O12,Outcome,succumbed,"polarity=present; mentions=m114; mention_texts=[""succumbed""]; spans=[[5098,5107]]; char_start=5098; char_end=5107; evidence_text=succumbed"
-PMC11420039_01,D10,Diagnosis,severe secondary pulmonary infection,"polarity=present; mentions=m115; mention_texts=[""severe secondary pulmonary infection""]; spans=[[5130,5166]]; char_start=5130; char_end=5166; evidence_text=severe secondary pulmonary infection"
+PMC11420039_01,D9,Diagnosis,severe secondary pulmonary infection,"polarity=present; mentions=m115; mention_texts=[""severe secondary pulmonary infection""]; spans=[[5130,5166]]; char_start=5130; char_end=5166; evidence_text=severe secondary pulmonary infection; mesh=ANAT007"
+PMC11420039_01,C1,Concept,D053835,code=D053835; vocabulary=MeSH
+PMC11420039_01,C2,Concept,D004485,code=D004485; vocabulary=MeSH
+PMC11420039_01,C3,Concept,D000212,code=D000212; vocabulary=MeSH
+PMC11420039_01,C4,Concept,D000067251,code=D000067251; vocabulary=MeSH
+PMC11420039_01,C5,Concept,ANAT050,code=ANAT050; vocabulary=AnatomicalSite
+PMC11420039_01,C6,Concept,ANAT044,code=ANAT044; vocabulary=AnatomicalSite
+PMC11420039_01,C7,Concept,D014456,code=D014456; vocabulary=MeSH
+PMC11420039_01,C8,Concept,ANAT018,code=ANAT018; vocabulary=AnatomicalSite
+PMC11420039_01,C9,Concept,D008487,code=D008487; vocabulary=MeSH
+PMC11420039_01,C10,Concept,D006967,code=D006967; vocabulary=MeSH
+PMC11420039_01,C11,Concept,D019411,code=D019411; vocabulary=MeSH
+PMC11420039_01,C12,Concept,D019085,code=D019085; vocabulary=MeSH
+PMC11420039_01,C13,Concept,D007074,code=D007074; vocabulary=MeSH
+PMC11420039_01,C14,Concept,D013194,code=D013194; vocabulary=MeSH
+PMC11420039_01,C15,Concept,D004802,code=D004802; vocabulary=MeSH
+PMC11420039_01,C16,Concept,D001794,code=D001794; vocabulary=MeSH
+PMC11420039_01,C17,Concept,D008775,code=D008775; vocabulary=MeSH
+PMC11420039_01,C18,Concept,D010351,code=D010351; vocabulary=MeSH
+PMC11420039_01,C19,Concept,D010359,code=D010359; vocabulary=MeSH
+PMC11420039_01,C20,Concept,D005221,code=D005221; vocabulary=MeSH
+PMC11420039_01,C21,Concept,D004417,code=D004417; vocabulary=MeSH
+PMC11420039_01,C22,Concept,D012131,code=D012131; vocabulary=MeSH
+PMC11420039_01,C23,Concept,D003422,code=D003422; vocabulary=MeSH
+PMC11420039_01,C24,Concept,ANAT032,code=ANAT032; vocabulary=AnatomicalSite
+PMC11420039_01,C25,Concept,ANAT024,code=ANAT024; vocabulary=AnatomicalSite
+PMC11420039_01,C26,Concept,D008279,code=D008279; vocabulary=MeSH
+PMC11420039_01,C27,Concept,D000073618,code=D000073618; vocabulary=MeSH
+PMC11420039_01,C28,Concept,D003586,code=D003586; vocabulary=MeSH
+PMC11420039_01,C29,Concept,D006561,code=D006561; vocabulary=MeSH
+PMC11420039_01,C30,Concept,D020031,code=D020031; vocabulary=MeSH
+PMC11420039_01,C31,Concept,D018805,code=D018805; vocabulary=MeSH
+PMC11420039_01,C32,Concept,D000998,code=D000998; vocabulary=MeSH
+PMC11420039_01,C33,Concept,D005076,code=D005076; vocabulary=MeSH
+PMC11420039_01,C34,Concept,D007239,code=D007239; vocabulary=MeSH
+PMC11420039_01,C35,Concept,D016756,code=D016756; vocabulary=MeSH
+PMC11420039_01,C36,Concept,D001327,code=D001327; vocabulary=MeSH
+PMC11420039_01,C37,Concept,D000906,code=D000906; vocabulary=MeSH
+PMC11420039_01,C38,Concept,D015352,code=D015352; vocabulary=MeSH
+PMC11420039_01,C39,Concept,D014987,code=D014987; vocabulary=MeSH
+PMC11420039_01,C40,Concept,D012859,code=D012859; vocabulary=MeSH
+PMC11420039_01,C41,Concept,D003244,code=D003244; vocabulary=MeSH
+PMC11420039_01,C42,Concept,D013129,code=D013129; vocabulary=MeSH
+PMC11420039_01,C43,Concept,D007165,code=D007165; vocabulary=MeSH
+PMC11420039_01,C44,Concept,D001798,code=D001798; vocabulary=MeSH
+PMC11420039_01,C45,Concept,D002494,code=D002494; vocabulary=MeSH
+PMC11420039_01,C46,Concept,D013812,code=D013812; vocabulary=MeSH
+PMC11420039_01,C47,Concept,D000077731,code=D000077731; vocabulary=MeSH
+PMC11420039_01,C48,Concept,D000069349,code=D000069349; vocabulary=MeSH
+PMC11420039_01,C49,Concept,D007136,code=D007136; vocabulary=MeSH
+PMC11420039_01,C50,Concept,D013947,code=D013947; vocabulary=MeSH
+PMC11420039_01,C51,Concept,ANAT007,code=ANAT007; vocabulary=AnatomicalSite

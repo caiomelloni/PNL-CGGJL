@@ -1,80 +1,109 @@
 case_id,node_id,type,label,attributes
 PMC10405809_01,P1,Patient,case PMC10405809_01,
-PMC10405809_01,S1,Symptom,progressive dysphagia to solids,"polarity=present; mentions=m1; mention_texts=[""progressive dysphagia to solids""]; spans=[[36,67]]; char_start=36; char_end=67; evidence_text=progressive dysphagia to solids"
+PMC10405809_01,S1,Symptom,progressive dysphagia to solids,"polarity=present; mentions=m1; mention_texts=[""progressive dysphagia to solids""]; spans=[[36,67]]; char_start=36; char_end=67; evidence_text=progressive dysphagia to solids; mesh=D003680"
 PMC10405809_01,S2,Symptom,lost 10 kg weight,"polarity=present; mentions=m2; mention_texts=[""lost 10 kg weight""]; spans=[[72,89]]; char_start=72; char_end=89; evidence_text=lost 10 kg weight"
-PMC10405809_01,S3,Symptom,heartburn,"polarity=present; mentions=m3; mention_texts=[""heartburn""]; spans=[[114,123]]; char_start=114; char_end=123; evidence_text=heartburn"
-PMC10405809_01,S4,Symptom,epigastric burning pain,"polarity=present; mentions=m4; mention_texts=[""epigastric burning pain""]; spans=[[128,151]]; char_start=128; char_end=151; evidence_text=epigastric burning pain"
+PMC10405809_01,S3,Symptom,heartburn,"polarity=present; mentions=m3; mention_texts=[""heartburn""]; spans=[[114,123]]; char_start=114; char_end=123; evidence_text=heartburn; mesh=D006356"
+PMC10405809_01,S4,Symptom,epigastric burning pain,"polarity=present; mentions=m4; mention_texts=[""epigastric burning pain""]; spans=[[128,151]]; char_start=128; char_end=151; evidence_text=epigastric burning pain; mesh=D010146"
 PMC10405809_01,M1,Medication,acid-suppressive medications,"polarity=present; mentions=m5; mention_texts=[""acid-suppressive medications""]; spans=[[213,241]]; char_start=213; char_end=241; evidence_text=acid-suppressive medications"
-PMC10405809_01,H1,History,ingesting a caustic substance,"polarity=absent; mentions=m6; mention_texts=[""ingesting a caustic substance""]; spans=[[267,296]]; char_start=267; char_end=296; evidence_text=ingesting a caustic substance"
-PMC10405809_01,H2,History,radiotherapy,"polarity=absent; mentions=m7; mention_texts=[""radiotherapy""]; spans=[[298,310]]; char_start=298; char_end=310; evidence_text=radiotherapy"
+PMC10405809_01,H1,History,ingesting a caustic substance,"polarity=absent; mentions=m6; mention_texts=[""ingesting a caustic substance""]; spans=[[267,296]]; char_start=267; char_end=296; evidence_text=ingesting a caustic substance; mesh=D002424"
+PMC10405809_01,H2,History,radiotherapy,"polarity=absent; mentions=m7; mention_texts=[""radiotherapy""]; spans=[[298,310]]; char_start=298; char_end=310; evidence_text=radiotherapy; mesh=D011878"
 PMC10405809_01,H3,History,atopy,"polarity=absent; mentions=m8; mention_texts=[""atopy""]; spans=[[312,317]]; char_start=312; char_end=317; evidence_text=atopy"
 PMC10405809_01,H4,History,comorbid illnesses,"polarity=absent; mentions=m9; mention_texts=[""comorbid illnesses""]; spans=[[329,347]]; char_start=329; char_end=347; evidence_text=comorbid illnesses"
-PMC10405809_01,H5,History,gastrointestinal disease,"polarity=absent; mentions=m10; mention_texts=[""gastrointestinal disease""]; spans=[[384,408]]; char_start=384; char_end=408; evidence_text=gastrointestinal disease"
-PMC10405809_01,H6,History,alcoholic,"polarity=absent; mentions=m11; mention_texts=[""alcoholic""]; spans=[[429,438]]; char_start=429; char_end=438; evidence_text=alcoholic"
-PMC10405809_01,H7,History,smoker,"polarity=absent; mentions=m12; mention_texts=[""smoker""]; spans=[[445,451]]; char_start=445; char_end=451; evidence_text=smoker"
-PMC10405809_01,E1,Exam,examination,"polarity=present; mentions=m13; mention_texts=[""examination""]; spans=[[456,467]]; char_start=456; char_end=467; evidence_text=examination"
+PMC10405809_01,H5,History,gastrointestinal disease,"polarity=absent; mentions=m10; mention_texts=[""gastrointestinal disease""]; spans=[[384,408]]; char_start=384; char_end=408; evidence_text=gastrointestinal disease; mesh=D005767"
+PMC10405809_01,H6,History,alcoholic,"polarity=absent; mentions=m11; mention_texts=[""alcoholic""]; spans=[[429,438]]; char_start=429; char_end=438; evidence_text=alcoholic; mesh=D000437"
+PMC10405809_01,H7,History,smoker,"polarity=absent; mentions=m12; mention_texts=[""smoker""]; spans=[[445,451]]; char_start=445; char_end=451; evidence_text=smoker; mesh=D012906"
+PMC10405809_01,E1,Exam,examination,"polarity=present; mentions=m13; mention_texts=[""examination""]; spans=[[456,467]]; char_start=456; char_end=467; evidence_text=examination; mesh=D010808"
 PMC10405809_01,F1,Finding,pale,"polarity=present; mentions=m14; mention_texts=[""pale""]; spans=[[477,481]]; char_start=477; char_end=481; evidence_text=pale"
-PMC10405809_01,F2,Finding,ill-nourished,"polarity=present; mentions=m15; mention_texts=[""ill-nourished""]; spans=[[486,499]]; char_start=486; char_end=499; evidence_text=ill-nourished"
-PMC10405809_01,F3,Finding,lymph node enlargement,"polarity=absent; mentions=m16; mention_texts=[""lymph node enlargement""]; spans=[[530,552]]; char_start=530; char_end=552; evidence_text=lymph node enlargement"
-PMC10405809_01,A1,AnatomicalSite,abdomen,"polarity=present; mentions=m17; mention_texts=[""abdomen""]; spans=[[573,580]]; char_start=573; char_end=580; evidence_text=abdomen"
+PMC10405809_01,F2,Finding,ill-nourished,"polarity=present; mentions=m15; mention_texts=[""ill-nourished""]; spans=[[486,499]]; char_start=486; char_end=499; evidence_text=ill-nourished; mesh=D044342"
+PMC10405809_01,F3,Finding,lymph node enlargement,"polarity=absent; mentions=m16; mention_texts=[""lymph node enlargement""]; spans=[[530,552]]; char_start=530; char_end=552; evidence_text=lymph node enlargement; mesh=D000072281"
+PMC10405809_01,A1,AnatomicalSite,abdomen,"polarity=present; mentions=m17; mention_texts=[""abdomen""]; spans=[[573,580]]; char_start=573; char_end=580; evidence_text=abdomen; mesh=ANAT033"
 PMC10405809_01,A2,AnatomicalSite,cardiovascular and respiratory systems,"polarity=present; mentions=m18; mention_texts=[""cardiovascular and respiratory systems""]; spans=[[582,620]]; char_start=582; char_end=620; evidence_text=cardiovascular and respiratory systems"
 PMC10405809_01,R1,ExamResult,unremarkable,"polarity=present; mentions=m19; mention_texts=[""unremarkable""]; spans=[[625,637]]; char_start=625; char_end=637; evidence_text=unremarkable"
-PMC10405809_01,E2,Exam,blood investigations,"polarity=present; mentions=m20; mention_texts=[""Blood investigations""]; spans=[[639,659]]; char_start=639; char_end=659; evidence_text=Blood investigations"
-PMC10405809_01,E3,Exam,hemoglobin,"polarity=present; mentions=m21|m94; mention_texts=[""hemoglobin"",""hemoglobin""]; spans=[[667,677],[2699,2709]]; char_start=667; char_end=677; evidence_text=hemoglobin"
+PMC10405809_01,E2,Exam,blood investigations,"polarity=present; mentions=m20; mention_texts=[""Blood investigations""]; spans=[[639,659]]; char_start=639; char_end=659; evidence_text=Blood investigations; mesh=D006403"
+PMC10405809_01,E3,Exam,hemoglobin,"polarity=present; mentions=m21|m94; mention_texts=[""hemoglobin"",""hemoglobin""]; spans=[[667,677],[2699,2709]]; char_start=667; char_end=677; evidence_text=hemoglobin; mesh=D006454"
 PMC10405809_01,R2,ExamResult,8.8 gm/dl,"polarity=present; mentions=m22; mention_texts=[""8.8 gm/dL""]; spans=[[678,687]]; char_start=678; char_end=687; evidence_text=8.8 gm/dL"
-PMC10405809_01,E4,Exam,total leukocyte count,"polarity=present; mentions=m23; mention_texts=[""total leukocyte count""]; spans=[[689,710]]; char_start=689; char_end=710; evidence_text=total leukocyte count"
+PMC10405809_01,E4,Exam,total leukocyte count,"polarity=present; mentions=m23; mention_texts=[""total leukocyte count""]; spans=[[689,710]]; char_start=689; char_end=710; evidence_text=total leukocyte count; mesh=D007958"
 PMC10405809_01,R3,ExamResult,6.4 x 109/l,"polarity=present; mentions=m24; mention_texts=[""6.4 x 109/L""]; spans=[[711,722]]; char_start=711; char_end=722; evidence_text=6.4 x 109/L"
-PMC10405809_01,E5,Exam,platelet counts,"polarity=present; mentions=m25; mention_texts=[""platelet counts""]; spans=[[724,739]]; char_start=724; char_end=739; evidence_text=platelet counts"
+PMC10405809_01,E5,Exam,platelet counts,"polarity=present; mentions=m25; mention_texts=[""platelet counts""]; spans=[[724,739]]; char_start=724; char_end=739; evidence_text=platelet counts; mesh=D010976"
 PMC10405809_01,R4,ExamResult,510 x 109/l,"polarity=present; mentions=m26; mention_texts=[""510 x 109/L""]; spans=[[740,751]]; char_start=740; char_end=751; evidence_text=510 x 109/L"
-PMC10405809_01,E6,Exam,serum ferritin,"polarity=present; mentions=m27; mention_texts=[""serum ferritin""]; spans=[[757,771]]; char_start=757; char_end=771; evidence_text=serum ferritin"
+PMC10405809_01,E6,Exam,serum ferritin,"polarity=present; mentions=m27; mention_texts=[""serum ferritin""]; spans=[[757,771]]; char_start=757; char_end=771; evidence_text=serum ferritin; mesh=D005293"
 PMC10405809_01,R5,ExamResult,8.1 microg/l,"polarity=present; mentions=m28; mention_texts=[""8.1 microg/L""]; spans=[[772,784]]; char_start=772; char_end=784; evidence_text=8.1 microg/L"
 PMC10405809_01,E7,Exam,peripheral smear,"polarity=present; mentions=m29; mention_texts=[""Peripheral smear""]; spans=[[786,802]]; char_start=786; char_end=802; evidence_text=Peripheral smear"
 PMC10405809_01,F4,Finding,microcytic and hypochromic red blood cells,"polarity=present; mentions=m30; mention_texts=[""microcytic and hypochromic red blood cells""]; spans=[[810,852]]; char_start=810; char_end=852; evidence_text=microcytic and hypochromic red blood cells"
-PMC10405809_01,E8,Exam,barium swallow,"polarity=present; mentions=m31|m76; mention_texts=[""Barium swallow"",""barium swallow""]; spans=[[854,868],[2148,2162]]; char_start=854; char_end=868; evidence_text=Barium swallow"
-PMC10405809_01,F5,Finding,diverticulum,"polarity=present; mentions=m32|m82; mention_texts=[""diverticulum"",""diverticulum""]; spans=[[896,908],[2267,2279]]; char_start=896; char_end=908; evidence_text=diverticulum"
-PMC10405809_01,A3,AnatomicalSite,right lateral wall of the cervical esophagus,"polarity=present; mentions=m33; mention_texts=[""right lateral wall of the cervical esophagus""]; spans=[[918,962]]; char_start=918; char_end=962; evidence_text=right lateral wall of the cervical esophagus"
+PMC10405809_01,E8,Exam,barium swallow,"polarity=present; mentions=m31|m76; mention_texts=[""Barium swallow"",""barium swallow""]; spans=[[854,868],[2148,2162]]; char_start=854; char_end=868; evidence_text=Barium swallow; mesh=D001464"
+PMC10405809_01,F5,Finding,diverticulum,"polarity=present; mentions=m32|m82; mention_texts=[""diverticulum"",""diverticulum""]; spans=[[896,908],[2267,2279]]; char_start=896; char_end=908; evidence_text=diverticulum; mesh=D004240"
+PMC10405809_01,A3,AnatomicalSite,right lateral wall of the cervical esophagus,"polarity=present; mentions=m33|m35|m41|m51|m57|m66|m84; mention_texts=[""right lateral wall of the cervical esophagus"",""distal esophagus"",""esophagus"",""lower esophagus"",""lower esophagus"",""distal esophagus"",""esophagus""]; spans=[[918,962],[1000,1016],[1141,1150],[1403,1418],[1568,1583],[1853,1869],[2315,2324]]; char_start=918; char_end=962; evidence_text=right lateral wall of the cervical esophagus; mesh=ANAT010"
 PMC10405809_01,F6,Finding,short segment narrowing,"polarity=present; mentions=m34; mention_texts=[""short segment narrowing""]; spans=[[969,992]]; char_start=969; char_end=992; evidence_text=short segment narrowing"
-PMC10405809_01,A4,AnatomicalSite,distal esophagus,"polarity=present; mentions=m35|m66; mention_texts=[""distal esophagus"",""distal esophagus""]; spans=[[1000,1016],[1853,1869]]; char_start=1000; char_end=1016; evidence_text=distal esophagus"
 PMC10405809_01,F7,Finding,upstream dilation,"polarity=present; mentions=m36; mention_texts=[""upstream dilation""]; spans=[[1022,1039]]; char_start=1022; char_end=1039; evidence_text=upstream dilation"
-PMC10405809_01,D1,Diagnosis,gastroesophageal reflux disease,"polarity=present; mentions=m37; mention_texts=[""gastroesophageal reflux disease""]; spans=[[1073,1104]]; char_start=1073; char_end=1104; evidence_text=gastroesophageal reflux disease"
-PMC10405809_01,D2,Diagnosis,gerd,"polarity=present; mentions=m38; mention_texts=[""GERD""]; spans=[[1106,1110]]; char_start=1106; char_end=1110; evidence_text=GERD"
-PMC10405809_01,D3,Diagnosis,peptic stricture,"polarity=present; mentions=m39|m64|m74|m87; mention_texts=[""peptic stricture"",""peptic stricture"",""peptic stricture"",""peptic stricture""]; spans=[[1117,1133],[1814,1830],[2080,2096],[2395,2411]]; char_start=1117; char_end=1133; evidence_text=peptic stricture"
-PMC10405809_01,F8,Finding,stricture,"polarity=present; mentions=m40; mention_texts=[""stricture""]; spans=[[1124,1133]]; char_start=1124; char_end=1133; evidence_text=stricture"
-PMC10405809_01,A5,AnatomicalSite,esophagus,"polarity=present; mentions=m41|m84; mention_texts=[""esophagus"",""esophagus""]; spans=[[1141,1150],[2315,2324]]; char_start=1141; char_end=1150; evidence_text=esophagus"
-PMC10405809_01,D4,Diagnosis,malignancy,"polarity=present; mentions=m42|m65|m69; mention_texts=[""malignancy"",""malignancy"",""malignancy""]; spans=[[1194,1204],[1835,1845],[1960,1970]]; char_start=1194; char_end=1204; evidence_text=malignancy"
-PMC10405809_01,S5,Symptom,weight loss,"polarity=present; mentions=m43|m67; mention_texts=[""weight loss"",""weight loss""]; spans=[[1225,1236],[1917,1928]]; char_start=1225; char_end=1236; evidence_text=weight loss"
-PMC10405809_01,D5,Diagnosis,anemia,"polarity=present; mentions=m44|m68; mention_texts=[""anemia"",""anemia""]; spans=[[1241,1247],[1933,1939]]; char_start=1241; char_end=1247; evidence_text=anemia"
-PMC10405809_01,E9,Exam,computed tomography,"polarity=present; mentions=m45; mention_texts=[""computed tomography""]; spans=[[1257,1276]]; char_start=1257; char_end=1276; evidence_text=computed tomography"
-PMC10405809_01,E10,Exam,ct,"polarity=present; mentions=m46; mention_texts=[""CT""]; spans=[[1278,1280]]; char_start=1278; char_end=1280; evidence_text=CT"
-PMC10405809_01,A6,AnatomicalSite,neck,"polarity=present; mentions=m47; mention_texts=[""neck""]; spans=[[1294,1298]]; char_start=1294; char_end=1298; evidence_text=neck"
-PMC10405809_01,A7,AnatomicalSite,thorax,"polarity=present; mentions=m48; mention_texts=[""thorax""]; spans=[[1303,1309]]; char_start=1303; char_end=1309; evidence_text=thorax"
-PMC10405809_01,D6,Diagnosis,kjd,"polarity=present; mentions=m49|m54|m79|m86; mention_texts=[""KJD"",""KJD"",""KJD"",""KJD""]; spans=[[1336,1339],[1512,1515],[2205,2208],[2387,2390]]; char_start=1336; char_end=1339; evidence_text=KJD"
+PMC10405809_01,D1,Diagnosis,gastroesophageal reflux disease,"polarity=present; mentions=m37|m38; mention_texts=[""gastroesophageal reflux disease"",""GERD""]; spans=[[1073,1104],[1106,1110]]; char_start=1073; char_end=1104; evidence_text=gastroesophageal reflux disease; mesh=D005764"
+PMC10405809_01,D2,Diagnosis,peptic stricture,"polarity=present; mentions=m39|m64|m74|m87; mention_texts=[""peptic stricture"",""peptic stricture"",""peptic stricture"",""peptic stricture""]; spans=[[1117,1133],[1814,1830],[2080,2096],[2395,2411]]; char_start=1117; char_end=1133; evidence_text=peptic stricture; mesh=D003251"
+PMC10405809_01,F8,Finding,stricture,"polarity=present; mentions=m40|m56; mention_texts=[""stricture"",""tight stricture""]; spans=[[1124,1133],[1545,1560]]; char_start=1124; char_end=1133; evidence_text=stricture; mesh=D003251"
+PMC10405809_01,D3,Diagnosis,malignancy,"polarity=present; mentions=m42|m65|m69; mention_texts=[""malignancy"",""malignancy"",""malignancy""]; spans=[[1194,1204],[1835,1845],[1960,1970]]; char_start=1194; char_end=1204; evidence_text=malignancy; mesh=D009369"
+PMC10405809_01,S5,Symptom,weight loss,"polarity=present; mentions=m43|m67; mention_texts=[""weight loss"",""weight loss""]; spans=[[1225,1236],[1917,1928]]; char_start=1225; char_end=1236; evidence_text=weight loss; mesh=D015431"
+PMC10405809_01,D4,Diagnosis,anemia,"polarity=present; mentions=m44|m68; mention_texts=[""anemia"",""anemia""]; spans=[[1241,1247],[1933,1939]]; char_start=1241; char_end=1247; evidence_text=anemia; mesh=D000740"
+PMC10405809_01,E9,Exam,computed tomography,"polarity=present; mentions=m45|m46; mention_texts=[""computed tomography"",""CT""]; spans=[[1257,1276],[1278,1280]]; char_start=1257; char_end=1276; evidence_text=computed tomography; mesh=D014054"
+PMC10405809_01,A4,AnatomicalSite,neck,"polarity=present; mentions=m47; mention_texts=[""neck""]; spans=[[1294,1298]]; char_start=1294; char_end=1298; evidence_text=neck; mesh=ANAT031"
+PMC10405809_01,A5,AnatomicalSite,thorax,"polarity=present; mentions=m48; mention_texts=[""thorax""]; spans=[[1303,1309]]; char_start=1303; char_end=1309; evidence_text=thorax; mesh=ANAT032"
+PMC10405809_01,D5,Diagnosis,kjd,"polarity=present; mentions=m49|m54|m79|m86; mention_texts=[""KJD"",""KJD"",""KJD"",""KJD""]; spans=[[1336,1339],[1512,1515],[2205,2208],[2387,2390]]; char_start=1336; char_end=1339; evidence_text=KJD"
 PMC10405809_01,F9,Finding,homogenous circumferential wall thickening,"polarity=present; mentions=m50; mention_texts=[""homogenous circumferential wall thickening""]; spans=[[1353,1395]]; char_start=1353; char_end=1395; evidence_text=homogenous circumferential wall thickening"
-PMC10405809_01,A8,AnatomicalSite,lower esophagus,"polarity=present; mentions=m51|m57; mention_texts=[""lower esophagus"",""lower esophagus""]; spans=[[1403,1418],[1568,1583]]; char_start=1403; char_end=1418; evidence_text=lower esophagus"
 PMC10405809_01,F10,Finding,significant periesophageal lymph nodes,"polarity=absent; mentions=m52; mention_texts=[""significant periesophageal lymph nodes""]; spans=[[1427,1465]]; char_start=1427; char_end=1465; evidence_text=significant periesophageal lymph nodes"
-PMC10405809_01,E11,Exam,esophagogastroduodenoscopy,"polarity=present; mentions=m53; mention_texts=[""Esophagogastroduodenoscopy""]; spans=[[1476,1502]]; char_start=1476; char_end=1502; evidence_text=Esophagogastroduodenoscopy"
-PMC10405809_01,A9,AnatomicalSite,incisors,"polarity=present; mentions=m55; mention_texts=[""incisors""]; spans=[[1530,1538]]; char_start=1530; char_end=1538; evidence_text=incisors"
-PMC10405809_01,F11,Finding,tight stricture,"polarity=present; mentions=m56; mention_texts=[""tight stricture""]; spans=[[1545,1560]]; char_start=1545; char_end=1560; evidence_text=tight stricture"
-PMC10405809_01,T1,Treatment,dilated,"polarity=present; mentions=m58; mention_texts=[""dilated""]; spans=[[1658,1665]]; char_start=1658; char_end=1665; evidence_text=dilated"
+PMC10405809_01,E10,Exam,esophagogastroduodenoscopy,"polarity=present; mentions=m53; mention_texts=[""Esophagogastroduodenoscopy""]; spans=[[1476,1502]]; char_start=1476; char_end=1502; evidence_text=Esophagogastroduodenoscopy; mesh=D016145"
+PMC10405809_01,A6,AnatomicalSite,incisors,"polarity=present; mentions=m55; mention_texts=[""incisors""]; spans=[[1530,1538]]; char_start=1530; char_end=1538; evidence_text=incisors"
+PMC10405809_01,T1,Treatment,dilated,"polarity=present; mentions=m58|m89; mention_texts=[""dilated"",""dilatation""]; spans=[[1658,1665],[2462,2472]]; char_start=1658; char_end=1665; evidence_text=dilated; mesh=D004108"
 PMC10405809_01,T2,Treatment,controlled radial expansion (cre) balloon,"polarity=present; mentions=m59; mention_texts=[""controlled radial expansion (CRE) balloon""]; spans=[[1673,1714]]; char_start=1673; char_end=1714; evidence_text=controlled radial expansion (CRE) balloon"
-PMC10405809_01,E12,Exam,biopsies,"polarity=present; mentions=m60; mention_texts=[""Biopsies""]; spans=[[1737,1745]]; char_start=1737; char_end=1745; evidence_text=Biopsies"
-PMC10405809_01,A10,AnatomicalSite,stricture site,"polarity=present; mentions=m61|m73; mention_texts=[""stricture site"",""stricture site""]; spans=[[1755,1769],[2055,2069]]; char_start=1755; char_end=1769; evidence_text=stricture site"
-PMC10405809_01,R6,ExamResult,negative,"polarity=present; mentions=m62; mention_texts=[""negative""]; spans=[[1775,1783]]; char_start=1775; char_end=1783; evidence_text=negative"
-PMC10405809_01,D7,Diagnosis,malignancy,"polarity=absent; mentions=m63; mention_texts=[""malignancy""]; spans=[[1788,1798]]; char_start=1788; char_end=1798; evidence_text=malignancy"
-PMC10405809_01,R7,ExamResult,benign,"polarity=present; mentions=m70; mention_texts=[""benign""]; spans=[[2003,2009]]; char_start=2003; char_end=2009; evidence_text=benign"
-PMC10405809_01,E13,Exam,ct scan,"polarity=present; mentions=m71|m81; mention_texts=[""CT scan"",""CT scan""]; spans=[[2010,2017],[2231,2238]]; char_start=2010; char_end=2017; evidence_text=CT scan"
-PMC10405809_01,E14,Exam,biopsy,"polarity=present; mentions=m72; mention_texts=[""biopsy""]; spans=[[2039,2045]]; char_start=2039; char_end=2045; evidence_text=biopsy"
-PMC10405809_01,F12,Finding,upper esophageal diverticulum,"polarity=present; mentions=m75; mention_texts=[""upper esophageal diverticulum""]; spans=[[2115,2144]]; char_start=2115; char_end=2144; evidence_text=upper esophageal diverticulum"
-PMC10405809_01,E15,Exam,endoscopy,"polarity=present; mentions=m77; mention_texts=[""endoscopy""]; spans=[[2167,2176]]; char_start=2167; char_end=2176; evidence_text=endoscopy"
-PMC10405809_01,D8,Diagnosis,zd,"polarity=present; mentions=m78; mention_texts=[""ZD""]; spans=[[2201,2203]]; char_start=2201; char_end=2203; evidence_text=ZD"
-PMC10405809_01,D9,Diagnosis,ld,"polarity=present; mentions=m80; mention_texts=[""LD""]; spans=[[2214,2216]]; char_start=2214; char_end=2216; evidence_text=LD"
-PMC10405809_01,A11,AnatomicalSite,anterolateral wall,"polarity=present; mentions=m83; mention_texts=[""anterolateral wall""]; spans=[[2289,2307]]; char_start=2289; char_end=2307; evidence_text=anterolateral wall"
-PMC10405809_01,A12,AnatomicalSite,cricopharyngeus muscle,"polarity=present; mentions=m85; mention_texts=[""cricopharyngeus muscle""]; spans=[[2335,2357]]; char_start=2335; char_end=2357; evidence_text=cricopharyngeus muscle"
+PMC10405809_01,E11,Exam,biopsies,"polarity=present; mentions=m60|m72; mention_texts=[""Biopsies"",""biopsy""]; spans=[[1737,1745],[2039,2045]]; char_start=1737; char_end=1745; evidence_text=Biopsies; mesh=D001706"
+PMC10405809_01,A7,AnatomicalSite,stricture site,"polarity=present; mentions=m61|m73; mention_texts=[""stricture site"",""stricture site""]; spans=[[1755,1769],[2055,2069]]; char_start=1755; char_end=1769; evidence_text=stricture site; mesh=D003251"
+PMC10405809_01,R6,ExamResult,negative,"polarity=present; mentions=m62; mention_texts=[""negative""]; spans=[[1775,1783]]; char_start=1775; char_end=1783; evidence_text=negative; mesh=D016624"
+PMC10405809_01,D6,Diagnosis,malignancy,"polarity=absent; mentions=m63; mention_texts=[""malignancy""]; spans=[[1788,1798]]; char_start=1788; char_end=1798; evidence_text=malignancy; mesh=D009369"
+PMC10405809_01,R7,ExamResult,benign,"polarity=present; mentions=m70; mention_texts=[""benign""]; spans=[[2003,2009]]; char_start=2003; char_end=2009; evidence_text=benign; mesh=D009369"
+PMC10405809_01,E12,Exam,ct scan,"polarity=present; mentions=m71|m81; mention_texts=[""CT scan"",""CT scan""]; spans=[[2010,2017],[2231,2238]]; char_start=2010; char_end=2017; evidence_text=CT scan; mesh=D014057"
+PMC10405809_01,F11,Finding,upper esophageal diverticulum,"polarity=present; mentions=m75; mention_texts=[""upper esophageal diverticulum""]; spans=[[2115,2144]]; char_start=2115; char_end=2144; evidence_text=upper esophageal diverticulum; mesh=D004936"
+PMC10405809_01,E13,Exam,endoscopy,"polarity=present; mentions=m77; mention_texts=[""endoscopy""]; spans=[[2167,2176]]; char_start=2167; char_end=2176; evidence_text=endoscopy; mesh=D004724"
+PMC10405809_01,D7,Diagnosis,zd,"polarity=present; mentions=m78; mention_texts=[""ZD""]; spans=[[2201,2203]]; char_start=2201; char_end=2203; evidence_text=ZD"
+PMC10405809_01,D8,Diagnosis,ld,"polarity=present; mentions=m80; mention_texts=[""LD""]; spans=[[2214,2216]]; char_start=2214; char_end=2216; evidence_text=LD"
+PMC10405809_01,A8,AnatomicalSite,anterolateral wall,"polarity=present; mentions=m83; mention_texts=[""anterolateral wall""]; spans=[[2289,2307]]; char_start=2289; char_end=2307; evidence_text=anterolateral wall"
+PMC10405809_01,A9,AnatomicalSite,cricopharyngeus muscle,"polarity=present; mentions=m85; mention_texts=[""cricopharyngeus muscle""]; spans=[[2335,2357]]; char_start=2335; char_end=2357; evidence_text=cricopharyngeus muscle"
 PMC10405809_01,T3,Treatment,cre balloon dilatation,"polarity=present; mentions=m88; mention_texts=[""CRE balloon dilatation""]; spans=[[2450,2472]]; char_start=2450; char_end=2472; evidence_text=CRE balloon dilatation"
-PMC10405809_01,T4,Treatment,dilatation,"polarity=present; mentions=m89; mention_texts=[""dilatation""]; spans=[[2462,2472]]; char_start=2462; char_end=2472; evidence_text=dilatation"
-PMC10405809_01,M2,Medication,omeprazole,"polarity=present; mentions=m90; mention_texts=[""omeprazole""]; spans=[[2565,2575]]; char_start=2565; char_end=2575; evidence_text=omeprazole"
-PMC10405809_01,M3,Medication,hematinics,"polarity=present; mentions=m91; mention_texts=[""hematinics""]; spans=[[2605,2615]]; char_start=2605; char_end=2615; evidence_text=hematinics"
+PMC10405809_01,M2,Medication,omeprazole,"polarity=present; mentions=m90; mention_texts=[""omeprazole""]; spans=[[2565,2575]]; char_start=2565; char_end=2575; evidence_text=omeprazole; mesh=D009853"
+PMC10405809_01,M3,Medication,hematinics,"polarity=present; mentions=m91; mention_texts=[""hematinics""]; spans=[[2605,2615]]; char_start=2605; char_end=2615; evidence_text=hematinics; mesh=D006397"
 PMC10405809_01,O1,Outcome,gained 7 kg weight,"polarity=present; mentions=m92; mention_texts=[""gained 7 kg weight""]; spans=[[2637,2655]]; char_start=2637; char_end=2655; evidence_text=gained 7 kg weight"
 PMC10405809_01,O2,Outcome,could take feeds normally,"polarity=present; mentions=m93; mention_texts=[""could take feeds normally""]; spans=[[2657,2682]]; char_start=2657; char_end=2682; evidence_text=could take feeds normally"
 PMC10405809_01,R8,ExamResult,10.9 gm/dl,"polarity=present; mentions=m95; mention_texts=[""10.9 gm/dL""]; spans=[[2714,2724]]; char_start=2714; char_end=2724; evidence_text=10.9 gm/dL"
 PMC10405809_01,O3,Outcome,doing well,"polarity=present; mentions=m96; mention_texts=[""doing well""]; spans=[[2743,2753]]; char_start=2743; char_end=2753; evidence_text=doing well"
+PMC10405809_01,C1,Concept,D003680,code=D003680; vocabulary=MeSH
+PMC10405809_01,C2,Concept,D006356,code=D006356; vocabulary=MeSH
+PMC10405809_01,C3,Concept,D010146,code=D010146; vocabulary=MeSH
+PMC10405809_01,C4,Concept,D002424,code=D002424; vocabulary=MeSH
+PMC10405809_01,C5,Concept,D011878,code=D011878; vocabulary=MeSH
+PMC10405809_01,C6,Concept,D005767,code=D005767; vocabulary=MeSH
+PMC10405809_01,C7,Concept,D000437,code=D000437; vocabulary=MeSH
+PMC10405809_01,C8,Concept,D012906,code=D012906; vocabulary=MeSH
+PMC10405809_01,C9,Concept,D010808,code=D010808; vocabulary=MeSH
+PMC10405809_01,C10,Concept,D044342,code=D044342; vocabulary=MeSH
+PMC10405809_01,C11,Concept,D000072281,code=D000072281; vocabulary=MeSH
+PMC10405809_01,C12,Concept,ANAT033,code=ANAT033; vocabulary=AnatomicalSite
+PMC10405809_01,C13,Concept,D006403,code=D006403; vocabulary=MeSH
+PMC10405809_01,C14,Concept,D006454,code=D006454; vocabulary=MeSH
+PMC10405809_01,C15,Concept,D007958,code=D007958; vocabulary=MeSH
+PMC10405809_01,C16,Concept,D010976,code=D010976; vocabulary=MeSH
+PMC10405809_01,C17,Concept,D005293,code=D005293; vocabulary=MeSH
+PMC10405809_01,C18,Concept,D001464,code=D001464; vocabulary=MeSH
+PMC10405809_01,C19,Concept,D004240,code=D004240; vocabulary=MeSH
+PMC10405809_01,C20,Concept,ANAT010,code=ANAT010; vocabulary=AnatomicalSite
+PMC10405809_01,C21,Concept,D005764,code=D005764; vocabulary=MeSH
+PMC10405809_01,C22,Concept,D003251,code=D003251; vocabulary=MeSH
+PMC10405809_01,C23,Concept,D009369,code=D009369; vocabulary=MeSH
+PMC10405809_01,C24,Concept,D015431,code=D015431; vocabulary=MeSH
+PMC10405809_01,C25,Concept,D000740,code=D000740; vocabulary=MeSH
+PMC10405809_01,C26,Concept,D014054,code=D014054; vocabulary=MeSH
+PMC10405809_01,C27,Concept,ANAT031,code=ANAT031; vocabulary=AnatomicalSite
+PMC10405809_01,C28,Concept,ANAT032,code=ANAT032; vocabulary=AnatomicalSite
+PMC10405809_01,C29,Concept,D016145,code=D016145; vocabulary=MeSH
+PMC10405809_01,C30,Concept,D004108,code=D004108; vocabulary=MeSH
+PMC10405809_01,C31,Concept,D001706,code=D001706; vocabulary=MeSH
+PMC10405809_01,C32,Concept,D016624,code=D016624; vocabulary=MeSH
+PMC10405809_01,C33,Concept,D014057,code=D014057; vocabulary=MeSH
+PMC10405809_01,C34,Concept,D004936,code=D004936; vocabulary=MeSH
+PMC10405809_01,C35,Concept,D004724,code=D004724; vocabulary=MeSH
+PMC10405809_01,C36,Concept,D009853,code=D009853; vocabulary=MeSH
+PMC10405809_01,C37,Concept,D006397,code=D006397; vocabulary=MeSH

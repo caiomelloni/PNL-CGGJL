@@ -1,36 +1,47 @@
 case_id,node_id,type,label,attributes
 PMC5875137_01,P1,Patient,case PMC5875137_01,
-PMC5875137_01,D1,Diagnosis,breast cancer,"polarity=present; mentions=m1; mention_texts=[""breast cancer""]; spans=[[62,75]]; char_start=62; char_end=75; evidence_text=breast cancer"
-PMC5875137_01,E1,Exam,chest computed tomography,"polarity=present; mentions=m2; mention_texts=[""chest computed tomography""]; spans=[[94,119]]; char_start=94; char_end=119; evidence_text=chest computed tomography"
-PMC5875137_01,E2,Exam,ct,"polarity=present; mentions=m3; mention_texts=[""CT""]; spans=[[121,123]]; char_start=121; char_end=123; evidence_text=CT"
-PMC5875137_01,D2,Diagnosis,ascending aortic aneurysm,"polarity=present; mentions=m4; mention_texts=[""ascending aortic aneurysm""]; spans=[[156,181]]; char_start=156; char_end=181; evidence_text=ascending aortic aneurysm"
+PMC5875137_01,D1,Diagnosis,breast cancer,"polarity=present; mentions=m1; mention_texts=[""breast cancer""]; spans=[[62,75]]; char_start=62; char_end=75; evidence_text=breast cancer; mesh=D001943"
+PMC5875137_01,E1,Exam,chest computed tomography,"polarity=present; mentions=m2|m3; mention_texts=[""chest computed tomography"",""CT""]; spans=[[94,119],[121,123]]; char_start=94; char_end=119; evidence_text=chest computed tomography; mesh=D014054"
+PMC5875137_01,D2,Diagnosis,ascending aortic aneurysm,"polarity=present; mentions=m4; mention_texts=[""ascending aortic aneurysm""]; spans=[[156,181]]; char_start=156; char_end=181; evidence_text=ascending aortic aneurysm; mesh=D000094625"
 PMC5875137_01,T1,Treatment,surgical correction,"polarity=present; mentions=m5; mention_texts=[""surgical correction""]; spans=[[224,243]]; char_start=224; char_end=243; evidence_text=surgical correction"
 PMC5875137_01,T2,Treatment,elective replacement,"polarity=present; mentions=m6; mention_texts=[""elective replacement""]; spans=[[274,294]]; char_start=274; char_end=294; evidence_text=elective replacement"
 PMC5875137_01,A1,AnatomicalSite,ascending aorta,"polarity=present; mentions=m7; mention_texts=[""ascending aorta""]; spans=[[298,313]]; char_start=298; char_end=313; evidence_text=ascending aorta"
 PMC5875137_01,A2,AnatomicalSite,aorta,"polarity=present; mentions=m8; mention_texts=[""aorta""]; spans=[[308,313]]; char_start=308; char_end=313; evidence_text=aorta"
-PMC5875137_01,T3,Treatment,hemashield platinum prosthesis,"polarity=present; mentions=m9; mention_texts=[""Hemashield platinum prosthesis""]; spans=[[325,355]]; char_start=325; char_end=355; evidence_text=Hemashield platinum prosthesis"
-PMC5875137_01,T4,Treatment,anastomosis,"polarity=present; mentions=m10; mention_texts=[""anastomosis""]; spans=[[360,371]]; char_start=360; char_end=371; evidence_text=anastomosis"
-PMC5875137_01,A3,AnatomicalSite,left internal mammary artery,"polarity=present; mentions=m11; mention_texts=[""left internal mammary artery""]; spans=[[379,407]]; char_start=379; char_end=407; evidence_text=left internal mammary artery"
+PMC5875137_01,T3,Treatment,hemashield platinum prosthesis,"polarity=present; mentions=m9; mention_texts=[""Hemashield platinum prosthesis""]; spans=[[325,355]]; char_start=325; char_end=355; evidence_text=Hemashield platinum prosthesis; mesh=D010984"
+PMC5875137_01,T4,Treatment,anastomosis,"polarity=present; mentions=m10; mention_texts=[""anastomosis""]; spans=[[360,371]]; char_start=360; char_end=371; evidence_text=anastomosis; mesh=D000714"
+PMC5875137_01,A3,AnatomicalSite,left internal mammary artery,"polarity=present; mentions=m11; mention_texts=[""left internal mammary artery""]; spans=[[379,407]]; char_start=379; char_end=407; evidence_text=left internal mammary artery; mesh=ANAT016"
 PMC5875137_01,A4,AnatomicalSite,descending anterior coronary artery,"polarity=present; mentions=m12; mention_texts=[""descending anterior coronary artery""]; spans=[[415,450]]; char_start=415; char_end=450; evidence_text=descending anterior coronary artery"
-PMC5875137_01,F1,Finding,tight stenosis,"polarity=present; mentions=m13; mention_texts=[""tight stenosis""]; spans=[[462,476]]; char_start=462; char_end=476; evidence_text=tight stenosis"
-PMC5875137_01,T5,Treatment,cardiac rehabilitation,"polarity=present; mentions=m14; mention_texts=[""cardiac rehabilitation""]; spans=[[492,514]]; char_start=492; char_end=514; evidence_text=cardiac rehabilitation"
+PMC5875137_01,F1,Finding,tight stenosis,"polarity=present; mentions=m13; mention_texts=[""tight stenosis""]; spans=[[462,476]]; char_start=462; char_end=476; evidence_text=tight stenosis; mesh=D003251"
+PMC5875137_01,T5,Treatment,cardiac rehabilitation,"polarity=present; mentions=m14; mention_texts=[""cardiac rehabilitation""]; spans=[[492,514]]; char_start=492; char_end=514; evidence_text=cardiac rehabilitation; mesh=D000072038"
 PMC5875137_01,O1,Outcome,complications,"polarity=absent; mentions=m15; mention_texts=[""complications""]; spans=[[541,554]]; char_start=541; char_end=554; evidence_text=complications"
-PMC5875137_01,E3,Exam,tte,"polarity=present; mentions=m16; mention_texts=[""TTE""]; spans=[[615,618]]; char_start=615; char_end=618; evidence_text=TTE"
+PMC5875137_01,E2,Exam,tte,"polarity=present; mentions=m16; mention_texts=[""TTE""]; spans=[[615,618]]; char_start=615; char_end=618; evidence_text=TTE"
 PMC5875137_01,R1,ExamResult,good,"polarity=present; mentions=m17; mention_texts=[""good""]; spans=[[626,630]]; char_start=626; char_end=630; evidence_text=good"
-PMC5875137_01,E4,Exam,biventricular systolic function,"polarity=present; mentions=m18; mention_texts=[""biventricular systolic function""]; spans=[[631,662]]; char_start=631; char_end=662; evidence_text=biventricular systolic function"
+PMC5875137_01,E3,Exam,biventricular systolic function,"polarity=present; mentions=m18; mention_texts=[""biventricular systolic function""]; spans=[[631,662]]; char_start=631; char_end=662; evidence_text=biventricular systolic function"
 PMC5875137_01,R2,ExamResult,normal appearance,"polarity=present; mentions=m19; mention_texts=[""normal appearance""]; spans=[[664,681]]; char_start=664; char_end=681; evidence_text=normal appearance"
 PMC5875137_01,T6,Treatment,aortic prosthesis,"polarity=present; mentions=m20; mention_texts=[""aortic prosthesis""]; spans=[[697,714]]; char_start=697; char_end=714; evidence_text=aortic prosthesis"
 PMC5875137_01,R3,ExamResult,unclear,"polarity=present; mentions=m21; mention_texts=[""unclear""]; spans=[[723,730]]; char_start=723; char_end=730; evidence_text=unclear"
 PMC5875137_01,A5,AnatomicalSite,la,"polarity=present; mentions=m22; mention_texts=[""LA""]; spans=[[731,733]]; char_start=731; char_end=733; evidence_text=LA"
 PMC5875137_01,F2,Finding,hyperechoic,"polarity=present; mentions=m23; mention_texts=[""hyperechoic""]; spans=[[749,760]]; char_start=749; char_end=760; evidence_text=hyperechoic"
-PMC5875137_01,E5,Exam,four-chamber view,"polarity=present; mentions=m24; mention_texts=[""four-chamber view""]; spans=[[780,797]]; char_start=780; char_end=797; evidence_text=four-chamber view"
-PMC5875137_01,E6,Exam,chest ct scan,"polarity=present; mentions=m25; mention_texts=[""chest CT scan""]; spans=[[830,843]]; char_start=830; char_end=843; evidence_text=chest CT scan"
-PMC5875137_01,A6,AnatomicalSite,heart,"polarity=present; mentions=m26; mention_texts=[""heart""]; spans=[[874,879]]; char_start=874; char_end=879; evidence_text=heart"
-PMC5875137_01,F3,Finding,intracardiac masses,"polarity=absent; mentions=m27; mention_texts=[""intracardiac masses""]; spans=[[907,926]]; char_start=907; char_end=926; evidence_text=intracardiac masses"
+PMC5875137_01,E4,Exam,four-chamber view,"polarity=present; mentions=m24; mention_texts=[""four-chamber view""]; spans=[[780,797]]; char_start=780; char_end=797; evidence_text=four-chamber view"
+PMC5875137_01,E5,Exam,chest ct scan,"polarity=present; mentions=m25; mention_texts=[""chest CT scan""]; spans=[[830,843]]; char_start=830; char_end=843; evidence_text=chest CT scan; mesh=ANAT032"
+PMC5875137_01,A6,AnatomicalSite,heart,"polarity=present; mentions=m26; mention_texts=[""heart""]; spans=[[874,879]]; char_start=874; char_end=879; evidence_text=heart; mesh=ANAT006"
+PMC5875137_01,F3,Finding,intracardiac masses,"polarity=absent; mentions=m27; mention_texts=[""intracardiac masses""]; spans=[[907,926]]; char_start=907; char_end=926; evidence_text=intracardiac masses; mesh=D006338"
 PMC5875137_01,F4,Finding,mass,"polarity=present; mentions=m28; mention_texts=[""mass""]; spans=[[946,950]]; char_start=946; char_end=950; evidence_text=mass"
-PMC5875137_01,E7,Exam,echocardiography,"polarity=present; mentions=m29; mention_texts=[""echocardiography""]; spans=[[966,982]]; char_start=966; char_end=982; evidence_text=echocardiography"
+PMC5875137_01,E6,Exam,echocardiography,"polarity=present; mentions=m29; mention_texts=[""echocardiography""]; spans=[[966,982]]; char_start=966; char_end=982; evidence_text=echocardiography; mesh=D004452"
 PMC5875137_01,F5,Finding,pseudomass,"polarity=present; mentions=m30; mention_texts=[""pseudomass""]; spans=[[1001,1011]]; char_start=1001; char_end=1011; evidence_text=pseudomass"
 PMC5875137_01,F6,Finding,tortuous,"polarity=present; mentions=m31; mention_texts=[""tortuous""]; spans=[[1023,1031]]; char_start=1023; char_end=1031; evidence_text=tortuous"
 PMC5875137_01,F7,Finding,c-shaped,"polarity=present; mentions=m32; mention_texts=[""C-shaped""]; spans=[[1037,1045]]; char_start=1037; char_end=1045; evidence_text=C-shaped"
-PMC5875137_01,A7,AnatomicalSite,descending thoracic aorta,"polarity=present; mentions=m33; mention_texts=[""descending thoracic aorta""]; spans=[[1047,1072]]; char_start=1047; char_end=1072; evidence_text=descending thoracic aorta"
+PMC5875137_01,A7,AnatomicalSite,descending thoracic aorta,"polarity=present; mentions=m33; mention_texts=[""descending thoracic aorta""]; spans=[[1047,1072]]; char_start=1047; char_end=1072; evidence_text=descending thoracic aorta; mesh=ANAT032"
 PMC5875137_01,F8,Finding,horizontal trait,"polarity=present; mentions=m34; mention_texts=[""horizontal trait""]; spans=[[1103,1119]]; char_start=1103; char_end=1119; evidence_text=horizontal trait"
+PMC5875137_01,C1,Concept,D001943,code=D001943; vocabulary=MeSH
+PMC5875137_01,C2,Concept,D014054,code=D014054; vocabulary=MeSH
+PMC5875137_01,C3,Concept,D000094625,code=D000094625; vocabulary=MeSH
+PMC5875137_01,C4,Concept,D010984,code=D010984; vocabulary=MeSH
+PMC5875137_01,C5,Concept,D000714,code=D000714; vocabulary=MeSH
+PMC5875137_01,C6,Concept,ANAT016,code=ANAT016; vocabulary=AnatomicalSite
+PMC5875137_01,C7,Concept,D003251,code=D003251; vocabulary=MeSH
+PMC5875137_01,C8,Concept,D000072038,code=D000072038; vocabulary=MeSH
+PMC5875137_01,C9,Concept,ANAT032,code=ANAT032; vocabulary=AnatomicalSite
+PMC5875137_01,C10,Concept,ANAT006,code=ANAT006; vocabulary=AnatomicalSite
+PMC5875137_01,C11,Concept,D006338,code=D006338; vocabulary=MeSH
+PMC5875137_01,C12,Concept,D004452,code=D004452; vocabulary=MeSH

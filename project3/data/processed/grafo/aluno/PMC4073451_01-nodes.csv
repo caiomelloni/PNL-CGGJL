@@ -10,37 +10,54 @@ PMC4073451_01,F3,Finding,slight swelling,"polarity=present; mentions=m7; mention
 PMC4073451_01,E3,Exam,intraoral examination,"polarity=present; mentions=m8; mention_texts=[""intraoral examination""]; spans=[[341,362]]; char_start=341; char_end=362; evidence_text=intraoral examination"
 PMC4073451_01,F4,Finding,alterations,"polarity=absent; mentions=m9; mention_texts=[""alterations""]; spans=[[373,384]]; char_start=373; char_end=384; evidence_text=alterations"
 PMC4073451_01,A3,AnatomicalSite,oral mucosa,"polarity=present; mentions=m10; mention_texts=[""oral mucosa""]; spans=[[388,399]]; char_start=388; char_end=399; evidence_text=oral mucosa"
-PMC4073451_01,E4,Exam,computerized tomography,"polarity=present; mentions=m11; mention_texts=[""computerized tomography""]; spans=[[414,437]]; char_start=414; char_end=437; evidence_text=computerized tomography"
-PMC4073451_01,E5,Exam,ct,"polarity=present; mentions=m12; mention_texts=[""CT""]; spans=[[439,441]]; char_start=439; char_end=441; evidence_text=CT"
-PMC4073451_01,E6,Exam,axial and 3-dimensional (3d) reconstruction,"polarity=present; mentions=m13; mention_texts=[""axial and 3-dimensional (3D) reconstruction""]; spans=[[448,491]]; char_start=448; char_end=491; evidence_text=axial and 3-dimensional (3D) reconstruction"
+PMC4073451_01,E4,Exam,computerized tomography,"polarity=present; mentions=m11|m12; mention_texts=[""computerized tomography"",""CT""]; spans=[[414,437],[439,441]]; char_start=414; char_end=437; evidence_text=computerized tomography; mesh=D014054"
+PMC4073451_01,E5,Exam,axial and 3-dimensional (3d) reconstruction,"polarity=present; mentions=m13; mention_texts=[""axial and 3-dimensional (3D) reconstruction""]; spans=[[448,491]]; char_start=448; char_end=491; evidence_text=axial and 3-dimensional (3D) reconstruction; mesh=D021621"
 PMC4073451_01,F5,Finding,hypodense expansive lesion,"polarity=present; mentions=m14; mention_texts=[""hypodense expansive lesion""]; spans=[[561,587]]; char_start=561; char_end=587; evidence_text=hypodense expansive lesion"
-PMC4073451_01,F6,Finding,buccal and lingual cortical expansion,"polarity=present; mentions=m15; mention_texts=[""buccal and lingual cortical expansion""]; spans=[[593,630]]; char_start=593; char_end=630; evidence_text=buccal and lingual cortical expansion"
+PMC4073451_01,F6,Finding,buccal and lingual cortical expansion,"polarity=present; mentions=m15; mention_texts=[""buccal and lingual cortical expansion""]; spans=[[593,630]]; char_start=593; char_end=630; evidence_text=buccal and lingual cortical expansion; mesh=ANAT027"
 PMC4073451_01,A4,AnatomicalSite,mandibular canal,"polarity=present; mentions=m16|m40; mention_texts=[""mandibular canal"",""mandibular canal""]; spans=[[647,663],[1558,1574]]; char_start=647; char_end=663; evidence_text=mandibular canal"
-PMC4073451_01,E7,Exam,incisional biopsy,"polarity=present; mentions=m17; mention_texts=[""Incisional biopsy""]; spans=[[677,694]]; char_start=677; char_end=694; evidence_text=Incisional biopsy"
-PMC4073451_01,T1,Treatment,local anesthesia,"polarity=present; mentions=m18; mention_texts=[""local anesthesia""]; spans=[[715,731]]; char_start=715; char_end=731; evidence_text=local anesthesia"
-PMC4073451_01,F7,Finding,cystic lesion,"polarity=present; mentions=m19; mention_texts=[""cystic lesion""]; spans=[[744,757]]; char_start=744; char_end=757; evidence_text=cystic lesion"
+PMC4073451_01,E6,Exam,incisional biopsy,"polarity=present; mentions=m17; mention_texts=[""Incisional biopsy""]; spans=[[677,694]]; char_start=677; char_end=694; evidence_text=Incisional biopsy; mesh=D001706"
+PMC4073451_01,T1,Treatment,local anesthesia,"polarity=present; mentions=m18; mention_texts=[""local anesthesia""]; spans=[[715,731]]; char_start=715; char_end=731; evidence_text=local anesthesia; mesh=D000779"
+PMC4073451_01,F7,Finding,cystic lesion,"polarity=present; mentions=m19; mention_texts=[""cystic lesion""]; spans=[[744,757]]; char_start=744; char_end=757; evidence_text=cystic lesion; mesh=D018297"
 PMC4073451_01,T2,Treatment,marsupialized,"polarity=present; mentions=m20; mention_texts=[""marsupialized""]; spans=[[771,784]]; char_start=771; char_end=784; evidence_text=marsupialized"
-PMC4073451_01,E8,Exam,histological examination,"polarity=present; mentions=m21; mention_texts=[""histological examination""]; spans=[[790,814]]; char_start=790; char_end=814; evidence_text=histological examination"
-PMC4073451_01,D1,Diagnosis,keratocystic odontogenic tumor,"polarity=present; mentions=m22|m30; mention_texts=[""keratocystic odontogenic tumor"",""keratocystic odontogenic tumor""]; spans=[[843,873],[1220,1250]]; char_start=843; char_end=873; evidence_text=keratocystic odontogenic tumor"
-PMC4073451_01,T3,Treatment,decompression,"polarity=present; mentions=m23; mention_texts=[""decompression""]; spans=[[908,921]]; char_start=908; char_end=921; evidence_text=decompression"
-PMC4073451_01,F8,Finding,cyst,"polarity=present; mentions=m24; mention_texts=[""cyst""]; spans=[[941,945]]; char_start=941; char_end=945; evidence_text=cyst"
+PMC4073451_01,E7,Exam,histological examination,"polarity=present; mentions=m21; mention_texts=[""histological examination""]; spans=[[790,814]]; char_start=790; char_end=814; evidence_text=histological examination; mesh=D006652"
+PMC4073451_01,D1,Diagnosis,keratocystic odontogenic tumor,"polarity=present; mentions=m22|m30; mention_texts=[""keratocystic odontogenic tumor"",""keratocystic odontogenic tumor""]; spans=[[843,873],[1220,1250]]; char_start=843; char_end=873; evidence_text=keratocystic odontogenic tumor; mesh=D009808"
+PMC4073451_01,T3,Treatment,decompression,"polarity=present; mentions=m23; mention_texts=[""decompression""]; spans=[[908,921]]; char_start=908; char_end=921; evidence_text=decompression; mesh=D003664"
+PMC4073451_01,F8,Finding,cyst,"polarity=present; mentions=m24; mention_texts=[""cyst""]; spans=[[941,945]]; char_start=941; char_end=945; evidence_text=cyst; mesh=D003560"
 PMC4073451_01,T4,Treatment,enucleated,"polarity=present; mentions=m25; mention_texts=[""enucleated""]; spans=[[950,960]]; char_start=950; char_end=960; evidence_text=enucleated"
-PMC4073451_01,T5,Treatment,general anesthesia,"polarity=present; mentions=m26; mention_texts=[""general anesthesia""]; spans=[[997,1015]]; char_start=997; char_end=1015; evidence_text=general anesthesia"
-PMC4073451_01,E9,Exam,oblique mandibular radiograph,"polarity=present; mentions=m27; mention_texts=[""oblique mandibular radiograph""]; spans=[[1097,1126]]; char_start=1097; char_end=1126; evidence_text=oblique mandibular radiograph"
+PMC4073451_01,T5,Treatment,general anesthesia,"polarity=present; mentions=m26; mention_texts=[""general anesthesia""]; spans=[[997,1015]]; char_start=997; char_end=1015; evidence_text=general anesthesia; mesh=D018681"
+PMC4073451_01,E8,Exam,oblique mandibular radiograph,"polarity=present; mentions=m27; mention_texts=[""oblique mandibular radiograph""]; spans=[[1097,1126]]; char_start=1097; char_end=1126; evidence_text=oblique mandibular radiograph"
 PMC4073451_01,F9,Finding,radiolucent lesion,"polarity=present; mentions=m28; mention_texts=[""radiolucent lesion""]; spans=[[1155,1173]]; char_start=1155; char_end=1173; evidence_text=radiolucent lesion"
 PMC4073451_01,F10,Finding,radiopaque borders,"polarity=present; mentions=m29; mention_texts=[""radiopaque borders""]; spans=[[1179,1197]]; char_start=1179; char_end=1197; evidence_text=radiopaque borders"
-PMC4073451_01,E10,Exam,panoramic radiograph,"polarity=present; mentions=m31; mention_texts=[""panoramic radiograph""]; spans=[[1284,1304]]; char_start=1284; char_end=1304; evidence_text=panoramic radiograph"
-PMC4073451_01,E11,Exam,ct scan,"polarity=present; mentions=m32; mention_texts=[""CT scan""]; spans=[[1320,1327]]; char_start=1320; char_end=1327; evidence_text=CT scan"
+PMC4073451_01,E9,Exam,panoramic radiograph,"polarity=present; mentions=m31; mention_texts=[""panoramic radiograph""]; spans=[[1284,1304]]; char_start=1284; char_end=1304; evidence_text=panoramic radiograph; mesh=D011862"
+PMC4073451_01,E10,Exam,ct scan,"polarity=present; mentions=m32; mention_texts=[""CT scan""]; spans=[[1320,1327]]; char_start=1320; char_end=1327; evidence_text=CT scan; mesh=D014057"
 PMC4073451_01,F11,Finding,hypodense lesion,"polarity=present; mentions=m33; mention_texts=[""hypodense lesion""]; spans=[[1355,1371]]; char_start=1355; char_end=1371; evidence_text=hypodense lesion"
-PMC4073451_01,F12,Finding,expansion,"polarity=present; mentions=m34; mention_texts=[""expansion""]; spans=[[1388,1397]]; char_start=1388; char_end=1397; evidence_text=expansion"
-PMC4073451_01,A5,AnatomicalSite,cortical bone,"polarity=present; mentions=m35; mention_texts=[""cortical bone""]; spans=[[1401,1414]]; char_start=1401; char_end=1414; evidence_text=cortical bone"
-PMC4073451_01,F13,Finding,bone repair,"polarity=present; mentions=m36|m45; mention_texts=[""bone repair"",""bone repair""]; spans=[[1426,1437],[1774,1785]]; char_start=1426; char_end=1437; evidence_text=bone repair"
+PMC4073451_01,F12,Finding,expansion,"polarity=present; mentions=m34; mention_texts=[""expansion""]; spans=[[1388,1397]]; char_start=1388; char_end=1397; evidence_text=expansion; mesh=D015626"
+PMC4073451_01,A5,AnatomicalSite,cortical bone,"polarity=present; mentions=m35; mention_texts=[""cortical bone""]; spans=[[1401,1414]]; char_start=1401; char_end=1414; evidence_text=cortical bone; mesh=ANAT019"
+PMC4073451_01,F13,Finding,bone repair,"polarity=present; mentions=m36|m45; mention_texts=[""bone repair"",""bone repair""]; spans=[[1426,1437],[1774,1785]]; char_start=1426; char_end=1437; evidence_text=bone repair; mesh=ANAT019"
 PMC4073451_01,F14,Finding,parallel hyperdense lines,"polarity=present; mentions=m37; mention_texts=[""parallel hyperdense lines""]; spans=[[1453,1478]]; char_start=1453; char_end=1478; evidence_text=parallel hyperdense lines"
 PMC4073451_01,A6,AnatomicalSite,posterior region of right body of mandible,"polarity=present; mentions=m38; mention_texts=[""posterior region of right body of mandible""]; spans=[[1482,1524]]; char_start=1482; char_end=1524; evidence_text=posterior region of right body of mandible"
 PMC4073451_01,F15,Finding,bifid mandibular canal,"polarity=present; mentions=m39; mention_texts=[""bifid mandibular canal""]; spans=[[1552,1574]]; char_start=1552; char_end=1574; evidence_text=bifid mandibular canal"
-PMC4073451_01,E12,Exam,multislice ct scan,"polarity=present; mentions=m41; mention_texts=[""multislice CT scan""]; spans=[[1603,1621]]; char_start=1603; char_end=1621; evidence_text=multislice CT scan"
+PMC4073451_01,E11,Exam,multislice ct scan,"polarity=present; mentions=m41; mention_texts=[""multislice CT scan""]; spans=[[1603,1621]]; char_start=1603; char_end=1621; evidence_text=multislice CT scan; mesh=D061330"
 PMC4073451_01,F16,Finding,ascendant bifurcation,"polarity=present; mentions=m42; mention_texts=[""ascendant bifurcation""]; spans=[[1654,1675]]; char_start=1654; char_end=1675; evidence_text=ascendant bifurcation"
-PMC4073451_01,A7,AnatomicalSite,angle,"polarity=present; mentions=m43; mention_texts=[""angle""]; spans=[[1716,1721]]; char_start=1716; char_end=1721; evidence_text=angle"
+PMC4073451_01,A7,AnatomicalSite,angle,"polarity=present; mentions=m43; mention_texts=[""angle""]; spans=[[1716,1721]]; char_start=1716; char_end=1721; evidence_text=angle; mesh=D008310"
 PMC4073451_01,A8,AnatomicalSite,superior border of mandible,"polarity=present; mentions=m44; mention_texts=[""superior border of mandible""]; spans=[[1729,1756]]; char_start=1729; char_end=1756; evidence_text=superior border of mandible"
 PMC4073451_01,F17,Finding,sclerotic margins,"polarity=present; mentions=m46; mention_texts=[""sclerotic margins""]; spans=[[1798,1815]]; char_start=1798; char_end=1815; evidence_text=sclerotic margins"
-PMC4073451_01,D2,Diagnosis,recurrence,"polarity=present; mentions=m47; mention_texts=[""recurrence""]; spans=[[1830,1840]]; char_start=1830; char_end=1840; evidence_text=recurrence"
+PMC4073451_01,D2,Diagnosis,recurrence,"polarity=present; mentions=m47; mention_texts=[""recurrence""]; spans=[[1830,1840]]; char_start=1830; char_end=1840; evidence_text=recurrence; mesh=D012008"
+PMC4073451_01,C1,Concept,D014054,code=D014054; vocabulary=MeSH
+PMC4073451_01,C2,Concept,D021621,code=D021621; vocabulary=MeSH
+PMC4073451_01,C3,Concept,ANAT027,code=ANAT027; vocabulary=AnatomicalSite
+PMC4073451_01,C4,Concept,D001706,code=D001706; vocabulary=MeSH
+PMC4073451_01,C5,Concept,D000779,code=D000779; vocabulary=MeSH
+PMC4073451_01,C6,Concept,D018297,code=D018297; vocabulary=MeSH
+PMC4073451_01,C7,Concept,D006652,code=D006652; vocabulary=MeSH
+PMC4073451_01,C8,Concept,D009808,code=D009808; vocabulary=MeSH
+PMC4073451_01,C9,Concept,D003664,code=D003664; vocabulary=MeSH
+PMC4073451_01,C10,Concept,D003560,code=D003560; vocabulary=MeSH
+PMC4073451_01,C11,Concept,D018681,code=D018681; vocabulary=MeSH
+PMC4073451_01,C12,Concept,D011862,code=D011862; vocabulary=MeSH
+PMC4073451_01,C13,Concept,D014057,code=D014057; vocabulary=MeSH
+PMC4073451_01,C14,Concept,D015626,code=D015626; vocabulary=MeSH
+PMC4073451_01,C15,Concept,ANAT019,code=ANAT019; vocabulary=AnatomicalSite
+PMC4073451_01,C16,Concept,D061330,code=D061330; vocabulary=MeSH
+PMC4073451_01,C17,Concept,D008310,code=D008310; vocabulary=MeSH
+PMC4073451_01,C18,Concept,D012008,code=D012008; vocabulary=MeSH
